@@ -6,158 +6,727 @@
       {
         "key": "Humano_Cosecha",
         "name": "Cosecha",
-        "w": 12.0,
-        "t": "Común"
+        "w": 12,
+        "t": "Común",
+        "id": "HUM-001",
+        "attributes": [
+          6,
+          6,
+          7,
+          5,
+          5,
+          5,
+          3,
+          6,
+          3,
+          2,
+          0,
+          3,
+          3,
+          4,
+          4
+        ],
+        "description": "Humano dedicado al cultivo de la tierra, cuya subsistencia depende de las estaciones y las bendiciones de Deméter.",
+        "total": 62,
+        "special": []
       },
       {
         "key": "Humano_Pastor",
         "name": "Pastor",
-        "w": 11.0,
-        "t": "Común"
+        "w": 11,
+        "t": "Común",
+        "id": "HUM-002",
+        "attributes": [
+          5,
+          6,
+          7,
+          6,
+          6,
+          6,
+          4,
+          6,
+          3,
+          3,
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        "description": "Guardián de los rebaños que recorre montañas y praderas, familiarizado con los peligros de la naturaleza.",
+        "total": 70,
+        "special": []
       },
       {
         "key": "Humano_Pescador",
         "name": "Pescador",
-        "w": 10.0,
-        "t": "Común"
+        "w": 10,
+        "t": "Común",
+        "id": "HUM-003",
+        "attributes": [
+          6,
+          6,
+          7,
+          5,
+          6,
+          6,
+          4,
+          7,
+          4,
+          3,
+          0,
+          3,
+          4,
+          5,
+          5
+        ],
+        "description": "Habitante de las costas que obtiene su sustento del mar, enfrentándose a las cambiantes voluntades de Poseidón.",
+        "total": 71,
+        "special": []
       },
       {
         "key": "Humano_Viajero",
         "name": "Viajero",
-        "w": 9.0,
-        "t": "Común"
+        "w": 9,
+        "t": "Común",
+        "id": "HUM-004",
+        "attributes": [
+          5,
+          6,
+          8,
+          6,
+          6,
+          7,
+          6,
+          7,
+          4,
+          4,
+          0,
+          3,
+          5,
+          5,
+          7
+        ],
+        "description": "Caminante errante que recorre tierras desconocidas en busca de aventuras, conocimientos y fortuna.",
+        "total": 79,
+        "special": []
       },
       {
         "key": "Humano_Mensajero",
         "name": "Mensajero",
-        "w": 8.0,
-        "t": "Común"
+        "w": 8,
+        "t": "Común",
+        "id": "HUM-005",
+        "attributes": [
+          5,
+          6,
+          8,
+          8,
+          7,
+          6,
+          5,
+          7,
+          3,
+          3,
+          0,
+          3,
+          3,
+          4,
+          8
+        ],
+        "description": "Veloz emisario encargado de transmitir noticias entre ciudades, protegido por Hermes durante sus travesías.",
+        "total": 76,
+        "special": []
       },
       {
         "key": "Humano_Espada",
         "name": "Espada",
-        "w": 3.0,
-        "t": "Poco común"
+        "w": 3,
+        "t": "Poco común",
+        "id": "HUM-006",
+        "attributes": [
+          7,
+          6,
+          7,
+          6,
+          7,
+          5,
+          6,
+          7,
+          6,
+          8,
+          0,
+          3,
+          8,
+          7,
+          7
+        ],
+        "description": "Guerrero entrenado en el manejo de la espada, capaz de enfrentarse a sus enemigos en combate cercano.",
+        "total": 90,
+        "special": []
       },
       {
         "key": "Humano_Lanza",
         "name": "Lanza",
-        "w": 3.0,
-        "t": "Poco común"
+        "w": 3,
+        "t": "Poco común",
+        "id": "HUM-007",
+        "attributes": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          5,
+          6,
+          7,
+          6,
+          8,
+          0,
+          3,
+          8,
+          7,
+          6
+        ],
+        "description": "Combatiente especializado en el uso de la lanza, que aprovecha su alcance para mantener alejados a sus adversarios.",
+        "total": 89,
+        "special": []
       },
       {
         "key": "Humano_Arco",
         "name": "Arco",
         "w": 2.5,
-        "t": "Poco común"
+        "t": "Poco común",
+        "id": "HUM-008",
+        "attributes": [
+          6,
+          5,
+          6,
+          6,
+          8,
+          6,
+          7,
+          7,
+          5,
+          8,
+          0,
+          3,
+          8,
+          4,
+          8
+        ],
+        "description": "Arquero de gran precisión que utiliza la distancia y la agilidad para derrotar a sus enemigos.",
+        "total": 87,
+        "special": []
       },
       {
         "key": "Humano_Comerciante",
         "name": "Comerciante",
         "w": 2.5,
-        "t": "Poco común"
+        "t": "Poco común",
+        "id": "HUM-009",
+        "attributes": [
+          5,
+          5,
+          6,
+          5,
+          5,
+          8,
+          7,
+          6,
+          2,
+          2,
+          0,
+          3,
+          2,
+          3,
+          5
+        ],
+        "description": "Astuto negociador que recorre ciudades y puertos, intercambiando mercancías y acumulando riquezas.",
+        "total": 64,
+        "special": []
       },
       {
         "key": "Humano_Musico",
         "name": "Músico",
         "w": 2.5,
-        "t": "Poco común"
+        "t": "Poco común",
+        "id": "HUM-010",
+        "attributes": [
+          4,
+          5,
+          5,
+          5,
+          6,
+          7,
+          4,
+          6,
+          2,
+          1,
+          0,
+          3,
+          2,
+          3,
+          5
+        ],
+        "description": "Artista capaz de cautivar corazones mediante melodías inspiradas en Apolo y las Musas.",
+        "total": 58,
+        "special": []
       },
       {
         "key": "Humano_Herrero",
         "name": "Herrero",
         "w": 2.5,
-        "t": "Poco común"
+        "t": "Poco común",
+        "id": "HUM-011",
+        "attributes": [
+          8,
+          7,
+          7,
+          4,
+          5,
+          7,
+          4,
+          8,
+          5,
+          4,
+          0,
+          3,
+          6,
+          6,
+          4
+        ],
+        "description": "Artesano del fuego y el metal que fabrica armas y herramientas siguiendo las enseñanzas de Hefesto.",
+        "total": 78,
+        "special": []
       },
       {
         "key": "Humano_Luchador",
         "name": "Luchador",
-        "w": 2.0,
-        "t": "Poco común"
+        "w": 2,
+        "t": "Poco común",
+        "id": "HUM-012",
+        "attributes": [
+          8,
+          8,
+          8,
+          6,
+          7,
+          5,
+          6,
+          8,
+          8,
+          9,
+          0,
+          3,
+          9,
+          8,
+          7
+        ],
+        "description": "Combatiente que ha convertido su propio cuerpo en un arma mediante la fuerza y el entrenamiento físico.",
+        "total": 100,
+        "special": []
       },
       {
         "key": "Humano_Ladron",
         "name": "Ladrón",
-        "w": 2.0,
-        "t": "Poco común"
+        "w": 2,
+        "t": "Poco común",
+        "id": "HUM-013",
+        "attributes": [
+          5,
+          5,
+          6,
+          8,
+          9,
+          7,
+          8,
+          6,
+          4,
+          5,
+          0,
+          3,
+          5,
+          4,
+          10
+        ],
+        "description": "Sigiloso individuo que utiliza su astucia, velocidad y destreza para apoderarse de bienes ajenos.",
+        "total": 85,
+        "special": []
       },
       {
         "key": "Humano_Atleta",
         "name": "Atleta",
-        "w": 2.0,
-        "t": "Poco común"
+        "w": 2,
+        "t": "Poco común",
+        "id": "HUM-014",
+        "attributes": [
+          7,
+          7,
+          9,
+          8,
+          8,
+          6,
+          5,
+          9,
+          5,
+          5,
+          0,
+          3,
+          6,
+          6,
+          8
+        ],
+        "description": "Humano de extraordinaria condición física, entrenado para destacar en las competiciones de la antigua Grecia.",
+        "total": 92,
+        "special": []
       },
       {
         "key": "Humano_Pirata",
         "name": "Pirata",
         "w": 1.5,
-        "t": "Poco común"
+        "t": "Poco común",
+        "id": "HUM-015",
+        "attributes": [
+          7,
+          7,
+          8,
+          6,
+          7,
+          6,
+          8,
+          7,
+          8,
+          7,
+          0,
+          3,
+          8,
+          7,
+          7
+        ],
+        "description": "Navegante rebelde que surca los mares en busca de riquezas, desafiando tormentas y embarcaciones enemigas.",
+        "total": 96,
+        "special": []
       },
       {
         "key": "Humano_Sacerdote",
         "name": "Sacerdote",
         "w": 1.5,
-        "t": "Poco común"
+        "t": "Poco común",
+        "id": "HUM-016",
+        "attributes": [
+          4,
+          5,
+          5,
+          4,
+          5,
+          9,
+          5,
+          9,
+          2,
+          1,
+          0,
+          4,
+          2,
+          3,
+          4
+        ],
+        "description": "Devoto servidor de los dioses que realiza ceremonias, ofrendas y rituales para obtener su favor.",
+        "total": 62,
+        "special": []
       },
       {
         "key": "Humano_Hoplita",
         "name": "Hoplita",
-        "w": 3.0,
-        "t": "Raro"
+        "w": 3,
+        "t": "Raro",
+        "id": "HUM-017",
+        "attributes": [
+          8,
+          8,
+          8,
+          5,
+          6,
+          6,
+          8,
+          9,
+          7,
+          9,
+          0,
+          3,
+          9,
+          10,
+          5
+        ],
+        "description": "Guerrero disciplinado equipado para combatir en las formaciones militares de las ciudades griegas.",
+        "total": 101,
+        "special": []
       },
       {
         "key": "Humano_Tridente",
         "name": "Tridente",
-        "w": 3.0,
-        "t": "Raro"
+        "w": 3,
+        "t": "Raro",
+        "id": "HUM-018",
+        "attributes": [
+          7,
+          7,
+          8,
+          6,
+          7,
+          6,
+          7,
+          8,
+          7,
+          9,
+          0,
+          3,
+          9,
+          8,
+          7
+        ],
+        "description": "Combatiente especializado en el manejo del tridente, arma estrechamente vinculada al dominio de Poseidón.",
+        "total": 99,
+        "special": []
       },
       {
         "key": "Humano_Jinete_Caballo",
         "name": "Jinete de caballo",
-        "w": 3.0,
-        "t": "Raro"
+        "w": 3,
+        "t": "Raro",
+        "id": "HUM-019",
+        "attributes": [
+          7,
+          7,
+          8,
+          10,
+          8,
+          6,
+          8,
+          8,
+          7,
+          9,
+          0,
+          3,
+          9,
+          8,
+          9
+        ],
+        "description": "Guerrero montado que combina su destreza marcial con la velocidad y movilidad de su caballo.",
+        "total": 107,
+        "special": []
       },
       {
         "key": "Humano_Medico",
         "name": "Médico",
-        "w": 3.0,
-        "t": "Raro"
+        "w": 3,
+        "t": "Raro",
+        "id": "HUM-020",
+        "attributes": [
+          5,
+          5,
+          6,
+          5,
+          6,
+          10,
+          6,
+          8,
+          2,
+          2,
+          0,
+          3,
+          3,
+          4,
+          5
+        ],
+        "description": "Conocedor de las hierbas medicinales y las artes curativas, inspirado en las enseñanzas de Asclepio.",
+        "total": 70,
+        "special": []
       },
       {
         "key": "Humano_Asesino",
         "name": "Asesino",
-        "w": 3.0,
-        "t": "Raro"
+        "w": 3,
+        "t": "Raro",
+        "id": "HUM-021",
+        "attributes": [
+          6,
+          6,
+          7,
+          8,
+          9,
+          8,
+          10,
+          8,
+          7,
+          9,
+          0,
+          3,
+          10,
+          6,
+          10
+        ],
+        "description": "Combatiente silencioso que emplea el sigilo, la precisión y la sorpresa para eliminar a sus adversarios.",
+        "total": 107,
+        "special": []
       },
       {
         "key": "Humano_Oniromante",
         "name": "Oniromante",
-        "w": 3.0,
-        "t": "Épico"
+        "w": 3,
+        "t": "Épico",
+        "id": "HUM-022",
+        "attributes": [
+          4,
+          5,
+          6,
+          5,
+          5,
+          10,
+          7,
+          9,
+          2,
+          1,
+          7,
+          8,
+          3,
+          5,
+          5
+        ],
+        "description": "Intérprete de los sueños que busca descubrir presagios y mensajes ocultos enviados por las divinidades.",
+        "total": 82,
+        "special": [
+          {
+            "code": "C17",
+            "name": "Profecía"
+          }
+        ]
       },
       {
         "key": "Humano_Jinete_Toro",
         "name": "Jinete de toro",
-        "w": 3.0,
-        "t": "Épico"
+        "w": 3,
+        "t": "Épico",
+        "id": "HUM-023",
+        "attributes": [
+          8,
+          8,
+          8,
+          9,
+          7,
+          6,
+          7,
+          9,
+          9,
+          9,
+          0,
+          3,
+          11,
+          9,
+          7
+        ],
+        "description": "Guerrero excepcional capaz de dominar y montar un poderoso toro, aprovechando su fuerza devastadora.",
+        "total": 110,
+        "special": []
       },
       {
         "key": "Humano_Heraclida",
         "name": "Heráclida",
-        "w": 2.0,
-        "t": "Épico"
+        "w": 2,
+        "t": "Épico",
+        "id": "HUM-024",
+        "attributes": [
+          12,
+          10,
+          10,
+          7,
+          7,
+          6,
+          7,
+          9,
+          9,
+          9,
+          0,
+          3,
+          12,
+          10,
+          7
+        ],
+        "description": "Descendiente de Heracles que lleva en su sangre el legado de uno de los mayores héroes de Grecia.",
+        "total": 118,
+        "special": [
+          {
+            "code": "C01",
+            "name": "Fuerza sobrehumana"
+          }
+        ]
       },
       {
         "key": "Humano_Heroe",
         "name": "Héroe",
         "w": 1.5,
-        "t": "Épico"
+        "t": "Épico",
+        "id": "HUM-025",
+        "attributes": [
+          9,
+          9,
+          9,
+          8,
+          8,
+          8,
+          8,
+          10,
+          8,
+          10,
+          0,
+          4,
+          10,
+          9,
+          9
+        ],
+        "description": "Mortal de extraordinario valor y capacidad, destinado a realizar hazañas dignas de las leyendas.",
+        "total": 119,
+        "special": []
       },
       {
         "key": "Humano_Boreada",
         "name": "Boréada",
         "w": 0.5,
-        "t": "Épico"
+        "t": "Épico",
+        "id": "HUM-026",
+        "attributes": [
+          8,
+          8,
+          9,
+          12,
+          10,
+          7,
+          8,
+          9,
+          7,
+          9,
+          9,
+          5,
+          11,
+          8,
+          12
+        ],
+        "description": "Descendiente de Bóreas, dios del viento del norte, portador de una herencia divina vinculada a los vientos.",
+        "total": 132,
+        "special": [
+          {
+            "code": "C02",
+            "name": "Velocidad sobrehumana"
+          },
+          {
+            "code": "C08",
+            "name": "Vuelo"
+          },
+          {
+            "code": "C13",
+            "name": "Control elemental: viento"
+          }
+        ]
       }
     ]
   },
@@ -169,7 +738,28 @@
         "key": "Amazona_Espada",
         "name": "Espada",
         "w": 100,
-        "t": "Sin clasificar"
+        "t": "Sin clasificar",
+        "id": "AMA-001",
+        "attributes": [
+          7,
+          7,
+          8,
+          8,
+          9,
+          6,
+          8,
+          9,
+          8,
+          9,
+          0,
+          3,
+          9,
+          8,
+          9
+        ],
+        "description": "Guerrera perteneciente al legendario pueblo de las amazonas, entrenada desde joven en el combate y el dominio de la espada.",
+        "total": 108,
+        "special": []
       }
     ]
   },
@@ -181,25 +771,149 @@
         "key": "Ninfa_Driade_Bosque",
         "name": "Dríade del Bosque",
         "w": 50,
-        "t": "Común"
+        "t": "Común",
+        "id": "NIN-001",
+        "attributes": [
+          5,
+          6,
+          8,
+          7,
+          8,
+          7,
+          5,
+          7,
+          3,
+          3,
+          8,
+          5,
+          5,
+          7,
+          9
+        ],
+        "description": "Espíritu femenino de la naturaleza que habita entre los árboles y protege la vida de los bosques.",
+        "total": 93,
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C19",
+            "name": "Control de la naturaleza"
+          }
+        ]
       },
       {
         "key": "Ninfa_Driade_Cazadora",
         "name": "Dríade Cazadora",
         "w": 25,
-        "t": "Poco común"
+        "t": "Poco común",
+        "id": "NIN-002",
+        "attributes": [
+          6,
+          6,
+          8,
+          8,
+          9,
+          7,
+          8,
+          8,
+          6,
+          8,
+          7,
+          5,
+          9,
+          7,
+          10
+        ],
+        "description": "Ninfa de los bosques que ha desarrollado sus habilidades de cacería siguiendo el ejemplo de Artemisa.",
+        "total": 112,
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C19",
+            "name": "Control de la naturaleza"
+          }
+        ]
       },
       {
         "key": "Ninfa_Driade_Dioniso",
         "name": "Dríade de Dioniso",
         "w": 15,
-        "t": "Raro"
+        "t": "Raro",
+        "id": "NIN-003",
+        "attributes": [
+          6,
+          7,
+          9,
+          7,
+          8,
+          6,
+          5,
+          8,
+          10,
+          5,
+          9,
+          5,
+          9,
+          7,
+          8
+        ],
+        "description": "Ninfa entregada al culto de Dioniso, cuya naturaleza festiva se manifiesta mediante la danza, el vino y el frenesí.",
+        "total": 109,
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C19",
+            "name": "Control de la naturaleza"
+          },
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ]
       },
       {
         "key": "Ninfa_Driade_Amazona",
         "name": "Dríade Amazona",
         "w": 10,
-        "t": "Raro"
+        "t": "Raro",
+        "id": "NIN-004",
+        "attributes": [
+          7,
+          7,
+          8,
+          8,
+          9,
+          7,
+          8,
+          9,
+          8,
+          9,
+          8,
+          5,
+          10,
+          9,
+          9
+        ],
+        "description": "Ninfa guerrera que combina su vínculo con la naturaleza y las técnicas de combate de las amazonas.",
+        "total": 121,
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C19",
+            "name": "Control de la naturaleza"
+          }
+        ]
       }
     ]
   },
@@ -211,7 +925,28 @@
         "key": "Centauro_Espada",
         "name": "Espada",
         "w": 100,
-        "t": "Sin clasificar"
+        "t": "Sin clasificar",
+        "id": "CEN-001",
+        "attributes": [
+          10,
+          9,
+          10,
+          10,
+          7,
+          6,
+          7,
+          8,
+          8,
+          8,
+          0,
+          5,
+          11,
+          9,
+          8
+        ],
+        "description": "Ser de torso humano y cuerpo equino que combina su fuerza, velocidad y destreza en el manejo de la espada.",
+        "total": 116,
+        "special": []
       }
     ]
   },
@@ -223,7 +958,37 @@
         "key": "Satiro_Flauta",
         "name": "Flauta",
         "w": 100,
-        "t": "Sin clasificar"
+        "t": "Sin clasificar",
+        "id": "SAT-001",
+        "attributes": [
+          6,
+          6,
+          8,
+          8,
+          9,
+          7,
+          6,
+          6,
+          4,
+          3,
+          7,
+          5,
+          5,
+          5,
+          9
+        ],
+        "description": "Espíritu masculino de la naturaleza, amante de la música, las festividades y los placeres, capaz de cautivar mediante sus melodías.",
+        "total": 94,
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C16",
+            "name": "Influencia mental limitada mediante música"
+          }
+        ]
       }
     ]
   }
