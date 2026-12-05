@@ -34,6 +34,15 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Cortante"
+        ],
+        "tiposDano": [
+          "Metal",
+          "Corporal"
         ]
       },
       {
@@ -67,6 +76,14 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -101,6 +118,14 @@
         "alcance": [
           "Terrestre",
           "Acuático"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -134,6 +159,14 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -167,6 +200,14 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -200,6 +241,17 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
         ]
       },
       {
@@ -233,6 +285,16 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
         ]
       },
       {
@@ -267,6 +329,17 @@
         "alcance": [
           "Terrestre",
           "Cielo"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Perforante",
+          "Contundente",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
         ]
       },
       {
@@ -300,6 +373,14 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -333,6 +414,14 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -366,6 +455,15 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
         ]
       },
       {
@@ -399,6 +497,15 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -432,6 +539,17 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
         ]
       },
       {
@@ -465,6 +583,15 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -498,6 +625,17 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
         ]
       },
       {
@@ -531,6 +669,14 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -564,6 +710,17 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Perforante",
+          "Cortante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
         ]
       },
       {
@@ -598,6 +755,16 @@
         "alcance": [
           "Terrestre",
           "Acuático"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
         ]
       },
       {
@@ -631,6 +798,15 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Arrollamiento"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -664,6 +840,14 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -697,6 +881,18 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal",
+          "Veneno"
         ]
       },
       {
@@ -735,6 +931,14 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -768,6 +972,16 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Arrollamiento",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -806,6 +1020,18 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención",
+          "Arrollamiento",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       },
       {
@@ -839,6 +1065,18 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
         ]
       },
       {
@@ -887,6 +1125,20 @@
         "alcance": [
           "Terrestre",
           "Cielo"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Proyectil",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal",
+          "Viento"
         ]
       }
     ]
@@ -926,6 +1178,17 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Femenino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
         ]
       }
     ]
@@ -974,6 +1237,18 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Femenino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención",
+          "Perforante",
+          "Intrusión"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Vegetal"
         ]
       },
       {
@@ -1017,6 +1292,19 @@
         "alcance": [
           "Terrestre",
           "Cielo"
+        ],
+        "genero": "Femenino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Perforante",
+          "Proyectil",
+          "Contención",
+          "Intrusión"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Vegetal"
         ]
       },
       {
@@ -1063,6 +1351,17 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Femenino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención",
+          "Intrusión"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Vegetal"
         ]
       },
       {
@@ -1105,6 +1404,20 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Femenino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Contención",
+          "Intrusión"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Vegetal",
+          "Metal"
         ]
       }
     ]
@@ -1144,6 +1457,18 @@
         ],
         "alcance": [
           "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Arrollamiento"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
         ]
       }
     ]
@@ -1193,6 +1518,14 @@
         "alcance": [
           "Terrestre",
           "Cielo"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
         ]
       }
     ]
