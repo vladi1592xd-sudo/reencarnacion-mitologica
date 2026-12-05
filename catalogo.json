@@ -28,7 +28,13 @@
         ],
         "description": "Humano dedicado al cultivo de la tierra, cuya subsistencia depende de las estaciones y las bendiciones de Deméter.",
         "total": 62,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Pastor",
@@ -55,7 +61,13 @@
         ],
         "description": "Guardián de los rebaños que recorre montañas y praderas, familiarizado con los peligros de la naturaleza.",
         "total": 70,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Pescador",
@@ -82,7 +94,14 @@
         ],
         "description": "Habitante de las costas que obtiene su sustento del mar, enfrentándose a las cambiantes voluntades de Poseidón.",
         "total": 71,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ]
       },
       {
         "key": "Humano_Viajero",
@@ -109,7 +128,13 @@
         ],
         "description": "Caminante errante que recorre tierras desconocidas en busca de aventuras, conocimientos y fortuna.",
         "total": 79,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Mensajero",
@@ -136,7 +161,13 @@
         ],
         "description": "Veloz emisario encargado de transmitir noticias entre ciudades, protegido por Hermes durante sus travesías.",
         "total": 76,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Espada",
@@ -163,7 +194,13 @@
         ],
         "description": "Guerrero entrenado en el manejo de la espada, capaz de enfrentarse a sus enemigos en combate cercano.",
         "total": 90,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Lanza",
@@ -190,7 +227,13 @@
         ],
         "description": "Combatiente especializado en el uso de la lanza, que aprovecha su alcance para mantener alejados a sus adversarios.",
         "total": 89,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Arco",
@@ -217,7 +260,14 @@
         ],
         "description": "Arquero de gran precisión que utiliza la distancia y la agilidad para derrotar a sus enemigos.",
         "total": 87,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ]
       },
       {
         "key": "Humano_Comerciante",
@@ -244,7 +294,13 @@
         ],
         "description": "Astuto negociador que recorre ciudades y puertos, intercambiando mercancías y acumulando riquezas.",
         "total": 64,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Musico",
@@ -271,7 +327,13 @@
         ],
         "description": "Artista capaz de cautivar corazones mediante melodías inspiradas en Apolo y las Musas.",
         "total": 58,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Herrero",
@@ -298,7 +360,13 @@
         ],
         "description": "Artesano del fuego y el metal que fabrica armas y herramientas siguiendo las enseñanzas de Hefesto.",
         "total": 78,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Luchador",
@@ -325,7 +393,13 @@
         ],
         "description": "Combatiente que ha convertido su propio cuerpo en un arma mediante la fuerza y el entrenamiento físico.",
         "total": 100,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Ladron",
@@ -352,7 +426,13 @@
         ],
         "description": "Sigiloso individuo que utiliza su astucia, velocidad y destreza para apoderarse de bienes ajenos.",
         "total": 85,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Atleta",
@@ -379,7 +459,13 @@
         ],
         "description": "Humano de extraordinaria condición física, entrenado para destacar en las competiciones de la antigua Grecia.",
         "total": 92,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Pirata",
@@ -406,7 +492,13 @@
         ],
         "description": "Navegante rebelde que surca los mares en busca de riquezas, desafiando tormentas y embarcaciones enemigas.",
         "total": 96,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Sacerdote",
@@ -433,7 +525,13 @@
         ],
         "description": "Devoto servidor de los dioses que realiza ceremonias, ofrendas y rituales para obtener su favor.",
         "total": 62,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Hoplita",
@@ -460,7 +558,13 @@
         ],
         "description": "Guerrero disciplinado equipado para combatir en las formaciones militares de las ciudades griegas.",
         "total": 101,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Tridente",
@@ -487,7 +591,14 @@
         ],
         "description": "Combatiente especializado en el manejo del tridente, arma estrechamente vinculada al dominio de Poseidón.",
         "total": 99,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ]
       },
       {
         "key": "Humano_Jinete_Caballo",
@@ -514,7 +625,13 @@
         ],
         "description": "Guerrero montado que combina su destreza marcial con la velocidad y movilidad de su caballo.",
         "total": 107,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Medico",
@@ -541,7 +658,13 @@
         ],
         "description": "Conocedor de las hierbas medicinales y las artes curativas, inspirado en las enseñanzas de Asclepio.",
         "total": 70,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Asesino",
@@ -568,7 +691,13 @@
         ],
         "description": "Combatiente silencioso que emplea el sigilo, la precisión y la sorpresa para eliminar a sus adversarios.",
         "total": 107,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Oniromante",
@@ -600,6 +729,12 @@
             "code": "C17",
             "name": "Profecía"
           }
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
         ]
       },
       {
@@ -627,7 +762,13 @@
         ],
         "description": "Guerrero excepcional capaz de dominar y montar un poderoso toro, aprovechando su fuerza devastadora.",
         "total": 110,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Heraclida",
@@ -659,6 +800,12 @@
             "code": "C01",
             "name": "Fuerza sobrehumana"
           }
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
         ]
       },
       {
@@ -686,7 +833,13 @@
         ],
         "description": "Mortal de extraordinario valor y capacidad, destinado a realizar hazañas dignas de las leyendas.",
         "total": 119,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       },
       {
         "key": "Humano_Boreada",
@@ -726,6 +879,14 @@
             "code": "C13",
             "name": "Control elemental: viento"
           }
+        ],
+        "habitat": [
+          "Tierra",
+          "Cielo"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
         ]
       }
     ]
@@ -759,7 +920,13 @@
         ],
         "description": "Guerrera perteneciente al legendario pueblo de las amazonas, entrenada desde joven en el combate y el dominio de la espada.",
         "total": 108,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       }
     ]
   },
@@ -801,6 +968,12 @@
             "code": "C19",
             "name": "Control de la naturaleza"
           }
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
         ]
       },
       {
@@ -837,6 +1010,13 @@
             "code": "C19",
             "name": "Control de la naturaleza"
           }
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
         ]
       },
       {
@@ -877,6 +1057,12 @@
             "code": "C23",
             "name": "Bendición divina"
           }
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
         ]
       },
       {
@@ -913,6 +1099,12 @@
             "code": "C19",
             "name": "Control de la naturaleza"
           }
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
         ]
       }
     ]
@@ -946,7 +1138,13 @@
         ],
         "description": "Ser de torso humano y cuerpo equino que combina su fuerza, velocidad y destreza en el manejo de la espada.",
         "total": 116,
-        "special": []
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ]
       }
     ]
   },
@@ -988,6 +1186,13 @@
             "code": "C16",
             "name": "Influencia mental limitada mediante música"
           }
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
         ]
       }
     ]
