@@ -1,0 +1,230 @@
+[
+  {
+    "name": "Humano",
+    "w": 30,
+    "items": [
+      {
+        "key": "Humano_Cosecha",
+        "name": "Cosecha",
+        "w": 12.0,
+        "t": "Común"
+      },
+      {
+        "key": "Humano_Pastor",
+        "name": "Pastor",
+        "w": 11.0,
+        "t": "Común"
+      },
+      {
+        "key": "Humano_Pescador",
+        "name": "Pescador",
+        "w": 10.0,
+        "t": "Común"
+      },
+      {
+        "key": "Humano_Viajero",
+        "name": "Viajero",
+        "w": 9.0,
+        "t": "Común"
+      },
+      {
+        "key": "Humano_Mensajero",
+        "name": "Mensajero",
+        "w": 8.0,
+        "t": "Común"
+      },
+      {
+        "key": "Humano_Espada",
+        "name": "Espada",
+        "w": 3.0,
+        "t": "Poco común"
+      },
+      {
+        "key": "Humano_Lanza",
+        "name": "Lanza",
+        "w": 3.0,
+        "t": "Poco común"
+      },
+      {
+        "key": "Humano_Arco",
+        "name": "Arco",
+        "w": 2.5,
+        "t": "Poco común"
+      },
+      {
+        "key": "Humano_Comerciante",
+        "name": "Comerciante",
+        "w": 2.5,
+        "t": "Poco común"
+      },
+      {
+        "key": "Humano_Musico",
+        "name": "Músico",
+        "w": 2.5,
+        "t": "Poco común"
+      },
+      {
+        "key": "Humano_Herrero",
+        "name": "Herrero",
+        "w": 2.5,
+        "t": "Poco común"
+      },
+      {
+        "key": "Humano_Luchador",
+        "name": "Luchador",
+        "w": 2.0,
+        "t": "Poco común"
+      },
+      {
+        "key": "Humano_Ladron",
+        "name": "Ladrón",
+        "w": 2.0,
+        "t": "Poco común"
+      },
+      {
+        "key": "Humano_Atleta",
+        "name": "Atleta",
+        "w": 2.0,
+        "t": "Poco común"
+      },
+      {
+        "key": "Humano_Pirata",
+        "name": "Pirata",
+        "w": 1.5,
+        "t": "Poco común"
+      },
+      {
+        "key": "Humano_Sacerdote",
+        "name": "Sacerdote",
+        "w": 1.5,
+        "t": "Poco común"
+      },
+      {
+        "key": "Humano_Hoplita",
+        "name": "Hoplita",
+        "w": 3.0,
+        "t": "Raro"
+      },
+      {
+        "key": "Humano_Tridente",
+        "name": "Tridente",
+        "w": 3.0,
+        "t": "Raro"
+      },
+      {
+        "key": "Humano_Jinete_Caballo",
+        "name": "Jinete de caballo",
+        "w": 3.0,
+        "t": "Raro"
+      },
+      {
+        "key": "Humano_Medico",
+        "name": "Médico",
+        "w": 3.0,
+        "t": "Raro"
+      },
+      {
+        "key": "Humano_Asesino",
+        "name": "Asesino",
+        "w": 3.0,
+        "t": "Raro"
+      },
+      {
+        "key": "Humano_Oniromante",
+        "name": "Oniromante",
+        "w": 3.0,
+        "t": "Épico"
+      },
+      {
+        "key": "Humano_Jinete_Toro",
+        "name": "Jinete de toro",
+        "w": 3.0,
+        "t": "Épico"
+      },
+      {
+        "key": "Humano_Heraclida",
+        "name": "Heráclida",
+        "w": 2.0,
+        "t": "Épico"
+      },
+      {
+        "key": "Humano_Heroe",
+        "name": "Héroe",
+        "w": 1.5,
+        "t": "Épico"
+      },
+      {
+        "key": "Humano_Boreada",
+        "name": "Boréada",
+        "w": 0.5,
+        "t": "Épico"
+      }
+    ]
+  },
+  {
+    "name": "Amazona",
+    "w": 20,
+    "items": [
+      {
+        "key": "Amazona_Espada",
+        "name": "Espada",
+        "w": 100,
+        "t": "Sin clasificar"
+      }
+    ]
+  },
+  {
+    "name": "Ninfa",
+    "w": 20,
+    "items": [
+      {
+        "key": "Ninfa_Driade_Bosque",
+        "name": "Dríade del Bosque",
+        "w": 50,
+        "t": "Común"
+      },
+      {
+        "key": "Ninfa_Driade_Cazadora",
+        "name": "Dríade Cazadora",
+        "w": 25,
+        "t": "Poco común"
+      },
+      {
+        "key": "Ninfa_Driade_Dioniso",
+        "name": "Dríade de Dioniso",
+        "w": 15,
+        "t": "Raro"
+      },
+      {
+        "key": "Ninfa_Driade_Amazona",
+        "name": "Dríade Amazona",
+        "w": 10,
+        "t": "Raro"
+      }
+    ]
+  },
+  {
+    "name": "Centauro",
+    "w": 10,
+    "items": [
+      {
+        "key": "Centauro_Espada",
+        "name": "Espada",
+        "w": 100,
+        "t": "Sin clasificar"
+      }
+    ]
+  },
+  {
+    "name": "Sátiro",
+    "w": 20,
+    "items": [
+      {
+        "key": "Satiro_Flauta",
+        "name": "Flauta",
+        "w": 100,
+        "t": "Sin clasificar"
+      }
+    ]
+  }
+]
