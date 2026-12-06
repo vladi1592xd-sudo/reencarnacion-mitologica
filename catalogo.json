@@ -5,8 +5,8 @@
     "items": [
       {
         "key": "Humano_Cosecha",
-        "name": "Cosecha",
-        "w": 12.0,
+        "name": "Agricultor",
+        "w": 12,
         "t": "Común",
         "id": "HUM-001",
         "attributes": [
@@ -52,7 +52,7 @@
       {
         "key": "Humano_Pastor",
         "name": "Pastor",
-        "w": 11.0,
+        "w": 11,
         "t": "Común",
         "id": "HUM-002",
         "attributes": [
@@ -97,7 +97,7 @@
       {
         "key": "Humano_Pescador",
         "name": "Pescador",
-        "w": 10.0,
+        "w": 10,
         "t": "Común",
         "id": "HUM-003",
         "attributes": [
@@ -143,7 +143,7 @@
       {
         "key": "Humano_Viajero",
         "name": "Viajero",
-        "w": 9.0,
+        "w": 9,
         "t": "Común",
         "id": "HUM-004",
         "attributes": [
@@ -188,7 +188,7 @@
       {
         "key": "Humano_Mensajero",
         "name": "Mensajero",
-        "w": 8.0,
+        "w": 8,
         "t": "Común",
         "id": "HUM-005",
         "attributes": [
@@ -232,8 +232,8 @@
       },
       {
         "key": "Humano_Espada",
-        "name": "Espada",
-        "w": 3.0,
+        "name": "Guerrero",
+        "w": 3,
         "t": "Poco común",
         "id": "HUM-006",
         "attributes": [
@@ -280,8 +280,8 @@
       },
       {
         "key": "Humano_Lanza",
-        "name": "Lanza",
-        "w": 3.0,
+        "name": "Cazador de la Lanza",
+        "w": 3,
         "t": "Poco común",
         "id": "HUM-007",
         "attributes": [
@@ -327,7 +327,7 @@
       },
       {
         "key": "Humano_Arco",
-        "name": "Arco",
+        "name": "Cazador del Arco",
         "w": 2.5,
         "t": "Poco común",
         "id": "HUM-008",
@@ -513,7 +513,7 @@
       {
         "key": "Humano_Luchador",
         "name": "Luchador",
-        "w": 2.0,
+        "w": 2,
         "t": "Poco común",
         "id": "HUM-012",
         "attributes": [
@@ -559,7 +559,7 @@
       {
         "key": "Humano_Ladron",
         "name": "Ladrón",
-        "w": 2.0,
+        "w": 2,
         "t": "Poco común",
         "id": "HUM-013",
         "attributes": [
@@ -607,7 +607,7 @@
       {
         "key": "Humano_Atleta",
         "name": "Atleta",
-        "w": 2.0,
+        "w": 2,
         "t": "Poco común",
         "id": "HUM-014",
         "attributes": [
@@ -746,7 +746,7 @@
       {
         "key": "Humano_Hoplita",
         "name": "Hoplita",
-        "w": 3.0,
+        "w": 3,
         "t": "Raro",
         "id": "HUM-017",
         "attributes": [
@@ -793,8 +793,8 @@
       },
       {
         "key": "Humano_Tridente",
-        "name": "Tridente",
-        "w": 3.0,
+        "name": "Guerrero del Tridente",
+        "w": 3,
         "t": "Raro",
         "id": "HUM-018",
         "attributes": [
@@ -841,8 +841,8 @@
       },
       {
         "key": "Humano_Jinete_Caballo",
-        "name": "Jinete de caballo",
-        "w": 3.0,
+        "name": "Jinete",
+        "w": 3,
         "t": "Raro",
         "id": "HUM-019",
         "attributes": [
@@ -888,7 +888,7 @@
       {
         "key": "Humano_Medico",
         "name": "Médico",
-        "w": 3.0,
+        "w": 3,
         "t": "Raro",
         "id": "HUM-020",
         "attributes": [
@@ -933,7 +933,7 @@
       {
         "key": "Humano_Asesino",
         "name": "Asesino",
-        "w": 3.0,
+        "w": 3,
         "t": "Raro",
         "id": "HUM-021",
         "attributes": [
@@ -982,7 +982,7 @@
       {
         "key": "Humano_Oniromante",
         "name": "Oniromante",
-        "w": 3.0,
+        "w": 3,
         "t": "Épico",
         "id": "HUM-022",
         "attributes": [
@@ -1031,8 +1031,8 @@
       },
       {
         "key": "Humano_Jinete_Toro",
-        "name": "Jinete de toro",
-        "w": 3.0,
+        "name": "Jinete del toro",
+        "w": 3,
         "t": "Épico",
         "id": "HUM-023",
         "attributes": [
@@ -1079,7 +1079,7 @@
       {
         "key": "Humano_Heraclida",
         "name": "Heráclida",
-        "w": 2.0,
+        "w": 2,
         "t": "Épico",
         "id": "HUM-024",
         "attributes": [
@@ -1253,7 +1253,7 @@
     "items": [
       {
         "key": "Amazona_Espada",
-        "name": "Espada",
+        "name": "Guerrera Amazona",
         "w": 100,
         "t": "Sin clasificar",
         "id": "AMA-001",
@@ -3447,7 +3447,7 @@
       },
       {
         "key": "Ninfa_Pleyade_Estrella",
-        "name": "Pléyade Estrella",
+        "name": "Pléyade",
         "id": "NIN-035",
         "w": 4,
         "t": "Raro",
@@ -4202,7 +4202,7 @@
     "items": [
       {
         "key": "Centauro_Espada",
-        "name": "Espada",
+        "name": "Centauro Guerrero",
         "w": 100,
         "t": "Sin clasificar",
         "id": "CEN-001",
@@ -4257,7 +4257,7 @@
     "items": [
       {
         "key": "Satiro_Flauta",
-        "name": "Flauta",
+        "name": "Sátiro de la Flauta",
         "w": 100,
         "t": "Sin clasificar",
         "id": "SAT-001",
