@@ -942,7 +942,7 @@
       "id": "AMA-009",
       "nombre": "Amazona Oráculo",
       "raza": "Amazona",
-      "subraza": null,
+      "subraza": "Amazona",
       "ocupacion": "Oráculo",
       "estado": "propuesta_pendiente_contraste",
       "genero": "Femenino"
@@ -960,7 +960,7 @@
       "id": "AMA-011",
       "nombre": "Amazona Princesa",
       "raza": "Amazona",
-      "subraza": null,
+      "subraza": "Semidiós",
       "ocupacion": "Princesa",
       "estado": "propuesta_pendiente_contraste",
       "genero": "Femenino"
@@ -969,7 +969,7 @@
       "id": "AMA-012",
       "nombre": "Amazona Reina",
       "raza": "Amazona",
-      "subraza": null,
+      "subraza": "Semidiós",
       "ocupacion": "Reina",
       "estado": "propuesta_pendiente_contraste",
       "genero": "Femenino"
