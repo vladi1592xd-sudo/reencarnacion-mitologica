@@ -42,7 +42,7 @@
     "probabilidadGlobal": 100,
     "iniciales": 44,
     "especialesPendientes": 60,
-    "subrazasPendientes": 9,
+    "subrazasPendientes": 6,
     "ocupacionesPendientes": 0,
     "generosPendientes": 60,
     "rarezasSinClasificar": 0,
@@ -6517,8 +6517,8 @@
       "estado": "pendiente_integracion",
       "metadatosPendientes": true,
       "rareza": "Épico",
-      "subraza": null,
-      "ocupacion": "Terrano de Gea",
+      "subraza": "Terrano",
+      "ocupacion": "Sabio",
       "habitat": [
         "Tierra"
       ],
@@ -6584,8 +6584,8 @@
       "estado": "pendiente_integracion",
       "metadatosPendientes": true,
       "rareza": "Raro",
-      "subraza": null,
-      "ocupacion": "Mirmidón",
+      "subraza": "Humano",
+      "ocupacion": "Guerrero",
       "habitat": [
         "Tierra"
       ],
@@ -6650,8 +6650,8 @@
       "estado": "pendiente_integracion",
       "metadatosPendientes": true,
       "rareza": "Raro",
-      "subraza": null,
-      "ocupacion": "Lápita",
+      "subraza": "Humano",
+      "ocupacion": "Guerrero",
       "habitat": [
         "Tierra"
       ],
@@ -7253,7 +7253,7 @@
       "metadatosPendientes": true,
       "rareza": "Raro",
       "subraza": "Humano",
-      "ocupacion": "Ménade del Leopardo",
+      "ocupacion": "Ménade Jinete",
       "habitat": [
         "Tierra"
       ],
