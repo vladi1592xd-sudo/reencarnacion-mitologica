@@ -127,6 +127,11 @@
       "path": "auditoria/REC19_06_TEMPERAMENTOS.json",
       "sha": "a5d64bd2e8a2d4da48efe4f9c9cde4dc5e67b346",
       "characters": 18071
+    },
+    {
+      "path": "auditoria/REC19_07_08_CONDUCTA_EMOCIONES.json",
+      "sha": "3151fde8100535e0fcc5cf428ab051bbdd1980aa",
+      "characters": 2156
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -136,5 +141,5 @@
     "Condiciones de conversión, favores y trascendencia",
     "Pruebas navegador y copia autónoma completa"
   ],
-  "fase": "REC19.06"
+  "fase": "REC19.08"
 }
