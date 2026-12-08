@@ -1,0 +1,13 @@
+{
+  "fase": "REC26.01-04",
+  "commitOrigen": "6aab9dc5f9879eacad3e5f8fec0285e730452378",
+  "archivosRepositorio": 130,
+  "fuentesVerificadasLocalmente": 43,
+  "spritesLocales": 66,
+  "spritesFaltantes": 204,
+  "dependencias": [
+    "Drive thumbnails",
+    "world-atlas CDN"
+  ],
+  "estado": "FUENTES_COMPLETAS_AUTONOMIA_FUNCIONAL_PENDIENTE"
+}
