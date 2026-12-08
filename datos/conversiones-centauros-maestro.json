@@ -1,0 +1,51 @@
+{
+  "estado": "recuperado_no_activo",
+  "origen": "aprobación histórica explícita recuperada",
+  "auditoria": {
+    "total": 7,
+    "reversibles": 3,
+    "irreversibles": 4,
+    "unicas": 7,
+    "idsValidos": true
+  },
+  "rutas": [
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-001",
+      "reversible": true
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-002",
+      "reversible": true
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-004",
+      "reversible": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-007",
+      "reversible": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-008",
+      "reversible": false
+    },
+    {
+      "origen": "CEN-005",
+      "destino": "CEN-006",
+      "reversible": true
+    },
+    {
+      "origen": "CEN-010",
+      "destino": "CEN-011",
+      "reversible": false
+    }
+  ],
+  "sinSalientes": [
+    "CEN-009"
+  ]
+}
