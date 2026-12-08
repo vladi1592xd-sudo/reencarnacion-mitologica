@@ -8,7 +8,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Agricultor",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-002",
@@ -16,7 +17,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Pastor",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-003",
@@ -24,7 +26,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Pescador",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-004",
@@ -32,7 +35,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Viajero",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-005",
@@ -40,7 +44,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Mensajero",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-006",
@@ -48,7 +53,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Guerrero",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-007",
@@ -56,7 +62,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Cazador",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-008",
@@ -64,7 +71,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Cazador",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-009",
@@ -72,7 +80,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Comerciante",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-010",
@@ -80,7 +89,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Músico",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-011",
@@ -88,7 +98,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Herrero",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-012",
@@ -96,7 +107,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Luchador",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-013",
@@ -104,7 +116,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Ladrón",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-014",
@@ -112,7 +125,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Atleta",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-015",
@@ -120,7 +134,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Pirata",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-016",
@@ -128,7 +143,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Sacerdote",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-017",
@@ -136,7 +152,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Hoplita",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-018",
@@ -144,7 +161,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Guerrero del Tridente",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-019",
@@ -152,7 +170,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Jinete de Caballo",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-020",
@@ -160,7 +179,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Médico",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-021",
@@ -168,7 +188,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Asesino",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-022",
@@ -176,7 +197,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Oniromante",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-023",
@@ -184,7 +206,8 @@
       "raza": "Humano",
       "subraza": "Semidiós",
       "ocupacion": "Jinete de Toro",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-024",
@@ -192,7 +215,8 @@
       "raza": "Humano",
       "subraza": "Heráclida",
       "ocupacion": "Guerrero",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-025",
@@ -200,7 +224,8 @@
       "raza": "Humano",
       "subraza": "Semidiós",
       "ocupacion": "Héroe",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-026",
@@ -208,7 +233,8 @@
       "raza": "Humano",
       "subraza": "Boréada",
       "ocupacion": "Guerrero Alado",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "AMA-001",
@@ -216,7 +242,8 @@
       "raza": "Amazona",
       "subraza": "Amazona",
       "ocupacion": "Guerrera",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-001",
@@ -224,7 +251,8 @@
       "raza": "Ninfa",
       "subraza": "Dríade",
       "ocupacion": "Guardiana del Bosque",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-002",
@@ -232,7 +260,8 @@
       "raza": "Ninfa",
       "subraza": "Dríade",
       "ocupacion": "Cazadora",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-003",
@@ -240,7 +269,8 @@
       "raza": "Ninfa",
       "subraza": "Dríade",
       "ocupacion": "Devota de Dioniso",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-004",
@@ -248,7 +278,8 @@
       "raza": "Ninfa",
       "subraza": "Dríade",
       "ocupacion": "Guerrera Amazona",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-005",
@@ -256,7 +287,8 @@
       "raza": "Ninfa",
       "subraza": "Dríade",
       "ocupacion": "Sacerdotisa",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-006",
@@ -264,7 +296,8 @@
       "raza": "Ninfa",
       "subraza": "Dríade",
       "ocupacion": "Hechicera",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-007",
@@ -272,7 +305,8 @@
       "raza": "Ninfa",
       "subraza": "Dríade",
       "ocupacion": "Centinela",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-008",
@@ -280,7 +314,8 @@
       "raza": "Ninfa",
       "subraza": "Dríade",
       "ocupacion": "Cazadora consagrada",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-009",
@@ -288,7 +323,8 @@
       "raza": "Ninfa",
       "subraza": "Dríade",
       "ocupacion": "Exploradora con Lince",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-010",
@@ -296,7 +332,8 @@
       "raza": "Ninfa",
       "subraza": "Dríade",
       "ocupacion": "Jinete de Ciervo",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-011",
@@ -304,7 +341,8 @@
       "raza": "Ninfa",
       "subraza": "Dríade",
       "ocupacion": "Princesa del Bosque",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-012",
@@ -312,7 +350,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Guardiana de Río",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-013",
@@ -320,7 +359,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Guardiana del Mar",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-014",
@@ -328,7 +368,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Devota de Dioniso",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-015",
@@ -336,7 +377,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Cazadora",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-016",
@@ -344,7 +386,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Guerrera Amazona",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-017",
@@ -352,7 +395,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Jinete de Tortuga",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-018",
@@ -360,7 +404,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Guardiana de las Corrientes",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-019",
@@ -368,7 +413,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Maldecida Hipnotizadora",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-020",
@@ -376,7 +422,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Hechicera",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-021",
@@ -384,7 +431,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Heraldo",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-022",
@@ -392,7 +440,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Cazadora",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-023",
@@ -400,7 +449,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Jinete de Lobo",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-024",
@@ -408,7 +458,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Jinete de Jabalí",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-025",
@@ -416,7 +467,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Guardiana del Monte",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-026",
@@ -424,7 +476,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Hechicera",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-027",
@@ -432,7 +485,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Guardiana con Oso",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-028",
@@ -440,7 +494,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Cazadora con Águila",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-029",
@@ -448,7 +503,8 @@
       "raza": "Ninfa",
       "subraza": "Alseide",
       "ocupacion": "Guardiana de Arboledas",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-030",
@@ -456,7 +512,8 @@
       "raza": "Ninfa",
       "subraza": "Alseide",
       "ocupacion": "Guardiana Floral",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-031",
@@ -464,7 +521,8 @@
       "raza": "Ninfa",
       "subraza": "Alseide",
       "ocupacion": "Guardiana de Espinas",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-032",
@@ -472,7 +530,8 @@
       "raza": "Ninfa",
       "subraza": "Epimélide",
       "ocupacion": "Pastora",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-033",
@@ -480,7 +539,8 @@
       "raza": "Ninfa",
       "subraza": "Epimélide",
       "ocupacion": "Jinete de Carnero",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-034",
@@ -488,7 +548,8 @@
       "raza": "Ninfa",
       "subraza": "Epimélide",
       "ocupacion": "Guerrera Amazona",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-035",
@@ -496,7 +557,8 @@
       "raza": "Ninfa",
       "subraza": "Pléyade",
       "ocupacion": "Astróloga",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-036",
@@ -504,7 +566,8 @@
       "raza": "Ninfa",
       "subraza": "Pléyade",
       "ocupacion": "Cazadora consagrada",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-037",
@@ -512,7 +575,8 @@
       "raza": "Ninfa",
       "subraza": "Mélíade",
       "ocupacion": "Guardiana de Fresnos",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-038",
@@ -520,7 +584,8 @@
       "raza": "Ninfa",
       "subraza": "Híade",
       "ocupacion": "Guardiana de la Lluvia",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-039",
@@ -528,7 +593,8 @@
       "raza": "Ninfa",
       "subraza": "Lámpade",
       "ocupacion": "Sacerdotisa de Hécate",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-040",
@@ -536,7 +602,8 @@
       "raza": "Ninfa",
       "subraza": "Hamadríade",
       "ocupacion": "Guardiana del Árbol Sagrado",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-041",
@@ -544,7 +611,8 @@
       "raza": "Ninfa",
       "subraza": "Helíade",
       "ocupacion": "Pastora Solar",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-042",
@@ -552,7 +620,8 @@
       "raza": "Ninfa",
       "subraza": "Néfele",
       "ocupacion": "Guardiana de las Nubes",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-043",
@@ -560,7 +629,8 @@
       "raza": "Ninfa",
       "subraza": "Hespéride",
       "ocupacion": "Guardiana del Atardecer",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-044",
@@ -568,7 +638,8 @@
       "raza": "Ninfa",
       "subraza": "Sendero",
       "ocupacion": "Guardiana de los Senderos",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-045",
@@ -576,7 +647,8 @@
       "raza": "Ninfa",
       "subraza": "Peliónide",
       "ocupacion": "Guardiana del Monte Pelión",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-046",
@@ -584,7 +656,8 @@
       "raza": "Ninfa",
       "subraza": "Aura",
       "ocupacion": "Guardiana de los Vientos",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Femenino"
     },
     {
       "id": "CEN-001",
@@ -592,7 +665,8 @@
       "raza": "Centauro",
       "subraza": "Centauro",
       "ocupacion": "Guerrero",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "SAT-001",
@@ -600,7 +674,8 @@
       "raza": "Sátiro",
       "subraza": "Sátiro",
       "ocupacion": "Músico",
-      "estado": "original_preservado"
+      "estado": "original_preservado",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-027",
@@ -608,7 +683,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Aristócrata",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-028",
@@ -616,7 +692,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Comandante Militar",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-029",
@@ -624,7 +701,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "General",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-030",
@@ -632,7 +710,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Rey",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-031",
@@ -640,7 +719,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Aedo",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-032",
@@ -648,7 +728,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Profeta",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-033",
@@ -656,7 +737,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Guerrero del Hacha",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-034",
@@ -664,31 +746,35 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Guerrero Bestial",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-035",
       "nombre": "Terrano de Gea",
       "raza": "Humano",
-      "subraza": null,
-      "ocupacion": "Terrano de Gea",
-      "estado": "propuesta_pendiente_contraste"
+      "subraza": "Terrano",
+      "ocupacion": "Sabio",
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-036",
       "nombre": "Mirmidón",
       "raza": "Humano",
-      "subraza": null,
-      "ocupacion": "Mirmidón",
-      "estado": "propuesta_pendiente_contraste"
+      "subraza": "Humano",
+      "ocupacion": "Guerrero",
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-037",
       "nombre": "Lápita",
       "raza": "Humano",
-      "subraza": null,
-      "ocupacion": "Lápita",
-      "estado": "propuesta_pendiente_contraste"
+      "subraza": "Humano",
+      "ocupacion": "Guerrero",
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-038",
@@ -696,7 +782,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Héroe",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-039",
@@ -704,7 +791,8 @@
       "raza": "Humano",
       "subraza": "Semidiós",
       "ocupacion": "Héroe del Río",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-040",
@@ -712,7 +800,8 @@
       "raza": "Humano",
       "subraza": "Semidiós",
       "ocupacion": "Héroe de Dioniso",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-041",
@@ -720,7 +809,8 @@
       "raza": "Humano",
       "subraza": "Semidiós",
       "ocupacion": "Sacerdote de Dioniso",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-042",
@@ -728,7 +818,8 @@
       "raza": "Humano",
       "subraza": "Semidiós",
       "ocupacion": "Músico",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "HUM-043",
@@ -736,7 +827,8 @@
       "raza": "Humano",
       "subraza": "Boréada",
       "ocupacion": "Princesa",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "HUM-044",
@@ -744,7 +836,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Princesa Hechicera",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "HUM-045",
@@ -752,15 +845,17 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Ménade",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "HUM-046",
       "nombre": "Ménade del Leopardo",
       "raza": "Humano",
       "subraza": "Humano",
-      "ocupacion": "Ménade del Leopardo",
-      "estado": "propuesta_pendiente_contraste"
+      "ocupacion": "Ménade Jinete",
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "HUM-047",
@@ -768,7 +863,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Ménade Mutada",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "HUM-049",
@@ -776,7 +872,8 @@
       "raza": "Humano",
       "subraza": "Humano",
       "ocupacion": "Bruja",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-002",
@@ -784,7 +881,8 @@
       "raza": "Amazona",
       "subraza": "Amazona",
       "ocupacion": "Arquera",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-003",
@@ -792,7 +890,8 @@
       "raza": "Amazona",
       "subraza": "Amazona",
       "ocupacion": "Jinete",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-004",
@@ -800,7 +899,8 @@
       "raza": "Amazona",
       "subraza": "Amazona",
       "ocupacion": "Luchadora",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-005",
@@ -808,7 +908,8 @@
       "raza": "Amazona",
       "subraza": "Amazona",
       "ocupacion": "Herrera",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-006",
@@ -816,7 +917,8 @@
       "raza": "Amazona",
       "subraza": "Amazona",
       "ocupacion": "Sacerdotisa",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-007",
@@ -824,7 +926,8 @@
       "raza": "Amazona",
       "subraza": "Amazona",
       "ocupacion": "Chamán",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-008",
@@ -832,7 +935,8 @@
       "raza": "Amazona",
       "subraza": "Amazona",
       "ocupacion": "Hechicera",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-009",
@@ -840,7 +944,8 @@
       "raza": "Amazona",
       "subraza": null,
       "ocupacion": "Oráculo",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-010",
@@ -848,7 +953,8 @@
       "raza": "Amazona",
       "subraza": "Amazona",
       "ocupacion": "Comandante",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-011",
@@ -856,7 +962,8 @@
       "raza": "Amazona",
       "subraza": null,
       "ocupacion": "Princesa",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-012",
@@ -864,7 +971,8 @@
       "raza": "Amazona",
       "subraza": null,
       "ocupacion": "Reina",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "AMA-013",
@@ -872,7 +980,8 @@
       "raza": "Amazona",
       "subraza": "Semidiós",
       "ocupacion": "Heroína",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "CEN-002",
@@ -880,7 +989,8 @@
       "raza": "Centauro",
       "subraza": "Centauro",
       "ocupacion": "Arquero",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "CEN-003",
@@ -888,7 +998,8 @@
       "raza": "Centauro",
       "subraza": "Centauro",
       "ocupacion": "Cazador",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "CEN-004",
@@ -896,7 +1007,8 @@
       "raza": "Centauro",
       "subraza": "Centauro",
       "ocupacion": "Campeón",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "CEN-005",
@@ -904,7 +1016,8 @@
       "raza": "Centauro",
       "subraza": "Centauro",
       "ocupacion": "Salvaje",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "CEN-006",
@@ -912,7 +1025,8 @@
       "raza": "Centauro",
       "subraza": "Centauro",
       "ocupacion": "Guerrero del Mazo",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "CEN-007",
@@ -920,7 +1034,8 @@
       "raza": "Centauro",
       "subraza": "Centauro",
       "ocupacion": "Guerrero de Ares",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "CEN-008",
@@ -928,7 +1043,8 @@
       "raza": "Centauro",
       "subraza": "Centauro",
       "ocupacion": "Devoto de Dioniso",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "CEN-009",
@@ -936,7 +1052,8 @@
       "raza": "Centauro",
       "subraza": null,
       "ocupacion": "Devoto de Dioniso",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "CEN-010",
@@ -944,7 +1061,8 @@
       "raza": "Centauro",
       "subraza": "Centauro",
       "ocupacion": "Arquera",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "CEN-011",
@@ -952,7 +1070,8 @@
       "raza": "Centauro",
       "subraza": "Centauro",
       "ocupacion": "Guerrera Amazona",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "SAT-002",
@@ -960,7 +1079,8 @@
       "raza": "Sátiro",
       "subraza": "Sátiro",
       "ocupacion": "Pastor",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "SAT-003",
@@ -968,7 +1088,8 @@
       "raza": "Sátiro",
       "subraza": "Sátiro",
       "ocupacion": "Cazador",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "SAT-004",
@@ -976,7 +1097,8 @@
       "raza": "Sátiro",
       "subraza": "Sátiro",
       "ocupacion": "Desfogue",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "SAT-005",
@@ -984,7 +1106,8 @@
       "raza": "Sátiro",
       "subraza": "Sátiro",
       "ocupacion": "Devoto de Dioniso",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "SAT-006",
@@ -992,15 +1115,17 @@
       "raza": "Sátiro",
       "subraza": "Sátiro",
       "ocupacion": "Devoto de Dioniso",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "SAT-007",
       "nombre": "Sileno",
       "raza": "Sátiro",
       "subraza": "Sileno",
-      "ocupacion": null,
-      "estado": "propuesta_pendiente_contraste"
+      "ocupacion": "Consejero",
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "SAT-008",
@@ -1008,7 +1133,8 @@
       "raza": "Sátiro",
       "subraza": null,
       "ocupacion": "Arcaico",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Masculino"
     },
     {
       "id": "NIN-047",
@@ -1016,7 +1142,8 @@
       "raza": "Ninfa",
       "subraza": null,
       "ocupacion": "Sacerdotisa",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-048",
@@ -1024,7 +1151,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Princesa",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-049",
@@ -1032,7 +1160,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Princesa",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-050",
@@ -1040,7 +1169,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Sacerdotisa",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-051",
@@ -1048,7 +1178,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Sacerdotisa",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-052",
@@ -1056,7 +1187,8 @@
       "raza": "Ninfa",
       "subraza": "Náyade",
       "ocupacion": "Maldita",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-053",
@@ -1064,7 +1196,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Jinete del León",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "NIN-054",
@@ -1072,7 +1205,8 @@
       "raza": "Ninfa",
       "subraza": "Oréade",
       "ocupacion": "Oréade Mutada",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     },
     {
       "id": "GIG-003",
@@ -1080,7 +1214,8 @@
       "raza": "Gigante",
       "subraza": "Semigigante",
       "ocupacion": "Amazona",
-      "estado": "propuesta_pendiente_contraste"
+      "estado": "propuesta_pendiente_contraste",
+      "genero": "Femenino"
     }
   ]
 }
