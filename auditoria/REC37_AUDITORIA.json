@@ -1,0 +1,12 @@
+{
+  "fase": "REC37.01-04",
+  "driveComparados": 8,
+  "coincidentes": 8,
+  "pendientes": 262,
+  "laminas": 9,
+  "personajesEnLaminas": 135,
+  "revisionVisual": "pendiente",
+  "mapa": "DNS raw.githubusercontent.com bloqueado",
+  "experimental": "local preparado, mapa ausente, navegador no probado",
+  "estado": "PARCIAL"
+}
