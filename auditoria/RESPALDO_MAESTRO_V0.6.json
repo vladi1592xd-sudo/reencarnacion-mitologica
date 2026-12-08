@@ -197,11 +197,16 @@
       "path": "auditoria/REC23_01_03_REVISION_PROPUESTAS.json",
       "sha": "1098304dc7e943da4315c990c5098063796c4f3a",
       "characters": 31643
+    },
+    {
+      "path": "auditoria/REC23_04_07_APROBACIONES_RECUPERACION.json",
+      "sha": "715333faa68a5f3ac2a64046d5690020c96cc071",
+      "characters": 2165
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
   "pending": [
-    "60 temperamentos",
+    "54 temperamentos pendientes; 6 aprobados no implementados",
     "60 matrices territoriales",
     "12 nombres especiales sin evidencia original",
     "condiciones conversiones",
@@ -211,6 +216,6 @@
     "validación visual y navegador",
     "respaldo autónomo local"
   ],
-  "fase": "REC23.03",
+  "fase": "REC23.07",
   "estado": "PROPUESTAS_COMPLETAS_PENDIENTES_APROBACION_NO_AUTONOMO"
 }
