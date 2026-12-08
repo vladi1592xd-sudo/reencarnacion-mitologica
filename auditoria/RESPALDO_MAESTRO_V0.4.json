@@ -167,6 +167,11 @@
       "path": "auditoria/REC21_05_06_FAVORES_TRASCENDENCIA.json",
       "sha": "8ac397d4d9627a3fa9604736f74781b60659059d",
       "characters": 5206
+    },
+    {
+      "path": "auditoria/REC21_07_08_AFINIDAD_INTERACCIONES.json",
+      "sha": "c1b3af8b5e4443deab282d1ec59c267e8a02d1dc",
+      "characters": 8642
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -179,8 +184,9 @@
     "pruebas navegador",
     "descarga completa bloqueada DNS",
     "verificación gráfica",
-    "Efectos activos de características especiales sin aprobación específica"
+    "Efectos activos de características especiales sin aprobación específica",
+    "Verificar evidencia original de 12 denominaciones REC21.03 y reglas REC21.05-06"
   ],
-  "fase": "REC21.06",
+  "fase": "REC21.08",
   "estado": "DOCUMENTAL_VERIFICADO_AUTONOMO_PENDIENTE"
 }
