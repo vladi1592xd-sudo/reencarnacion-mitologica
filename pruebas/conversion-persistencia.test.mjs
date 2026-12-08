@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {crearMotorConversiones} from './conversiones.mjs';
+import {convertirConConfiguracion} from './configuracion-conversion.mjs';
+import {CLAVE,importarLegado,cargarPartida,guardarPartida} from './persistencia.mjs';
+const personaje=id=>({id,raza:'Humano',ocupacion:id,sprites:{},habitat:[],alcance:[],clasificacionDano:'Físico',subtiposDano:[],tiposDano:[],rareza:'Común',attributes:Array(15).fill(5),total:75});
+const ps=['A','B','C'].map(personaje),motor=crearMotorConversiones(ps,[{origen:'A',destino:'B',reversible:true},{origen:'B',destino:'C',reversible:false}]);
+const fecha='2026-12-07T00:00:00Z',base={id:'A',idActual:'A',idNacimiento:'A',raza:'Humano',alive:true,enCombate:false,combatHistory:{victories:9},shia:{bag:['objeto']},pilaRetorno:[],historialConversiones:[]};
+const convertir=(s,i,o={})=>convertirConConfiguracion(motor,s,ps.find(p=>p.id===i),{fecha,...o});
+test('conversión reversible conserva identidad y progreso',()=>{const b=convertir(base,'B');assert.equal(b.id,'B');assert.equal(b.idNacimiento,'A');assert.deepEqual(b.combatHistory,base.combatHistory);assert.deepEqual(b.shia,base.shia);assert.equal(convertir(b,'A',{accion:'retornar'}).id,'A');assert.equal(base.id,'A')});
+test('irreversible exige confirmación y borra retorno',()=>{const b=convertir(base,'B');assert.throws(()=>convertir(b,'C'));const c=convertir(b,'C',{confirmarIrreversible:true});assert.deepEqual(c.pilaRetorno,[]);assert.equal(motor.opciones(c).length,0)});
+test('combate bloquea conversión',()=>assert.throws(()=>convertir({...base,enCombate:true},'B')));
+test('migración no destructiva y guardado posterior',()=>{const m=new Map([['legado',JSON.stringify(base)]]),storage={getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v)};const original=m.get('legado');const a=importarLegado(storage,'legado',ps);guardarPartida(storage,convertir(a,'B'),ps);assert.equal(cargarPartida(storage,ps).id,'B');assert.equal(m.get('legado'),original);assert.throws(()=>importarLegado(storage,'legado',ps))});
+test('fallo de almacenamiento no modifica estado original',()=>{assert.throws(()=>guardarPartida({setItem(){throw Error('quota')}},base,ps));assert.equal(base.versionEsquema,undefined)});
