@@ -1,0 +1,128 @@
+{
+  "estado": "recuperado_no_activo",
+  "origen": "aprobaciones previas recuperadas",
+  "auditoria": {
+    "total": 16,
+    "reversibles": 6,
+    "irreversibles": 10,
+    "unicas": 16,
+    "idsValidos": true
+  },
+  "rutas": [
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-001",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": null
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-002",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": null
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-003",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": null
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-005",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": null
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-010",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": null
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-006",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": null
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-007",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": null
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-008",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": null
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-010",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-006",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-007",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-008",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-009",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-011",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-012",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós"
+    },
+    {
+      "origen": "AMA-011",
+      "destino": "AMA-012",
+      "reversible": false,
+      "tipo": "secundaria",
+      "conservarAscendencia": null
+    }
+  ],
+  "sinSalientes": [
+    "AMA-009"
+  ]
+}
