@@ -142,6 +142,11 @@
       "path": "auditoria/REC19_11_12_BOTIN_DESCANSO.json",
       "sha": "c4f90711bf2fb124982b5fc8405242ade634374b",
       "characters": 9056
+    },
+    {
+      "path": "auditoria/REC20_01_02_AUDITORIA.json",
+      "sha": "9379537a3e7eb7dc448c361ca8517da11e16e51c",
+      "characters": 6458
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -151,5 +156,5 @@
     "Condiciones de conversión, favores y trascendencia",
     "Pruebas navegador y copia autónoma completa"
   ],
-  "fase": "REC19.12"
+  "fase": "REC20.02"
 }
