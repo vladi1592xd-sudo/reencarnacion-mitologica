@@ -1,0 +1,335 @@
+{
+  "fase": "REC22.05-07",
+  "estado": "PROPUESTA_NO_APROBADA",
+  "entornos": [
+    "Ciudad",
+    "Pueblo",
+    "Campo",
+    "Pradera",
+    "Camino",
+    "Bosque",
+    "Montana",
+    "Cueva",
+    "Templo",
+    "Costa",
+    "Puerto",
+    "Isla",
+    "Ribera",
+    "Rio",
+    "Lago",
+    "Mar",
+    "Cielo",
+    "Inframundo"
+  ],
+  "personajes": [
+    {
+      "id": "NIN-047",
+      "nombre": "Ninfa Dionisíaca",
+      "temperamento": "Neutral",
+      "afinidad": [
+        4,
+        7,
+        7,
+        7,
+        7,
+        10,
+        4,
+        2,
+        10,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-048",
+      "nombre": "Náyade Princesa",
+      "temperamento": "Neutral",
+      "afinidad": [
+        2,
+        4,
+        4,
+        4,
+        2,
+        7,
+        4,
+        2,
+        7,
+        7,
+        4,
+        7,
+        10,
+        10,
+        10,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-049",
+      "nombre": "Oréade Princesa",
+      "temperamento": "Territorial",
+      "afinidad": [
+        2,
+        4,
+        4,
+        7,
+        4,
+        7,
+        10,
+        7,
+        7,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-050",
+      "nombre": "Oréade Sacerdotisa",
+      "temperamento": "Pacífico",
+      "afinidad": [
+        2,
+        4,
+        4,
+        7,
+        4,
+        7,
+        10,
+        7,
+        10,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-051",
+      "nombre": "Náyade Sacerdotisa",
+      "temperamento": "Pacífico",
+      "afinidad": [
+        2,
+        4,
+        4,
+        4,
+        2,
+        7,
+        4,
+        2,
+        10,
+        7,
+        4,
+        7,
+        10,
+        10,
+        10,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-052",
+      "nombre": "Náyade Maldecida en Sirena",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        4,
+        1,
+        10,
+        4,
+        7,
+        4,
+        7,
+        7,
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-053",
+      "nombre": "Oréade del León",
+      "temperamento": "Territorial",
+      "afinidad": [
+        1,
+        2,
+        4,
+        7,
+        4,
+        7,
+        10,
+        7,
+        4,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-054",
+      "nombre": "Oréade Mutada en Oso",
+      "temperamento": "Violento",
+      "afinidad": [
+        0,
+        1,
+        2,
+        4,
+        2,
+        10,
+        10,
+        7,
+        2,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "CEN-002",
+      "nombre": "Centauro Arquero",
+      "temperamento": "Territorial",
+      "afinidad": null
+    },
+    {
+      "id": "CEN-003",
+      "nombre": "Centauro Cazador",
+      "temperamento": "Territorial",
+      "afinidad": null
+    },
+    {
+      "id": "CEN-004",
+      "nombre": "Centauro Campeón",
+      "temperamento": "Neutral",
+      "afinidad": null
+    },
+    {
+      "id": "CEN-005",
+      "nombre": "Centauro Salvaje",
+      "temperamento": "Agresivo",
+      "afinidad": null
+    },
+    {
+      "id": "CEN-006",
+      "nombre": "Centauro Salvaje del Mazo",
+      "temperamento": "Violento",
+      "afinidad": null
+    },
+    {
+      "id": "CEN-007",
+      "nombre": "Centauro de Ares",
+      "temperamento": "Agresivo",
+      "afinidad": null
+    },
+    {
+      "id": "CEN-008",
+      "nombre": "Centauro de Dioniso",
+      "temperamento": "Agresivo",
+      "afinidad": null
+    },
+    {
+      "id": "CEN-009",
+      "nombre": "Centauro Chipriota de Dioniso",
+      "temperamento": "Neutral",
+      "afinidad": null
+    },
+    {
+      "id": "CEN-010",
+      "nombre": "Centáuride Arquera",
+      "temperamento": "Territorial",
+      "afinidad": null
+    },
+    {
+      "id": "CEN-011",
+      "nombre": "Centáuride Amazona",
+      "temperamento": "Territorial",
+      "afinidad": null
+    },
+    {
+      "id": "SAT-002",
+      "nombre": "Sátiro Pastor",
+      "temperamento": "Amistoso",
+      "afinidad": null
+    },
+    {
+      "id": "SAT-003",
+      "nombre": "Sátiro Cazador",
+      "temperamento": "Territorial",
+      "afinidad": null
+    },
+    {
+      "id": "SAT-004",
+      "nombre": "Sátiro del Desfogue",
+      "temperamento": "Agresivo",
+      "afinidad": null
+    },
+    {
+      "id": "SAT-005",
+      "nombre": "Sátiro Dionisíaco",
+      "temperamento": "Agresivo",
+      "afinidad": null
+    },
+    {
+      "id": "SAT-006",
+      "nombre": "Sátiro de Dioniso",
+      "temperamento": "Neutral",
+      "afinidad": null
+    },
+    {
+      "id": "SAT-007",
+      "nombre": "Sileno",
+      "temperamento": "Pacífico",
+      "afinidad": null
+    },
+    {
+      "id": "SAT-008",
+      "nombre": "Sátiro Arcaico",
+      "temperamento": "Violento",
+      "afinidad": null
+    },
+    {
+      "id": "GIG-003",
+      "nombre": "Semigiganta Amazona",
+      "temperamento": "Territorial",
+      "afinidad": null
+    }
+  ],
+  "nota": "Inferencias nuevas por identidad y hábitat; no aprobaciones históricas. Afinidades de CEN SAT GIG pendientes REC22.08."
+}
