@@ -1,0 +1,20 @@
+{
+  "fase": "REC30.01-04",
+  "recuperados": [
+    "HUM-028",
+    "HUM-029",
+    "AMA-003",
+    "AMA-004",
+    "NIN-047",
+    "NIN-048"
+  ],
+  "vistas": [
+    "frontal",
+    "espalda"
+  ],
+  "nuevos": 12,
+  "local": 88,
+  "pendientes": 182,
+  "estado": "PARCIAL",
+  "nota": "Descargas originales confirmadas; PNG solo en respaldo local."
+}
