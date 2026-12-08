@@ -1,0 +1,1038 @@
+{
+  "version": "V0.3",
+  "status": "RECUPERACION_DOCUMENTAL_PARCIAL",
+  "sources": [
+    {
+      "path": "datos/catalogo-maestro-integrado-borrador.json",
+      "sha": "a15c1b18ee0bf2979fbf5f60f6356dead4720c8a"
+    },
+    {
+      "path": "datos/identidades-maestro-borrador.json",
+      "sha": "d4df07454db07cb3952e596884b70427ac3fbfd2"
+    },
+    {
+      "path": "datos/conversiones-maestro.json",
+      "sha": "28594f0a88f1e859e7235c57806c5ce75ae478e8"
+    },
+    {
+      "path": "datos/probabilidades-maestro-borrador.json",
+      "sha": "8e35b7673aa1e93e16d0f84cf634525f26822390"
+    },
+    {
+      "path": "datos/habitats-alcances-maestro-borrador.json",
+      "sha": "a864a74f819367dddf0ffac857ebf0346bc416fb"
+    },
+    {
+      "path": "datos/danos-maestro-borrador.json",
+      "sha": "9821fc57be4917b4a579cc4641dec68f1080c277"
+    },
+    {
+      "path": "datos/descripciones-maestro-borrador.json",
+      "sha": "155708e6e65fb023b77fa437112dcd5b5b35feac"
+    },
+    {
+      "path": "datos/sprites-maestro.json",
+      "sha": "a9c310f3c65ed5a50913ed6e551950ea5e9934e0"
+    },
+    {
+      "path": "datos/rarezas-maestro.json",
+      "sha": "bdf340cac606ffc2a851d696b6662b81de265dde"
+    },
+    {
+      "path": "catalogo.json",
+      "sha": "01abb5cae61c88a6eb1b4c7dbebf55bc86cd433f"
+    },
+    {
+      "path": "auditoria/r08-12/catalogo-candidato.json",
+      "sha": "63e9f379d707a6073b88a3086702f32f2d017010"
+    },
+    {
+      "path": "auditoria/r08-13/index.html",
+      "sha": "0aaa9c33b5afb768901b3122ec0c3949d0160215"
+    },
+    {
+      "path": "auditoria/r08-13/informe.json",
+      "sha": "946e5d4fde05ee2becfa90b593581e37c721b20e"
+    }
+  ],
+  "newCharacters": [
+    {
+      "id": "HUM-027",
+      "name": "Aristócrata Griego",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-028",
+      "name": "Comandante Militar",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-029",
+      "name": "General Griego",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-030",
+      "name": "Rey Sabio",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-031",
+      "name": "Aedo Griego",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-032",
+      "name": "Profeta Iluminado",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-033",
+      "name": "Guerrero del Hacha",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-034",
+      "name": "Guerrero Bestial",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-035",
+      "name": "Terrano de Gea",
+      "raza": "Humano",
+      "subraza": "Terrano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-036",
+      "name": "Mirmidón",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-037",
+      "name": "Lápita",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-038",
+      "name": "Héroe Mortal",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-039",
+      "name": "Héroe del Río",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-040",
+      "name": "Héroe de Dioniso",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-041",
+      "name": "Sacerdote Semidiós de Dioniso",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-042",
+      "name": "Músico Semidiós",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-043",
+      "name": "Princesa Boréada",
+      "raza": "Humano",
+      "subraza": "Boréada",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-044",
+      "name": "Princesa Hechicera",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-045",
+      "name": "Ménade",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-046",
+      "name": "Ménade del Leopardo",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-047",
+      "name": "Ménade Mutada",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "HUM-049",
+      "name": "Bruja Tesálica",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-002",
+      "name": "Amazona Arquera",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-003",
+      "name": "Amazona Jinete",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-004",
+      "name": "Amazona Luchadora",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-005",
+      "name": "Amazona Herrera",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-006",
+      "name": "Amazona Sacerdotisa",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-007",
+      "name": "Amazona Chamán",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-008",
+      "name": "Amazona Hechicera",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-009",
+      "name": "Amazona Oráculo",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-010",
+      "name": "Amazona Comandante",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-011",
+      "name": "Amazona Princesa",
+      "raza": "Amazona",
+      "subraza": "Semidiós",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-012",
+      "name": "Amazona Reina",
+      "raza": "Amazona",
+      "subraza": "Semidiós",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "AMA-013",
+      "name": "Amazona Heroína",
+      "raza": "Amazona",
+      "subraza": "Semidiós",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "CEN-002",
+      "name": "Centauro Arquero",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "CEN-003",
+      "name": "Centauro Cazador",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "CEN-004",
+      "name": "Centauro Campeón",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "CEN-005",
+      "name": "Centauro Salvaje",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "CEN-006",
+      "name": "Centauro Salvaje del Mazo",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "CEN-007",
+      "name": "Centauro de Ares",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "CEN-008",
+      "name": "Centauro de Dioniso",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "CEN-009",
+      "name": "Centauro Chipriota de Dioniso",
+      "raza": "Centauro",
+      "subraza": "Semidiós",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "CEN-010",
+      "name": "Centáuride Arquera",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "CEN-011",
+      "name": "Centáuride Amazona",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "SAT-002",
+      "name": "Sátiro Pastor",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "SAT-003",
+      "name": "Sátiro Cazador",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "SAT-004",
+      "name": "Sátiro del Desfogue",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "SAT-005",
+      "name": "Sátiro Dionisíaco",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "SAT-006",
+      "name": "Sátiro de Dioniso",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "SAT-007",
+      "name": "Sileno",
+      "raza": "Sátiro",
+      "subraza": "Sileno",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "SAT-008",
+      "name": "Sátiro Arcaico",
+      "raza": "Sátiro",
+      "subraza": "Sátiro Arcaico",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "NIN-047",
+      "name": "Ninfa Dionisíaca",
+      "raza": "Ninfa",
+      "subraza": "Semidiós",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "NIN-048",
+      "name": "Náyade Princesa",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "NIN-049",
+      "name": "Oréade Princesa",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "NIN-050",
+      "name": "Oréade Sacerdotisa",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "metadata": {
+        "rareza": "asignada_en_fase_CAT",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "NIN-051",
+      "name": "Náyade Sacerdotisa",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "metadata": {
+        "rareza": "provisional",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "NIN-052",
+      "name": "Náyade Maldecida en Sirena",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "metadata": {
+        "rareza": "provisional",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "NIN-053",
+      "name": "Oréade del León",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "metadata": {
+        "rareza": "provisional",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "NIN-054",
+      "name": "Oréade Mutada en Oso",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "metadata": {
+        "rareza": "provisional",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    },
+    {
+      "id": "GIG-003",
+      "name": "Semigiganta Amazona",
+      "raza": "Gigante",
+      "subraza": "Semigigante",
+      "metadata": {
+        "rareza": "provisional",
+        "identidad": "propuesta_pendiente_contraste",
+        "habitat": "propuesta_pendiente_contraste",
+        "dano": "propuesta_pendiente_contraste",
+        "descripcion": "propuesta_pendiente_contraste"
+      }
+    }
+  ],
+  "comparisons": {
+    "datos/identidades-maestro-borrador.json": {
+      "sampleKeys": [
+        "id",
+        "nombre",
+        "raza",
+        "subraza",
+        "ocupacion",
+        "estado",
+        "genero"
+      ],
+      "diffs": []
+    },
+    "datos/habitats-alcances-maestro-borrador.json": {
+      "sampleKeys": [
+        "id",
+        "nombre",
+        "raza",
+        "habitat",
+        "alcance",
+        "estado"
+      ],
+      "diffs": []
+    },
+    "datos/danos-maestro-borrador.json": {
+      "sampleKeys": [
+        "id",
+        "nombre",
+        "raza",
+        "clasificacionDano",
+        "subtiposDano",
+        "tiposDano",
+        "estado"
+      ],
+      "diffs": []
+    },
+    "datos/descripciones-maestro-borrador.json": {
+      "sampleKeys": [
+        "id",
+        "nombre",
+        "description",
+        "special",
+        "estado"
+      ],
+      "diffs": []
+    },
+    "datos/rarezas-maestro.json": {
+      "sampleKeys": [
+        "id",
+        "nombre",
+        "raza",
+        "rareza",
+        "estado"
+      ],
+      "diffs": []
+    }
+  },
+  "conflicts": [
+    {
+      "id": "HUM-004",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-005",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-006",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-007",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-008",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-009",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-010",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-011",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-012",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-013",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-014",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-015",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-016",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-017",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-018",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-019",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-020",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-021",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-022",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "HUM-023",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "AMA-001",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    },
+    {
+      "id": "CEN-001",
+      "campo": "reencarnacionInicial",
+      "original": true,
+      "propuesta": false
+    }
+  ],
+  "limitations": [
+    "No se recuperaron todas las aprobaciones originales; no convertir propuestas en aprobaciones.",
+    "Drive RM contiene originales gráficos y archivos ZIP; no se inspeccionó contenido de ZIP ni carga de 270 imágenes.",
+    "No se ejecutaron pruebas web; publicación bloqueada.",
+    "Temperamentos, afinidades, inventarios y diccionario completo pendientes de contraste."
+  ],
+  "next": "Recuperar evidencias originales faltantes, contrastar discrepancias y continuar pruebas web solo tras autorización."
+}
