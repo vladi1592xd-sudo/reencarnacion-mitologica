@@ -1,0 +1,39 @@
+{
+  "fase": "REC19.07-08",
+  "sourceSha": "66cfe8b281edd860f740badbf3d59202712fd073",
+  "excerpts": {
+    "const TEMPERAMENTS": "const TEMPERAMENTS=['Pacífico','Amistoso','Neutral','Desconfiado','Territorial','Agresivo','Violento','Rabioso'];",
+    "const TEMPERAMENT_BASE": "const TEMPERAMENT_BASE=[0,5,15,30,50,70,90,100];",
+    "function assignConduct": "function assignConduct(s,e){const i=races.flatMap(r=>r.items).find(x=>x.id===e.id);if(!i)return;const t=s.residents?.[e.residentId]?.temperament??TEMPERAMENT_MAP[i.id]??2,a=i.attributes;const emotions=[['Sereno',-20],['Normal',0],['Alerta',10],['Irritado',15],['Enfurecido',30]];const roll=Math.random(),emo=emotions[roll<.2?0:roll<.75?1:roll<.9?2:roll<.98?3:4];const idx=REST_ENV.indexOf(encounterEnv(s)),aff=parseInt(REST_MATRIX[i.id]?.[idx]||'0',16)||0;const territory=t===4&&aff>=7?25:aff>=7?5:0;const hostility=['HUM-009','HUM-020','HUM-016'].includes(i.id)?5:t===7?100:clamp(TEMPERAMENT_BASE[t]+a[8]*2+emo[1]+territory-a[5]-a[7],0,100);const attack=Math.random()*100<hostility;e.conduct={temperament:TEMPERAMENTS[t],emotion:emo[0],hostility,attack,phase:attack?'combatPending':'peaceful',initiator:attack?'npc':null}}",
+    "function rivalRetreatChance": "function rivalRetreatChance(e,b,s,a,d){const base={'Pacífico':.65,'Amistoso':.55,'Neutral':.35,'Desconfiado':.4,'Territorial':.2,'Agresivo':.12,'Violento':.05,'Rabioso':0}[e.conduct.temperament]??.25;if(e.conduct.temperament==='Rabioso')return 0;const emotion={'Sereno':.1,'Normal':0,'Alerta':.08,'Irritado':-.1,'Enfurecido':-.2}[e.conduct.emotion]||0;const injury=1-b.enemyVigor/b.enemyMax;const disadvantage=(a[0]+a[9]+a[12]-d[0]-d[9]-d[12])/60;return clamp(base*.35+injury*.65+disadvantage*.25+(d[5]-d[7]-d[8])*.015+emotion,.0,.95)}"
+  },
+  "estado": "observado_codigo_no_prueba_funcional",
+  "emociones": [
+    [
+      "Sereno",
+      20,
+      -20
+    ],
+    [
+      "Normal",
+      55,
+      0
+    ],
+    [
+      "Alerta",
+      15,
+      10
+    ],
+    [
+      "Irritado",
+      8,
+      15
+    ],
+    [
+      "Enfurecido",
+      2,
+      30
+    ]
+  ],
+  "pendiente": "aprobaciones históricas específicas y pruebas funcionales"
+}
