@@ -147,14 +147,25 @@
       "path": "auditoria/REC20_01_02_AUDITORIA.json",
       "sha": "9379537a3e7eb7dc448c361ca8517da11e16e51c",
       "characters": 6458
+    },
+    {
+      "path": "auditoria/REC20_03_04_CIERRE.json",
+      "sha": "3c2cd7af6afa6efb09ddd4da21df17e1cc67a0a5",
+      "characters": 688
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
   "pending": [
-    "60 temperamentos individuales sin aprobación localizada",
-    "12 códigos especiales sin recuperar",
-    "Condiciones de conversión, favores y trascendencia",
-    "Pruebas navegador y copia autónoma completa"
+    "60 temperamentos",
+    "60 matrices ambientales",
+    "12 códigos especiales",
+    "favores y trascendencia",
+    "afinidad NPC",
+    "condiciones de conversión",
+    "pruebas navegador",
+    "descarga completa bloqueada DNS",
+    "verificación gráfica"
   ],
-  "fase": "REC20.02"
+  "fase": "REC20.04",
+  "estado": "DOCUMENTAL_VERIFICADO_AUTONOMO_PENDIENTE"
 }
