@@ -1,0 +1,23 @@
+{
+  "fase": "REC28.01-04",
+  "referencias": 270,
+  "localAntes": 66,
+  "recuperados": [
+    {
+      "id": "GIG-003",
+      "vista": "frontal",
+      "drive": "1rmKUhYgKsC3vJVn23Pa8iGMMB-5hrXUW",
+      "ruta": "sprites/GIG-003_frontal.png"
+    },
+    {
+      "id": "GIG-003",
+      "vista": "espalda",
+      "drive": "1t9GpVuRFfbNdg4b0C0q1_-Sa43fJ0hXr",
+      "ruta": "sprites/GIG-003_espalda.png"
+    }
+  ],
+  "localDespues": 68,
+  "pendientes": 202,
+  "estado": "PARCIAL",
+  "nota": "Imágenes recuperadas en respaldo local; no subidas a GitHub. No se modifican asignaciones ni motor."
+}
