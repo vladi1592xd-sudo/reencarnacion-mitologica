@@ -157,20 +157,25 @@
       "path": "auditoria/REC21_01_02_MATRIZ_TERRITORIAL.json",
       "sha": "f817d798dfdd3794f71d49af1c10d22f3a5bd636",
       "characters": 27578
+    },
+    {
+      "path": "auditoria/REC21_03_04_DICCIONARIO_CONVERSIONES.json",
+      "sha": "07a72db6e65799b97bfea5fd9642026c6e6470b1",
+      "characters": 3315
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
   "pending": [
     "60 temperamentos",
     "60 matrices ambientales",
-    "12 códigos especiales",
     "favores y trascendencia",
     "afinidad NPC",
     "condiciones de conversión",
     "pruebas navegador",
     "descarga completa bloqueada DNS",
-    "verificación gráfica"
+    "verificación gráfica",
+    "Efectos activos de características especiales sin aprobación específica"
   ],
-  "fase": "REC21.02",
+  "fase": "REC21.04",
   "estado": "DOCUMENTAL_VERIFICADO_AUTONOMO_PENDIENTE"
 }
