@@ -1,6 +1,7 @@
 // Motor experimental puro. No autoriza rutas ni modifica partidas públicas.
 export function crearMotorConversiones(personajes, rutas){
  const ids=new Map(personajes.map(p=>[p.id,p]));
+ if(ids.size!==personajes.length)throw Error("IDs duplicados");
  const mapa=new Map();
  for(const r of rutas){
   const a=ids.get(r.origen),b=ids.get(r.destino),k=r.origen+":"+r.destino;
@@ -8,8 +9,9 @@ export function crearMotorConversiones(personajes, rutas){
   mapa.set(k,structuredClone(r));
  }
  function opciones(estado){
+  if(estado.enCombate!==false||!ids.has(estado.idActual))return [];
   const ultimo=estado.pilaRetorno?.at(-1);
-  return [...mapa.values()].filter(r=>r.origen===estado.idActual).map(r=>({...r,accion:"convertir"})).concat(ultimo?.destino===estado.idActual?[{origen:estado.idActual,destino:ultimo.origen,reversible:true,accion:"retornar"}]:[]);
+  return [...mapa.values()].filter(r=>r.origen===estado.idActual).map(r=>({...r,accion:"convertir"})).concat(ultimo?.destino===estado.idActual&&mapa.get(ultimo.origen+":"+ultimo.destino)?.reversible===true?[{origen:estado.idActual,destino:ultimo.origen,reversible:true,accion:"retornar"}]:[]);
  }
  function aplicar(estado,destino,{accion="convertir",confirmarIrreversible=false,fecha}={}){
   if(estado.enCombate!==false)throw Error("Estado de combate no habilitado");
