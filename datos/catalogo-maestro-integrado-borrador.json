@@ -41,7 +41,7 @@
     "spritesUnicos": 270,
     "probabilidadGlobal": 100,
     "iniciales": 44,
-    "especialesPendientes": 16,
+    "especialesPendientes": 9,
     "subrazasPendientes": 2,
     "ocupacionesPendientes": 0,
     "generosPendientes": 0,
@@ -9078,7 +9078,12 @@
         "Corporal"
       ],
       "description": "Cuidador de rebaños que recorre praderas y montes.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 15,
         "global": 3,
@@ -9144,7 +9149,16 @@
         "Metal"
       ],
       "description": "Sátiro habituado a rastrear animales en la espesura.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C24",
+          "name": "Sentidos sobrehumanos"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 15,
         "global": 3,
@@ -9208,7 +9222,12 @@
         "Corporal"
       ],
       "description": "Sátiro entregado al desenfreno de las celebraciones.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 20,
         "global": 4,
@@ -9274,7 +9293,20 @@
         "Magia"
       ],
       "description": "Sátiro cuya identidad se vincula estrechamente con los misterios dionisíacos.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C16",
+          "name": "Influencia mental mediante éxtasis dionisíaco"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -9340,7 +9372,16 @@
         "Magia"
       ],
       "description": "Compañero de las celebraciones y cortejos de Dioniso.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 25,
         "global": 5,
@@ -9406,7 +9447,16 @@
         "Magia"
       ],
       "description": "Figura de la tradición de los silenos, vinculada al séquito de Dioniso.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C17",
+          "name": "Profecía"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 1,
         "global": 0.2,
@@ -9472,7 +9522,20 @@
         "Magia"
       ],
       "description": "Sátiro que evoca las formas antiguas de su estirpe.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C01",
+          "name": "Fuerza sobrehumana"
+        },
+        {
+          "code": "C24",
+          "name": "Sentidos sobrehumanos"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 4,
         "global": 0.8,
