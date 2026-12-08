@@ -15,7 +15,7 @@
     },
     {
       "path": "datos/identidades-maestro-borrador.json",
-      "sha": "23655f58447d81883f94e64758f892229eca20e9"
+      "sha": "d4df07454db07cb3952e596884b70427ac3fbfd2"
     },
     {
       "path": "datos/habitats-alcances-maestro-borrador.json",
@@ -42,7 +42,7 @@
     "probabilidadGlobal": 100,
     "iniciales": 44,
     "especialesPendientes": 0,
-    "subrazasPendientes": 2,
+    "subrazasPendientes": 0,
     "ocupacionesPendientes": 0,
     "generosPendientes": 0,
     "rarezasSinClasificar": 0,
@@ -9503,7 +9503,7 @@
       "estado": "pendiente_integracion",
       "metadatosPendientes": true,
       "rareza": "Raro",
-      "subraza": null,
+      "subraza": "Sátiro Arcaico",
       "ocupacion": "Arcaico",
       "habitat": [
         "Tierra"
@@ -9582,7 +9582,7 @@
       "estado": "pendiente_integracion",
       "metadatosPendientes": true,
       "rareza": "Épico",
-      "subraza": null,
+      "subraza": "Semidiós",
       "ocupacion": "Sacerdotisa",
       "habitat": [
         "Tierra"
