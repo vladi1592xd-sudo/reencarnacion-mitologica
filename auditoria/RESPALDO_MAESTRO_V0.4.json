@@ -137,6 +137,11 @@
       "path": "auditoria/REC19_09_10_AFINIDAD_ENCUENTROS.json",
       "sha": "8055ca4d9d20d762cc5f0b138f197028a5a1ffd6",
       "characters": 5648
+    },
+    {
+      "path": "auditoria/REC19_11_12_BOTIN_DESCANSO.json",
+      "sha": "c4f90711bf2fb124982b5fc8405242ade634374b",
+      "characters": 9056
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -146,5 +151,5 @@
     "Condiciones de conversión, favores y trascendencia",
     "Pruebas navegador y copia autónoma completa"
   ],
-  "fase": "REC19.10"
+  "fase": "REC19.12"
 }
