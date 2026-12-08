@@ -45,7 +45,7 @@
     "subrazasPendientes": 9,
     "ocupacionesPendientes": 0,
     "generosPendientes": 60,
-    "rarezasSinClasificar": 3,
+    "rarezasSinClasificar": 0,
     "conflictos": 22
   },
   "conflictos": [
@@ -2002,7 +2002,7 @@
         "frontal": "14Sx_8DaZlMs6fjmZMTl8hAfzX5Mh3reK",
         "espalda": "10OrJCSmoyrwF3fUISMGYalNMO1S0aMc2"
       },
-      "rareza": "Sin clasificar",
+      "rareza": "Común",
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -5880,7 +5880,7 @@
         "frontal": "18SUIPNxyVR0mipsWhd57h-vmrOijhkJV",
         "espalda": "1Ggc5ey601BYKqLbOd9NGFhJn5o2DenHQ"
       },
-      "rareza": "Sin clasificar",
+      "rareza": "Común",
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -5955,7 +5955,7 @@
         "frontal": "1_G7k6YMKQzJbtwcrnWZLgUz9bepXagUf",
         "espalda": "1Ze89zwfG4fqMzYmXjJ55k-okRO-GzWF4"
       },
-      "rareza": "Sin clasificar",
+      "rareza": "Común",
       "probabilidadPropuesta": {
         "interna": 20,
         "global": 4,
