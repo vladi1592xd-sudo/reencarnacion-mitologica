@@ -227,6 +227,11 @@
       "path": "auditoria/REC27_CIERRE_PARCIAL.json",
       "sha": "2e9e1c780d94bbefe32945a2a6e201f1b88a9357",
       "characters": 434
+    },
+    {
+      "path": "auditoria/REC28_RECUPERACION.json",
+      "sha": "4cdeba6ded805cee3a5542c061bac299ed9f2b62",
+      "characters": 588
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -239,8 +244,8 @@
     "afinidad NPC",
     "interacciones nuevas",
     "validación visual y navegador",
-    "204 sprites locales ausentes y mapa CDN; autonomía funcional pendiente"
+    "202 sprites locales ausentes y mapa CDN; autonomía funcional pendiente"
   ],
-  "fase": "REC27.04",
+  "fase": "REC28.04",
   "estado": "AUTONOMIA_PENDIENTE"
 }
