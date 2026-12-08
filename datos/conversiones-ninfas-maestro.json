@@ -1,0 +1,248 @@
+{
+  "estado": "recuperado_no_activo",
+  "origen": "aprobaciones históricas recuperadas de conversación",
+  "auditoria": {
+    "total": 37,
+    "reversibles": 14,
+    "irreversibles": 23,
+    "unicas": 37,
+    "idsValidos": true
+  },
+  "rutas": [
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-002",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-007",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-009",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-010",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-003",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-004",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-005",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-006",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-008",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-011",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-015",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-017",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-013",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-014",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-016",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-018",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-019",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-020",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-048",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-051",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-052",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-021",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-022",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-023",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-024",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-027",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-028",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-053",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-026",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-049",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-050",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-054",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-029",
+      "destino": "NIN-030",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-029",
+      "destino": "NIN-031",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-032",
+      "destino": "NIN-033",
+      "reversible": true
+    },
+    {
+      "origen": "NIN-032",
+      "destino": "NIN-034",
+      "reversible": false
+    },
+    {
+      "origen": "NIN-035",
+      "destino": "NIN-036",
+      "reversible": false
+    }
+  ],
+  "sinSalientes": [
+    "NIN-002",
+    "NIN-003",
+    "NIN-004",
+    "NIN-005",
+    "NIN-006",
+    "NIN-007",
+    "NIN-008",
+    "NIN-009",
+    "NIN-010",
+    "NIN-011",
+    "NIN-013",
+    "NIN-014",
+    "NIN-015",
+    "NIN-016",
+    "NIN-017",
+    "NIN-018",
+    "NIN-019",
+    "NIN-020",
+    "NIN-021",
+    "NIN-022",
+    "NIN-023",
+    "NIN-024",
+    "NIN-026",
+    "NIN-027",
+    "NIN-028",
+    "NIN-030",
+    "NIN-031",
+    "NIN-033",
+    "NIN-034",
+    "NIN-036",
+    "NIN-037",
+    "NIN-038",
+    "NIN-039",
+    "NIN-040",
+    "NIN-041",
+    "NIN-042",
+    "NIN-043",
+    "NIN-044",
+    "NIN-045",
+    "NIN-046",
+    "NIN-047",
+    "NIN-048",
+    "NIN-049",
+    "NIN-050",
+    "NIN-051",
+    "NIN-052",
+    "NIN-053",
+    "NIN-054"
+  ]
+}
