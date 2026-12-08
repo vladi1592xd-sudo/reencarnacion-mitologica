@@ -7,17 +7,21 @@
   },
   "checks": {
     "characters": 135,
-    "spriteKeys": 76,
-    "uniqueReferences": 152,
+    "spriteKeys": 135,
+    "uniqueReferences": 270,
     "storageCalls": 44,
     "allUseIsolatedKey": true,
     "originalKeyAbsent": true,
-    "moduleConnected": true
+    "moduleConnected": true,
+    "missingKeysCorrected": 60
   },
   "limitations": [
     "No navegador ejecutado",
     "No restauración real ni comprobación de imágenes remotas",
     "No publicación"
   ],
-  "rollback": "Abandonar la página experimental; no reemplaza archivos activos. No borrar almacenamiento original."
+  "rollback": "Abandonar la página experimental; no reemplaza archivos activos. No borrar almacenamiento original.",
+  "correction": "Solo adaptador candidato: key ausente recuperada de sprites.key; no cambia maestro ni referencias.",
+  "correctedCatalogSha": "6748452bcccad5113f0ccd046baa6a4c59b1c7a8",
+  "correctedInterfaceSha": "0aaa9c33b5afb768901b3122ec0c3949d0160215"
 }
