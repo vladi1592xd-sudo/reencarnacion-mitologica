@@ -1,0 +1,163 @@
+{
+  "fase": "REC21.03-04",
+  "diccionario": [
+    {
+      "codigo": "C01",
+      "nombre": "Fuerza sobrehumana"
+    },
+    {
+      "codigo": "C02",
+      "nombre": "Velocidad sobrehumana"
+    },
+    {
+      "codigo": "C03",
+      "nombre": "Resistencia sobrehumana"
+    },
+    {
+      "codigo": "C04",
+      "nombre": "Longevidad"
+    },
+    {
+      "codigo": "C05",
+      "nombre": "Inmortalidad"
+    },
+    {
+      "codigo": "C06",
+      "nombre": "Invulnerabilidad"
+    },
+    {
+      "codigo": "C07",
+      "nombre": "Regeneración"
+    },
+    {
+      "codigo": "C08",
+      "nombre": "Vuelo"
+    },
+    {
+      "codigo": "C09",
+      "nombre": "Respiración acuática"
+    },
+    {
+      "codigo": "C10",
+      "nombre": "Transformación corporal"
+    },
+    {
+      "codigo": "C11",
+      "nombre": "Invisibilidad"
+    },
+    {
+      "codigo": "C12",
+      "nombre": "Petrificación"
+    },
+    {
+      "codigo": "C13",
+      "nombre": "Control elemental"
+    },
+    {
+      "codigo": "C14",
+      "nombre": "Curación"
+    },
+    {
+      "codigo": "C15",
+      "nombre": "Envenenamiento"
+    },
+    {
+      "codigo": "C16",
+      "nombre": "Control mental"
+    },
+    {
+      "codigo": "C17",
+      "nombre": "Profecía"
+    },
+    {
+      "codigo": "C18",
+      "nombre": "Invocación"
+    },
+    {
+      "codigo": "C19",
+      "nombre": "Control de la naturaleza"
+    },
+    {
+      "codigo": "C20",
+      "nombre": "Control de los muertos"
+    },
+    {
+      "codigo": "C21",
+      "nombre": "Artefactos sobrenaturales"
+    },
+    {
+      "codigo": "C22",
+      "nombre": "Montura sobrenatural"
+    },
+    {
+      "codigo": "C23",
+      "nombre": "Bendición divina"
+    },
+    {
+      "codigo": "C24",
+      "nombre": "Sentidos sobrehumanos"
+    },
+    {
+      "codigo": "C25",
+      "nombre": "Cambio de tamaño"
+    },
+    {
+      "codigo": "C26",
+      "nombre": "Teletransportación"
+    },
+    {
+      "codigo": "C27",
+      "nombre": "Absorción de energía"
+    },
+    {
+      "codigo": "C28",
+      "nombre": "Creación sobrenatural"
+    },
+    {
+      "codigo": "C29",
+      "nombre": "Maldición"
+    },
+    {
+      "codigo": "C30",
+      "nombre": "Control de fenómenos atmosféricos"
+    }
+  ],
+  "fuenteNuevos": "Recuperación histórica conversación 2026-12-05; nomenclatura, no efectos activos",
+  "conversiones": {
+    "total": 159,
+    "fields": {
+      "origen": 159,
+      "destino": 159,
+      "reversible": 159,
+      "fuente": 159,
+      "estadoNormativo": 159,
+      "conservarSubrazaOriginal": 110,
+      "tipo": 16,
+      "conservarAscendencia": 16
+    },
+    "reversibles": 86,
+    "irreversibles": 73,
+    "invalidas": [],
+    "conservacion": 110,
+    "reglas": {
+      "razas": [
+        "Humano",
+        "Amazona"
+      ],
+      "conservarSubrazaOriginal": true,
+      "aplicaReversible": true,
+      "aplicaIrreversible": true,
+      "conservarEnConversionesSucesivas": true,
+      "modificarCatalogoDestino": false
+    },
+    "ejemplo": {
+      "origen": "HUM-001",
+      "destino": "HUM-004",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "conservarSubrazaOriginal": true
+    }
+  },
+  "pendiente": "Condiciones de activación individuales no recuperadas; no modificar rutas ni asignaciones"
+}
