@@ -222,6 +222,11 @@
       "path": "auditoria/REC26_CIERRE.json",
       "sha": "aabcb25e76d6ce6fe526a0fd2b4bbb6274ee243c",
       "characters": 343
+    },
+    {
+      "path": "auditoria/REC27_CIERRE_PARCIAL.json",
+      "sha": "2e9e1c780d94bbefe32945a2a6e201f1b88a9357",
+      "characters": 434
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -236,6 +241,6 @@
     "validación visual y navegador",
     "204 sprites locales ausentes y mapa CDN; autonomía funcional pendiente"
   ],
-  "fase": "REC26.04",
-  "estado": "FUENTES_COMPLETAS_AUTONOMIA_FUNCIONAL_PENDIENTE"
+  "fase": "REC27.04",
+  "estado": "AUTONOMIA_PENDIENTE"
 }
