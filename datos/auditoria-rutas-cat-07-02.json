@@ -1,0 +1,140 @@
+{
+  "estado": "pendiente_fuente_detallada",
+  "totalesAprobados": {
+    "total": 159,
+    "reversibles": 86,
+    "irreversibles": 73,
+    "directas": 155,
+    "secundarias": 4,
+    "porRaza": {
+      "Humano": 94,
+      "Ninfa": 37,
+      "Amazona": 16,
+      "Centauro": 7,
+      "Sátiro": 5
+    }
+  },
+  "referenciasBaseExistentes": [
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-002"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-003"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-004"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-005"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-006"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-007"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-008"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-009"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-010"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-011"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-013"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-014"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-015"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-016"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-017"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-018"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-019"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-020"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-021"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-022"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-023"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-024"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-026"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-027"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-028"
+    },
+    {
+      "origen": "NIN-029",
+      "destino": "NIN-030"
+    },
+    {
+      "origen": "NIN-029",
+      "destino": "NIN-031"
+    },
+    {
+      "origen": "NIN-032",
+      "destino": "NIN-033"
+    },
+    {
+      "origen": "NIN-032",
+      "destino": "NIN-034"
+    },
+    {
+      "origen": "NIN-035",
+      "destino": "NIN-036"
+    }
+  ],
+  "advertencia": "Las referencias personajeBaseId no constituyen rutas autorizadas ni determinan reversibilidad. No activar hasta recuperar listado exacto."
+}
