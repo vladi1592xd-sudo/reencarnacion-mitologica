@@ -1,0 +1,18 @@
+{
+  "fase": "REC27.01-04",
+  "driveZip": {
+    "id": "1OM--ekiWu4C7vEkM9YBzSTZFL2UwdTkX",
+    "sha256": "bf5d671c1cb467bbaab877ce8e5f11856bb3478838dbf313ed5779f8cd46d89b",
+    "png": 66,
+    "identicosRepositorio": 66
+  },
+  "referencias": 270,
+  "pendientes": 204,
+  "carpetaDrive": {
+    "entradas": 138,
+    "coincidenciasId": 0
+  },
+  "mapa": "DNS cdn.jsdelivr.net bloqueado",
+  "estado": "PARCIAL",
+  "pruebasNavegador": false
+}
