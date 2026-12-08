@@ -6,7 +6,7 @@
       {
         "key": "Humano_Cosecha",
         "name": "Agricultor",
-        "w": 12,
+        "w": 30,
         "t": "Común",
         "id": "HUM-001",
         "attributes": [
@@ -47,12 +47,32 @@
         "subraza": "Humano",
         "ocupacion": "Agricultor",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Cosecha",
+          "frontal": "1JrGT3RBJZDImD0VXekiaRbA58gWupe5g",
+          "espalda": "1Wk6yhQRPd_tqDoTxDnoiQpZHiOTrSiAC"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 30,
+          "global": 9,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Pastor",
         "name": "Pastor",
-        "w": 11,
+        "w": 25,
         "t": "Común",
         "id": "HUM-002",
         "attributes": [
@@ -92,12 +112,32 @@
         "subraza": "Humano",
         "ocupacion": "Pastor",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Pastor",
+          "frontal": "1SBgnXOcnmB6IRDenqguO9-Fb8g-3CrRm",
+          "espalda": "1oi9qNS93IJ_dV7RL1V4qwc2IF4THXZuO"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 25,
+          "global": 7.5,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Pescador",
         "name": "Pescador",
-        "w": 10,
+        "w": 20,
         "t": "Común",
         "id": "HUM-003",
         "attributes": [
@@ -138,12 +178,32 @@
         "subraza": "Humano",
         "ocupacion": "Pescador",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Pescador",
+          "frontal": "1HzCrRBFAk_Lej5q93fWh6VbHKNBgYksj",
+          "espalda": "15Oofez9wLU1Q9HUCrKAEweQjzAzaV9gw"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 20,
+          "global": 6,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Viajero",
         "name": "Viajero",
-        "w": 9,
+        "w": 0,
         "t": "Común",
         "id": "HUM-004",
         "attributes": [
@@ -182,13 +242,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Viajero",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Viajero",
+          "frontal": "16WveTVmURvN1wPfYWp_DHxouMkdOrJMF",
+          "espalda": "1RbxHYON4Jtp527r4MQ-4Pc99KXfS5msn"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Mensajero",
         "name": "Mensajero",
-        "w": 8,
+        "w": 0,
         "t": "Común",
         "id": "HUM-005",
         "attributes": [
@@ -227,13 +307,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Mensajero",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Mensajero",
+          "frontal": "1Rw2wEc8M2_rnI6-u3kzjFD24qMhfczJX",
+          "espalda": "1ALZMTiKEi3SpQ0mtg6zuW-b_w1ml48XH"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Espada",
         "name": "Guerrero",
-        "w": 3,
+        "w": 0,
         "t": "Poco común",
         "id": "HUM-006",
         "attributes": [
@@ -275,13 +375,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Guerrero",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Espada",
+          "frontal": "1Ejzb1sa4n0g7jdm_Lukl-Yw3AOoHH6mA",
+          "espalda": "105OZjOgtdAZRwocPVbtyvZ56qnbbf6NV"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Lanza",
         "name": "Cazador de la Lanza",
-        "w": 3,
+        "w": 0,
         "t": "Poco común",
         "id": "HUM-007",
         "attributes": [
@@ -322,13 +442,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Cazador",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Lanza",
+          "frontal": "1Px1zUguMLtfTNW5c5gtSdggno36IrL08",
+          "espalda": "1gI-EpeGxa_uYbLS5Z6fwKmyYzHMxMZrV"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Arco",
         "name": "Cazador del Arco",
-        "w": 2.5,
+        "w": 0,
         "t": "Poco común",
         "id": "HUM-008",
         "attributes": [
@@ -371,13 +511,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Cazador",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Arco",
+          "frontal": "1yD5LEHdUPJwiHuTcbsQiTgD0ydQtKebS",
+          "espalda": "1yxRs3yhYwjDy-jfDXsSdvJwY_Y9zSKFp"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Comerciante",
         "name": "Comerciante",
-        "w": 2.5,
+        "w": 0,
         "t": "Poco común",
         "id": "HUM-009",
         "attributes": [
@@ -416,13 +576,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Comerciante",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Comerciante",
+          "frontal": "1GlIL_xn5SjjecTwmtEeMJeRIG6J9BdTu",
+          "espalda": "13_tGtPU1K4VZf0EeRYGazehvz8Cul8E-"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Musico",
         "name": "Músico",
-        "w": 2.5,
+        "w": 0,
         "t": "Poco común",
         "id": "HUM-010",
         "attributes": [
@@ -461,13 +641,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Músico",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Musico",
+          "frontal": "1upQJ4rU84Gw4MOpX6omHiiBp-UfHC8fT",
+          "espalda": "1xN9M3irxNGa5Wh_KHQN3rUzOVIOl3icX"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Herrero",
         "name": "Herrero",
-        "w": 2.5,
+        "w": 0,
         "t": "Poco común",
         "id": "HUM-011",
         "attributes": [
@@ -507,13 +707,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Herrero",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Herrero",
+          "frontal": "1goijbPgK6Yw-hbD4VDno_en_QdDoEeEI",
+          "espalda": "1cR8p36tAEjrCWDjY04q4lc2RPg-4f5vq"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Luchador",
         "name": "Luchador",
-        "w": 2,
+        "w": 0,
         "t": "Poco común",
         "id": "HUM-012",
         "attributes": [
@@ -553,13 +773,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Luchador",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Luchador",
+          "frontal": "1a74JgHDNDreJoCDsQQTDUnLzzok9wzoh",
+          "espalda": "1DNO8MXFhFrVsPkoXRXjBYzUgqC86lTNW"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Ladron",
         "name": "Ladrón",
-        "w": 2,
+        "w": 0,
         "t": "Poco común",
         "id": "HUM-013",
         "attributes": [
@@ -601,13 +841,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Ladrón",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Ladron",
+          "frontal": "1L2Qawz_vty6s-llm490JYFoP7Ns-wYbG",
+          "espalda": "1PN-10p_bJTcHgIR42X_KJKLTCNwZbP1J"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Atleta",
         "name": "Atleta",
-        "w": 2,
+        "w": 0,
         "t": "Poco común",
         "id": "HUM-014",
         "attributes": [
@@ -647,13 +907,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Atleta",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Atleta",
+          "frontal": "1Y2Ixxc370OfmKlqm7OSEotYd8Es8qupE",
+          "espalda": "1SJ1j2p0zcFfYnM4nzGSPSmrU6p2151Zp"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Pirata",
         "name": "Pirata",
-        "w": 1.5,
+        "w": 0,
         "t": "Poco común",
         "id": "HUM-015",
         "attributes": [
@@ -695,13 +975,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Pirata",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Pirata",
+          "frontal": "1QhQzeWVoO8ffirIi1bMDYP3Ivoi4GSg_",
+          "espalda": "1pg93qs-cnB1L9Y_siQ61zeg5OjBQX9mI"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Sacerdote",
         "name": "Sacerdote",
-        "w": 1.5,
+        "w": 0,
         "t": "Poco común",
         "id": "HUM-016",
         "attributes": [
@@ -740,13 +1040,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Sacerdote",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Sacerdote",
+          "frontal": "16JYN5tRaWK-aAdr6r6VgB-tb9L1NIm9Y",
+          "espalda": "1Ss_CCfLWzxslBACtI_NzWNQ-ELaabdFX"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Hoplita",
         "name": "Hoplita",
-        "w": 3,
+        "w": 0,
         "t": "Raro",
         "id": "HUM-017",
         "attributes": [
@@ -788,13 +1108,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Hoplita",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Hoplita",
+          "frontal": "129MJk4ze1gEw1DTLqx4rKSj1ozYFlO4S",
+          "espalda": "147BRFnFgRQ4NKEYjNeEF0jq4MuFLpuxP"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Tridente",
         "name": "Guerrero del Tridente",
-        "w": 3,
+        "w": 0,
         "t": "Raro",
         "id": "HUM-018",
         "attributes": [
@@ -836,13 +1176,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Guerrero del Tridente",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Tridente",
+          "frontal": "1I74w8Ny5wp0mLMUHTUzVOibPg7Ot7Y5G",
+          "espalda": "19v7-fMxJTnZLLQckZVfU5Yq_qfdehtnI"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Jinete_Caballo",
         "name": "Jinete",
-        "w": 3,
+        "w": 0,
         "t": "Raro",
         "id": "HUM-019",
         "attributes": [
@@ -882,13 +1242,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Jinete de Caballo",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Jinete_Caballo",
+          "frontal": "19yDqz-xcioTW0WNJEy5TZ6i-ohTRXRq3",
+          "espalda": "1LGFwvOE_35KV5EDy4OtOOMIaBlZcD7WB"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Medico",
         "name": "Médico",
-        "w": 3,
+        "w": 0,
         "t": "Raro",
         "id": "HUM-020",
         "attributes": [
@@ -927,13 +1307,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Médico",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Medico",
+          "frontal": "1Whf4ulSid4E6Jwxv-aKqU76MaIOf0vLt",
+          "espalda": "1aCkCtjbJpMSUcqUPu7gSQ31BWgQwOadd"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Asesino",
         "name": "Asesino",
-        "w": 3,
+        "w": 0,
         "t": "Raro",
         "id": "HUM-021",
         "attributes": [
@@ -976,13 +1376,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Asesino",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Asesino",
+          "frontal": "1ZmhW-fduVOypXNsuRj68snxA6qsEltm1",
+          "espalda": "1YG_Aljn8JVWuN82k9HwnXbl7bGbnXThD"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Oniromante",
         "name": "Oniromante",
-        "w": 3,
+        "w": 0,
         "t": "Épico",
         "id": "HUM-022",
         "attributes": [
@@ -1026,13 +1446,33 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Oniromante",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Oniromante",
+          "frontal": "1BzRVCHdHd7kdKBG6A94l5NnZyXh96vB5",
+          "espalda": "1VF400-2teoJB4sedSs54o6Mp1J9kNAve"
+        },
+        "rareza": "Épico",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Jinete_Toro",
         "name": "Jinete del toro",
-        "w": 3,
+        "w": 0,
         "t": "Épico",
         "id": "HUM-023",
         "attributes": [
@@ -1073,8 +1513,28 @@
         ],
         "subraza": "Semidiós",
         "ocupacion": "Jinete de Toro",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Jinete_Toro",
+          "frontal": "17G7ZnlKAyVDvfZb1jmD6VyueeNMNSmh0",
+          "espalda": "17JRnQBvyWLaR9H3ceDpZp8ap6WcvE-Eq"
+        },
+        "rareza": "Épico",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Heraclida",
@@ -1128,12 +1588,32 @@
         "subraza": "Heráclida",
         "ocupacion": "Guerrero",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Heraclida",
+          "frontal": "1rsEtUKJm9T25dvrNE74TmAARFFa5omFf",
+          "espalda": "1DyQTcjMTjxNC68he2d38YYoQsLJqvo7c"
+        },
+        "rareza": "Épico",
+        "probabilidadPropuesta": {
+          "interna": 2,
+          "global": 0.6,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Heroe",
         "name": "Héroe",
-        "w": 1.5,
+        "w": 2,
         "t": "Épico",
         "id": "HUM-025",
         "attributes": [
@@ -1177,12 +1657,32 @@
         "subraza": "Semidiós",
         "ocupacion": "Héroe",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Heroe",
+          "frontal": "1twe6XtqQmIJiL3joC0C4mn-0pq_y8CiH",
+          "espalda": "1M2PTZhbC97KrxkhWh6yDVfnzvAVZXT-g"
+        },
+        "rareza": "Épico",
+        "probabilidadPropuesta": {
+          "interna": 2,
+          "global": 0.6,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Humano_Boreada",
         "name": "Boréada",
-        "w": 0.5,
+        "w": 1,
         "t": "Épico",
         "id": "HUM-026",
         "attributes": [
@@ -1243,7 +1743,1653 @@
         "subraza": "Boréada",
         "ocupacion": "Guerrero Alado",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Humano",
+        "sprites": {
+          "key": "Humano_Boreada",
+          "frontal": "1vdJRvx3tr901Od1FJbdgtZRWKX4tAdfC",
+          "espalda": "1WPQBG3VRGcaI8vgcZc7Yi3QeWxKVBSs4"
+        },
+        "rareza": "Épico",
+        "probabilidadPropuesta": {
+          "interna": 1,
+          "global": 0.3,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
+      },
+      {
+        "id": "HUM-027",
+        "name": "Aristócrata Griego",
+        "raza": "Humano",
+        "attributes": [
+          5,
+          5,
+          6,
+          5,
+          5,
+          9,
+          8,
+          8,
+          3,
+          4,
+          0,
+          3,
+          4,
+          5,
+          5
+        ],
+        "total": 75,
+        "sprites": {
+          "key": "HUM-027",
+          "espalda": "1ldVDw2clgBv5-Q4khs3bOAhHoHz8zEm6",
+          "frontal": "1n9Eg4Aw9-j7HoTGuTSUgxJ3iUs0hpjPU"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Poco común",
+        "subraza": "Humano",
+        "ocupacion": "Aristócrata",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "Noble de las ciudades griegas, formado entre los deberes de su linaje y las disputas de poder.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 8,
+          "global": 2.4,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 8,
+        "t": "Poco común",
+        "reencarnacionInicial": true,
+        "key": "HUM-027"
+      },
+      {
+        "id": "HUM-028",
+        "name": "Comandante Militar",
+        "raza": "Humano",
+        "attributes": [
+          7,
+          7,
+          8,
+          6,
+          6,
+          8,
+          9,
+          9,
+          6,
+          8,
+          0,
+          4,
+          8,
+          8,
+          6
+        ],
+        "total": 100,
+        "sprites": {
+          "key": "HUM-028",
+          "espalda": "1A07a1cfW22_xeUMh_k_iYIdXzNgW1aVW",
+          "frontal": "1FBdTEaW24iYNPEfzgKFv8Blie-5kiVWb"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Humano",
+        "ocupacion": "Comandante Militar",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Veterano que dirige a sus tropas mediante disciplina y conocimiento del campo de batalla.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "HUM-028"
+      },
+      {
+        "id": "HUM-029",
+        "name": "General Griego",
+        "raza": "Humano",
+        "attributes": [
+          8,
+          8,
+          8,
+          6,
+          7,
+          9,
+          10,
+          10,
+          7,
+          9,
+          0,
+          4,
+          9,
+          9,
+          7
+        ],
+        "total": 111,
+        "sprites": {
+          "key": "HUM-029",
+          "espalda": "1mGVT0UcNupbStyJvEVfI8ZDceKKBpP3w",
+          "frontal": "1Uexpd5j29uu-EIUFqlO_P6OtG2GPaie-"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Humano",
+        "ocupacion": "General",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Estratega al frente de ejércitos, capaz de inspirar valor y organizar campañas.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "HUM-029"
+      },
+      {
+        "id": "HUM-030",
+        "name": "Rey Sabio",
+        "raza": "Humano",
+        "attributes": [
+          6,
+          7,
+          7,
+          5,
+          5,
+          10,
+          10,
+          10,
+          4,
+          6,
+          0,
+          6,
+          6,
+          8,
+          6
+        ],
+        "total": 96,
+        "sprites": {
+          "key": "HUM-030",
+          "espalda": "1pfwuy2T7dOhTM_4RnOQeFtRkZ_Yw2dco",
+          "frontal": "1K1j5rVcQG-eUqc2Rb_U7bEegginZ22zb"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Humano",
+        "ocupacion": "Rey",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "Soberano que gobierna mediante la prudencia, la experiencia y el consejo.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "HUM-030"
+      },
+      {
+        "id": "HUM-031",
+        "name": "Aedo Griego",
+        "raza": "Humano",
+        "attributes": [
+          4,
+          5,
+          7,
+          5,
+          7,
+          9,
+          6,
+          9,
+          2,
+          3,
+          0,
+          5,
+          3,
+          4,
+          6
+        ],
+        "total": 75,
+        "sprites": {
+          "key": "HUM-031",
+          "espalda": "10d3PG-6Y36NR0UNKPWDe4cHpKLY72PpY",
+          "frontal": "1rC4lqxwF1mQ_Rv89ikfKkTndfWS-61u3"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Humano",
+        "ocupacion": "Aedo",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "Poeta itinerante que conserva las hazañas de héroes y dioses mediante sus cantos.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "HUM-031"
+      },
+      {
+        "id": "HUM-032",
+        "name": "Profeta Iluminado",
+        "raza": "Humano",
+        "attributes": [
+          4,
+          5,
+          6,
+          5,
+          5,
+          10,
+          8,
+          10,
+          2,
+          3,
+          8,
+          9,
+          5,
+          7,
+          8
+        ],
+        "total": 95,
+        "sprites": {
+          "key": "HUM-032",
+          "espalda": "1SdaNrYUUr4No_UFuBENLe0eXutY2gUrZ",
+          "frontal": "1NAio3BExaOpbw6XXK1wnFnZb3XkjJNWs"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Humano",
+        "ocupacion": "Profeta",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mágico",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Intérprete de presagios que busca comprender la voluntad divina.",
+        "special": [
+          {
+            "code": "C17",
+            "name": "Profecía"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 2,
+          "global": 0.6,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 2,
+        "t": "Épico",
+        "reencarnacionInicial": true,
+        "key": "HUM-032"
+      },
+      {
+        "id": "HUM-033",
+        "name": "Guerrero del Hacha",
+        "raza": "Humano",
+        "attributes": [
+          9,
+          8,
+          8,
+          5,
+          5,
+          5,
+          6,
+          7,
+          9,
+          8,
+          0,
+          3,
+          9,
+          6,
+          5
+        ],
+        "total": 93,
+        "sprites": {
+          "key": "HUM-033",
+          "espalda": "1_g1Is-6as4LPwY1xpCiROeQvScWtaqBH",
+          "frontal": "1vdtcbFYIUY78F_4yvafLZ8yrKO88jHLH"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Humano",
+        "ocupacion": "Guerrero del Hacha",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Combatiente que confía en los golpes poderosos de su hacha.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "HUM-033"
+      },
+      {
+        "id": "HUM-034",
+        "name": "Guerrero Bestial",
+        "raza": "Humano",
+        "attributes": [
+          9,
+          9,
+          10,
+          7,
+          7,
+          4,
+          4,
+          8,
+          10,
+          6,
+          0,
+          3,
+          9,
+          5,
+          7
+        ],
+        "total": 98,
+        "sprites": {
+          "key": "HUM-034",
+          "espalda": "1H6hdCG_3RSn9hCUhovejo4eAPSQR6-Bw",
+          "frontal": "1IeoAZiIfYmTh7fx6UtBkCk0u3p9Lftm3"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Humano",
+        "ocupacion": "Guerrero Bestial",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "Guerrero que adopta la ferocidad de las bestias como estilo de lucha.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "HUM-034"
+      },
+      {
+        "id": "HUM-035",
+        "name": "Terrano de Gea",
+        "raza": "Humano",
+        "attributes": [
+          9,
+          10,
+          9,
+          4,
+          4,
+          6,
+          5,
+          9,
+          6,
+          6,
+          8,
+          8,
+          8,
+          10,
+          4
+        ],
+        "total": 106,
+        "sprites": {
+          "key": "HUM-035",
+          "espalda": "130KLEm5cW9rG93Nnv1_i7t_u8vJMhQnP",
+          "frontal": "1Y6NbLz9DJ28B0v-EZuzlkdnrazogSOXN"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Terrano",
+        "ocupacion": "Sabio",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Elemental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Tierra",
+          "Magia"
+        ],
+        "description": "Devoto de Gea cuya identidad se vincula con la fuerza de la tierra.",
+        "special": [
+          {
+            "code": "C13",
+            "name": "Control elemental: tierra"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 2,
+          "global": 0.6,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 2,
+        "t": "Épico",
+        "reencarnacionInicial": true,
+        "key": "HUM-035"
+      },
+      {
+        "id": "HUM-036",
+        "name": "Mirmidón",
+        "raza": "Humano",
+        "attributes": [
+          8,
+          9,
+          9,
+          7,
+          7,
+          6,
+          8,
+          9,
+          8,
+          9,
+          0,
+          4,
+          9,
+          9,
+          7
+        ],
+        "total": 109,
+        "sprites": {
+          "key": "HUM-036",
+          "espalda": "1wUcjbnquCOys3xVlZm5djnaFyB3EgQRW",
+          "frontal": "1dRsCFwfKiqj_wOvhAL8AaYBSqnIjJfBe"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Humano",
+        "ocupacion": "Guerrero",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Combatiente asociado a la tradición guerrera de los mirmidones.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "HUM-036"
+      },
+      {
+        "id": "HUM-037",
+        "name": "Lápita",
+        "raza": "Humano",
+        "attributes": [
+          9,
+          9,
+          9,
+          7,
+          7,
+          6,
+          7,
+          9,
+          9,
+          8,
+          0,
+          4,
+          9,
+          8,
+          7
+        ],
+        "total": 108,
+        "sprites": {
+          "key": "HUM-037",
+          "espalda": "1ljeT0AUw-L5NeNVQXOg_r6R9jLQ2126j",
+          "frontal": "1l92wl9J1eqjuUQa8HEb7JrBwwRP4t37W"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Humano",
+        "ocupacion": "Guerrero",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Guerrero de tradición tesalia, heredero de las leyendas de los lápitas.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "HUM-037"
+      },
+      {
+        "id": "HUM-038",
+        "name": "Héroe Mortal",
+        "raza": "Humano",
+        "attributes": [
+          9,
+          9,
+          10,
+          8,
+          8,
+          8,
+          9,
+          10,
+          8,
+          10,
+          0,
+          6,
+          10,
+          9,
+          9
+        ],
+        "total": 123,
+        "sprites": {
+          "key": "HUM-038",
+          "espalda": "1GauxvmhAL8BBHSnB3YNZ4rBwgRqNV5j9",
+          "frontal": "1ClRes8b_dpf1v1i9lbI8HOjWaZoY17E_"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Humano",
+        "ocupacion": "Héroe",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Mortal que persigue la gloria mediante sus propias hazañas.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "HUM-038"
+      },
+      {
+        "id": "HUM-039",
+        "name": "Héroe del Río",
+        "raza": "Humano",
+        "attributes": [
+          9,
+          9,
+          9,
+          8,
+          8,
+          7,
+          8,
+          9,
+          7,
+          9,
+          8,
+          8,
+          9,
+          9,
+          8
+        ],
+        "total": 125,
+        "sprites": {
+          "key": "HUM-039",
+          "espalda": "1phYRxaHiI0_6ggnroIx9FsmklM716cXC",
+          "frontal": "1ZVjBoHIha2HPFde7kyCvhuyzGUOjZQYR"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Semidiós",
+        "ocupacion": "Héroe del Río",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Elemental",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia"
+        ],
+        "description": "Héroe vinculado a las aguas y a las leyendas de los ríos.",
+        "special": [
+          {
+            "code": "C09",
+            "name": "Respiración acuática"
+          },
+          {
+            "code": "C13",
+            "name": "Control elemental: agua"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "HUM-039"
+      },
+      {
+        "id": "HUM-040",
+        "name": "Héroe de Dioniso",
+        "raza": "Humano",
+        "attributes": [
+          9,
+          9,
+          10,
+          8,
+          8,
+          7,
+          7,
+          9,
+          10,
+          9,
+          8,
+          8,
+          10,
+          8,
+          8
+        ],
+        "total": 128,
+        "sprites": {
+          "key": "HUM-040",
+          "espalda": "1e4AXOckU5gunDQKc9soQDXRxfrAlW8xQ",
+          "frontal": "1hdeJdSg90kXk5zRjgMexUaXL-UPudjsE"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Semidiós",
+        "ocupacion": "Héroe de Dioniso",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal",
+          "Magia"
+        ],
+        "description": "Héroe consagrado a Dioniso, marcado por el fervor de su culto.",
+        "special": [
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "HUM-040"
+      },
+      {
+        "id": "HUM-041",
+        "name": "Sacerdote Semidiós de Dioniso",
+        "raza": "Humano",
+        "attributes": [
+          6,
+          7,
+          9,
+          6,
+          7,
+          9,
+          8,
+          10,
+          6,
+          5,
+          10,
+          10,
+          8,
+          9,
+          7
+        ],
+        "total": 117,
+        "sprites": {
+          "key": "HUM-041",
+          "espalda": "1ysojmfavJK6R9FS1QBQFy7ziiCvcrLd6",
+          "frontal": "1jTkZXijugaOIAWJT-viNpVfNmRZfirQq"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Semidiós",
+        "ocupacion": "Sacerdote de Dioniso",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Sacerdote de ascendencia divina dedicado a los misterios de Dioniso.",
+        "special": [
+          {
+            "code": "C16",
+            "name": "Control mental"
+          },
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "HUM-041"
+      },
+      {
+        "id": "HUM-042",
+        "name": "Músico Semidiós",
+        "raza": "Humano",
+        "attributes": [
+          5,
+          6,
+          8,
+          7,
+          9,
+          10,
+          8,
+          10,
+          3,
+          5,
+          10,
+          9,
+          8,
+          7,
+          9
+        ],
+        "total": 114,
+        "sprites": {
+          "key": "HUM-042",
+          "espalda": "1tbouE1Iunm-rkO4dA-Pf0L93XhqHlvhL",
+          "frontal": "1KqZk08ZZKMqUVadxM_lC8oEH32ZsC_U1"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Semidiós",
+        "ocupacion": "Músico",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Sonoro"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Sonido",
+          "Magia"
+        ],
+        "description": "Músico de ascendencia divina que cultiva el poder expresivo de la música.",
+        "special": [
+          {
+            "code": "C16",
+            "name": "Influencia mental mediante música"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "HUM-042"
+      },
+      {
+        "id": "HUM-043",
+        "name": "Princesa Boréada",
+        "raza": "Humano",
+        "attributes": [
+          6,
+          6,
+          8,
+          10,
+          10,
+          8,
+          7,
+          9,
+          5,
+          7,
+          9,
+          8,
+          8,
+          7,
+          10
+        ],
+        "total": 118,
+        "sprites": {
+          "key": "HUM-043",
+          "espalda": "1koyv3XbuZcDOjDwtnOv_2KeiaTECv0mU",
+          "frontal": "1PqFSpiujh8jYJY4N6cZjpFxGmPZuRsTI"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Boréada",
+        "ocupacion": "Princesa",
+        "habitat": [
+          "Tierra",
+          "Cielo"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Elemental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Viento",
+          "Magia"
+        ],
+        "description": "Princesa del linaje de los Boréadas, vinculada a los vientos.",
+        "special": [
+          {
+            "code": "C02",
+            "name": "Velocidad sobrehumana"
+          },
+          {
+            "code": "C08",
+            "name": "Vuelo"
+          },
+          {
+            "code": "C13",
+            "name": "Control elemental: viento"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 1,
+          "global": 0.3,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 1,
+        "t": "Épico",
+        "reencarnacionInicial": true,
+        "key": "HUM-043"
+      },
+      {
+        "id": "HUM-044",
+        "name": "Princesa Hechicera",
+        "raza": "Humano",
+        "attributes": [
+          4,
+          5,
+          7,
+          6,
+          7,
+          10,
+          9,
+          9,
+          5,
+          5,
+          10,
+          9,
+          9,
+          8,
+          8
+        ],
+        "total": 111,
+        "sprites": {
+          "key": "HUM-044",
+          "espalda": "1AFcliIObIU0Frbpx8E1MYJG7wcoGqjMN",
+          "frontal": "1V2tMNJ-Jspnu4w1IsuFRXpb0fYnI4QtY"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Humano",
+        "ocupacion": "Princesa Hechicera",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mágico",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Princesa instruida en los secretos de la hechicería.",
+        "special": [
+          {
+            "code": "C18",
+            "name": "Invocación"
+          },
+          {
+            "code": "C29",
+            "name": "Maldición"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 1,
+          "global": 0.3,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 1,
+        "t": "Épico",
+        "reencarnacionInicial": true,
+        "key": "HUM-044"
+      },
+      {
+        "id": "HUM-045",
+        "name": "Ménade",
+        "raza": "Humano",
+        "attributes": [
+          6,
+          7,
+          9,
+          8,
+          8,
+          5,
+          4,
+          8,
+          9,
+          5,
+          4,
+          5,
+          7,
+          5,
+          8
+        ],
+        "total": 98,
+        "sprites": {
+          "key": "HUM-045",
+          "espalda": "1f5m22Auqp3u36ilMDGybxvVkdydFyl0c",
+          "frontal": "1BlYb3l9ASfYzAy-OyKdGwFarqve1IqJ5"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Poco común",
+        "subraza": "Humano",
+        "ocupacion": "Ménade",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Seguidora de Dioniso entregada al fervor de sus celebraciones.",
+        "special": [
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 5,
+          "global": 1.5,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 5,
+        "t": "Poco común",
+        "reencarnacionInicial": true,
+        "key": "HUM-045"
+      },
+      {
+        "id": "HUM-046",
+        "name": "Ménade del Leopardo",
+        "raza": "Humano",
+        "attributes": [
+          7,
+          8,
+          10,
+          9,
+          10,
+          5,
+          6,
+          8,
+          10,
+          7,
+          5,
+          6,
+          9,
+          6,
+          10
+        ],
+        "total": 116,
+        "sprites": {
+          "key": "HUM-046",
+          "espalda": "1hlEgvtgi0XbuvrlTsbfvEqZ564N6EZ3T",
+          "frontal": "1ozqUUpLXWtEaQHGQBJ0DUhFIXeGK8vj9"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Humano",
+        "ocupacion": "Ménade Jinete",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "Ménade cuya figura guerrera está asociada al leopardo.",
+        "special": [
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "HUM-046"
+      },
+      {
+        "id": "HUM-047",
+        "name": "Ménade Mutada",
+        "raza": "Humano",
+        "attributes": [
+          10,
+          10,
+          10,
+          8,
+          8,
+          4,
+          4,
+          8,
+          10,
+          6,
+          7,
+          7,
+          10,
+          8,
+          7
+        ],
+        "total": 117,
+        "sprites": {
+          "key": "HUM-047",
+          "espalda": "1j826LqMdGYLZgkAblTdBrKxM8qLsilbu",
+          "frontal": "1tJUZkgjtREQDCgTyneWzMh6VfjV4_3XN"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Humano",
+        "ocupacion": "Ménade Mutada",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Ménade transformada cuya apariencia refleja una naturaleza alterada.",
+        "special": [
+          {
+            "code": "C01",
+            "name": "Fuerza sobrehumana"
+          },
+          {
+            "code": "C24",
+            "name": "Sentidos sobrehumanos"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "HUM-047"
+      },
+      {
+        "id": "HUM-049",
+        "name": "Bruja Tesálica",
+        "raza": "Humano",
+        "attributes": [
+          4,
+          5,
+          7,
+          6,
+          7,
+          10,
+          9,
+          10,
+          6,
+          4,
+          10,
+          10,
+          9,
+          8,
+          8
+        ],
+        "total": 113,
+        "sprites": {
+          "key": "HUM-049",
+          "espalda": "1H_JDVXXGVINPZv2bYcuRZ-GxK6-_CfqA",
+          "frontal": "1ablt1nYYNzGOorGCf2YIqaKaRFGk3S-S"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Humano",
+        "ocupacion": "Bruja",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mágico",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Hechicera de Tesalia dedicada a los saberes ocultos.",
+        "special": [
+          {
+            "code": "C18",
+            "name": "Invocación"
+          },
+          {
+            "code": "C29",
+            "name": "Maldición"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 1,
+          "global": 0.3,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 1,
+        "t": "Épico",
+        "reencarnacionInicial": true,
+        "key": "HUM-049"
       }
     ]
   },
@@ -1254,7 +3400,7 @@
       {
         "key": "Amazona_Espada",
         "name": "Guerrera Amazona",
-        "w": 100,
+        "w": 0,
         "t": "Sin clasificar",
         "id": "AMA-001",
         "attributes": [
@@ -1296,8 +3442,2344 @@
         ],
         "subraza": "Amazona",
         "ocupacion": "Guerrera",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Amazona",
+        "sprites": {
+          "key": "Amazona_Espada",
+          "frontal": "14Sx_8DaZlMs6fjmZMTl8hAfzX5Mh3reK",
+          "espalda": "10OrJCSmoyrwF3fUISMGYalNMO1S0aMc2"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
+      },
+      {
+        "id": "AMA-002",
+        "name": "Amazona Arquera",
+        "raza": "Amazona",
+        "attributes": [
+          6,
+          6,
+          7,
+          8,
+          9,
+          6,
+          7,
+          7,
+          6,
+          8,
+          0,
+          3,
+          8,
+          5,
+          9
+        ],
+        "total": 95,
+        "sprites": {
+          "key": "AMA-002",
+          "frontal": "1P6zCYSs9e-AJC1oWl5ANJ26ueSUD8-bY",
+          "espalda": "1zuOpn6jxeYlrBjNfyyxdb-GvhqGD-1An"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Poco común",
+        "subraza": "Amazona",
+        "ocupacion": "Arquera",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Perforante",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Guerrera que domina el arco y la precisión a distancia.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Poco común",
+        "reencarnacionInicial": false,
+        "key": "AMA-002"
+      },
+      {
+        "id": "AMA-003",
+        "name": "Amazona Jinete",
+        "raza": "Amazona",
+        "attributes": [
+          7,
+          7,
+          9,
+          9,
+          8,
+          6,
+          8,
+          8,
+          7,
+          9,
+          0,
+          4,
+          9,
+          7,
+          9
+        ],
+        "total": 107,
+        "sprites": {
+          "key": "AMA-003",
+          "frontal": "183DuZLFKwkt0ReucykLB58sjQljNrtd3",
+          "espalda": "1CZz9ZYziYufNA_Ytu16SKfCKOkXOvKpF"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Amazona",
+        "ocupacion": "Jinete",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Arrollamiento"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Amazona que combina la equitación con su formación guerrera.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "AMA-003"
+      },
+      {
+        "id": "AMA-004",
+        "name": "Amazona Luchadora",
+        "raza": "Amazona",
+        "attributes": [
+          6,
+          6,
+          7,
+          7,
+          7,
+          5,
+          5,
+          7,
+          6,
+          6,
+          0,
+          3,
+          6,
+          6,
+          7
+        ],
+        "total": 84,
+        "sprites": {
+          "key": "AMA-004",
+          "espalda": "1Qt19QKkvoL18WDKJtfzTWUld1-blf6es",
+          "frontal": "1lGJYeXRpKMk4lIGcKJwiZKQYJEQ_1hNk"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Común",
+        "subraza": "Amazona",
+        "ocupacion": "Luchadora",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "Combatiente entrenada en la lucha corporal.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 94,
+          "global": 18.8,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 94,
+        "t": "Común",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "key": "AMA-004"
+      },
+      {
+        "id": "AMA-005",
+        "name": "Amazona Herrera",
+        "raza": "Amazona",
+        "attributes": [
+          8,
+          8,
+          8,
+          5,
+          5,
+          7,
+          5,
+          7,
+          5,
+          5,
+          0,
+          4,
+          6,
+          7,
+          5
+        ],
+        "total": 85,
+        "sprites": {
+          "key": "AMA-005",
+          "espalda": "1guEH0qjlAiFicEF5dckDBjUC1BHhCP-G",
+          "frontal": "1dS0QamwMmjZfVPXBw-LM5Hc9TZfFG-IX"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Poco común",
+        "subraza": "Amazona",
+        "ocupacion": "Herrera",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Artesana que trabaja el metal al servicio de su pueblo.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Poco común",
+        "reencarnacionInicial": false,
+        "key": "AMA-005"
+      },
+      {
+        "id": "AMA-006",
+        "name": "Amazona Sacerdotisa",
+        "raza": "Amazona",
+        "attributes": [
+          4,
+          5,
+          7,
+          5,
+          6,
+          8,
+          6,
+          9,
+          3,
+          4,
+          7,
+          8,
+          5,
+          7,
+          6
+        ],
+        "total": 90,
+        "sprites": {
+          "key": "AMA-006",
+          "espalda": "1lTAWLp0bvXWbr-gdJSDVp7z703Oud741",
+          "frontal": "1OijWWEXh2S3qeRn7IxeABbfqsrOP1Ja5"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Poco común",
+        "subraza": "Amazona",
+        "ocupacion": "Sacerdotisa",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mágico",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Guardiana de los ritos sagrados de las amazonas.",
+        "special": [
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Poco común",
+        "reencarnacionInicial": false,
+        "key": "AMA-006"
+      },
+      {
+        "id": "AMA-007",
+        "name": "Amazona Chamán",
+        "raza": "Amazona",
+        "attributes": [
+          5,
+          6,
+          8,
+          6,
+          7,
+          8,
+          7,
+          9,
+          6,
+          5,
+          8,
+          8,
+          7,
+          7,
+          8
+        ],
+        "total": 105,
+        "sprites": {
+          "key": "AMA-007",
+          "espalda": "1HHjjLwWYazudvHiYDjLeGbgwORI0Evy1",
+          "frontal": "1T-8MxlLsPeEF6qKhaeWcF4uZPOqjvHPK"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Amazona",
+        "ocupacion": "Chamán",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mágico",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Guía ritual que interpreta los signos de la naturaleza.",
+        "special": [
+          {
+            "code": "C17",
+            "name": "Profecía"
+          },
+          {
+            "code": "C19",
+            "name": "Control de la naturaleza"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "AMA-007"
+      },
+      {
+        "id": "AMA-008",
+        "name": "Amazona Hechicera",
+        "raza": "Amazona",
+        "attributes": [
+          4,
+          5,
+          7,
+          6,
+          7,
+          9,
+          8,
+          9,
+          5,
+          4,
+          9,
+          9,
+          9,
+          7,
+          8
+        ],
+        "total": 106,
+        "sprites": {
+          "key": "AMA-008",
+          "espalda": "1JjuIHd0xlr7KrAIDjNyqWu68VF1VWuWH",
+          "frontal": "1HQ7IFbfiG2AO3VLzW7hlWWjASH8W_XXY"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Amazona",
+        "ocupacion": "Hechicera",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mágico",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Amazona dedicada al estudio de las artes mágicas.",
+        "special": [
+          {
+            "code": "C18",
+            "name": "Invocación"
+          },
+          {
+            "code": "C29",
+            "name": "Maldición"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "AMA-008"
+      },
+      {
+        "id": "AMA-009",
+        "name": "Amazona Oráculo",
+        "raza": "Amazona",
+        "attributes": [
+          4,
+          5,
+          7,
+          5,
+          6,
+          10,
+          9,
+          10,
+          3,
+          4,
+          9,
+          10,
+          6,
+          8,
+          9
+        ],
+        "total": 105,
+        "sprites": {
+          "key": "AMA-009",
+          "espalda": "1h0xYS85o9U3SxTrvgwjaVCASqGaTZQvd",
+          "frontal": "1F7kY7F_QwXK0yPs44qMXjuHTkJ7OSKV7"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Amazona",
+        "ocupacion": "Oráculo",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mágico",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Intérprete de augurios que orienta a su pueblo.",
+        "special": [
+          {
+            "code": "C17",
+            "name": "Profecía"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 1,
+          "global": 0.2,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 1,
+        "t": "Épico",
+        "reencarnacionInicial": true,
+        "key": "AMA-009"
+      },
+      {
+        "id": "AMA-010",
+        "name": "Amazona Comandante",
+        "raza": "Amazona",
+        "attributes": [
+          8,
+          8,
+          9,
+          7,
+          8,
+          8,
+          9,
+          9,
+          8,
+          9,
+          0,
+          4,
+          9,
+          9,
+          8
+        ],
+        "total": 113,
+        "sprites": {
+          "key": "AMA-010",
+          "frontal": "14zdlK9sjMfVzE2fAbF8amSq2vxe3CjWf",
+          "espalda": "18oLKwkW6BwuR-9maVtB8Lh0pwriybGUj"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Amazona",
+        "ocupacion": "Comandante",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Guerrera responsable de dirigir a sus compañeras en batalla.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "AMA-010"
+      },
+      {
+        "id": "AMA-011",
+        "name": "Amazona Princesa",
+        "raza": "Amazona",
+        "attributes": [
+          8,
+          8,
+          9,
+          9,
+          9,
+          9,
+          8,
+          9,
+          7,
+          9,
+          5,
+          7,
+          9,
+          8,
+          9
+        ],
+        "total": 123,
+        "sprites": {
+          "key": "AMA-011",
+          "frontal": "1y8ZF-0AH_qtZZ6P_iDfxJ2LEYxeMaRKi",
+          "espalda": "1xYmKogvpaMVyPXbhF_s24YchDmOiDEGm"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Semidiós",
+        "ocupacion": "Princesa",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal",
+          "Magia"
+        ],
+        "description": "Heredera de una casa gobernante amazona.",
+        "special": [
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "AMA-011"
+      },
+      {
+        "id": "AMA-012",
+        "name": "Amazona Reina",
+        "raza": "Amazona",
+        "attributes": [
+          9,
+          9,
+          10,
+          8,
+          9,
+          10,
+          10,
+          10,
+          8,
+          10,
+          6,
+          8,
+          10,
+          10,
+          9
+        ],
+        "total": 136,
+        "sprites": {
+          "key": "AMA-012",
+          "frontal": "19nKimcCACdgaa9jCz_s3qsGoQPGGQ85G",
+          "espalda": "1wa2Blqt-SbIaZhruoB23Nu8toJUseDr3"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Semidiós",
+        "ocupacion": "Reina",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal",
+          "Magia"
+        ],
+        "description": "Soberana que protege a su pueblo y dirige sus guerreras.",
+        "special": [
+          {
+            "code": "C01",
+            "name": "Fuerza sobrehumana"
+          },
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "AMA-012"
+      },
+      {
+        "id": "AMA-013",
+        "name": "Amazona Heroína",
+        "raza": "Amazona",
+        "attributes": [
+          9,
+          9,
+          10,
+          9,
+          9,
+          7,
+          8,
+          10,
+          9,
+          10,
+          5,
+          7,
+          10,
+          9,
+          9
+        ],
+        "total": 130,
+        "sprites": {
+          "key": "AMA-013",
+          "espalda": "1VclIU-eKClv5vYh0H7elfKRR5EcT5kn5",
+          "frontal": "1Mnu-NNCCdWfUi-_HQeMCarYKB7N8zs8j"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Semidiós",
+        "ocupacion": "Heroína",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal",
+          "Magia"
+        ],
+        "description": "Heroína amazona de ascendencia divina, llamada a realizar grandes hazañas.",
+        "special": [
+          {
+            "code": "C01",
+            "name": "Fuerza sobrehumana"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 5,
+          "global": 1,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 5,
+        "t": "Épico",
+        "reencarnacionInicial": true,
+        "key": "AMA-013"
+      }
+    ]
+  },
+  {
+    "name": "Centauro",
+    "w": 10,
+    "items": [
+      {
+        "key": "Centauro_Espada",
+        "name": "Centauro Guerrero",
+        "w": 0,
+        "t": "Sin clasificar",
+        "id": "CEN-001",
+        "attributes": [
+          10,
+          9,
+          10,
+          10,
+          7,
+          6,
+          7,
+          8,
+          8,
+          8,
+          0,
+          5,
+          11,
+          9,
+          8
+        ],
+        "total": 116,
+        "description": "Ser de torso humano y cuerpo equino que combina su fuerza, velocidad y destreza en el manejo de la espada.",
+        "special": [],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Arrollamiento"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "subraza": "Centauro",
+        "ocupacion": "Guerrero",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "raza": "Centauro",
+        "sprites": {
+          "key": "Centauro_Espada",
+          "frontal": "18SUIPNxyVR0mipsWhd57h-vmrOijhkJV",
+          "espalda": "1Ggc5ey601BYKqLbOd9NGFhJn5o2DenHQ"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
+      },
+      {
+        "id": "CEN-002",
+        "name": "Centauro Arquero",
+        "raza": "Centauro",
+        "attributes": [
+          8,
+          7,
+          9,
+          9,
+          8,
+          6,
+          7,
+          7,
+          6,
+          9,
+          0,
+          4,
+          9,
+          6,
+          9
+        ],
+        "total": 104,
+        "sprites": {
+          "key": "CEN-002",
+          "espalda": "1kkuFGblomWbCn-3iYpITQN549xRSNuBR",
+          "frontal": "1oQxAKDEsSz6Q3_ef5HdYi51SDZFfWQi3"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Poco común",
+        "subraza": "Centauro",
+        "ocupacion": "Arquero",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Perforante",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Centauro que combina su movilidad con el dominio del arco.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Poco común",
+        "reencarnacionInicial": false,
+        "key": "CEN-002"
+      },
+      {
+        "id": "CEN-003",
+        "name": "Centauro Cazador",
+        "raza": "Centauro",
+        "attributes": [
+          8,
+          8,
+          9,
+          9,
+          8,
+          6,
+          6,
+          7,
+          7,
+          7,
+          0,
+          3,
+          8,
+          6,
+          8
+        ],
+        "total": 100,
+        "sprites": {
+          "key": "CEN-003",
+          "espalda": "1XkQ5bCKu0BLxsWnzEdffm8nK33LNRuVf",
+          "frontal": "1QHAYHeyiGtqWnHUXFA_jhXw_R-XdzYyV"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Común",
+        "subraza": "Centauro",
+        "ocupacion": "Cazador",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Perforante",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Rastreador de montes y bosques habituado a perseguir presas.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 36,
+          "global": 3.6,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 36,
+        "t": "Común",
+        "reencarnacionInicial": true,
+        "key": "CEN-003"
+      },
+      {
+        "id": "CEN-004",
+        "name": "Centauro Campeón",
+        "raza": "Centauro",
+        "attributes": [
+          10,
+          9,
+          10,
+          9,
+          8,
+          7,
+          9,
+          9,
+          8,
+          10,
+          0,
+          6,
+          10,
+          9,
+          9
+        ],
+        "total": 123,
+        "sprites": {
+          "key": "CEN-004",
+          "espalda": "1OpuqHa4J4-tfV5mNLxV9POXiTyl9X5-P",
+          "frontal": "1Qbf5PTBtNWQNTKkTrNTVhYse-FEvAO03"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Centauro",
+        "ocupacion": "Héroe",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Arrollamiento"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Combatiente distinguido por sus hazañas entre los centauros.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "CEN-004"
+      },
+      {
+        "id": "CEN-005",
+        "name": "Centauro Salvaje",
+        "raza": "Centauro",
+        "attributes": [
+          9,
+          8,
+          9,
+          9,
+          7,
+          4,
+          3,
+          6,
+          9,
+          4,
+          0,
+          3,
+          8,
+          5,
+          7
+        ],
+        "total": 91,
+        "sprites": {
+          "key": "CEN-005",
+          "espalda": "1jBXlDlGVMwLwnEv9hd5j3on6bYV0gFD0",
+          "frontal": "11Aq6hKKjzAfPjqjHoeuqJ0pP9M7NGFXP"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Común",
+        "subraza": "Centauro",
+        "ocupacion": "Salvaje",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "Habitante indómito de parajes apartados.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 33,
+          "global": 3.3,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 33,
+        "t": "Común",
+        "reencarnacionInicial": true,
+        "key": "CEN-005"
+      },
+      {
+        "id": "CEN-006",
+        "name": "Centauro Salvaje del Mazo",
+        "raza": "Centauro",
+        "attributes": [
+          10,
+          9,
+          10,
+          8,
+          6,
+          4,
+          4,
+          7,
+          10,
+          7,
+          0,
+          3,
+          10,
+          7,
+          6
+        ],
+        "total": 101,
+        "sprites": {
+          "key": "CEN-006",
+          "espalda": "1O8H9N2-_pp2jFq5rc-kdZjWbx1M_-VZW",
+          "frontal": "1oKGgGqCcc1eBtfxZc_DfzFVDTW_FhpbD"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Centauro",
+        "ocupacion": "Guerrero del Mazo",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Centauro salvaje que combate con un pesado mazo.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "CEN-006"
+      },
+      {
+        "id": "CEN-007",
+        "name": "Centauro de Ares",
+        "raza": "Centauro",
+        "attributes": [
+          10,
+          10,
+          10,
+          9,
+          8,
+          6,
+          8,
+          10,
+          10,
+          10,
+          5,
+          7,
+          10,
+          9,
+          8
+        ],
+        "total": 130,
+        "sprites": {
+          "key": "CEN-007",
+          "espalda": "1_j4jwunXK49aQzbFE9Or90GI2Y_dc3rW",
+          "frontal": "1V_ycjWG3TJbz2Y1PqT-IIbtf-fusAHKA"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Centauro",
+        "ocupacion": "Guerrero de Ares",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal",
+          "Magia"
+        ],
+        "description": "Centauro consagrado a Ares y a la tradición guerrera.",
+        "special": [
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "CEN-007"
+      },
+      {
+        "id": "CEN-008",
+        "name": "Centauro de Dioniso",
+        "raza": "Centauro",
+        "attributes": [
+          9,
+          8,
+          10,
+          8,
+          8,
+          6,
+          6,
+          8,
+          9,
+          7,
+          7,
+          7,
+          9,
+          7,
+          8
+        ],
+        "total": 117,
+        "sprites": {
+          "key": "CEN-008",
+          "espalda": "1Yto_0E0YcfdAEbjEZoMGn1li1Qz-RTHc",
+          "frontal": "1IUc_dcl67dqJBhLFf4HKkXel7xhxev3T"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Centauro",
+        "ocupacion": "Devoto de Dioniso",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Centauro entregado a las celebraciones de Dioniso.",
+        "special": [
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "CEN-008"
+      },
+      {
+        "id": "CEN-009",
+        "name": "Centauro Chipriota de Dioniso",
+        "raza": "Centauro",
+        "attributes": [
+          10,
+          10,
+          10,
+          9,
+          8,
+          6,
+          7,
+          9,
+          10,
+          8,
+          8,
+          8,
+          10,
+          9,
+          8
+        ],
+        "total": 130,
+        "sprites": {
+          "key": "CEN-009",
+          "espalda": "1IlMCchxcZtlSu1UHCs922WrQAvhDMkcm",
+          "frontal": "1OGqyEGUmClpBHquf9iZ1ZCKyqeCIHTi8"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Semidiós",
+        "ocupacion": "Devoto de Dioniso",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Centauro de tradición chipriota vinculado al culto de Dioniso.",
+        "special": [
+          {
+            "code": "C01",
+            "name": "Fuerza sobrehumana"
+          },
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 1,
+          "global": 0.1,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 1,
+        "t": "Épico",
+        "reencarnacionInicial": true,
+        "key": "CEN-009"
+      },
+      {
+        "id": "CEN-010",
+        "name": "Centáuride Arquera",
+        "raza": "Centauro",
+        "attributes": [
+          7,
+          7,
+          9,
+          9,
+          9,
+          7,
+          7,
+          7,
+          5,
+          8,
+          0,
+          4,
+          8,
+          6,
+          9
+        ],
+        "total": 102,
+        "sprites": {
+          "key": "CEN-010",
+          "espalda": "1L_BCw-1Ccpz8-i86Bkj_Jtc3S8kKs-4J",
+          "frontal": "1tq9R4qKQN1Zs1rkopzrQPN9UEFwPtZo0"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Común",
+        "subraza": "Centauro",
+        "ocupacion": "Arquera",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Perforante",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Centáuride que practica la arquería.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 30,
+          "global": 3,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 30,
+        "t": "Común",
+        "reencarnacionInicial": true,
+        "key": "CEN-010"
+      },
+      {
+        "id": "CEN-011",
+        "name": "Centáuride Amazona",
+        "raza": "Centauro",
+        "attributes": [
+          8,
+          8,
+          9,
+          9,
+          9,
+          7,
+          8,
+          9,
+          8,
+          9,
+          0,
+          5,
+          9,
+          8,
+          9
+        ],
+        "total": 115,
+        "sprites": {
+          "key": "CEN-011",
+          "espalda": "17u9cKTir-0DWndq_DiGep1oTv_77ew6C",
+          "frontal": "1_ouOdxWqKGtlfTOlSnhsbhmz2A9QOQWs"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Centauro",
+        "ocupacion": "Guerrera Amazona",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Arrollamiento"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Centáuride formada en la tradición guerrera de las amazonas.",
+        "special": [],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "CEN-011"
+      }
+    ]
+  },
+  {
+    "name": "Sátiro",
+    "w": 20,
+    "items": [
+      {
+        "key": "Satiro_Flauta",
+        "name": "Sátiro de la Flauta",
+        "w": 20,
+        "t": "Sin clasificar",
+        "id": "SAT-001",
+        "attributes": [
+          6,
+          6,
+          8,
+          8,
+          9,
+          7,
+          6,
+          6,
+          4,
+          3,
+          7,
+          5,
+          5,
+          5,
+          9
+        ],
+        "total": 94,
+        "description": "Espíritu masculino de la naturaleza, amante de la música, las festividades y los placeres, capaz de cautivar mediante sus melodías.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C16",
+            "name": "Influencia mental limitada mediante música"
+          }
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ],
+        "genero": "Masculino",
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "subraza": "Sátiro",
+        "ocupacion": "Músico",
+        "reencarnacionInicial": true,
+        "personajeBaseId": null,
+        "raza": "Sátiro",
+        "sprites": {
+          "key": "Satiro_Flauta",
+          "frontal": "1_G7k6YMKQzJbtwcrnWZLgUz9bepXagUf",
+          "espalda": "1Ze89zwfG4fqMzYmXjJ55k-okRO-GzWF4"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 20,
+          "global": 4,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
+      },
+      {
+        "id": "SAT-002",
+        "name": "Sátiro Pastor",
+        "raza": "Sátiro",
+        "attributes": [
+          5,
+          6,
+          8,
+          8,
+          8,
+          6,
+          5,
+          6,
+          4,
+          4,
+          0,
+          4,
+          4,
+          5,
+          8
+        ],
+        "total": 81,
+        "sprites": {
+          "key": "SAT-002",
+          "espalda": "1qmR-a3epmAURnmuaJZOEcCcI8aErgPmE",
+          "frontal": "1FSMUBjONAHrTHOR3EIefpWgTVpTe9Hv9"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Común",
+        "subraza": "Sátiro",
+        "ocupacion": "Pastor",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "Cuidador de rebaños que recorre praderas y montes.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 15,
+          "global": 3,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 15,
+        "t": "Común",
+        "reencarnacionInicial": true,
+        "key": "SAT-002"
+      },
+      {
+        "id": "SAT-003",
+        "name": "Sátiro Cazador",
+        "raza": "Sátiro",
+        "attributes": [
+          6,
+          6,
+          8,
+          9,
+          9,
+          6,
+          7,
+          7,
+          6,
+          7,
+          0,
+          4,
+          8,
+          5,
+          9
+        ],
+        "total": 97,
+        "sprites": {
+          "key": "SAT-003",
+          "espalda": "1HB32Doy1dfK982G7TNdvd6bsT2LU47Nn",
+          "frontal": "1eJlQOWRG602tQODCBMjE35w8db69ZQUS"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Común",
+        "subraza": "Sátiro",
+        "ocupacion": "Cazador",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Perforante",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Sátiro habituado a rastrear animales en la espesura.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C24",
+            "name": "Sentidos sobrehumanos"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 15,
+          "global": 3,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 15,
+        "t": "Común",
+        "reencarnacionInicial": true,
+        "key": "SAT-003"
+      },
+      {
+        "id": "SAT-004",
+        "name": "Sátiro del Desfogue",
+        "raza": "Sátiro",
+        "attributes": [
+          7,
+          7,
+          9,
+          8,
+          8,
+          4,
+          4,
+          6,
+          9,
+          5,
+          0,
+          4,
+          7,
+          5,
+          8
+        ],
+        "total": 91,
+        "sprites": {
+          "key": "SAT-004",
+          "espalda": "1ujKg9-pJOiic9klzdIotJ61BfE0skh7n",
+          "frontal": "1s5aWc_A1zJR-pwgwDnpjh_CbtHkh2ksI"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Común",
+        "subraza": "Sátiro",
+        "ocupacion": "Desfogue",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "Sátiro entregado al desenfreno de las celebraciones.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 20,
+          "global": 4,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 20,
+        "t": "Común",
+        "reencarnacionInicial": true,
+        "key": "SAT-004"
+      },
+      {
+        "id": "SAT-005",
+        "name": "Sátiro Dionisíaco",
+        "raza": "Sátiro",
+        "attributes": [
+          8,
+          8,
+          10,
+          9,
+          9,
+          5,
+          5,
+          8,
+          10,
+          7,
+          8,
+          8,
+          9,
+          7,
+          9
+        ],
+        "total": 120,
+        "sprites": {
+          "key": "SAT-005",
+          "frontal": "1QD2bJ2-xJR8fiJbJsTc7REhbwTjcb8dp",
+          "espalda": "1_hSUhHL2vxlOimfeZywsESImnGWQfbRD"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Sátiro",
+        "ocupacion": "Devoto de Dioniso",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Sátiro cuya identidad se vincula estrechamente con los misterios dionisíacos.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C16",
+            "name": "Influencia mental mediante éxtasis dionisíaco"
+          },
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "SAT-005"
+      },
+      {
+        "id": "SAT-006",
+        "name": "Sátiro de Dioniso",
+        "raza": "Sátiro",
+        "attributes": [
+          6,
+          6,
+          9,
+          8,
+          8,
+          6,
+          5,
+          7,
+          7,
+          5,
+          5,
+          6,
+          6,
+          5,
+          8
+        ],
+        "total": 97,
+        "sprites": {
+          "key": "SAT-006",
+          "espalda": "1_JrwvjQHqRGyLnMmJrzIi-16YuuQKlLT",
+          "frontal": "1ScuDmlwIO62Qizv4cBrC4geWmUS3tBuL"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Poco común",
+        "subraza": "Sátiro",
+        "ocupacion": "Devoto de Dioniso",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Compañero de las celebraciones y cortejos de Dioniso.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 25,
+          "global": 5,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 25,
+        "t": "Poco común",
+        "reencarnacionInicial": true,
+        "key": "SAT-006"
+      },
+      {
+        "id": "SAT-007",
+        "name": "Sileno",
+        "raza": "Sátiro",
+        "attributes": [
+          6,
+          7,
+          8,
+          5,
+          5,
+          10,
+          9,
+          10,
+          3,
+          4,
+          10,
+          10,
+          7,
+          8,
+          6
+        ],
+        "total": 108,
+        "sprites": {
+          "key": "SAT-007",
+          "espalda": "1RE_i8o4KgTGs3wtIUbEthWkIRuR0c3dW",
+          "frontal": "1JcSt244EAtha4yXbDoJEvwW8znvXvwzt"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Sileno",
+        "ocupacion": "Consejero",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mágico",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Figura de la tradición de los silenos, vinculada al séquito de Dioniso.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C17",
+            "name": "Profecía"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 1,
+          "global": 0.2,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 1,
+        "t": "Épico",
+        "reencarnacionInicial": true,
+        "key": "SAT-007"
+      },
+      {
+        "id": "SAT-008",
+        "name": "Sátiro Arcaico",
+        "raza": "Sátiro",
+        "attributes": [
+          8,
+          8,
+          9,
+          9,
+          9,
+          7,
+          6,
+          8,
+          8,
+          7,
+          6,
+          7,
+          8,
+          7,
+          9
+        ],
+        "total": 116,
+        "sprites": {
+          "key": "SAT-008",
+          "espalda": "1QlCkrl3wpGiZw9W4cuiZLjd-XDuMwzUE",
+          "frontal": "16bQFKerrDA9S4xczTKqjb9HuuGqYTePp"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Sátiro Arcaico",
+        "ocupacion": "Arcaico",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "Sátiro que evoca las formas antiguas de su estirpe.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C01",
+            "name": "Fuerza sobrehumana"
+          },
+          {
+            "code": "C24",
+            "name": "Sentidos sobrehumanos"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 4,
+          "global": 0.8,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Masculino",
+        "personajeBaseId": null,
+        "w": 4,
+        "t": "Raro",
+        "reencarnacionInicial": true,
+        "key": "SAT-008"
       }
     ]
   },
@@ -1309,7 +5791,7 @@
         "key": "Ninfa_Driade_Bosque",
         "name": "Dríade del Bosque",
         "id": "NIN-001",
-        "w": 12,
+        "w": 10,
         "t": "Común",
         "attributes": [
           3,
@@ -1361,7 +5843,27 @@
         "subraza": "Dríade",
         "ocupacion": "Guardiana del Bosque",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Driade_Bosque",
+          "frontal": "1r9YFRbhCRZPHGe78HwpWNc9AAmKCESha",
+          "espalda": "13wSVwnzRvPS25ET_-FY-To6rDcoQwXkj"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 10,
+          "global": 2,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Driade_Cazadora",
@@ -1421,7 +5923,27 @@
         "subraza": "Dríade",
         "ocupacion": "Cazadora",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-001"
+        "personajeBaseId": "NIN-001",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Driade_Cazadora",
+          "frontal": "1Qvugnzz3-jY0bDkolMkPjqeEd6LT0_9b",
+          "espalda": "1skliDuQHULzJf3b7k5hQSRvd9gma6MJt"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Driade_Dioniso",
@@ -1482,7 +6004,27 @@
         "subraza": "Dríade",
         "ocupacion": "Devota de Dioniso",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-001"
+        "personajeBaseId": "NIN-001",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Driade_Dioniso",
+          "frontal": "1IYFHr2TfcoD9V74wqTbfvCUkXm8hP65A",
+          "espalda": "1jEiKEgn7iTpvk2_NDSWmhkEAu33V_Amg"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Driade_Amazona",
@@ -1542,7 +6084,27 @@
         "subraza": "Dríade",
         "ocupacion": "Guerrera Amazona",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-001"
+        "personajeBaseId": "NIN-001",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Driade_Amazona",
+          "frontal": "1ZlrEVNIDQtKFs-2i5GX3qNz9q18c6_rR",
+          "espalda": "1RqIJBr9C8ImsfB2H-4eIwYx5e-gRFid1"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Driade_Sacerdotisa",
@@ -1607,7 +6169,27 @@
         "subraza": "Dríade",
         "ocupacion": "Sacerdotisa",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-001"
+        "personajeBaseId": "NIN-001",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Driade_Sacerdotisa",
+          "frontal": "1LcVkFGvCa3OdYAvzqi42wVGMJQHxkz_T",
+          "espalda": "17clh2KxV6bBgEOcpuR3s5tgp2tDooAos"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Driade_Hechicera",
@@ -1672,7 +6254,27 @@
         "subraza": "Dríade",
         "ocupacion": "Hechicera",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-001"
+        "personajeBaseId": "NIN-001",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Driade_Hechicera",
+          "frontal": "1iCSW1NzXoEmOeKGQ3m4vmbRd6o4yMDKm",
+          "espalda": "1b4nz07HXnsuQo_SPB18V2-hxjILT1nT1"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Driade_Centinela",
@@ -1731,7 +6333,27 @@
         "subraza": "Dríade",
         "ocupacion": "Centinela",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-001"
+        "personajeBaseId": "NIN-001",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Driade_Centinela",
+          "frontal": "1Te4quOnE6194wp67coYUXBs2klBFsCIy",
+          "espalda": "1PMwzTuZve3lyNxNa4ecmWjmTzoEs6J6r"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Driade_Artemisa",
@@ -1804,7 +6426,27 @@
         "subraza": "Dríade",
         "ocupacion": "Cazadora consagrada",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-001"
+        "personajeBaseId": "NIN-001",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Driade_Artemisa",
+          "frontal": "1zuuZbmehpIQiDcus3wz9guRdRPj25BWy",
+          "espalda": "10S2hf1vNZbmn743aum-I_WvNrLaNCm5-"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Driade_Lince",
@@ -1862,7 +6504,27 @@
         "subraza": "Dríade",
         "ocupacion": "Exploradora con Lince",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-001"
+        "personajeBaseId": "NIN-001",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Driade_Lince",
+          "frontal": "1xh_IGuFeXHTflHsR266-nfUnUDUYOwIS",
+          "espalda": "1P0RCRV1cNF96EGWDtFBN7PsDXAgni1Fa"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Driade_Ciervo",
@@ -1921,7 +6583,27 @@
         "subraza": "Dríade",
         "ocupacion": "Jinete de Ciervo",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-001"
+        "personajeBaseId": "NIN-001",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Driade_Ciervo",
+          "frontal": "1aPi8r4hqrmK0_4TNOQQsnDYttcqUd9Av",
+          "espalda": "1oHATlgkd05TthiBVp0wfIljqyFJqovcs"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Driade_Princesa",
@@ -1987,13 +6669,33 @@
         "subraza": "Dríade",
         "ocupacion": "Princesa del Bosque",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-001"
+        "personajeBaseId": "NIN-001",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Driade_Princesa",
+          "frontal": "1mQkVpduuJK7n4X4IwqaQymrGzVO_Ja0c",
+          "espalda": "1Pwx9cv9C-2ZUxsK4USPH0O6yOUZJ3mny"
+        },
+        "rareza": "Épico",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Nayade_Rio",
         "name": "Náyade del Río",
         "id": "NIN-012",
-        "w": 11,
+        "w": 9,
         "t": "Común",
         "attributes": [
           3,
@@ -2051,7 +6753,27 @@
         "subraza": "Náyade",
         "ocupacion": "Guardiana de Río",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Nayade_Rio",
+          "frontal": "1ABIwt1Y5gpKkwnHzRxxmm8QKt3pbcJR-",
+          "espalda": "16X_H1yuPb0YBGqrB0ggZf7z4EFlhmk6G"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 9,
+          "global": 1.8,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Nayade_Marina",
@@ -2119,7 +6841,27 @@
         "subraza": "Náyade",
         "ocupacion": "Guardiana del Mar",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-012"
+        "personajeBaseId": "NIN-012",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Nayade_Marina",
+          "frontal": "1rxfvqrDzUAoc2X7QJKZM8RPfziPxzO4u",
+          "espalda": "1-tZh25dngnq5MBGILmFFfp06ZvqNhuhZ"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Nayade_Dioniso",
@@ -2187,7 +6929,27 @@
         "subraza": "Náyade",
         "ocupacion": "Devota de Dioniso",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-012"
+        "personajeBaseId": "NIN-012",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Nayade_Dioniso",
+          "frontal": "1R4TP2J3XiBCxwvtsrKsAHEFYGwmkDN5f",
+          "espalda": "1Lpu7PmT4HlfQC_D1yAPCaIwOWv59_9Dh"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Nayade_Cazadora",
@@ -2254,7 +7016,27 @@
         "subraza": "Náyade",
         "ocupacion": "Cazadora",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-012"
+        "personajeBaseId": "NIN-012",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Nayade_Cazadora",
+          "frontal": "1wwfQZZ_remti_XsoVEzd0mxsePqVZCy1",
+          "espalda": "1_bxTHjj8ND1m-kRTeiVmRqExWX96kl7e"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Nayade_Amazona",
@@ -2321,7 +7103,27 @@
         "subraza": "Náyade",
         "ocupacion": "Guerrera Amazona",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-012"
+        "personajeBaseId": "NIN-012",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Nayade_Amazona",
+          "frontal": "1bG1wRZwV5yn4rkjzTs-Q3SnU_OKY5Afc",
+          "espalda": "1mNdzQCpOAk-CXaDEK8BoFosnwW3jkqzr"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Nayade_Tortuga",
@@ -2386,7 +7188,27 @@
         "subraza": "Náyade",
         "ocupacion": "Jinete de Tortuga",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-012"
+        "personajeBaseId": "NIN-012",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Nayade_Tortuga",
+          "frontal": "1TLcgBH4XPxI8KU2HxyPOTaJPagADY6qG",
+          "espalda": "1YfE0vvFer2Esqv3kA03x7x0qzdUlPHHL"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Nayade_Potamoide",
@@ -2450,7 +7272,27 @@
         "subraza": "Náyade",
         "ocupacion": "Guardiana de las Corrientes",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-012"
+        "personajeBaseId": "NIN-012",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Nayade_Potamoide",
+          "frontal": "1PaWImAuUD2rdGJSalRKJyf39cD8td4y8",
+          "espalda": "1eDW69ynyIKz0Uq-Mcd3BBxfdQC4e0jzL"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Nayade_Sirena",
@@ -2523,7 +7365,27 @@
         "subraza": "Náyade",
         "ocupacion": "Maldecida Hipnotizadora",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-012"
+        "personajeBaseId": "NIN-012",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Nayade_Sirena",
+          "frontal": "1G420n8SNl6lE1JiEdCXBMOTUgaL9SWAF",
+          "espalda": "1stNU6-T3f_9tX7-aYXrQ26XtMX1N_avv"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Nayade_Hechicera",
@@ -2596,7 +7458,27 @@
         "subraza": "Náyade",
         "ocupacion": "Hechicera",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-012"
+        "personajeBaseId": "NIN-012",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Nayade_Hechicera",
+          "frontal": "1Lfplif-ZPAz57EAMpL39-gcSfUq8Gklf",
+          "espalda": "1A4J221SPAnZqS29esg4BRwva1Df45t5v"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Oreade_Trompeta",
@@ -2660,7 +7542,27 @@
         "subraza": "Oréade",
         "ocupacion": "Heraldo",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-025"
+        "personajeBaseId": "NIN-025",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Oreade_Trompeta",
+          "frontal": "1Ua47BkT_t1Dr9mjzeK8txfpx9ujUjXVc",
+          "espalda": "1cVwz6QzuCwe3khle8uBGtgnYYtiUWTU_"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Oreade_Cazadora",
@@ -2726,7 +7628,27 @@
         "subraza": "Oréade",
         "ocupacion": "Cazadora",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-025"
+        "personajeBaseId": "NIN-025",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Oreade_Cazadora",
+          "frontal": "1Oy1W8y5BvJ32mhYj-TzaNq6XDmtM86Dw",
+          "espalda": "1MmdpTbD7V6kAiSU2B3qrGDR1zNAloG27"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Oreade_Lobo",
@@ -2787,7 +7709,27 @@
         "subraza": "Oréade",
         "ocupacion": "Jinete de Lobo",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-025"
+        "personajeBaseId": "NIN-025",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Oreade_Lobo",
+          "frontal": "10Zee6tVuzlumJBf-pfS4be7L8bYeCdqx",
+          "espalda": "1yhnRSfVKXmMDRHdWDAchQO_SYE0O6ajO"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Oreade_Jabali",
@@ -2848,13 +7790,33 @@
         "subraza": "Oréade",
         "ocupacion": "Jinete de Jabalí",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-025"
+        "personajeBaseId": "NIN-025",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Oreade_Jabali",
+          "frontal": "1honyKaHOL5Zf4J7hwtxiG3t_Xn7FTbTq",
+          "espalda": "1SvlbhZul9v1uSwYy_bhitHLWR8qyZwp8"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Oreade_Monte",
         "name": "Oréade del Monte",
         "id": "NIN-025",
-        "w": 9,
+        "w": 8,
         "t": "Poco común",
         "attributes": [
           5,
@@ -2907,7 +7869,27 @@
         "subraza": "Oréade",
         "ocupacion": "Guardiana del Monte",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Oreade_Monte",
+          "frontal": "1NqUueAaEnYsOa0KFMsopjbkYc1UELvJC",
+          "espalda": "1yjr6wgiKS9Pm9VZZGi56kPWJyv2x0Hl5"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 8,
+          "global": 1.6,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Oreade_Hechicera",
@@ -2973,7 +7955,27 @@
         "subraza": "Oréade",
         "ocupacion": "Hechicera",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-025"
+        "personajeBaseId": "NIN-025",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Oreade_Hechicera",
+          "frontal": "11i8ohRwC_HMTK8-Bc69VHLEKCNPr15Ye",
+          "espalda": "1mjbMI7MoUO8U-p_lGL7DMV_OIXJCmvu3"
+        },
+        "rareza": "Épico",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Oreade_Oso",
@@ -3033,7 +8035,27 @@
         "subraza": "Oréade",
         "ocupacion": "Guardiana con Oso",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-025"
+        "personajeBaseId": "NIN-025",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Oreade_Oso",
+          "frontal": "1Wr-Yzb-pSued2MtW9LFjX8Inw8H6RRcG",
+          "espalda": "1ILhr8-soskXsbGQPyuVkzsTMhvkMTzUJ"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Oreade_Aguila",
@@ -3094,13 +8116,33 @@
         "subraza": "Oréade",
         "ocupacion": "Cazadora con Águila",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-025"
+        "personajeBaseId": "NIN-025",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Oreade_Aguila",
+          "frontal": "1akbXKu_7dhKfn2m7s0f0N74VVfIDq--k",
+          "espalda": "1xs25Bcu6xr8yYIeHrvM95UO38levOD0d"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Alseide_Bosque",
         "name": "Alseide del Bosque",
         "id": "NIN-029",
-        "w": 12,
+        "w": 10,
         "t": "Común",
         "attributes": [
           2,
@@ -3151,7 +8193,27 @@
         "subraza": "Alseide",
         "ocupacion": "Guardiana de Arboledas",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Alseide_Bosque",
+          "frontal": "1Dppbonm_DznAFLOQZICY2gWDx-YYk-BK",
+          "espalda": "1z18N7bqfx2LLu9uGFRp3Dujla7QW9Nlv"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 10,
+          "global": 2,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Alseide_Floral",
@@ -3213,7 +8275,27 @@
         "subraza": "Alseide",
         "ocupacion": "Guardiana Floral",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-029"
+        "personajeBaseId": "NIN-029",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Alseide_Floral",
+          "frontal": "1LrbEGOziZzXJuO1JAfyalBxlX2cnoSWs",
+          "espalda": "1gounlQpTjqjwnnO2U6E1aYOzF9U2pyve"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Alseide_Espinas",
@@ -3271,13 +8353,33 @@
         "subraza": "Alseide",
         "ocupacion": "Guardiana de Espinas",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-029"
+        "personajeBaseId": "NIN-029",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Alseide_Espinas",
+          "frontal": "1NvKiaBSTX-_jFE_Ok6Tkc_mRwPc8DfqF",
+          "espalda": "1h2ZK53U78IPANcJPyHqMj9K1iqFtjNQI"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Epimelide_Pastora",
         "name": "Epimélide de los Rebaños",
         "id": "NIN-032",
-        "w": 10,
+        "w": 9,
         "t": "Común",
         "attributes": [
           3,
@@ -3330,7 +8432,27 @@
         "subraza": "Epimélide",
         "ocupacion": "Pastora",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Epimelide_Pastora",
+          "frontal": "1N2S_09J8BD7-vMHmC51GVIIt7XRKNPBm",
+          "espalda": "1-sy0_7pDz7ufWUhWnky01Clypp344tjI"
+        },
+        "rareza": "Común",
+        "probabilidadPropuesta": {
+          "interna": 9,
+          "global": 1.8,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Epimelide_Carnero",
@@ -3386,7 +8508,27 @@
         "subraza": "Epimélide",
         "ocupacion": "Jinete de Carnero",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-032"
+        "personajeBaseId": "NIN-032",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Epimelide_Carnero",
+          "frontal": "1kjCe4DmRKQfRIITgPIwc3Tp2xGSWCgQh",
+          "espalda": "129Y1-0utArF-CeE_ZOjL0bTlj5mQMnS6"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Epimelide_Amazona",
@@ -3443,13 +8585,33 @@
         "subraza": "Epimélide",
         "ocupacion": "Guerrera Amazona",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-032"
+        "personajeBaseId": "NIN-032",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Epimelide_Amazona",
+          "frontal": "1WGLb98DT_ZV6UH8LfewTB59YsuAK6PJW",
+          "espalda": "1BEnegE3mvOe-IokveDQ4eGFVTvZeNKLT"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Pleyade_Estrella",
         "name": "Pléyade",
         "id": "NIN-035",
-        "w": 4,
+        "w": 5,
         "t": "Raro",
         "attributes": [
           2,
@@ -3502,7 +8664,27 @@
         "subraza": "Pléyade",
         "ocupacion": "Astróloga",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Pleyade_Estrella",
+          "frontal": "1-_1r1d_Lrgc-wCQIXOisEAh47w1TX67n",
+          "espalda": "1qXEymv0OFJ-ktehztPg-_I3kusCBBClI"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 5,
+          "global": 1,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Pleyade_Artemisa",
@@ -3570,13 +8752,33 @@
         "subraza": "Pléyade",
         "ocupacion": "Cazadora consagrada",
         "reencarnacionInicial": false,
-        "personajeBaseId": "NIN-035"
+        "personajeBaseId": "NIN-035",
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Pleyade_Artemisa",
+          "frontal": "1-i9lSwi_qG4HWlsvN0XmZGGhL3B-2dhe",
+          "espalda": "1jQULHDkNRKueDiJLq4JiFbhZM3k1MmOZ"
+        },
+        "rareza": "Épico",
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Meliade",
         "name": "Mélíade de los Fresnos",
         "id": "NIN-037",
-        "w": 1,
+        "w": 5,
         "t": "Épico",
         "attributes": [
           8,
@@ -3629,13 +8831,33 @@
         "subraza": "Mélíade",
         "ocupacion": "Guardiana de Fresnos",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Meliade",
+          "frontal": "1pc9JnFdcKVGdq6Mom0UHm7iJBQ1nfo9k",
+          "espalda": "13czYN3YH3KULYOkEsblj7Kqjwmfkm-RO"
+        },
+        "rareza": "Épico",
+        "probabilidadPropuesta": {
+          "interna": 5,
+          "global": 1,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Hiade",
         "name": "Híade de la Lluvia",
         "id": "NIN-038",
-        "w": 8,
+        "w": 5,
         "t": "Poco común",
         "attributes": [
           3,
@@ -3686,13 +8908,33 @@
         "subraza": "Híade",
         "ocupacion": "Guardiana de la Lluvia",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Hiade",
+          "frontal": "1WPHozMeK1xdfxlXkcYsn6FhSJZl-4Hmi",
+          "espalda": "1LAVbEodrOxC75YOhzAgebI4O8Gl1YTAq"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 5,
+          "global": 1,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Lampade",
         "name": "Lámpade del Inframundo",
         "id": "NIN-039",
-        "w": 1,
+        "w": 2,
         "t": "Épico",
         "attributes": [
           3,
@@ -3756,13 +8998,33 @@
         "subraza": "Lámpade",
         "ocupacion": "Sacerdotisa de Hécate",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Lampade",
+          "frontal": "1BUnKl0yYfhTbvYh0Ly6D3FRM7Dy7pHSt",
+          "espalda": "1z-edItZ10FWz4SbUM1jkGEYksGRQ86fn"
+        },
+        "rareza": "Épico",
+        "probabilidadPropuesta": {
+          "interna": 2,
+          "global": 0.4,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Hamadriade",
         "name": "Hamadríade",
         "id": "NIN-040",
-        "w": 1,
+        "w": 5,
         "t": "Épico",
         "attributes": [
           6,
@@ -3827,13 +9089,33 @@
         "subraza": "Hamadríade",
         "ocupacion": "Guardiana del Árbol Sagrado",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Hamadriade",
+          "frontal": "1Ni1b9m07YIHSkHqehUSUvR33OdA-lEMo",
+          "espalda": "1s5bp9_2BSPdiHdLZuwWI1wOio7uPyym3"
+        },
+        "rareza": "Épico",
+        "probabilidadPropuesta": {
+          "interna": 5,
+          "global": 1,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Heliade",
         "name": "Helíade",
         "id": "NIN-041",
-        "w": 4,
+        "w": 5,
         "t": "Raro",
         "attributes": [
           3,
@@ -3886,13 +9168,33 @@
         "subraza": "Helíade",
         "ocupacion": "Pastora Solar",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Heliade",
+          "frontal": "1uGd-_kXbKKQFU-_AMYDTD8foIuT1RHJj",
+          "espalda": "1haHo4u9Zyk4edfdFj4f1I2lH8uDsoO-u"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 5,
+          "global": 1,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Nefele",
         "name": "Néfele de las Nubes",
         "id": "NIN-042",
-        "w": 4,
+        "w": 5,
         "t": "Raro",
         "attributes": [
           2,
@@ -3946,7 +9248,27 @@
         "subraza": "Néfele",
         "ocupacion": "Guardiana de las Nubes",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Nefele",
+          "frontal": "1YMgMiDQNjk5qVBNUu3M6IfvEECelpSUl",
+          "espalda": "1HpCBNCz3nUpYQ9ZPy1PMvGJaVOegfacp"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 5,
+          "global": 1,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Hesperide",
@@ -4011,13 +9333,33 @@
         "subraza": "Hespéride",
         "ocupacion": "Guardiana del Atardecer",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Hesperide",
+          "frontal": "1qzrSrVEB1byHnbEQff3GEkexxf0DV3s5",
+          "espalda": "16wiulfKO6j1yqI2khG4jgY5bNDnbcJ_J"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 1,
+          "global": 0.2,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Sendero",
         "name": "Ninfa del Sendero",
         "id": "NIN-044",
-        "w": 10,
+        "w": 9,
         "t": "Poco común",
         "attributes": [
           3,
@@ -4066,13 +9408,33 @@
         "subraza": "Sendero",
         "ocupacion": "Guardiana de los Senderos",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Sendero",
+          "frontal": "1Z8Lw1TuSLZrutsSE9suNzULzANMsxrCd",
+          "espalda": "1OXBKNkqazEpCc-K04DWbud3q9AhKAiqb"
+        },
+        "rareza": "Poco común",
+        "probabilidadPropuesta": {
+          "interna": 9,
+          "global": 1.8,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Pelionide",
         "name": "Peliónide",
         "id": "NIN-045",
-        "w": 8,
+        "w": 7,
         "t": "Raro",
         "attributes": [
           4,
@@ -4125,7 +9487,27 @@
         "subraza": "Peliónide",
         "ocupacion": "Guardiana del Monte Pelión",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Pelionide",
+          "frontal": "1vcAbpi2XFI2U-kDwicrCHEII76ynl6Qo",
+          "espalda": "1q8YR6vhY2ie33WuGv8Ql5zVg_iw4ojKD"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 7,
+          "global": 1.4,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
       },
       {
         "key": "Ninfa_Aura",
@@ -4192,94 +9574,77 @@
         "subraza": "Aura",
         "ocupacion": "Guardiana de los Vientos",
         "reencarnacionInicial": true,
-        "personajeBaseId": null
-      }
-    ]
-  },
-  {
-    "name": "Centauro",
-    "w": 10,
-    "items": [
+        "personajeBaseId": null,
+        "raza": "Ninfa",
+        "sprites": {
+          "key": "Ninfa_Aura",
+          "frontal": "1PNaeqUsJlu-_AJXmapy92qzSLi0mWYU1",
+          "espalda": "1C4KhJjkfjD24DfsJsKYIauwzNPU_Tkro"
+        },
+        "rareza": "Raro",
+        "probabilidadPropuesta": {
+          "interna": 4,
+          "global": 0.8,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "original",
+          "identidad": "original_preservado",
+          "habitat": "original_preservado",
+          "dano": "original_preservado",
+          "descripcion": "original_preservado"
+        }
+      },
       {
-        "key": "Centauro_Espada",
-        "name": "Centauro Guerrero",
-        "w": 100,
-        "t": "Sin clasificar",
-        "id": "CEN-001",
+        "id": "NIN-047",
+        "name": "Ninfa Dionisíaca",
+        "raza": "Ninfa",
         "attributes": [
-          10,
-          9,
-          10,
-          10,
-          7,
           6,
           7,
-          8,
-          8,
-          8,
-          0,
-          5,
-          11,
           9,
-          8
+          8,
+          9,
+          8,
+          7,
+          9,
+          9,
+          6,
+          10,
+          9,
+          9,
+          7,
+          9
         ],
-        "total": 116,
-        "description": "Ser de torso humano y cuerpo equino que combina su fuerza, velocidad y destreza en el manejo de la espada.",
-        "special": [],
+        "total": 122,
+        "sprites": {
+          "key": "NIN-047",
+          "espalda": "1g2lzQXMKJ0C4xgIsS2ARQ4s9OMFqRtVa",
+          "frontal": "1_kpi82uqOhjhnglqoyHkQ50mvJb9R4Td"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Semidiós",
+        "ocupacion": "Sacerdotisa",
         "habitat": [
           "Tierra"
         ],
         "alcance": [
           "Terrestre"
         ],
-        "genero": "Masculino",
-        "clasificacionDano": "Físico",
+        "clasificacionDano": "Mixto",
         "subtiposDano": [
           "Contundente",
-          "Cortante",
-          "Perforante",
-          "Arrollamiento"
+          "Mental",
+          "Contención"
         ],
         "tiposDano": [
           "Corporal",
-          "Metal"
+          "Magia"
         ],
-        "subraza": "Centauro",
-        "ocupacion": "Guerrero",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
-      }
-    ]
-  },
-  {
-    "name": "Sátiro",
-    "w": 20,
-    "items": [
-      {
-        "key": "Satiro_Flauta",
-        "name": "Sátiro de la Flauta",
-        "w": 100,
-        "t": "Sin clasificar",
-        "id": "SAT-001",
-        "attributes": [
-          6,
-          6,
-          8,
-          8,
-          9,
-          7,
-          6,
-          6,
-          4,
-          3,
-          7,
-          5,
-          5,
-          5,
-          9
-        ],
-        "total": 94,
-        "description": "Espíritu masculino de la naturaleza, amante de la música, las festividades y los placeres, capaz de cautivar mediante sus melodías.",
+        "description": "Ninfa sacerdotisa dedicada a los misterios de Dioniso.",
         "special": [
           {
             "code": "C04",
@@ -4287,28 +9652,736 @@
           },
           {
             "code": "C16",
-            "name": "Influencia mental limitada mediante música"
+            "name": "Influencia mental mediante éxtasis dionisíaco"
+          },
+          {
+            "code": "C23",
+            "name": "Bendición divina"
           }
         ],
+        "probabilidadPropuesta": {
+          "interna": 1,
+          "global": 0.2,
+          "inicial": true
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 1,
+        "t": "Épico",
+        "reencarnacionInicial": true,
+        "key": "NIN-047"
+      },
+      {
+        "id": "NIN-048",
+        "name": "Náyade Princesa",
+        "raza": "Ninfa",
+        "attributes": [
+          5,
+          6,
+          8,
+          8,
+          9,
+          9,
+          8,
+          9,
+          4,
+          5,
+          10,
+          10,
+          8,
+          9,
+          9
+        ],
+        "total": 117,
+        "sprites": {
+          "key": "NIN-048",
+          "espalda": "1gZCGpopooTix7DSe7yNVvHWptywCNczF",
+          "frontal": "1UU9eqx6OIbgjkM-vwFw3DNBQBKjTZu7m"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Náyade",
+        "ocupacion": "Princesa",
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Elemental",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia"
+        ],
+        "description": "Princesa de las náyades, vinculada a los dominios acuáticos.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C09",
+            "name": "Respiración acuática"
+          },
+          {
+            "code": "C13",
+            "name": "Control elemental: agua"
+          },
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "NIN-048"
+      },
+      {
+        "id": "NIN-049",
+        "name": "Oréade Princesa",
+        "raza": "Ninfa",
+        "attributes": [
+          7,
+          8,
+          9,
+          7,
+          8,
+          9,
+          8,
+          9,
+          5,
+          7,
+          9,
+          9,
+          9,
+          9,
+          8
+        ],
+        "total": 121,
+        "sprites": {
+          "key": "NIN-049",
+          "espalda": "1De2LZr1KiGJhIfpQtoXrQkBbOTx1dOua",
+          "frontal": "1W5c3nv5Mzour_j3EhnNynmNL7h5ma0P8"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Oréade",
+        "ocupacion": "Princesa",
         "habitat": [
           "Tierra"
         ],
         "alcance": [
-          "Terrestre",
-          "Cielo"
+          "Terrestre"
         ],
-        "genero": "Masculino",
-        "clasificacionDano": "Físico",
+        "clasificacionDano": "Mágico",
         "subtiposDano": [
-          "Contundente"
+          "Contundente",
+          "Contención",
+          "Elemental",
+          "Mental"
         ],
         "tiposDano": [
-          "Corporal"
+          "Corporal",
+          "Tierra",
+          "Magia"
         ],
-        "subraza": "Sátiro",
-        "ocupacion": "Músico",
-        "reencarnacionInicial": true,
-        "personajeBaseId": null
+        "description": "Princesa de las oréades, vinculada a los montes.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C13",
+            "name": "Control elemental: tierra"
+          },
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "NIN-049"
+      },
+      {
+        "id": "NIN-050",
+        "name": "Oréade Sacerdotisa",
+        "raza": "Ninfa",
+        "attributes": [
+          5,
+          6,
+          7,
+          6,
+          7,
+          8,
+          6,
+          8,
+          3,
+          4,
+          8,
+          8,
+          6,
+          7,
+          7
+        ],
+        "total": 96,
+        "sprites": {
+          "key": "NIN-050",
+          "frontal": "1wyJMnM63HGQqm8VGqCoqmL4PfzCld4zO",
+          "espalda": "1RGpMJAeAnfvBq9Hj_GddyUviq8C7yr9O"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Poco común",
+        "subraza": "Oréade",
+        "ocupacion": "Sacerdotisa",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mágico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención",
+          "Elemental",
+          "Mental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Tierra",
+          "Magia"
+        ],
+        "description": "Guardiana de los ritos sagrados de las montañas.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C13",
+            "name": "Control elemental: tierra"
+          },
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "asignada_en_fase_CAT",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Poco común",
+        "reencarnacionInicial": false,
+        "key": "NIN-050"
+      },
+      {
+        "id": "NIN-051",
+        "name": "Náyade Sacerdotisa",
+        "raza": "Ninfa",
+        "attributes": [
+          4,
+          5,
+          7,
+          7,
+          8,
+          8,
+          6,
+          8,
+          3,
+          3,
+          8,
+          9,
+          6,
+          7,
+          8
+        ],
+        "total": 97,
+        "sprites": {
+          "key": "NIN-051",
+          "espalda": "10UHehFZjXLedboD-f6S3hRhoeOtVjoF-",
+          "frontal": "1zY_Uq0kvYYdJNmJelRNbYjpb1qsD-WXb"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Poco común",
+        "subraza": "Náyade",
+        "ocupacion": "Sacerdotisa",
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mágico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención",
+          "Elemental",
+          "Mental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia"
+        ],
+        "description": "Sacerdotisa dedicada a los ritos de las aguas.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C09",
+            "name": "Respiración acuática"
+          },
+          {
+            "code": "C13",
+            "name": "Control elemental: agua"
+          },
+          {
+            "code": "C23",
+            "name": "Bendición divina"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "provisional",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Poco común",
+        "reencarnacionInicial": false,
+        "key": "NIN-051"
+      },
+      {
+        "id": "NIN-052",
+        "name": "Náyade Maldecida en Sirena",
+        "raza": "Ninfa",
+        "attributes": [
+          6,
+          7,
+          9,
+          9,
+          9,
+          7,
+          7,
+          8,
+          9,
+          6,
+          9,
+          8,
+          9,
+          6,
+          9
+        ],
+        "total": 118,
+        "sprites": {
+          "key": "NIN-052",
+          "espalda": "1KzZJ3UeokOsBCNJWmBeVzjkLUxuBO93A",
+          "frontal": "1rJIoqHB6GJUBN-YN-I4jgio6EFlZ_O19"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Náyade",
+        "ocupacion": "Maldita",
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Contención",
+          "Intrusión",
+          "Elemental",
+          "Mental",
+          "Sonoro"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia",
+          "Sonido"
+        ],
+        "description": "Náyade marcada por una maldición que altera su naturaleza en forma de sirena.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C09",
+            "name": "Respiración acuática"
+          },
+          {
+            "code": "C13",
+            "name": "Control elemental: agua"
+          },
+          {
+            "code": "C16",
+            "name": "Influencia mental mediante canto"
+          },
+          {
+            "code": "C29",
+            "name": "Maldición de transformación en sirena"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "provisional",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "NIN-052"
+      },
+      {
+        "id": "NIN-053",
+        "name": "Oréade del León",
+        "raza": "Ninfa",
+        "attributes": [
+          7,
+          8,
+          9,
+          10,
+          9,
+          7,
+          8,
+          8,
+          9,
+          8,
+          5,
+          6,
+          9,
+          8,
+          9
+        ],
+        "total": 120,
+        "sprites": {
+          "key": "NIN-053",
+          "espalda": "1zA2_JXbHliFs9dwuDTIy_pa21rZUuZiO",
+          "frontal": "1JJyl1_7AHj11PmhnWirrv5_8EODRpKMx"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Raro",
+        "subraza": "Oréade",
+        "ocupacion": "Jinete del León",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Contención",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Tierra"
+        ],
+        "description": "Oréade que cabalga un león por los dominios montañosos.",
+        "special": [
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C13",
+            "name": "Control elemental: tierra"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "provisional",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Raro",
+        "reencarnacionInicial": false,
+        "key": "NIN-053"
+      },
+      {
+        "id": "NIN-054",
+        "name": "Oréade Mutada en Oso",
+        "raza": "Ninfa",
+        "attributes": [
+          10,
+          10,
+          10,
+          6,
+          6,
+          5,
+          5,
+          8,
+          10,
+          6,
+          6,
+          8,
+          10,
+          10,
+          5
+        ],
+        "total": 115,
+        "sprites": {
+          "key": "NIN-054",
+          "frontal": "1Stb9tYMGpXhDOiBHO87Zknym9TNjU0Yh",
+          "espalda": "1U-DUkO2k2wCvTSNhynrauLqL9rox7aA8"
+        },
+        "estado": "pendiente_integracion",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Oréade",
+        "ocupacion": "Oréade Mutada",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante",
+          "Contención",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Tierra"
+        ],
+        "description": "Oréade cuya transformación le confiere una apariencia de oso.",
+        "special": [
+          {
+            "code": "C01",
+            "name": "Fuerza sobrehumana asociada a la mutación"
+          },
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          },
+          {
+            "code": "C13",
+            "name": "Control elemental: tierra"
+          },
+          {
+            "code": "C24",
+            "name": "Sentidos sobrehumanos asociada a la mutación"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "no_activo",
+        "estadoMetadatos": {
+          "rareza": "provisional",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "NIN-054"
+      }
+    ]
+  },
+  {
+    "name": "Gigante",
+    "w": 0,
+    "items": [
+      {
+        "id": "GIG-003",
+        "name": "Semigiganta Amazona",
+        "raza": "Gigante",
+        "attributes": [
+          10,
+          10,
+          10,
+          6,
+          6,
+          7,
+          8,
+          9,
+          9,
+          9,
+          0,
+          6,
+          10,
+          9,
+          6
+        ],
+        "total": 115,
+        "sprites": {
+          "key": "GIG-003",
+          "espalda": "1t9GpVuRFfbNdg4b0C0q1_-Sa43fJ0hXr",
+          "frontal": "1rmKUhYgKsC3vJVn23Pa8iGMMB-5hrXUW"
+        },
+        "estado": "reservado",
+        "metadatosPendientes": true,
+        "rareza": "Épico",
+        "subraza": "Semigigante",
+        "ocupacion": "Amazona",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Cortante",
+          "Perforante"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "Guerrera amazona de naturaleza semigigante, distinguida por su imponente constitución.",
+        "special": [
+          {
+            "code": "C01",
+            "name": "Fuerza sobrehumana"
+          },
+          {
+            "code": "C04",
+            "name": "Longevidad"
+          }
+        ],
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        },
+        "estadoIntegracion": "reservado",
+        "estadoMetadatos": {
+          "rareza": "provisional",
+          "identidad": "propuesta_pendiente_contraste",
+          "habitat": "propuesta_pendiente_contraste",
+          "dano": "propuesta_pendiente_contraste",
+          "descripcion": "propuesta_pendiente_contraste"
+        },
+        "genero": "Femenino",
+        "personajeBaseId": null,
+        "w": 0,
+        "t": "Épico",
+        "reencarnacionInicial": false,
+        "key": "GIG-003"
       }
     ]
   }
