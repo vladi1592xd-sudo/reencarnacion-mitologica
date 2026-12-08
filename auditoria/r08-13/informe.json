@@ -1,0 +1,23 @@
+{
+  "phase": "R08.13",
+  "sources": {
+    "index": "66cfe8b281edd860f740badbf3d59202712fd073",
+    "module": "50d9457b28b723f60fc4afb41270073b1cf75cb8",
+    "catalog": "1733818dbb5c2bcfc75502de99402e285a813559"
+  },
+  "checks": {
+    "characters": 135,
+    "spriteKeys": 76,
+    "uniqueReferences": 152,
+    "storageCalls": 44,
+    "allUseIsolatedKey": true,
+    "originalKeyAbsent": true,
+    "moduleConnected": true
+  },
+  "limitations": [
+    "No navegador ejecutado",
+    "No restauración real ni comprobación de imágenes remotas",
+    "No publicación"
+  ],
+  "rollback": "Abandonar la página experimental; no reemplaza archivos activos. No borrar almacenamiento original."
+}
