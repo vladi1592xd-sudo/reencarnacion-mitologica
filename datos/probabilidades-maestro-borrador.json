@@ -1,0 +1,1126 @@
+{
+  "estado": "borrador_no_activo",
+  "observacion": "Verificar discrepancias de sumas y confirmar tabla humana, amazona y sátiro contra aprobación original. No normalizar automáticamente.",
+  "pesosRaza": {
+    "Humano": 30,
+    "Amazona": 20,
+    "Centauro": 10,
+    "Sátiro": 20,
+    "Ninfa": 20,
+    "Gigante": 0
+  },
+  "controles": [
+    {
+      "raza": "Humano",
+      "iniciales": 13,
+      "interna": 100
+    },
+    {
+      "raza": "Amazona",
+      "iniciales": 3,
+      "interna": 100
+    },
+    {
+      "raza": "Centauro",
+      "iniciales": 4,
+      "interna": 100
+    },
+    {
+      "raza": "Sátiro",
+      "iniciales": 7,
+      "interna": 100
+    },
+    {
+      "raza": "Ninfa",
+      "iniciales": 17,
+      "interna": 100
+    },
+    {
+      "raza": "Gigante",
+      "iniciales": 0,
+      "interna": 0
+    }
+  ],
+  "personajes": [
+    {
+      "id": "HUM-001",
+      "raza": "Humano",
+      "nombre": "Agricultor",
+      "interna": 30,
+      "global": 9,
+      "inicial": true
+    },
+    {
+      "id": "HUM-002",
+      "raza": "Humano",
+      "nombre": "Pastor",
+      "interna": 25,
+      "global": 7.5,
+      "inicial": true
+    },
+    {
+      "id": "HUM-003",
+      "raza": "Humano",
+      "nombre": "Pescador",
+      "interna": 20,
+      "global": 6,
+      "inicial": true
+    },
+    {
+      "id": "HUM-004",
+      "raza": "Humano",
+      "nombre": "Viajero",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-005",
+      "raza": "Humano",
+      "nombre": "Mensajero",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-006",
+      "raza": "Humano",
+      "nombre": "Guerrero",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-007",
+      "raza": "Humano",
+      "nombre": "Cazador de la Lanza",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-008",
+      "raza": "Humano",
+      "nombre": "Cazador del Arco",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-009",
+      "raza": "Humano",
+      "nombre": "Comerciante",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-010",
+      "raza": "Humano",
+      "nombre": "Músico",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-011",
+      "raza": "Humano",
+      "nombre": "Herrero",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-012",
+      "raza": "Humano",
+      "nombre": "Luchador",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-013",
+      "raza": "Humano",
+      "nombre": "Ladrón",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-014",
+      "raza": "Humano",
+      "nombre": "Atleta",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-015",
+      "raza": "Humano",
+      "nombre": "Pirata",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-016",
+      "raza": "Humano",
+      "nombre": "Sacerdote",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-017",
+      "raza": "Humano",
+      "nombre": "Hoplita",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-018",
+      "raza": "Humano",
+      "nombre": "Guerrero del Tridente",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-019",
+      "raza": "Humano",
+      "nombre": "Jinete",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-020",
+      "raza": "Humano",
+      "nombre": "Médico",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-021",
+      "raza": "Humano",
+      "nombre": "Asesino",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-022",
+      "raza": "Humano",
+      "nombre": "Oniromante",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-023",
+      "raza": "Humano",
+      "nombre": "Jinete del toro",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-024",
+      "raza": "Humano",
+      "nombre": "Heráclida",
+      "interna": 2,
+      "global": 0.6,
+      "inicial": true
+    },
+    {
+      "id": "HUM-025",
+      "raza": "Humano",
+      "nombre": "Héroe",
+      "interna": 2,
+      "global": 0.6,
+      "inicial": true
+    },
+    {
+      "id": "HUM-026",
+      "raza": "Humano",
+      "nombre": "Boréada",
+      "interna": 1,
+      "global": 0.3,
+      "inicial": true
+    },
+    {
+      "id": "AMA-001",
+      "raza": "Amazona",
+      "nombre": "Guerrera Amazona",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-001",
+      "raza": "Ninfa",
+      "nombre": "Dríade del Bosque",
+      "interna": 10,
+      "global": 2,
+      "inicial": true
+    },
+    {
+      "id": "NIN-002",
+      "raza": "Ninfa",
+      "nombre": "Dríade Cazadora",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-003",
+      "raza": "Ninfa",
+      "nombre": "Dríade de Dioniso",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-004",
+      "raza": "Ninfa",
+      "nombre": "Dríade Amazona",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-005",
+      "raza": "Ninfa",
+      "nombre": "Dríade Sacerdotisa",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-006",
+      "raza": "Ninfa",
+      "nombre": "Dríade Hechicera",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-007",
+      "raza": "Ninfa",
+      "nombre": "Dríade Centinela",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-008",
+      "raza": "Ninfa",
+      "nombre": "Dríade de Artemisa",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-009",
+      "raza": "Ninfa",
+      "nombre": "Dríade del Lince",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-010",
+      "raza": "Ninfa",
+      "nombre": "Dríade del Ciervo",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-011",
+      "raza": "Ninfa",
+      "nombre": "Dríade Princesa",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-012",
+      "raza": "Ninfa",
+      "nombre": "Náyade del Río",
+      "interna": 9,
+      "global": 1.8,
+      "inicial": true
+    },
+    {
+      "id": "NIN-013",
+      "raza": "Ninfa",
+      "nombre": "Náyade Marina",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-014",
+      "raza": "Ninfa",
+      "nombre": "Náyade de Dioniso",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-015",
+      "raza": "Ninfa",
+      "nombre": "Náyade Cazadora",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-016",
+      "raza": "Ninfa",
+      "nombre": "Náyade Amazona",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-017",
+      "raza": "Ninfa",
+      "nombre": "Náyade de la Tortuga",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-018",
+      "raza": "Ninfa",
+      "nombre": "Náyade Potamoide",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-019",
+      "raza": "Ninfa",
+      "nombre": "Náyade Sirena",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-020",
+      "raza": "Ninfa",
+      "nombre": "Náyade Hechicera",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-021",
+      "raza": "Ninfa",
+      "nombre": "Oréade Heralda",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-022",
+      "raza": "Ninfa",
+      "nombre": "Oréade Cazadora",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-023",
+      "raza": "Ninfa",
+      "nombre": "Oréade del Lobo",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-024",
+      "raza": "Ninfa",
+      "nombre": "Oréade del Jabalí",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-025",
+      "raza": "Ninfa",
+      "nombre": "Oréade del Monte",
+      "interna": 8,
+      "global": 1.6,
+      "inicial": true
+    },
+    {
+      "id": "NIN-026",
+      "raza": "Ninfa",
+      "nombre": "Oréade Hechicera",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-027",
+      "raza": "Ninfa",
+      "nombre": "Oréade del Oso",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-028",
+      "raza": "Ninfa",
+      "nombre": "Oréade del Águila",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-029",
+      "raza": "Ninfa",
+      "nombre": "Alseide del Bosque",
+      "interna": 10,
+      "global": 2,
+      "inicial": true
+    },
+    {
+      "id": "NIN-030",
+      "raza": "Ninfa",
+      "nombre": "Alseide Floral",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-031",
+      "raza": "Ninfa",
+      "nombre": "Alseide de Espinas",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-032",
+      "raza": "Ninfa",
+      "nombre": "Epimélide de los Rebaños",
+      "interna": 9,
+      "global": 1.8,
+      "inicial": true
+    },
+    {
+      "id": "NIN-033",
+      "raza": "Ninfa",
+      "nombre": "Epimélide del Carnero",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-034",
+      "raza": "Ninfa",
+      "nombre": "Epimélide Amazona",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-035",
+      "raza": "Ninfa",
+      "nombre": "Pléyade",
+      "interna": 5,
+      "global": 1,
+      "inicial": true
+    },
+    {
+      "id": "NIN-036",
+      "raza": "Ninfa",
+      "nombre": "Pléyade de Artemisa",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-037",
+      "raza": "Ninfa",
+      "nombre": "Mélíade de los Fresnos",
+      "interna": 5,
+      "global": 1,
+      "inicial": true
+    },
+    {
+      "id": "NIN-038",
+      "raza": "Ninfa",
+      "nombre": "Híade de la Lluvia",
+      "interna": 5,
+      "global": 1,
+      "inicial": true
+    },
+    {
+      "id": "NIN-039",
+      "raza": "Ninfa",
+      "nombre": "Lámpade del Inframundo",
+      "interna": 2,
+      "global": 0.4,
+      "inicial": true
+    },
+    {
+      "id": "NIN-040",
+      "raza": "Ninfa",
+      "nombre": "Hamadríade",
+      "interna": 5,
+      "global": 1,
+      "inicial": true
+    },
+    {
+      "id": "NIN-041",
+      "raza": "Ninfa",
+      "nombre": "Helíade",
+      "interna": 5,
+      "global": 1,
+      "inicial": true
+    },
+    {
+      "id": "NIN-042",
+      "raza": "Ninfa",
+      "nombre": "Néfele de las Nubes",
+      "interna": 5,
+      "global": 1,
+      "inicial": true
+    },
+    {
+      "id": "NIN-043",
+      "raza": "Ninfa",
+      "nombre": "Hespéride del Atardecer",
+      "interna": 1,
+      "global": 0.2,
+      "inicial": true
+    },
+    {
+      "id": "NIN-044",
+      "raza": "Ninfa",
+      "nombre": "Ninfa del Sendero",
+      "interna": 9,
+      "global": 1.8,
+      "inicial": true
+    },
+    {
+      "id": "NIN-045",
+      "raza": "Ninfa",
+      "nombre": "Peliónide",
+      "interna": 7,
+      "global": 1.4,
+      "inicial": true
+    },
+    {
+      "id": "NIN-046",
+      "raza": "Ninfa",
+      "nombre": "Aura",
+      "interna": 4,
+      "global": 0.8,
+      "inicial": true
+    },
+    {
+      "id": "CEN-001",
+      "raza": "Centauro",
+      "nombre": "Centauro Guerrero",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "SAT-001",
+      "raza": "Sátiro",
+      "nombre": "Sátiro de la Flauta",
+      "interna": 20,
+      "global": 4,
+      "inicial": true
+    },
+    {
+      "id": "HUM-027",
+      "raza": "Humano",
+      "nombre": "Aristócrata Griego",
+      "interna": 8,
+      "global": 2.4,
+      "inicial": true
+    },
+    {
+      "id": "HUM-028",
+      "raza": "Humano",
+      "nombre": "Comandante Militar",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-029",
+      "raza": "Humano",
+      "nombre": "General Griego",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-030",
+      "raza": "Humano",
+      "nombre": "Rey Sabio",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-031",
+      "raza": "Humano",
+      "nombre": "Aedo Griego",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-032",
+      "raza": "Humano",
+      "nombre": "Profeta Iluminado",
+      "interna": 2,
+      "global": 0.6,
+      "inicial": true
+    },
+    {
+      "id": "HUM-033",
+      "raza": "Humano",
+      "nombre": "Guerrero del Hacha",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-034",
+      "raza": "Humano",
+      "nombre": "Guerrero Bestial",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-035",
+      "raza": "Humano",
+      "nombre": "Terrano de Gea",
+      "interna": 2,
+      "global": 0.6,
+      "inicial": true
+    },
+    {
+      "id": "HUM-036",
+      "raza": "Humano",
+      "nombre": "Mirmidón",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-037",
+      "raza": "Humano",
+      "nombre": "Lápita",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-038",
+      "raza": "Humano",
+      "nombre": "Héroe Mortal",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-039",
+      "raza": "Humano",
+      "nombre": "Héroe del Río",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-040",
+      "raza": "Humano",
+      "nombre": "Héroe de Dioniso",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-041",
+      "raza": "Humano",
+      "nombre": "Sacerdote Semidiós de Dioniso",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-042",
+      "raza": "Humano",
+      "nombre": "Músico Semidiós",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-043",
+      "raza": "Humano",
+      "nombre": "Princesa Boréada",
+      "interna": 1,
+      "global": 0.3,
+      "inicial": true
+    },
+    {
+      "id": "HUM-044",
+      "raza": "Humano",
+      "nombre": "Princesa Hechicera",
+      "interna": 1,
+      "global": 0.3,
+      "inicial": true
+    },
+    {
+      "id": "HUM-045",
+      "raza": "Humano",
+      "nombre": "Ménade",
+      "interna": 5,
+      "global": 1.5,
+      "inicial": true
+    },
+    {
+      "id": "HUM-046",
+      "raza": "Humano",
+      "nombre": "Ménade del Leopardo",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-047",
+      "raza": "Humano",
+      "nombre": "Ménade Mutada",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "HUM-049",
+      "raza": "Humano",
+      "nombre": "Bruja Tesálica",
+      "interna": 1,
+      "global": 0.3,
+      "inicial": true
+    },
+    {
+      "id": "AMA-002",
+      "raza": "Amazona",
+      "nombre": "Amazona Arquera",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "AMA-003",
+      "raza": "Amazona",
+      "nombre": "Amazona Jinete",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "AMA-004",
+      "raza": "Amazona",
+      "nombre": "Amazona Luchadora",
+      "interna": 94,
+      "global": 18.8,
+      "inicial": true
+    },
+    {
+      "id": "AMA-005",
+      "raza": "Amazona",
+      "nombre": "Amazona Herrera",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "AMA-006",
+      "raza": "Amazona",
+      "nombre": "Amazona Sacerdotisa",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "AMA-007",
+      "raza": "Amazona",
+      "nombre": "Amazona Chamán",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "AMA-008",
+      "raza": "Amazona",
+      "nombre": "Amazona Hechicera",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "AMA-009",
+      "raza": "Amazona",
+      "nombre": "Amazona Oráculo",
+      "interna": 1,
+      "global": 0.2,
+      "inicial": true
+    },
+    {
+      "id": "AMA-010",
+      "raza": "Amazona",
+      "nombre": "Amazona Comandante",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "AMA-011",
+      "raza": "Amazona",
+      "nombre": "Amazona Princesa",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "AMA-012",
+      "raza": "Amazona",
+      "nombre": "Amazona Reina",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "AMA-013",
+      "raza": "Amazona",
+      "nombre": "Amazona Heroína",
+      "interna": 5,
+      "global": 1,
+      "inicial": true
+    },
+    {
+      "id": "CEN-002",
+      "raza": "Centauro",
+      "nombre": "Centauro Arquero",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "CEN-003",
+      "raza": "Centauro",
+      "nombre": "Centauro Cazador",
+      "interna": 36,
+      "global": 3.6,
+      "inicial": true
+    },
+    {
+      "id": "CEN-004",
+      "raza": "Centauro",
+      "nombre": "Centauro Campeón",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "CEN-005",
+      "raza": "Centauro",
+      "nombre": "Centauro Salvaje",
+      "interna": 33,
+      "global": 3.3,
+      "inicial": true
+    },
+    {
+      "id": "CEN-006",
+      "raza": "Centauro",
+      "nombre": "Centauro Salvaje del Mazo",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "CEN-007",
+      "raza": "Centauro",
+      "nombre": "Centauro de Ares",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "CEN-008",
+      "raza": "Centauro",
+      "nombre": "Centauro de Dioniso",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "CEN-009",
+      "raza": "Centauro",
+      "nombre": "Centauro Chipriota de Dioniso",
+      "interna": 1,
+      "global": 0.1,
+      "inicial": true
+    },
+    {
+      "id": "CEN-010",
+      "raza": "Centauro",
+      "nombre": "Centáuride Arquera",
+      "interna": 30,
+      "global": 3,
+      "inicial": true
+    },
+    {
+      "id": "CEN-011",
+      "raza": "Centauro",
+      "nombre": "Centáuride Amazona",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "SAT-002",
+      "raza": "Sátiro",
+      "nombre": "Sátiro Pastor",
+      "interna": 15,
+      "global": 3,
+      "inicial": true
+    },
+    {
+      "id": "SAT-003",
+      "raza": "Sátiro",
+      "nombre": "Sátiro Cazador",
+      "interna": 15,
+      "global": 3,
+      "inicial": true
+    },
+    {
+      "id": "SAT-004",
+      "raza": "Sátiro",
+      "nombre": "Sátiro del Desfogue",
+      "interna": 20,
+      "global": 4,
+      "inicial": true
+    },
+    {
+      "id": "SAT-005",
+      "raza": "Sátiro",
+      "nombre": "Sátiro Dionisíaco",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "SAT-006",
+      "raza": "Sátiro",
+      "nombre": "Sátiro de Dioniso",
+      "interna": 25,
+      "global": 5,
+      "inicial": true
+    },
+    {
+      "id": "SAT-007",
+      "raza": "Sátiro",
+      "nombre": "Sileno",
+      "interna": 1,
+      "global": 0.2,
+      "inicial": true
+    },
+    {
+      "id": "SAT-008",
+      "raza": "Sátiro",
+      "nombre": "Sátiro Arcaico",
+      "interna": 4,
+      "global": 0.8,
+      "inicial": true
+    },
+    {
+      "id": "NIN-047",
+      "raza": "Ninfa",
+      "nombre": "Ninfa Dionisíaca",
+      "interna": 1,
+      "global": 0.2,
+      "inicial": true
+    },
+    {
+      "id": "NIN-048",
+      "raza": "Ninfa",
+      "nombre": "Náyade Princesa",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-049",
+      "raza": "Ninfa",
+      "nombre": "Oréade Princesa",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-050",
+      "raza": "Ninfa",
+      "nombre": "Oréade Sacerdotisa",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-051",
+      "raza": "Ninfa",
+      "nombre": "Náyade Sacerdotisa",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-052",
+      "raza": "Ninfa",
+      "nombre": "Náyade Maldecida en Sirena",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-053",
+      "raza": "Ninfa",
+      "nombre": "Oréade del León",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "NIN-054",
+      "raza": "Ninfa",
+      "nombre": "Oréade Mutada en Oso",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    },
+    {
+      "id": "GIG-003",
+      "raza": "Gigante",
+      "nombre": "Semigiganta Amazona",
+      "interna": 0,
+      "global": 0,
+      "inicial": false
+    }
+  ]
+}
