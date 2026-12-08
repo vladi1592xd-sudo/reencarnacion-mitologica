@@ -1,0 +1,43 @@
+{
+  "estado": "borrador_no_activo",
+  "origen": "resumen histórico disponible; pendiente contraste con aprobación original",
+  "auditoria": {
+    "total": 5,
+    "reversibles": 0,
+    "irreversibles": 5,
+    "unicas": 5,
+    "idsValidos": true
+  },
+  "rutas": [
+    {
+      "origen": "SAT-001",
+      "destino": "SAT-005",
+      "reversible": false
+    },
+    {
+      "origen": "SAT-002",
+      "destino": "SAT-005",
+      "reversible": false
+    },
+    {
+      "origen": "SAT-003",
+      "destino": "SAT-005",
+      "reversible": false
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-005",
+      "reversible": false
+    },
+    {
+      "origen": "SAT-006",
+      "destino": "SAT-005",
+      "reversible": false
+    }
+  ],
+  "sinSalientes": [
+    "SAT-005",
+    "SAT-007",
+    "SAT-008"
+  ]
+}
