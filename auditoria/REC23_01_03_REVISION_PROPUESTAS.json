@@ -1,0 +1,2146 @@
+{
+  "fase": "REC23.01-03",
+  "estado": "REVISION_NO_APROBADA",
+  "entornos": [
+    "Ciudad",
+    "Pueblo",
+    "Campo",
+    "Pradera",
+    "Camino",
+    "Bosque",
+    "Montana",
+    "Cueva",
+    "Templo",
+    "Costa",
+    "Puerto",
+    "Isla",
+    "Ribera",
+    "Rio",
+    "Lago",
+    "Mar",
+    "Cielo",
+    "Inframundo"
+  ],
+  "personajes": [
+    {
+      "id": "HUM-027",
+      "nombre": "Aristócrata Griego",
+      "temperamento": "Neutral",
+      "afinidad": [
+        10,
+        7,
+        4,
+        4,
+        7,
+        4,
+        4,
+        1,
+        7,
+        4,
+        7,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 3,
+      "voluntad": 8,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-028",
+      "nombre": "Comandante Militar",
+      "temperamento": "Desconfiado",
+      "afinidad": [
+        7,
+        7,
+        4,
+        4,
+        10,
+        4,
+        4,
+        1,
+        7,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 6,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-029",
+      "nombre": "General Griego",
+      "temperamento": "Neutral",
+      "afinidad": [
+        10,
+        7,
+        4,
+        4,
+        7,
+        4,
+        4,
+        1,
+        7,
+        4,
+        7,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 7,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-030",
+      "nombre": "Rey Sabio",
+      "temperamento": "Pacífico",
+      "afinidad": [
+        10,
+        7,
+        4,
+        4,
+        7,
+        4,
+        4,
+        1,
+        10,
+        4,
+        7,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 4,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-031",
+      "nombre": "Aedo Griego",
+      "temperamento": "Amistoso",
+      "afinidad": [
+        10,
+        7,
+        4,
+        7,
+        7,
+        4,
+        7,
+        1,
+        7,
+        4,
+        7,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 2,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-032",
+      "nombre": "Profeta Iluminado",
+      "temperamento": "Pacífico",
+      "afinidad": [
+        7,
+        4,
+        7,
+        4,
+        7,
+        4,
+        4,
+        7,
+        10,
+        4,
+        7,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 2,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-033",
+      "nombre": "Guerrero del Hacha",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        4,
+        4,
+        7,
+        7,
+        10,
+        7,
+        7,
+        4,
+        1,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 9,
+      "voluntad": 7,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-034",
+      "nombre": "Guerrero Bestial",
+      "temperamento": "Violento",
+      "afinidad": [
+        1,
+        1,
+        4,
+        4,
+        7,
+        10,
+        7,
+        7,
+        4,
+        1,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 10,
+      "voluntad": 8,
+      "observaciones": [
+        "Confirmar conducta extrema; ferocidad no determina temperamento"
+      ]
+    },
+    {
+      "id": "HUM-035",
+      "nombre": "Terrano de Gea",
+      "temperamento": "Territorial",
+      "afinidad": [
+        4,
+        4,
+        7,
+        7,
+        4,
+        7,
+        10,
+        10,
+        7,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 6,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-036",
+      "nombre": "Mirmidón",
+      "temperamento": "Territorial",
+      "afinidad": [
+        7,
+        7,
+        4,
+        4,
+        10,
+        7,
+        7,
+        4,
+        7,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 8,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-037",
+      "nombre": "Lápita",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        4,
+        4,
+        7,
+        7,
+        10,
+        7,
+        7,
+        4,
+        1,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 9,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-038",
+      "nombre": "Héroe Mortal",
+      "temperamento": "Neutral",
+      "afinidad": [
+        7,
+        7,
+        4,
+        7,
+        10,
+        7,
+        7,
+        4,
+        7,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 8,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-039",
+      "nombre": "Héroe del Río",
+      "temperamento": "Territorial",
+      "afinidad": [
+        4,
+        4,
+        7,
+        7,
+        4,
+        7,
+        4,
+        1,
+        7,
+        7,
+        4,
+        7,
+        10,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre",
+        "Acuático"
+      ],
+      "ferocidad": 7,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-040",
+      "nombre": "Héroe de Dioniso",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        4,
+        4,
+        7,
+        7,
+        10,
+        7,
+        7,
+        4,
+        7,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 10,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-041",
+      "nombre": "Sacerdote Semidiós de Dioniso",
+      "temperamento": "Neutral",
+      "afinidad": [
+        7,
+        7,
+        4,
+        7,
+        4,
+        7,
+        4,
+        7,
+        10,
+        4,
+        7,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 6,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-042",
+      "nombre": "Músico Semidiós",
+      "temperamento": "Amistoso",
+      "afinidad": [
+        10,
+        7,
+        4,
+        7,
+        7,
+        4,
+        7,
+        1,
+        7,
+        4,
+        7,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 3,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-043",
+      "nombre": "Princesa Boréada",
+      "temperamento": "Neutral",
+      "afinidad": [
+        10,
+        7,
+        4,
+        4,
+        7,
+        4,
+        4,
+        1,
+        7,
+        4,
+        7,
+        4,
+        4,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "habitat": [
+        "Tierra",
+        "Cielo"
+      ],
+      "alcance": [
+        "Terrestre",
+        "Cielo"
+      ],
+      "ferocidad": 5,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-044",
+      "nombre": "Princesa Hechicera",
+      "temperamento": "Desconfiado",
+      "afinidad": [
+        7,
+        7,
+        4,
+        4,
+        7,
+        4,
+        7,
+        7,
+        10,
+        4,
+        7,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 5,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-045",
+      "nombre": "Ménade",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        1,
+        1,
+        4,
+        7,
+        10,
+        7,
+        7,
+        4,
+        7,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 9,
+      "voluntad": 8,
+      "observaciones": []
+    },
+    {
+      "id": "HUM-046",
+      "nombre": "Ménade del Leopardo",
+      "temperamento": "Violento",
+      "afinidad": [
+        1,
+        1,
+        4,
+        7,
+        10,
+        10,
+        7,
+        4,
+        7,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 10,
+      "voluntad": 8,
+      "observaciones": [
+        "Confirmar conducta extrema; ferocidad no determina temperamento"
+      ]
+    },
+    {
+      "id": "HUM-047",
+      "nombre": "Ménade Mutada",
+      "temperamento": "Rabioso",
+      "afinidad": [
+        1,
+        1,
+        4,
+        4,
+        10,
+        10,
+        7,
+        7,
+        4,
+        1,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 10,
+      "voluntad": 8,
+      "observaciones": [
+        "Confirmar conducta extrema; ferocidad no determina temperamento"
+      ]
+    },
+    {
+      "id": "HUM-049",
+      "nombre": "Bruja Tesálica",
+      "temperamento": "Desconfiado",
+      "afinidad": [
+        1,
+        1,
+        4,
+        4,
+        7,
+        10,
+        7,
+        7,
+        10,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 6,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-002",
+      "nombre": "Amazona Arquera",
+      "temperamento": "Territorial",
+      "afinidad": [
+        4,
+        7,
+        7,
+        7,
+        7,
+        10,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre",
+        "Cielo"
+      ],
+      "ferocidad": 6,
+      "voluntad": 7,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-003",
+      "nombre": "Amazona Jinete",
+      "temperamento": "Territorial",
+      "afinidad": [
+        4,
+        7,
+        7,
+        10,
+        7,
+        7,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 7,
+      "voluntad": 8,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-004",
+      "nombre": "Amazona Luchadora",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        4,
+        7,
+        7,
+        10,
+        7,
+        7,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 6,
+      "voluntad": 7,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-005",
+      "nombre": "Amazona Herrera",
+      "temperamento": "Neutral",
+      "afinidad": [
+        4,
+        10,
+        7,
+        7,
+        7,
+        7,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 5,
+      "voluntad": 7,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-006",
+      "nombre": "Amazona Sacerdotisa",
+      "temperamento": "Pacífico",
+      "afinidad": [
+        4,
+        7,
+        7,
+        7,
+        7,
+        7,
+        4,
+        2,
+        10,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 3,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-007",
+      "nombre": "Amazona Chamán",
+      "temperamento": "Territorial",
+      "afinidad": [
+        4,
+        7,
+        7,
+        7,
+        7,
+        10,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 6,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-008",
+      "nombre": "Amazona Hechicera",
+      "temperamento": "Desconfiado",
+      "afinidad": [
+        4,
+        7,
+        7,
+        7,
+        7,
+        7,
+        4,
+        2,
+        10,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 5,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-009",
+      "nombre": "Amazona Oráculo",
+      "temperamento": "Pacífico",
+      "afinidad": [
+        4,
+        7,
+        7,
+        7,
+        7,
+        7,
+        4,
+        2,
+        10,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 3,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-010",
+      "nombre": "Amazona Comandante",
+      "temperamento": "Desconfiado",
+      "afinidad": [
+        4,
+        7,
+        7,
+        7,
+        10,
+        7,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 8,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-011",
+      "nombre": "Amazona Princesa",
+      "temperamento": "Neutral",
+      "afinidad": [
+        4,
+        10,
+        7,
+        7,
+        7,
+        7,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 7,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-012",
+      "nombre": "Amazona Reina",
+      "temperamento": "Territorial",
+      "afinidad": [
+        4,
+        10,
+        7,
+        7,
+        7,
+        7,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 8,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "AMA-013",
+      "nombre": "Amazona Heroína",
+      "temperamento": "Neutral",
+      "afinidad": [
+        4,
+        7,
+        7,
+        7,
+        10,
+        7,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 9,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "NIN-047",
+      "nombre": "Ninfa Dionisíaca",
+      "temperamento": "Neutral",
+      "afinidad": [
+        4,
+        7,
+        7,
+        7,
+        7,
+        10,
+        4,
+        2,
+        10,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 9,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "NIN-048",
+      "nombre": "Náyade Princesa",
+      "temperamento": "Neutral",
+      "afinidad": [
+        2,
+        4,
+        4,
+        4,
+        2,
+        7,
+        4,
+        2,
+        7,
+        7,
+        4,
+        7,
+        10,
+        10,
+        10,
+        4,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra",
+        "Agua"
+      ],
+      "alcance": [
+        "Terrestre",
+        "Acuático"
+      ],
+      "ferocidad": 4,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "NIN-049",
+      "nombre": "Oréade Princesa",
+      "temperamento": "Territorial",
+      "afinidad": [
+        2,
+        4,
+        4,
+        7,
+        4,
+        7,
+        10,
+        7,
+        7,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 5,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "NIN-050",
+      "nombre": "Oréade Sacerdotisa",
+      "temperamento": "Pacífico",
+      "afinidad": [
+        2,
+        4,
+        4,
+        7,
+        4,
+        7,
+        10,
+        7,
+        10,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 3,
+      "voluntad": 8,
+      "observaciones": []
+    },
+    {
+      "id": "NIN-051",
+      "nombre": "Náyade Sacerdotisa",
+      "temperamento": "Pacífico",
+      "afinidad": [
+        2,
+        4,
+        4,
+        4,
+        2,
+        7,
+        4,
+        2,
+        10,
+        7,
+        4,
+        7,
+        10,
+        10,
+        10,
+        4,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra",
+        "Agua"
+      ],
+      "alcance": [
+        "Terrestre",
+        "Acuático"
+      ],
+      "ferocidad": 3,
+      "voluntad": 8,
+      "observaciones": []
+    },
+    {
+      "id": "NIN-052",
+      "nombre": "Náyade Maldecida en Sirena",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        4,
+        1,
+        10,
+        4,
+        7,
+        4,
+        7,
+        7,
+        10,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra",
+        "Agua"
+      ],
+      "alcance": [
+        "Terrestre",
+        "Acuático"
+      ],
+      "ferocidad": 9,
+      "voluntad": 8,
+      "observaciones": []
+    },
+    {
+      "id": "NIN-053",
+      "nombre": "Oréade del León",
+      "temperamento": "Territorial",
+      "afinidad": [
+        1,
+        2,
+        4,
+        7,
+        4,
+        7,
+        10,
+        7,
+        4,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 9,
+      "voluntad": 8,
+      "observaciones": []
+    },
+    {
+      "id": "NIN-054",
+      "nombre": "Oréade Mutada en Oso",
+      "temperamento": "Violento",
+      "afinidad": [
+        0,
+        1,
+        2,
+        4,
+        2,
+        10,
+        10,
+        7,
+        2,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 10,
+      "voluntad": 8,
+      "observaciones": [
+        "Confirmar conducta extrema; ferocidad no determina temperamento"
+      ]
+    },
+    {
+      "id": "CEN-002",
+      "nombre": "Centauro Arquero",
+      "temperamento": "Territorial",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        7,
+        10,
+        7,
+        2,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre",
+        "Cielo"
+      ],
+      "ferocidad": 6,
+      "voluntad": 7,
+      "observaciones": []
+    },
+    {
+      "id": "CEN-003",
+      "nombre": "Centauro Cazador",
+      "temperamento": "Territorial",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        7,
+        10,
+        7,
+        2,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 7,
+      "voluntad": 7,
+      "observaciones": []
+    },
+    {
+      "id": "CEN-004",
+      "nombre": "Centauro Campeón",
+      "temperamento": "Neutral",
+      "afinidad": [
+        2,
+        4,
+        7,
+        10,
+        7,
+        7,
+        7,
+        2,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 8,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "CEN-005",
+      "nombre": "Centauro Salvaje",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        7,
+        10,
+        7,
+        2,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 9,
+      "voluntad": 6,
+      "observaciones": []
+    },
+    {
+      "id": "CEN-006",
+      "nombre": "Centauro Salvaje del Mazo",
+      "temperamento": "Violento",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        7,
+        7,
+        10,
+        2,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 10,
+      "voluntad": 7,
+      "observaciones": [
+        "Confirmar conducta extrema; ferocidad no determina temperamento"
+      ]
+    },
+    {
+      "id": "CEN-007",
+      "nombre": "Centauro de Ares",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        2,
+        4,
+        7,
+        10,
+        7,
+        7,
+        7,
+        2,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 10,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "CEN-008",
+      "nombre": "Centauro de Dioniso",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        7,
+        10,
+        7,
+        2,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 9,
+      "voluntad": 8,
+      "observaciones": []
+    },
+    {
+      "id": "CEN-009",
+      "nombre": "Centauro Chipriota de Dioniso",
+      "temperamento": "Neutral",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        7,
+        7,
+        7,
+        2,
+        4,
+        2,
+        1,
+        10,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 10,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "CEN-010",
+      "nombre": "Centáuride Arquera",
+      "temperamento": "Territorial",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        7,
+        10,
+        7,
+        2,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre",
+        "Cielo"
+      ],
+      "ferocidad": 5,
+      "voluntad": 7,
+      "observaciones": []
+    },
+    {
+      "id": "CEN-011",
+      "nombre": "Centáuride Amazona",
+      "temperamento": "Territorial",
+      "afinidad": [
+        2,
+        4,
+        7,
+        10,
+        7,
+        7,
+        7,
+        2,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 8,
+      "voluntad": 9,
+      "observaciones": []
+    },
+    {
+      "id": "SAT-002",
+      "nombre": "Sátiro Pastor",
+      "temperamento": "Amistoso",
+      "afinidad": [
+        2,
+        4,
+        7,
+        10,
+        4,
+        7,
+        7,
+        4,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 4,
+      "voluntad": 6,
+      "observaciones": []
+    },
+    {
+      "id": "SAT-003",
+      "nombre": "Sátiro Cazador",
+      "temperamento": "Territorial",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        4,
+        10,
+        7,
+        4,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 6,
+      "voluntad": 7,
+      "observaciones": []
+    },
+    {
+      "id": "SAT-004",
+      "nombre": "Sátiro del Desfogue",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        4,
+        10,
+        7,
+        4,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 9,
+      "voluntad": 6,
+      "observaciones": []
+    },
+    {
+      "id": "SAT-005",
+      "nombre": "Sátiro Dionisíaco",
+      "temperamento": "Agresivo",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        4,
+        10,
+        7,
+        4,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 10,
+      "voluntad": 8,
+      "observaciones": []
+    },
+    {
+      "id": "SAT-006",
+      "nombre": "Sátiro de Dioniso",
+      "temperamento": "Neutral",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        4,
+        10,
+        7,
+        4,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 7,
+      "voluntad": 7,
+      "observaciones": []
+    },
+    {
+      "id": "SAT-007",
+      "nombre": "Sileno",
+      "temperamento": "Pacífico",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        4,
+        10,
+        7,
+        4,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 3,
+      "voluntad": 10,
+      "observaciones": []
+    },
+    {
+      "id": "SAT-008",
+      "nombre": "Sátiro Arcaico",
+      "temperamento": "Violento",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        4,
+        7,
+        10,
+        4,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 8,
+      "voluntad": 8,
+      "observaciones": [
+        "Confirmar conducta extrema; ferocidad no determina temperamento"
+      ]
+    },
+    {
+      "id": "GIG-003",
+      "nombre": "Semigiganta Amazona",
+      "temperamento": "Territorial",
+      "afinidad": [
+        2,
+        4,
+        7,
+        7,
+        4,
+        7,
+        10,
+        7,
+        4,
+        2,
+        1,
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "habitat": [
+        "Tierra"
+      ],
+      "alcance": [
+        "Terrestre"
+      ],
+      "ferocidad": 9,
+      "voluntad": 9,
+      "observaciones": []
+    }
+  ],
+  "matricesIdenticas": [
+    [
+      "HUM-027",
+      "HUM-029"
+    ],
+    [
+      "HUM-031",
+      "HUM-042"
+    ],
+    [
+      "HUM-033",
+      "HUM-037"
+    ],
+    [
+      "AMA-002",
+      "AMA-007"
+    ],
+    [
+      "AMA-003",
+      "AMA-004"
+    ],
+    [
+      "AMA-005",
+      "AMA-011",
+      "AMA-012"
+    ],
+    [
+      "AMA-006",
+      "AMA-008",
+      "AMA-009"
+    ],
+    [
+      "AMA-010",
+      "AMA-013"
+    ],
+    [
+      "CEN-002",
+      "CEN-003",
+      "CEN-005",
+      "CEN-008",
+      "CEN-010"
+    ],
+    [
+      "CEN-004",
+      "CEN-007",
+      "CEN-011"
+    ],
+    [
+      "SAT-003",
+      "SAT-004",
+      "SAT-005",
+      "SAT-006",
+      "SAT-007"
+    ]
+  ],
+  "nota": "No modificar propuestas automáticamente; revisar similitudes y compatibilidad; aprobación explícita requerida."
+}
