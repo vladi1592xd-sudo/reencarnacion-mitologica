@@ -1,0 +1,82 @@
+{
+  "estado": "propuesta_no_activa",
+  "fuentes": [
+    {
+      "path": "datos/conversiones-maestro.json",
+      "sha": "e65b13abb8dda0e9255d826d58e3dd5266866058"
+    },
+    {
+      "path": "datos/catalogo-maestro-integrado-borrador.json",
+      "sha": "4b6ba00374a8f3a6d83b30ae800db9418b3c4b9a"
+    },
+    {
+      "path": "index.html",
+      "sha": "66cfe8b281edd860f740badbf3d59202712fd073"
+    }
+  ],
+  "reglas": {
+    "identidadNacimiento": {
+      "inmutables": [
+        "idNacimiento",
+        "raza",
+        "genero",
+        "ascendencia",
+        "subrazaOriginal"
+      ],
+      "subrazaActual": "conservar salvo excepción explícitamente autorizada"
+    },
+    "configuracionActual": {
+      "actualizar": [
+        "idActual",
+        "ocupacion",
+        "sprites",
+        "habitat",
+        "alcance",
+        "clasificacionDano",
+        "subtiposDano",
+        "tiposDano"
+      ],
+      "atributos": "usar los 15 valores base del destino sin sumar bases; modificadores hereditarios y progreso solo mediante reglas aprobadas, pendientes de definición",
+      "special": "separar hereditarias y ocupacionales; clasificación pendiente"
+    },
+    "progreso": {
+      "conservar": [
+        "inventario",
+        "experiencia_si_existe",
+        "victorias",
+        "victoriasConAsesinato",
+        "huidas",
+        "peleasRechazadas"
+      ],
+      "salud": "propuesta: conservar proporción de salud sin curación gratuita"
+    },
+    "reversibilidad": {
+      "reversible": "retornar al origen efectivo de la conversión, no a cualquier origen del catálogo",
+      "irreversible": "establecer nueva frontera de retorno; conservar historial",
+      "historial": "registrar origen, destino, tipo y fecha"
+    },
+    "precondiciones": [
+      "ruta individual aprobada",
+      "destino activo",
+      "fuera de combate",
+      "confirmación explícita para irreversible"
+    ],
+    "transaccion": "validar antes de aplicar; persistir conjuntamente; revertir ante error"
+  },
+  "bloqueos": [
+    "159 rutas pendientes de contraste normativo individual",
+    "10 diferencias conocidas de subraza; campos nulos impiden auditoría completa",
+    "reglas de modificadores hereditarios pendientes",
+    "no se ha implementado ni probado el motor"
+  ],
+  "pruebasPropuestas": [
+    "retorno reversible al origen efectivo",
+    "rechazo de retorno irreversible",
+    "conservar ascendencia de AMA-013",
+    "conservar contadores e inventario",
+    "cambio de sprites",
+    "rechazar ruta inexistente",
+    "rechazar destino reservado",
+    "persistencia y rollback"
+  ]
+}
