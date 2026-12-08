@@ -22,7 +22,7 @@
       "sha": "90c7425347d30fc2aafdfcb0bb02b37f480e3eec"
     }
   ],
-  "catalogoSha": "0e72cacc1befdc0a75c5102d3829c2f4bea3ecc9",
+  "catalogoSha": "975cc8208d68f0a9cc806560b5d7fca29c4f7267",
   "auditoria": {
     "total": 159,
     "reversibles": 86,
@@ -775,7 +775,7 @@
       "tipo": "directa",
       "conservarAscendencia": null,
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-004",
@@ -784,7 +784,7 @@
       "tipo": "directa",
       "conservarAscendencia": null,
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-004",
@@ -793,7 +793,7 @@
       "tipo": "directa",
       "conservarAscendencia": null,
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-004",
@@ -802,7 +802,7 @@
       "tipo": "directa",
       "conservarAscendencia": null,
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-004",
@@ -811,7 +811,7 @@
       "tipo": "directa",
       "conservarAscendencia": null,
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-004",
@@ -820,7 +820,7 @@
       "tipo": "directa",
       "conservarAscendencia": null,
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-004",
@@ -829,7 +829,7 @@
       "tipo": "directa",
       "conservarAscendencia": null,
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-004",
@@ -838,7 +838,7 @@
       "tipo": "directa",
       "conservarAscendencia": null,
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-013",
@@ -847,7 +847,7 @@
       "tipo": "directa",
       "conservarAscendencia": "Semidiós",
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-013",
@@ -856,7 +856,7 @@
       "tipo": "directa",
       "conservarAscendencia": "Semidiós",
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-013",
@@ -865,7 +865,7 @@
       "tipo": "directa",
       "conservarAscendencia": "Semidiós",
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-013",
@@ -874,7 +874,7 @@
       "tipo": "directa",
       "conservarAscendencia": "Semidiós",
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-013",
@@ -883,7 +883,7 @@
       "tipo": "directa",
       "conservarAscendencia": "Semidiós",
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-013",
@@ -892,7 +892,7 @@
       "tipo": "directa",
       "conservarAscendencia": "Semidiós",
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-013",
@@ -901,7 +901,7 @@
       "tipo": "directa",
       "conservarAscendencia": "Semidiós",
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-011",
@@ -910,7 +910,7 @@
       "tipo": "secundaria",
       "conservarAscendencia": null,
       "fuente": "datos/conversiones-amazonas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-001",
