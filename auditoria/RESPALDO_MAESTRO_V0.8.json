@@ -212,6 +212,11 @@
       "path": "auditoria/REC24_03_06_CIERRE_FINAL.json",
       "sha": "3855189c31e7b09a6e8fd924074a5ecd76be7e13",
       "characters": 1468
+    },
+    {
+      "path": "auditoria/REC25_01_04_BRECHAS_RESPALDO.json",
+      "sha": "778d17154aec69e2d317d635fb348a15f5eddab8",
+      "characters": 487
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -226,6 +231,6 @@
     "validación visual y navegador",
     "respaldo autónomo local"
   ],
-  "fase": "REC24.06",
-  "estado": "INTEGRIDAD_REMOTA_VERIFICADA_RECONSTRUCCION_PARCIAL"
+  "fase": "REC25.04",
+  "estado": "REMOTO_VERIFICADO_LOCAL_DOCUMENTAL"
 }
