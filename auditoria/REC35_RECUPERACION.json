@@ -1,0 +1,39 @@
+{
+  "fase": "REC35.01-04",
+  "recuperados": [
+    "NIN-026",
+    "NIN-027",
+    "NIN-028",
+    "NIN-029",
+    "NIN-030",
+    "NIN-031",
+    "NIN-032",
+    "NIN-033",
+    "NIN-034",
+    "NIN-035",
+    "NIN-036",
+    "NIN-037",
+    "NIN-038",
+    "NIN-039",
+    "NIN-040",
+    "NIN-041",
+    "NIN-042",
+    "NIN-043",
+    "NIN-044",
+    "NIN-045",
+    "NIN-046"
+  ],
+  "vistas": [
+    "frontal",
+    "espalda"
+  ],
+  "nuevos": 42,
+  "local": 270,
+  "pendientes": 0,
+  "pngValidos": 270,
+  "rutasUnicas": 270,
+  "sha256Locales": 270,
+  "fuentesPreviasVerificadas": 52,
+  "estado": "RESPALDO_GRAFICO_COMPLETO",
+  "nota": "PNG locales; contraste SHA256 remoto, revisión visual, mapa y navegador pendientes."
+}
