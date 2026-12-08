@@ -1,0 +1,22 @@
+{
+  "fase": "REC31.01-04",
+  "recuperados": [
+    "HUM-030",
+    "HUM-031",
+    "AMA-005",
+    "AMA-006",
+    "NIN-049",
+    "NIN-050",
+    "CEN-003",
+    "SAT-003"
+  ],
+  "vistas": [
+    "frontal",
+    "espalda"
+  ],
+  "nuevos": 16,
+  "local": 104,
+  "pendientes": 166,
+  "estado": "PARCIAL",
+  "nota": "16 PNG verificados localmente a 512x512; SHA-256 local sin contraste remoto. PNG solo en respaldo local."
+}
