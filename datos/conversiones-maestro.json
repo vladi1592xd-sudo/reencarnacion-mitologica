@@ -1,0 +1,1258 @@
+{
+  "estado": "borrador_no_activo_pendiente_validacion_normativa",
+  "fuentes": [
+    {
+      "path": "datos/conversiones-humanos-maestro.json",
+      "sha": "854137dd891d6ffe96ba92565bfd534b216bc69d"
+    },
+    {
+      "path": "datos/conversiones-amazonas-maestro.json",
+      "sha": "4e35989e68129bcda595ba621fe5850ebb7e7e4c"
+    },
+    {
+      "path": "datos/conversiones-ninfas-maestro.json",
+      "sha": "434d55625ed2a5624653961b2b648b7ba058639a"
+    },
+    {
+      "path": "datos/conversiones-centauros-maestro.json",
+      "sha": "1f618c8f4b7b5f7db0be751f8151afbf8482d62f"
+    },
+    {
+      "path": "datos/conversiones-satiros-maestro.json",
+      "sha": "90c7425347d30fc2aafdfcb0bb02b37f480e3eec"
+    }
+  ],
+  "catalogoSha": "4b6ba00374a8f3a6d83b30ae800db9418b3c4b9a",
+  "auditoria": {
+    "total": 159,
+    "reversibles": 86,
+    "irreversibles": 73,
+    "unicas": 159,
+    "idsInvalidos": 0,
+    "autorutas": 0,
+    "cambiosRaza": 0,
+    "diferenciasIdentidad": 10,
+    "ciclosIrreversibles": 0
+  },
+  "diferenciasIdentidad": [
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-028",
+      "campos": [
+        "subraza"
+      ]
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-017",
+      "campos": [
+        "subraza"
+      ]
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-028",
+      "campos": [
+        "subraza"
+      ]
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-038",
+      "campos": [
+        "subraza"
+      ]
+    },
+    {
+      "origen": "HUM-039",
+      "destino": "HUM-030",
+      "campos": [
+        "subraza"
+      ]
+    },
+    {
+      "origen": "HUM-040",
+      "destino": "HUM-030",
+      "campos": [
+        "subraza"
+      ]
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-010",
+      "campos": [
+        "subraza"
+      ]
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-006",
+      "campos": [
+        "subraza"
+      ]
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-007",
+      "campos": [
+        "subraza"
+      ]
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-008",
+      "campos": [
+        "subraza"
+      ]
+    }
+  ],
+  "ciclosIrreversibles": [],
+  "nota": "La coincidencia de totales no demuestra aprobación histórica individual. No activar hasta resolver discrepancias y verificar fuentes originales. La reversibilidad se modela como arista bidireccional para detectar caminos de retorno.",
+  "rutas": [
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-004",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-005",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-006",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-007",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-008",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-009",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-010",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-011",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-012",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-013",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-014",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-015",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-017",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-018",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-019",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-020",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-021",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-033",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-016",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-022",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-031",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-034",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-036",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-037",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-038",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-004",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-005",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-006",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-007",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-008",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-009",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-010",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-011",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-012",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-013",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-014",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-015",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-017",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-018",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-019",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-020",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-021",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-033",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-016",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-022",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-031",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-034",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-036",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-037",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-038",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-004",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-005",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-006",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-007",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-008",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-009",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-010",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-011",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-012",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-013",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-014",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-015",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-017",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-018",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-019",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-020",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-021",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-033",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-016",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-022",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-031",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-034",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-036",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-037",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-038",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-009",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-028",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-030",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-038",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-045",
+      "destino": "HUM-046",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-045",
+      "destino": "HUM-047",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-023",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-028",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-042",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-039",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-040",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-041",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-017",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-028",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-038",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-035",
+      "destino": "HUM-030",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-028",
+      "destino": "HUM-029",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-039",
+      "destino": "HUM-030",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "HUM-040",
+      "destino": "HUM-030",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-001",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": null,
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-002",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": null,
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-003",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": null,
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-005",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": null,
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-010",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": null,
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-006",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": null,
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-007",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": null,
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-008",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": null,
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-010",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-006",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-007",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-008",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-009",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-011",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-012",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "AMA-011",
+      "destino": "AMA-012",
+      "reversible": false,
+      "tipo": "secundaria",
+      "conservarAscendencia": null,
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-002",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-007",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-009",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-010",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-003",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-004",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-005",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-006",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-008",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-011",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-015",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-017",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-013",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-014",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-016",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-018",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-019",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-020",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-048",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-051",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-052",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-021",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-022",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-023",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-024",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-027",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-028",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-053",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-026",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-049",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-050",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-054",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-029",
+      "destino": "NIN-030",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-029",
+      "destino": "NIN-031",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-032",
+      "destino": "NIN-033",
+      "reversible": true,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-032",
+      "destino": "NIN-034",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "NIN-035",
+      "destino": "NIN-036",
+      "reversible": false,
+      "fuente": "datos/conversiones-ninfas-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-001",
+      "reversible": true,
+      "fuente": "datos/conversiones-centauros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-002",
+      "reversible": true,
+      "fuente": "datos/conversiones-centauros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-004",
+      "reversible": false,
+      "fuente": "datos/conversiones-centauros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-007",
+      "reversible": false,
+      "fuente": "datos/conversiones-centauros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-008",
+      "reversible": false,
+      "fuente": "datos/conversiones-centauros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "CEN-005",
+      "destino": "CEN-006",
+      "reversible": true,
+      "fuente": "datos/conversiones-centauros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "CEN-010",
+      "destino": "CEN-011",
+      "reversible": false,
+      "fuente": "datos/conversiones-centauros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "SAT-001",
+      "destino": "SAT-005",
+      "reversible": false,
+      "fuente": "datos/conversiones-satiros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "SAT-002",
+      "destino": "SAT-005",
+      "reversible": false,
+      "fuente": "datos/conversiones-satiros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "SAT-003",
+      "destino": "SAT-005",
+      "reversible": false,
+      "fuente": "datos/conversiones-satiros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-005",
+      "reversible": false,
+      "fuente": "datos/conversiones-satiros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    },
+    {
+      "origen": "SAT-006",
+      "destino": "SAT-005",
+      "reversible": false,
+      "fuente": "datos/conversiones-satiros-maestro.json",
+      "estadoNormativo": "pendiente_contraste_original"
+    }
+  ]
+}
