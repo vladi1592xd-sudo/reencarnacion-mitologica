@@ -15,7 +15,7 @@
     },
     {
       "path": "datos/identidades-maestro-borrador.json",
-      "sha": "25d6c953389aea47af9c586f49cd78a5d3271151"
+      "sha": "658b43f38862f948fa2b68a9a559aa3bf5e6aea2"
     },
     {
       "path": "datos/habitats-alcances-maestro-borrador.json",
@@ -44,7 +44,7 @@
     "especialesPendientes": 60,
     "subrazasPendientes": 6,
     "ocupacionesPendientes": 0,
-    "generosPendientes": 60,
+    "generosPendientes": 0,
     "rarezasSinClasificar": 0,
     "conflictos": 22
   },
@@ -6030,7 +6030,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6096,7 +6096,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6162,7 +6162,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6225,7 +6225,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6288,7 +6288,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6354,7 +6354,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6420,7 +6420,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6484,7 +6484,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6551,7 +6551,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6617,7 +6617,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6683,7 +6683,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6749,7 +6749,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6817,7 +6817,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6885,7 +6885,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -6951,7 +6951,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -7018,7 +7018,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -7087,7 +7087,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7153,7 +7153,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7219,7 +7219,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7285,7 +7285,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7351,7 +7351,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7417,7 +7417,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7484,7 +7484,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7551,7 +7551,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7615,7 +7615,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7679,7 +7679,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7745,7 +7745,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7811,7 +7811,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7877,7 +7877,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -7943,7 +7943,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -8009,7 +8009,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -8077,7 +8077,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -8145,7 +8145,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -8213,7 +8213,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -8280,7 +8280,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -8346,7 +8346,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -8413,7 +8413,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -8477,7 +8477,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -8541,7 +8541,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -8609,7 +8609,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -8675,7 +8675,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -8741,7 +8741,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -8808,7 +8808,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -8875,7 +8875,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -8938,7 +8938,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -9004,7 +9004,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -9068,7 +9068,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -9134,7 +9134,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -9200,7 +9200,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -9266,7 +9266,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -9332,7 +9332,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Masculino",
       "personajeBaseId": null
     },
     {
@@ -9398,7 +9398,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -9467,7 +9467,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -9535,7 +9535,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -9603,7 +9603,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -9673,7 +9673,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -9746,7 +9746,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -9814,7 +9814,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -9882,7 +9882,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     },
     {
@@ -9948,7 +9948,7 @@
         "dano": "propuesta_pendiente_contraste",
         "descripcion": "propuesta_pendiente_contraste"
       },
-      "genero": null,
+      "genero": "Femenino",
       "personajeBaseId": null
     }
   ]
