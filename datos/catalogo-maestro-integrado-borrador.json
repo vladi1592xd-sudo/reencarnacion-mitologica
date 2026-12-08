@@ -41,7 +41,7 @@
     "spritesUnicos": 270,
     "probabilidadGlobal": 100,
     "iniciales": 44,
-    "especialesPendientes": 9,
+    "especialesPendientes": 1,
     "subrazasPendientes": 2,
     "ocupacionesPendientes": 0,
     "generosPendientes": 0,
@@ -9601,7 +9601,20 @@
         "Magia"
       ],
       "description": "Ninfa sacerdotisa dedicada a los misterios de Dioniso.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C16",
+          "name": "Influencia mental mediante éxtasis dionisíaco"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 1,
         "global": 0.2,
@@ -9670,7 +9683,24 @@
         "Magia"
       ],
       "description": "Princesa de las náyades, vinculada a los dominios acuáticos.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental: agua"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -9738,7 +9768,20 @@
         "Magia"
       ],
       "description": "Princesa de las oréades, vinculada a los montes.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental: tierra"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -9806,7 +9849,20 @@
         "Magia"
       ],
       "description": "Guardiana de los ritos sagrados de las montañas.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental: tierra"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -9876,7 +9932,24 @@
         "Magia"
       ],
       "description": "Sacerdotisa dedicada a los ritos de las aguas.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental: agua"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -9949,7 +10022,28 @@
         "Sonido"
       ],
       "description": "Náyade marcada por una maldición que altera su naturaleza en forma de sirena.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental: agua"
+        },
+        {
+          "code": "C16",
+          "name": "Influencia mental mediante canto"
+        },
+        {
+          "code": "C29",
+          "name": "Maldición de transformación en sirena"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -10017,7 +10111,16 @@
         "Tierra"
       ],
       "description": "Oréade que cabalga un león por los dominios montañosos.",
-      "special": null,
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental: tierra"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -10085,7 +10188,24 @@
         "Tierra"
       ],
       "description": "Oréade cuya transformación le confiere una apariencia de oso.",
-      "special": null,
+      "special": [
+        {
+          "code": "C01",
+          "name": "Fuerza sobrehumana asociada a la mutación"
+        },
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental: tierra"
+        },
+        {
+          "code": "C24",
+          "name": "Sentidos sobrehumanos asociada a la mutación"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
