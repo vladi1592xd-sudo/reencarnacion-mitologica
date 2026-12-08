@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {crearMotorConversiones} from './conversiones.mjs';
+import {convertirConConfiguracion} from './configuracion-conversion.mjs';
+import {guardarPartida,cargarPartida,importarLegado,CLAVE} from './persistencia.mjs';
+const personajes=['A','B','C'].map(id=>({id,raza:'Humano',genero:'M',subraza:'Mortal',ocupacion:id,sprites:{},habitat:[],alcance:[],clasificacionDano:'Físico',subtiposDano:[],tiposDano:[],rareza:'Común',attributes:Array(15).fill(5),total:75}));
+const motor=crearMotorConversiones(personajes,[{origen:'A',destino:'B',reversible:true},{origen:'B',destino:'C',reversible:false}]);
+const estado=()=>({id:'A',idActual:'A',idNacimiento:'A',raza:'Humano',alive:true,enCombate:false,combatHistory:{victories:8},shia:{bag:['objeto']},pilaRetorno:[],historialConversiones:[]});
+const fecha='2026-12-07T00:00:00Z';
+const cambiar=(s,i,opts={})=>convertirConConfiguracion(motor,s,personajes[i],{fecha,...opts});
+test('conversión y retorno conservan progreso',()=>{const s=estado(),b=cambiar(s,1);assert.equal(b.id,'B');assert.equal(b.idNacimiento,'A');assert.deepEqual(b.combatHistory,s.combatHistory);assert.deepEqual(b.shia,s.shia);assert.equal(s.id,'A');assert.equal(cambiar(b,0,{accion:'retornar'}).id,'A')});
+test('irreversible requiere confirmación y elimina retorno',()=>{const b=cambiar(estado(),1);assert.throws(()=>cambiar(b,2));const c=cambiar(b,2,{confirmarIrreversible:true});assert.equal(c.pilaRetorno.length,0);assert.equal(motor.opciones(c).length,0)});
+test('combate bloquea conversión',()=>assert.throws(()=>cambiar({...estado(),enCombate:true},1)));
+test('persistencia y migración no destructiva',()=>{const m=new Map(),storage={getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v)};const original=JSON.stringify(estado());m.set('legado',original);importarLegado(storage,'legado',personajes);const b=cambiar(cargarPartida(storage,personajes),1);guardarPartida(storage,b,personajes);assert.deepEqual(cargarPartida(storage,personajes),b);assert.equal(m.get('legado'),original);assert.throws(()=>importarLegado(storage,'legado',personajes));assert.ok(m.has(CLAVE))});
+test('error de almacenamiento no muta estado',()=>{const s=estado(),before=structuredClone(s);assert.throws(()=>guardarPartida({setItem(){throw Error('cuota')}},s,personajes));assert.deepEqual(s,before)});
