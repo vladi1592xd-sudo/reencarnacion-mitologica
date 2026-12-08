@@ -41,7 +41,7 @@
     "spritesUnicos": 270,
     "probabilidadGlobal": 100,
     "iniciales": 44,
-    "especialesPendientes": 60,
+    "especialesPendientes": 38,
     "subrazasPendientes": 2,
     "ocupacionesPendientes": 0,
     "generosPendientes": 0,
@@ -6016,7 +6016,7 @@
         "Corporal"
       ],
       "description": "Noble de las ciudades griegas, formado entre los deberes de su linaje y las disputas de poder.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 8,
         "global": 2.4,
@@ -6082,7 +6082,7 @@
         "Metal"
       ],
       "description": "Veterano que dirige a sus tropas mediante disciplina y conocimiento del campo de batalla.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -6148,7 +6148,7 @@
         "Metal"
       ],
       "description": "Estratega al frente de ejércitos, capaz de inspirar valor y organizar campañas.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -6211,7 +6211,7 @@
         "Corporal"
       ],
       "description": "Soberano que gobierna mediante la prudencia, la experiencia y el consejo.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -6274,7 +6274,7 @@
         "Corporal"
       ],
       "description": "Poeta itinerante que conserva las hazañas de héroes y dioses mediante sus cantos.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -6340,7 +6340,12 @@
         "Magia"
       ],
       "description": "Intérprete de presagios que busca comprender la voluntad divina.",
-      "special": null,
+      "special": [
+        {
+          "code": "C17",
+          "name": "Profecía"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 2,
         "global": 0.6,
@@ -6406,7 +6411,7 @@
         "Metal"
       ],
       "description": "Combatiente que confía en los golpes poderosos de su hacha.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -6470,7 +6475,7 @@
         "Corporal"
       ],
       "description": "Guerrero que adopta la ferocidad de las bestias como estilo de lucha.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -6537,7 +6542,12 @@
         "Magia"
       ],
       "description": "Devoto de Gea cuya identidad se vincula con la fuerza de la tierra.",
-      "special": null,
+      "special": [
+        {
+          "code": "C13",
+          "name": "Control elemental: tierra"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 2,
         "global": 0.6,
@@ -6603,7 +6613,7 @@
         "Metal"
       ],
       "description": "Combatiente asociado a la tradición guerrera de los mirmidones.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -6669,7 +6679,7 @@
         "Metal"
       ],
       "description": "Guerrero de tradición tesalia, heredero de las leyendas de los lápitas.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -6735,7 +6745,7 @@
         "Metal"
       ],
       "description": "Mortal que persigue la gloria mediante sus propias hazañas.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -6803,7 +6813,16 @@
         "Magia"
       ],
       "description": "Héroe vinculado a las aguas y a las leyendas de los ríos.",
-      "special": null,
+      "special": [
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental: agua"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -6871,7 +6890,12 @@
         "Magia"
       ],
       "description": "Héroe consagrado a Dioniso, marcado por el fervor de su culto.",
-      "special": null,
+      "special": [
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -6937,7 +6961,16 @@
         "Magia"
       ],
       "description": "Sacerdote de ascendencia divina dedicado a los misterios de Dioniso.",
-      "special": null,
+      "special": [
+        {
+          "code": "C16",
+          "name": "Control mental"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -7004,7 +7037,12 @@
         "Magia"
       ],
       "description": "Músico de ascendencia divina que cultiva el poder expresivo de la música.",
-      "special": null,
+      "special": [
+        {
+          "code": "C16",
+          "name": "Influencia mental mediante música"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -7073,7 +7111,20 @@
         "Magia"
       ],
       "description": "Princesa del linaje de los Boréadas, vinculada a los vientos.",
-      "special": null,
+      "special": [
+        {
+          "code": "C02",
+          "name": "Velocidad sobrehumana"
+        },
+        {
+          "code": "C08",
+          "name": "Vuelo"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental: viento"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 1,
         "global": 0.3,
@@ -7139,7 +7190,16 @@
         "Magia"
       ],
       "description": "Princesa instruida en los secretos de la hechicería.",
-      "special": null,
+      "special": [
+        {
+          "code": "C18",
+          "name": "Invocación"
+        },
+        {
+          "code": "C29",
+          "name": "Maldición"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 1,
         "global": 0.3,
@@ -7205,7 +7265,12 @@
         "Magia"
       ],
       "description": "Seguidora de Dioniso entregada al fervor de sus celebraciones.",
-      "special": null,
+      "special": [
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 5,
         "global": 1.5,
@@ -7271,7 +7336,12 @@
         "Corporal"
       ],
       "description": "Ménade cuya figura guerrera está asociada al leopardo.",
-      "special": null,
+      "special": [
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -7337,7 +7407,16 @@
         "Magia"
       ],
       "description": "Ménade transformada cuya apariencia refleja una naturaleza alterada.",
-      "special": null,
+      "special": [
+        {
+          "code": "C01",
+          "name": "Fuerza sobrehumana"
+        },
+        {
+          "code": "C24",
+          "name": "Sentidos sobrehumanos"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -7403,7 +7482,16 @@
         "Magia"
       ],
       "description": "Hechicera de Tesalia dedicada a los saberes ocultos.",
-      "special": null,
+      "special": [
+        {
+          "code": "C18",
+          "name": "Invocación"
+        },
+        {
+          "code": "C29",
+          "name": "Maldición"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 1,
         "global": 0.3,
@@ -9951,5 +10039,13 @@
       "genero": "Femenino",
       "personajeBaseId": null
     }
-  ]
+  ],
+  "reglasCaracteristicasEspeciales": {
+    "representan": "Capacidades extraordinarias, sobrenaturales o biológicas particulares",
+    "ascendenciaDivinaNoImplicaTodas": true,
+    "destrezaOrdinariaRepresentadaEnAtributos": true,
+    "noEquivalenNecesariamenteAHabilidadesActivas": true,
+    "noModificanAutomaticamenteAtributos": true,
+    "cardinalidad": "cero_o_mas"
+  }
 }
