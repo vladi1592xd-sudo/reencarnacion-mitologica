@@ -1,0 +1,677 @@
+{
+  "HUM-001": {
+    "key": "Humano_Cosecha",
+    "frontal": "1JrGT3RBJZDImD0VXekiaRbA58gWupe5g",
+    "espalda": "1Wk6yhQRPd_tqDoTxDnoiQpZHiOTrSiAC"
+  },
+  "HUM-002": {
+    "key": "Humano_Pastor",
+    "frontal": "1SBgnXOcnmB6IRDenqguO9-Fb8g-3CrRm",
+    "espalda": "1oi9qNS93IJ_dV7RL1V4qwc2IF4THXZuO"
+  },
+  "HUM-003": {
+    "key": "Humano_Pescador",
+    "frontal": "1HzCrRBFAk_Lej5q93fWh6VbHKNBgYksj",
+    "espalda": "15Oofez9wLU1Q9HUCrKAEweQjzAzaV9gw"
+  },
+  "HUM-004": {
+    "key": "Humano_Viajero",
+    "frontal": "16WveTVmURvN1wPfYWp_DHxouMkdOrJMF",
+    "espalda": "1RbxHYON4Jtp527r4MQ-4Pc99KXfS5msn"
+  },
+  "HUM-005": {
+    "key": "Humano_Mensajero",
+    "frontal": "1Rw2wEc8M2_rnI6-u3kzjFD24qMhfczJX",
+    "espalda": "1ALZMTiKEi3SpQ0mtg6zuW-b_w1ml48XH"
+  },
+  "HUM-006": {
+    "key": "Humano_Espada",
+    "frontal": "1Ejzb1sa4n0g7jdm_Lukl-Yw3AOoHH6mA",
+    "espalda": "105OZjOgtdAZRwocPVbtyvZ56qnbbf6NV"
+  },
+  "HUM-007": {
+    "key": "Humano_Lanza",
+    "frontal": "1Px1zUguMLtfTNW5c5gtSdggno36IrL08",
+    "espalda": "1gI-EpeGxa_uYbLS5Z6fwKmyYzHMxMZrV"
+  },
+  "HUM-008": {
+    "key": "Humano_Arco",
+    "frontal": "1yD5LEHdUPJwiHuTcbsQiTgD0ydQtKebS",
+    "espalda": "1yxRs3yhYwjDy-jfDXsSdvJwY_Y9zSKFp"
+  },
+  "HUM-009": {
+    "key": "Humano_Comerciante",
+    "frontal": "1GlIL_xn5SjjecTwmtEeMJeRIG6J9BdTu",
+    "espalda": "13_tGtPU1K4VZf0EeRYGazehvz8Cul8E-"
+  },
+  "HUM-010": {
+    "key": "Humano_Musico",
+    "frontal": "1upQJ4rU84Gw4MOpX6omHiiBp-UfHC8fT",
+    "espalda": "1xN9M3irxNGa5Wh_KHQN3rUzOVIOl3icX"
+  },
+  "HUM-011": {
+    "key": "Humano_Herrero",
+    "frontal": "1goijbPgK6Yw-hbD4VDno_en_QdDoEeEI",
+    "espalda": "1cR8p36tAEjrCWDjY04q4lc2RPg-4f5vq"
+  },
+  "HUM-012": {
+    "key": "Humano_Luchador",
+    "frontal": "1a74JgHDNDreJoCDsQQTDUnLzzok9wzoh",
+    "espalda": "1DNO8MXFhFrVsPkoXRXjBYzUgqC86lTNW"
+  },
+  "HUM-013": {
+    "key": "Humano_Ladron",
+    "frontal": "1L2Qawz_vty6s-llm490JYFoP7Ns-wYbG",
+    "espalda": "1PN-10p_bJTcHgIR42X_KJKLTCNwZbP1J"
+  },
+  "HUM-014": {
+    "key": "Humano_Atleta",
+    "frontal": "1Y2Ixxc370OfmKlqm7OSEotYd8Es8qupE",
+    "espalda": "1SJ1j2p0zcFfYnM4nzGSPSmrU6p2151Zp"
+  },
+  "HUM-015": {
+    "key": "Humano_Pirata",
+    "frontal": "1QhQzeWVoO8ffirIi1bMDYP3Ivoi4GSg_",
+    "espalda": "1pg93qs-cnB1L9Y_siQ61zeg5OjBQX9mI"
+  },
+  "HUM-016": {
+    "key": "Humano_Sacerdote",
+    "frontal": "16JYN5tRaWK-aAdr6r6VgB-tb9L1NIm9Y",
+    "espalda": "1Ss_CCfLWzxslBACtI_NzWNQ-ELaabdFX"
+  },
+  "HUM-017": {
+    "key": "Humano_Hoplita",
+    "frontal": "129MJk4ze1gEw1DTLqx4rKSj1ozYFlO4S",
+    "espalda": "147BRFnFgRQ4NKEYjNeEF0jq4MuFLpuxP"
+  },
+  "HUM-018": {
+    "key": "Humano_Tridente",
+    "frontal": "1I74w8Ny5wp0mLMUHTUzVOibPg7Ot7Y5G",
+    "espalda": "19v7-fMxJTnZLLQckZVfU5Yq_qfdehtnI"
+  },
+  "HUM-019": {
+    "key": "Humano_Jinete_Caballo",
+    "frontal": "19yDqz-xcioTW0WNJEy5TZ6i-ohTRXRq3",
+    "espalda": "1LGFwvOE_35KV5EDy4OtOOMIaBlZcD7WB"
+  },
+  "HUM-020": {
+    "key": "Humano_Medico",
+    "frontal": "1Whf4ulSid4E6Jwxv-aKqU76MaIOf0vLt",
+    "espalda": "1aCkCtjbJpMSUcqUPu7gSQ31BWgQwOadd"
+  },
+  "HUM-021": {
+    "key": "Humano_Asesino",
+    "frontal": "1ZmhW-fduVOypXNsuRj68snxA6qsEltm1",
+    "espalda": "1YG_Aljn8JVWuN82k9HwnXbl7bGbnXThD"
+  },
+  "HUM-022": {
+    "key": "Humano_Oniromante",
+    "frontal": "1BzRVCHdHd7kdKBG6A94l5NnZyXh96vB5",
+    "espalda": "1VF400-2teoJB4sedSs54o6Mp1J9kNAve"
+  },
+  "HUM-023": {
+    "key": "Humano_Jinete_Toro",
+    "frontal": "17G7ZnlKAyVDvfZb1jmD6VyueeNMNSmh0",
+    "espalda": "17JRnQBvyWLaR9H3ceDpZp8ap6WcvE-Eq"
+  },
+  "HUM-024": {
+    "key": "Humano_Heraclida",
+    "frontal": "1rsEtUKJm9T25dvrNE74TmAARFFa5omFf",
+    "espalda": "1DyQTcjMTjxNC68he2d38YYoQsLJqvo7c"
+  },
+  "HUM-025": {
+    "key": "Humano_Heroe",
+    "frontal": "1twe6XtqQmIJiL3joC0C4mn-0pq_y8CiH",
+    "espalda": "1M2PTZhbC97KrxkhWh6yDVfnzvAVZXT-g"
+  },
+  "HUM-026": {
+    "key": "Humano_Boreada",
+    "frontal": "1vdJRvx3tr901Od1FJbdgtZRWKX4tAdfC",
+    "espalda": "1WPQBG3VRGcaI8vgcZc7Yi3QeWxKVBSs4"
+  },
+  "AMA-001": {
+    "key": "Amazona_Espada",
+    "frontal": "14Sx_8DaZlMs6fjmZMTl8hAfzX5Mh3reK",
+    "espalda": "10OrJCSmoyrwF3fUISMGYalNMO1S0aMc2"
+  },
+  "NIN-001": {
+    "key": "Ninfa_Driade_Bosque",
+    "frontal": "1r9YFRbhCRZPHGe78HwpWNc9AAmKCESha",
+    "espalda": "13wSVwnzRvPS25ET_-FY-To6rDcoQwXkj"
+  },
+  "NIN-002": {
+    "key": "Ninfa_Driade_Cazadora",
+    "frontal": "1Qvugnzz3-jY0bDkolMkPjqeEd6LT0_9b",
+    "espalda": "1skliDuQHULzJf3b7k5hQSRvd9gma6MJt"
+  },
+  "NIN-003": {
+    "key": "Ninfa_Driade_Dioniso",
+    "frontal": "1IYFHr2TfcoD9V74wqTbfvCUkXm8hP65A",
+    "espalda": "1jEiKEgn7iTpvk2_NDSWmhkEAu33V_Amg"
+  },
+  "NIN-004": {
+    "key": "Ninfa_Driade_Amazona",
+    "frontal": "1ZlrEVNIDQtKFs-2i5GX3qNz9q18c6_rR",
+    "espalda": "1RqIJBr9C8ImsfB2H-4eIwYx5e-gRFid1"
+  },
+  "NIN-005": {
+    "key": "Ninfa_Driade_Sacerdotisa",
+    "frontal": "1LcVkFGvCa3OdYAvzqi42wVGMJQHxkz_T",
+    "espalda": "17clh2KxV6bBgEOcpuR3s5tgp2tDooAos"
+  },
+  "NIN-006": {
+    "key": "Ninfa_Driade_Hechicera",
+    "frontal": "1iCSW1NzXoEmOeKGQ3m4vmbRd6o4yMDKm",
+    "espalda": "1b4nz07HXnsuQo_SPB18V2-hxjILT1nT1"
+  },
+  "NIN-007": {
+    "key": "Ninfa_Driade_Centinela",
+    "frontal": "1Te4quOnE6194wp67coYUXBs2klBFsCIy",
+    "espalda": "1PMwzTuZve3lyNxNa4ecmWjmTzoEs6J6r"
+  },
+  "NIN-008": {
+    "key": "Ninfa_Driade_Artemisa",
+    "frontal": "1zuuZbmehpIQiDcus3wz9guRdRPj25BWy",
+    "espalda": "10S2hf1vNZbmn743aum-I_WvNrLaNCm5-"
+  },
+  "NIN-009": {
+    "key": "Ninfa_Driade_Lince",
+    "frontal": "1xh_IGuFeXHTflHsR266-nfUnUDUYOwIS",
+    "espalda": "1P0RCRV1cNF96EGWDtFBN7PsDXAgni1Fa"
+  },
+  "NIN-010": {
+    "key": "Ninfa_Driade_Ciervo",
+    "frontal": "1aPi8r4hqrmK0_4TNOQQsnDYttcqUd9Av",
+    "espalda": "1oHATlgkd05TthiBVp0wfIljqyFJqovcs"
+  },
+  "NIN-011": {
+    "key": "Ninfa_Driade_Princesa",
+    "frontal": "1mQkVpduuJK7n4X4IwqaQymrGzVO_Ja0c",
+    "espalda": "1Pwx9cv9C-2ZUxsK4USPH0O6yOUZJ3mny"
+  },
+  "NIN-012": {
+    "key": "Ninfa_Nayade_Rio",
+    "frontal": "1ABIwt1Y5gpKkwnHzRxxmm8QKt3pbcJR-",
+    "espalda": "16X_H1yuPb0YBGqrB0ggZf7z4EFlhmk6G"
+  },
+  "NIN-013": {
+    "key": "Ninfa_Nayade_Marina",
+    "frontal": "1rxfvqrDzUAoc2X7QJKZM8RPfziPxzO4u",
+    "espalda": "1-tZh25dngnq5MBGILmFFfp06ZvqNhuhZ"
+  },
+  "NIN-014": {
+    "key": "Ninfa_Nayade_Dioniso",
+    "frontal": "1R4TP2J3XiBCxwvtsrKsAHEFYGwmkDN5f",
+    "espalda": "1Lpu7PmT4HlfQC_D1yAPCaIwOWv59_9Dh"
+  },
+  "NIN-015": {
+    "key": "Ninfa_Nayade_Cazadora",
+    "frontal": "1wwfQZZ_remti_XsoVEzd0mxsePqVZCy1",
+    "espalda": "1_bxTHjj8ND1m-kRTeiVmRqExWX96kl7e"
+  },
+  "NIN-016": {
+    "key": "Ninfa_Nayade_Amazona",
+    "frontal": "1bG1wRZwV5yn4rkjzTs-Q3SnU_OKY5Afc",
+    "espalda": "1mNdzQCpOAk-CXaDEK8BoFosnwW3jkqzr"
+  },
+  "NIN-017": {
+    "key": "Ninfa_Nayade_Tortuga",
+    "frontal": "1TLcgBH4XPxI8KU2HxyPOTaJPagADY6qG",
+    "espalda": "1YfE0vvFer2Esqv3kA03x7x0qzdUlPHHL"
+  },
+  "NIN-018": {
+    "key": "Ninfa_Nayade_Potamoide",
+    "frontal": "1PaWImAuUD2rdGJSalRKJyf39cD8td4y8",
+    "espalda": "1eDW69ynyIKz0Uq-Mcd3BBxfdQC4e0jzL"
+  },
+  "NIN-019": {
+    "key": "Ninfa_Nayade_Sirena",
+    "frontal": "1G420n8SNl6lE1JiEdCXBMOTUgaL9SWAF",
+    "espalda": "1stNU6-T3f_9tX7-aYXrQ26XtMX1N_avv"
+  },
+  "NIN-020": {
+    "key": "Ninfa_Nayade_Hechicera",
+    "frontal": "1Lfplif-ZPAz57EAMpL39-gcSfUq8Gklf",
+    "espalda": "1A4J221SPAnZqS29esg4BRwva1Df45t5v"
+  },
+  "NIN-021": {
+    "key": "Ninfa_Oreade_Trompeta",
+    "frontal": "1Ua47BkT_t1Dr9mjzeK8txfpx9ujUjXVc",
+    "espalda": "1cVwz6QzuCwe3khle8uBGtgnYYtiUWTU_"
+  },
+  "NIN-022": {
+    "key": "Ninfa_Oreade_Cazadora",
+    "frontal": "1Oy1W8y5BvJ32mhYj-TzaNq6XDmtM86Dw",
+    "espalda": "1MmdpTbD7V6kAiSU2B3qrGDR1zNAloG27"
+  },
+  "NIN-023": {
+    "key": "Ninfa_Oreade_Lobo",
+    "frontal": "10Zee6tVuzlumJBf-pfS4be7L8bYeCdqx",
+    "espalda": "1yhnRSfVKXmMDRHdWDAchQO_SYE0O6ajO"
+  },
+  "NIN-024": {
+    "key": "Ninfa_Oreade_Jabali",
+    "frontal": "1honyKaHOL5Zf4J7hwtxiG3t_Xn7FTbTq",
+    "espalda": "1SvlbhZul9v1uSwYy_bhitHLWR8qyZwp8"
+  },
+  "NIN-025": {
+    "key": "Ninfa_Oreade_Monte",
+    "frontal": "1NqUueAaEnYsOa0KFMsopjbkYc1UELvJC",
+    "espalda": "1yjr6wgiKS9Pm9VZZGi56kPWJyv2x0Hl5"
+  },
+  "NIN-026": {
+    "key": "Ninfa_Oreade_Hechicera",
+    "frontal": "11i8ohRwC_HMTK8-Bc69VHLEKCNPr15Ye",
+    "espalda": "1mjbMI7MoUO8U-p_lGL7DMV_OIXJCmvu3"
+  },
+  "NIN-027": {
+    "key": "Ninfa_Oreade_Oso",
+    "frontal": "1Wr-Yzb-pSued2MtW9LFjX8Inw8H6RRcG",
+    "espalda": "1ILhr8-soskXsbGQPyuVkzsTMhvkMTzUJ"
+  },
+  "NIN-028": {
+    "key": "Ninfa_Oreade_Aguila",
+    "frontal": "1akbXKu_7dhKfn2m7s0f0N74VVfIDq--k",
+    "espalda": "1xs25Bcu6xr8yYIeHrvM95UO38levOD0d"
+  },
+  "NIN-029": {
+    "key": "Ninfa_Alseide_Bosque",
+    "frontal": "1Dppbonm_DznAFLOQZICY2gWDx-YYk-BK",
+    "espalda": "1z18N7bqfx2LLu9uGFRp3Dujla7QW9Nlv"
+  },
+  "NIN-030": {
+    "key": "Ninfa_Alseide_Floral",
+    "frontal": "1LrbEGOziZzXJuO1JAfyalBxlX2cnoSWs",
+    "espalda": "1gounlQpTjqjwnnO2U6E1aYOzF9U2pyve"
+  },
+  "NIN-031": {
+    "key": "Ninfa_Alseide_Espinas",
+    "frontal": "1NvKiaBSTX-_jFE_Ok6Tkc_mRwPc8DfqF",
+    "espalda": "1h2ZK53U78IPANcJPyHqMj9K1iqFtjNQI"
+  },
+  "NIN-032": {
+    "key": "Ninfa_Epimelide_Pastora",
+    "frontal": "1N2S_09J8BD7-vMHmC51GVIIt7XRKNPBm",
+    "espalda": "1-sy0_7pDz7ufWUhWnky01Clypp344tjI"
+  },
+  "NIN-033": {
+    "key": "Ninfa_Epimelide_Carnero",
+    "frontal": "1kjCe4DmRKQfRIITgPIwc3Tp2xGSWCgQh",
+    "espalda": "129Y1-0utArF-CeE_ZOjL0bTlj5mQMnS6"
+  },
+  "NIN-034": {
+    "key": "Ninfa_Epimelide_Amazona",
+    "frontal": "1WGLb98DT_ZV6UH8LfewTB59YsuAK6PJW",
+    "espalda": "1BEnegE3mvOe-IokveDQ4eGFVTvZeNKLT"
+  },
+  "NIN-035": {
+    "key": "Ninfa_Pleyade_Estrella",
+    "frontal": "1-_1r1d_Lrgc-wCQIXOisEAh47w1TX67n",
+    "espalda": "1qXEymv0OFJ-ktehztPg-_I3kusCBBClI"
+  },
+  "NIN-036": {
+    "key": "Ninfa_Pleyade_Artemisa",
+    "frontal": "1-i9lSwi_qG4HWlsvN0XmZGGhL3B-2dhe",
+    "espalda": "1jQULHDkNRKueDiJLq4JiFbhZM3k1MmOZ"
+  },
+  "NIN-037": {
+    "key": "Ninfa_Meliade",
+    "frontal": "1pc9JnFdcKVGdq6Mom0UHm7iJBQ1nfo9k",
+    "espalda": "13czYN3YH3KULYOkEsblj7Kqjwmfkm-RO"
+  },
+  "NIN-038": {
+    "key": "Ninfa_Hiade",
+    "frontal": "1WPHozMeK1xdfxlXkcYsn6FhSJZl-4Hmi",
+    "espalda": "1LAVbEodrOxC75YOhzAgebI4O8Gl1YTAq"
+  },
+  "NIN-039": {
+    "key": "Ninfa_Lampade",
+    "frontal": "1BUnKl0yYfhTbvYh0Ly6D3FRM7Dy7pHSt",
+    "espalda": "1z-edItZ10FWz4SbUM1jkGEYksGRQ86fn"
+  },
+  "NIN-040": {
+    "key": "Ninfa_Hamadriade",
+    "frontal": "1Ni1b9m07YIHSkHqehUSUvR33OdA-lEMo",
+    "espalda": "1s5bp9_2BSPdiHdLZuwWI1wOio7uPyym3"
+  },
+  "NIN-041": {
+    "key": "Ninfa_Heliade",
+    "frontal": "1uGd-_kXbKKQFU-_AMYDTD8foIuT1RHJj",
+    "espalda": "1haHo4u9Zyk4edfdFj4f1I2lH8uDsoO-u"
+  },
+  "NIN-042": {
+    "key": "Ninfa_Nefele",
+    "frontal": "1YMgMiDQNjk5qVBNUu3M6IfvEECelpSUl",
+    "espalda": "1HpCBNCz3nUpYQ9ZPy1PMvGJaVOegfacp"
+  },
+  "NIN-043": {
+    "key": "Ninfa_Hesperide",
+    "frontal": "1qzrSrVEB1byHnbEQff3GEkexxf0DV3s5",
+    "espalda": "16wiulfKO6j1yqI2khG4jgY5bNDnbcJ_J"
+  },
+  "NIN-044": {
+    "key": "Ninfa_Sendero",
+    "frontal": "1Z8Lw1TuSLZrutsSE9suNzULzANMsxrCd",
+    "espalda": "1OXBKNkqazEpCc-K04DWbud3q9AhKAiqb"
+  },
+  "NIN-045": {
+    "key": "Ninfa_Pelionide",
+    "frontal": "1vcAbpi2XFI2U-kDwicrCHEII76ynl6Qo",
+    "espalda": "1q8YR6vhY2ie33WuGv8Ql5zVg_iw4ojKD"
+  },
+  "NIN-046": {
+    "key": "Ninfa_Aura",
+    "frontal": "1PNaeqUsJlu-_AJXmapy92qzSLi0mWYU1",
+    "espalda": "1C4KhJjkfjD24DfsJsKYIauwzNPU_Tkro"
+  },
+  "CEN-001": {
+    "key": "Centauro_Espada",
+    "frontal": "18SUIPNxyVR0mipsWhd57h-vmrOijhkJV",
+    "espalda": "1Ggc5ey601BYKqLbOd9NGFhJn5o2DenHQ"
+  },
+  "SAT-001": {
+    "key": "Satiro_Flauta",
+    "frontal": "1_G7k6YMKQzJbtwcrnWZLgUz9bepXagUf",
+    "espalda": "1Ze89zwfG4fqMzYmXjJ55k-okRO-GzWF4"
+  },
+  "HUM-049": {
+    "key": "HUM-049",
+    "espalda": "1H_JDVXXGVINPZv2bYcuRZ-GxK6-_CfqA",
+    "frontal": "1ablt1nYYNzGOorGCf2YIqaKaRFGk3S-S"
+  },
+  "HUM-047": {
+    "key": "HUM-047",
+    "espalda": "1j826LqMdGYLZgkAblTdBrKxM8qLsilbu",
+    "frontal": "1tJUZkgjtREQDCgTyneWzMh6VfjV4_3XN"
+  },
+  "HUM-046": {
+    "key": "HUM-046",
+    "espalda": "1hlEgvtgi0XbuvrlTsbfvEqZ564N6EZ3T",
+    "frontal": "1ozqUUpLXWtEaQHGQBJ0DUhFIXeGK8vj9"
+  },
+  "HUM-045": {
+    "key": "HUM-045",
+    "espalda": "1f5m22Auqp3u36ilMDGybxvVkdydFyl0c",
+    "frontal": "1BlYb3l9ASfYzAy-OyKdGwFarqve1IqJ5"
+  },
+  "HUM-044": {
+    "key": "HUM-044",
+    "espalda": "1AFcliIObIU0Frbpx8E1MYJG7wcoGqjMN",
+    "frontal": "1V2tMNJ-Jspnu4w1IsuFRXpb0fYnI4QtY"
+  },
+  "HUM-043": {
+    "key": "HUM-043",
+    "espalda": "1koyv3XbuZcDOjDwtnOv_2KeiaTECv0mU",
+    "frontal": "1PqFSpiujh8jYJY4N6cZjpFxGmPZuRsTI"
+  },
+  "HUM-042": {
+    "key": "HUM-042",
+    "espalda": "1tbouE1Iunm-rkO4dA-Pf0L93XhqHlvhL",
+    "frontal": "1KqZk08ZZKMqUVadxM_lC8oEH32ZsC_U1"
+  },
+  "HUM-041": {
+    "key": "HUM-041",
+    "espalda": "1ysojmfavJK6R9FS1QBQFy7ziiCvcrLd6",
+    "frontal": "1jTkZXijugaOIAWJT-viNpVfNmRZfirQq"
+  },
+  "HUM-040": {
+    "key": "HUM-040",
+    "espalda": "1e4AXOckU5gunDQKc9soQDXRxfrAlW8xQ",
+    "frontal": "1hdeJdSg90kXk5zRjgMexUaXL-UPudjsE"
+  },
+  "HUM-039": {
+    "key": "HUM-039",
+    "espalda": "1phYRxaHiI0_6ggnroIx9FsmklM716cXC",
+    "frontal": "1ZVjBoHIha2HPFde7kyCvhuyzGUOjZQYR"
+  },
+  "HUM-038": {
+    "key": "HUM-038",
+    "espalda": "1GauxvmhAL8BBHSnB3YNZ4rBwgRqNV5j9",
+    "frontal": "1ClRes8b_dpf1v1i9lbI8HOjWaZoY17E_"
+  },
+  "HUM-037": {
+    "key": "HUM-037",
+    "espalda": "1ljeT0AUw-L5NeNVQXOg_r6R9jLQ2126j",
+    "frontal": "1l92wl9J1eqjuUQa8HEb7JrBwwRP4t37W"
+  },
+  "HUM-036": {
+    "key": "HUM-036",
+    "espalda": "1wUcjbnquCOys3xVlZm5djnaFyB3EgQRW",
+    "frontal": "1dRsCFwfKiqj_wOvhAL8AaYBSqnIjJfBe"
+  },
+  "HUM-035": {
+    "key": "HUM-035",
+    "espalda": "130KLEm5cW9rG93Nnv1_i7t_u8vJMhQnP",
+    "frontal": "1Y6NbLz9DJ28B0v-EZuzlkdnrazogSOXN"
+  },
+  "HUM-034": {
+    "key": "HUM-034",
+    "espalda": "1H6hdCG_3RSn9hCUhovejo4eAPSQR6-Bw",
+    "frontal": "1IeoAZiIfYmTh7fx6UtBkCk0u3p9Lftm3"
+  },
+  "HUM-033": {
+    "key": "HUM-033",
+    "espalda": "1_g1Is-6as4LPwY1xpCiROeQvScWtaqBH",
+    "frontal": "1vdtcbFYIUY78F_4yvafLZ8yrKO88jHLH"
+  },
+  "HUM-032": {
+    "key": "HUM-032",
+    "espalda": "1SdaNrYUUr4No_UFuBENLe0eXutY2gUrZ",
+    "frontal": "1NAio3BExaOpbw6XXK1wnFnZb3XkjJNWs"
+  },
+  "HUM-031": {
+    "key": "HUM-031",
+    "espalda": "10d3PG-6Y36NR0UNKPWDe4cHpKLY72PpY",
+    "frontal": "1rC4lqxwF1mQ_Rv89ikfKkTndfWS-61u3"
+  },
+  "HUM-030": {
+    "key": "HUM-030",
+    "espalda": "1pfwuy2T7dOhTM_4RnOQeFtRkZ_Yw2dco",
+    "frontal": "1K1j5rVcQG-eUqc2Rb_U7bEegginZ22zb"
+  },
+  "HUM-029": {
+    "key": "HUM-029",
+    "espalda": "1mGVT0UcNupbStyJvEVfI8ZDceKKBpP3w",
+    "frontal": "1Uexpd5j29uu-EIUFqlO_P6OtG2GPaie-"
+  },
+  "HUM-028": {
+    "key": "HUM-028",
+    "espalda": "1A07a1cfW22_xeUMh_k_iYIdXzNgW1aVW",
+    "frontal": "1FBdTEaW24iYNPEfzgKFv8Blie-5kiVWb"
+  },
+  "HUM-027": {
+    "key": "HUM-027",
+    "espalda": "1ldVDw2clgBv5-Q4khs3bOAhHoHz8zEm6",
+    "frontal": "1n9Eg4Aw9-j7HoTGuTSUgxJ3iUs0hpjPU"
+  },
+  "AMA-012": {
+    "key": "AMA-012",
+    "frontal": "19nKimcCACdgaa9jCz_s3qsGoQPGGQ85G",
+    "espalda": "1wa2Blqt-SbIaZhruoB23Nu8toJUseDr3"
+  },
+  "AMA-011": {
+    "key": "AMA-011",
+    "frontal": "1y8ZF-0AH_qtZZ6P_iDfxJ2LEYxeMaRKi",
+    "espalda": "1xYmKogvpaMVyPXbhF_s24YchDmOiDEGm"
+  },
+  "AMA-010": {
+    "key": "AMA-010",
+    "frontal": "14zdlK9sjMfVzE2fAbF8amSq2vxe3CjWf",
+    "espalda": "18oLKwkW6BwuR-9maVtB8Lh0pwriybGUj"
+  },
+  "AMA-003": {
+    "key": "AMA-003",
+    "frontal": "183DuZLFKwkt0ReucykLB58sjQljNrtd3",
+    "espalda": "1CZz9ZYziYufNA_Ytu16SKfCKOkXOvKpF"
+  },
+  "AMA-002": {
+    "key": "AMA-002",
+    "frontal": "1P6zCYSs9e-AJC1oWl5ANJ26ueSUD8-bY",
+    "espalda": "1zuOpn6jxeYlrBjNfyyxdb-GvhqGD-1An"
+  },
+  "AMA-013": {
+    "key": "AMA-013",
+    "espalda": "1VclIU-eKClv5vYh0H7elfKRR5EcT5kn5",
+    "frontal": "1Mnu-NNCCdWfUi-_HQeMCarYKB7N8zs8j"
+  },
+  "AMA-009": {
+    "key": "AMA-009",
+    "espalda": "1h0xYS85o9U3SxTrvgwjaVCASqGaTZQvd",
+    "frontal": "1F7kY7F_QwXK0yPs44qMXjuHTkJ7OSKV7"
+  },
+  "AMA-008": {
+    "key": "AMA-008",
+    "espalda": "1JjuIHd0xlr7KrAIDjNyqWu68VF1VWuWH",
+    "frontal": "1HQ7IFbfiG2AO3VLzW7hlWWjASH8W_XXY"
+  },
+  "AMA-007": {
+    "key": "AMA-007",
+    "espalda": "1HHjjLwWYazudvHiYDjLeGbgwORI0Evy1",
+    "frontal": "1T-8MxlLsPeEF6qKhaeWcF4uZPOqjvHPK"
+  },
+  "AMA-006": {
+    "key": "AMA-006",
+    "espalda": "1lTAWLp0bvXWbr-gdJSDVp7z703Oud741",
+    "frontal": "1OijWWEXh2S3qeRn7IxeABbfqsrOP1Ja5"
+  },
+  "AMA-005": {
+    "key": "AMA-005",
+    "espalda": "1guEH0qjlAiFicEF5dckDBjUC1BHhCP-G",
+    "frontal": "1dS0QamwMmjZfVPXBw-LM5Hc9TZfFG-IX"
+  },
+  "AMA-004": {
+    "key": "AMA-004",
+    "espalda": "1Qt19QKkvoL18WDKJtfzTWUld1-blf6es",
+    "frontal": "1lGJYeXRpKMk4lIGcKJwiZKQYJEQ_1hNk"
+  },
+  "CEN-010": {
+    "key": "CEN-010",
+    "espalda": "1L_BCw-1Ccpz8-i86Bkj_Jtc3S8kKs-4J",
+    "frontal": "1tq9R4qKQN1Zs1rkopzrQPN9UEFwPtZo0"
+  },
+  "CEN-011": {
+    "key": "CEN-011",
+    "espalda": "17u9cKTir-0DWndq_DiGep1oTv_77ew6C",
+    "frontal": "1_ouOdxWqKGtlfTOlSnhsbhmz2A9QOQWs"
+  },
+  "CEN-009": {
+    "key": "CEN-009",
+    "espalda": "1IlMCchxcZtlSu1UHCs922WrQAvhDMkcm",
+    "frontal": "1OGqyEGUmClpBHquf9iZ1ZCKyqeCIHTi8"
+  },
+  "CEN-008": {
+    "key": "CEN-008",
+    "espalda": "1Yto_0E0YcfdAEbjEZoMGn1li1Qz-RTHc",
+    "frontal": "1IUc_dcl67dqJBhLFf4HKkXel7xhxev3T"
+  },
+  "CEN-007": {
+    "key": "CEN-007",
+    "espalda": "1_j4jwunXK49aQzbFE9Or90GI2Y_dc3rW",
+    "frontal": "1V_ycjWG3TJbz2Y1PqT-IIbtf-fusAHKA"
+  },
+  "CEN-006": {
+    "key": "CEN-006",
+    "espalda": "1O8H9N2-_pp2jFq5rc-kdZjWbx1M_-VZW",
+    "frontal": "1oKGgGqCcc1eBtfxZc_DfzFVDTW_FhpbD"
+  },
+  "CEN-005": {
+    "key": "CEN-005",
+    "espalda": "1jBXlDlGVMwLwnEv9hd5j3on6bYV0gFD0",
+    "frontal": "11Aq6hKKjzAfPjqjHoeuqJ0pP9M7NGFXP"
+  },
+  "CEN-004": {
+    "key": "CEN-004",
+    "espalda": "1OpuqHa4J4-tfV5mNLxV9POXiTyl9X5-P",
+    "frontal": "1Qbf5PTBtNWQNTKkTrNTVhYse-FEvAO03"
+  },
+  "CEN-003": {
+    "key": "CEN-003",
+    "espalda": "1XkQ5bCKu0BLxsWnzEdffm8nK33LNRuVf",
+    "frontal": "1QHAYHeyiGtqWnHUXFA_jhXw_R-XdzYyV"
+  },
+  "CEN-002": {
+    "key": "CEN-002",
+    "espalda": "1kkuFGblomWbCn-3iYpITQN549xRSNuBR",
+    "frontal": "1oQxAKDEsSz6Q3_ef5HdYi51SDZFfWQi3"
+  },
+  "SAT-005": {
+    "key": "SAT-005",
+    "frontal": "1QD2bJ2-xJR8fiJbJsTc7REhbwTjcb8dp",
+    "espalda": "1_hSUhHL2vxlOimfeZywsESImnGWQfbRD"
+  },
+  "SAT-008": {
+    "key": "SAT-008",
+    "espalda": "1QlCkrl3wpGiZw9W4cuiZLjd-XDuMwzUE",
+    "frontal": "16bQFKerrDA9S4xczTKqjb9HuuGqYTePp"
+  },
+  "SAT-007": {
+    "key": "SAT-007",
+    "espalda": "1RE_i8o4KgTGs3wtIUbEthWkIRuR0c3dW",
+    "frontal": "1JcSt244EAtha4yXbDoJEvwW8znvXvwzt"
+  },
+  "SAT-006": {
+    "key": "SAT-006",
+    "espalda": "1_JrwvjQHqRGyLnMmJrzIi-16YuuQKlLT",
+    "frontal": "1ScuDmlwIO62Qizv4cBrC4geWmUS3tBuL"
+  },
+  "SAT-004": {
+    "key": "SAT-004",
+    "espalda": "1ujKg9-pJOiic9klzdIotJ61BfE0skh7n",
+    "frontal": "1s5aWc_A1zJR-pwgwDnpjh_CbtHkh2ksI"
+  },
+  "SAT-003": {
+    "key": "SAT-003",
+    "espalda": "1HB32Doy1dfK982G7TNdvd6bsT2LU47Nn",
+    "frontal": "1eJlQOWRG602tQODCBMjE35w8db69ZQUS"
+  },
+  "SAT-002": {
+    "key": "SAT-002",
+    "espalda": "1qmR-a3epmAURnmuaJZOEcCcI8aErgPmE",
+    "frontal": "1FSMUBjONAHrTHOR3EIefpWgTVpTe9Hv9"
+  },
+  "NIN-054": {
+    "key": "NIN-054",
+    "frontal": "1Stb9tYMGpXhDOiBHO87Zknym9TNjU0Yh",
+    "espalda": "1U-DUkO2k2wCvTSNhynrauLqL9rox7aA8"
+  },
+  "NIN-051": {
+    "key": "NIN-051",
+    "espalda": "10UHehFZjXLedboD-f6S3hRhoeOtVjoF-",
+    "frontal": "1zY_Uq0kvYYdJNmJelRNbYjpb1qsD-WXb"
+  },
+  "NIN-050": {
+    "key": "NIN-050",
+    "frontal": "1wyJMnM63HGQqm8VGqCoqmL4PfzCld4zO",
+    "espalda": "1RGpMJAeAnfvBq9Hj_GddyUviq8C7yr9O"
+  },
+  "NIN-053": {
+    "key": "NIN-053",
+    "espalda": "1zA2_JXbHliFs9dwuDTIy_pa21rZUuZiO",
+    "frontal": "1JJyl1_7AHj11PmhnWirrv5_8EODRpKMx"
+  },
+  "NIN-052": {
+    "key": "NIN-052",
+    "espalda": "1KzZJ3UeokOsBCNJWmBeVzjkLUxuBO93A",
+    "frontal": "1rJIoqHB6GJUBN-YN-I4jgio6EFlZ_O19"
+  },
+  "NIN-049": {
+    "key": "NIN-049",
+    "espalda": "1De2LZr1KiGJhIfpQtoXrQkBbOTx1dOua",
+    "frontal": "1W5c3nv5Mzour_j3EhnNynmNL7h5ma0P8"
+  },
+  "NIN-048": {
+    "key": "NIN-048",
+    "espalda": "1gZCGpopooTix7DSe7yNVvHWptywCNczF",
+    "frontal": "1UU9eqx6OIbgjkM-vwFw3DNBQBKjTZu7m"
+  },
+  "NIN-047": {
+    "key": "NIN-047",
+    "espalda": "1g2lzQXMKJ0C4xgIsS2ARQ4s9OMFqRtVa",
+    "frontal": "1_kpi82uqOhjhnglqoyHkQ50mvJb9R4Td"
+  },
+  "GIG-003": {
+    "key": "GIG-003",
+    "espalda": "1t9GpVuRFfbNdg4b0C0q1_-Sa43fJ0hXr",
+    "frontal": "1rmKUhYgKsC3vJVn23Pa8iGMMB-5hrXUW"
+  }
+}
