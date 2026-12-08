@@ -41,7 +41,7 @@
     "spritesUnicos": 270,
     "probabilidadGlobal": 100,
     "iniciales": 44,
-    "especialesPendientes": 38,
+    "especialesPendientes": 26,
     "subrazasPendientes": 2,
     "ocupacionesPendientes": 0,
     "generosPendientes": 0,
@@ -7558,7 +7558,7 @@
         "Metal"
       ],
       "description": "Guerrera que domina el arco y la precisión a distancia.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -7625,7 +7625,7 @@
         "Metal"
       ],
       "description": "Amazona que combina la equitación con su formación guerrera.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -7689,7 +7689,7 @@
         "Corporal"
       ],
       "description": "Combatiente entrenada en la lucha corporal.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 94,
         "global": 18.8,
@@ -7753,7 +7753,7 @@
         "Metal"
       ],
       "description": "Artesana que trabaja el metal al servicio de su pueblo.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -7819,7 +7819,12 @@
         "Magia"
       ],
       "description": "Guardiana de los ritos sagrados de las amazonas.",
-      "special": null,
+      "special": [
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -7885,7 +7890,16 @@
         "Magia"
       ],
       "description": "Guía ritual que interpreta los signos de la naturaleza.",
-      "special": null,
+      "special": [
+        {
+          "code": "C17",
+          "name": "Profecía"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -7951,7 +7965,16 @@
         "Magia"
       ],
       "description": "Amazona dedicada al estudio de las artes mágicas.",
-      "special": null,
+      "special": [
+        {
+          "code": "C18",
+          "name": "Invocación"
+        },
+        {
+          "code": "C29",
+          "name": "Maldición"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -8017,7 +8040,12 @@
         "Magia"
       ],
       "description": "Intérprete de augurios que orienta a su pueblo.",
-      "special": null,
+      "special": [
+        {
+          "code": "C17",
+          "name": "Profecía"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 1,
         "global": 0.2,
@@ -8083,7 +8111,7 @@
         "Metal"
       ],
       "description": "Guerrera responsable de dirigir a sus compañeras en batalla.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -8151,7 +8179,12 @@
         "Magia"
       ],
       "description": "Heredera de una casa gobernante amazona.",
-      "special": null,
+      "special": [
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -8219,7 +8252,16 @@
         "Magia"
       ],
       "description": "Soberana que protege a su pueblo y dirige sus guerreras.",
-      "special": null,
+      "special": [
+        {
+          "code": "C01",
+          "name": "Fuerza sobrehumana"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -8287,7 +8329,12 @@
         "Magia"
       ],
       "description": "Heroína amazona de ascendencia divina, llamada a realizar grandes hazañas.",
-      "special": null,
+      "special": [
+        {
+          "code": "C01",
+          "name": "Fuerza sobrehumana"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 5,
         "global": 1,
