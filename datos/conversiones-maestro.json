@@ -1175,49 +1175,49 @@
       "destino": "CEN-001",
       "reversible": true,
       "fuente": "datos/conversiones-centauros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "CEN-003",
       "destino": "CEN-002",
       "reversible": true,
       "fuente": "datos/conversiones-centauros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "CEN-003",
       "destino": "CEN-004",
       "reversible": false,
       "fuente": "datos/conversiones-centauros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "CEN-003",
       "destino": "CEN-007",
       "reversible": false,
       "fuente": "datos/conversiones-centauros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "CEN-003",
       "destino": "CEN-008",
       "reversible": false,
       "fuente": "datos/conversiones-centauros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "CEN-005",
       "destino": "CEN-006",
       "reversible": true,
       "fuente": "datos/conversiones-centauros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "CEN-010",
       "destino": "CEN-011",
       "reversible": false,
       "fuente": "datos/conversiones-centauros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "SAT-001",
