@@ -41,7 +41,7 @@
     "spritesUnicos": 270,
     "probabilidadGlobal": 100,
     "iniciales": 44,
-    "especialesPendientes": 1,
+    "especialesPendientes": 0,
     "subrazasPendientes": 2,
     "ocupacionesPendientes": 0,
     "generosPendientes": 0,
@@ -10271,7 +10271,16 @@
         "Metal"
       ],
       "description": "Guerrera amazona de naturaleza semigigante, distinguida por su imponente constitución.",
-      "special": null,
+      "special": [
+        {
+          "code": "C01",
+          "name": "Fuerza sobrehumana"
+        },
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
