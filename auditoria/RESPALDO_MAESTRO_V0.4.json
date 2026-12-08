@@ -25,8 +25,8 @@
     },
     {
       "path": "datos/conversiones-maestro.json",
-      "sha": "28594f0a88f1e859e7235c57806c5ce75ae478e8",
-      "characters": 36841
+      "sha": "71065ae8dc406e4596efc83457a59da8561e23d3",
+      "characters": 40850
     },
     {
       "path": "datos/probabilidades-maestro-borrador.json",
@@ -87,13 +87,54 @@
       "path": "auditoria/REC_V0.3_manifest.json",
       "sha": "3e1ec6bca86ce857fac0c606560debdf2ae3bfc0",
       "characters": 30137
+    },
+    {
+      "path": "auditoria/REC11_PROTOCOLO_PERSONAJES.md",
+      "sha": "355a6d270c88c5e03abaa59c0e7b4e376aa6bb17",
+      "characters": 1179
+    },
+    {
+      "path": "auditoria/REC13_DICCIONARIO_RECUPERADO.json",
+      "sha": "c139400358b31621b66158a643dfae5aa9f10103",
+      "characters": 2616
+    },
+    {
+      "path": "auditoria/REC14_CONTRASTE_HISTORICO.json",
+      "sha": "d7b1704abb02eb2df8077e9d0f5f3f4c9099787c",
+      "characters": 923
+    },
+    {
+      "path": "auditoria/REC17_IDENTIDAD.json",
+      "sha": "974eedf9363183ad152e5c58669126be6474dab1",
+      "characters": 4223
+    },
+    {
+      "path": "auditoria/REC18_19_SOV_SHIA.json",
+      "sha": "ba16be8f312da89348f7cb9b1f1392047d0959ad",
+      "characters": 4723
+    },
+    {
+      "path": "auditoria/REC19_04_AVENTURA.json",
+      "sha": "046ff687030fef6534125e6a7be24e34cad5b141",
+      "characters": 3362
+    },
+    {
+      "path": "auditoria/REC19_05_CONDUCTA.json",
+      "sha": "6ad64fe1087c98a794623742a2cc190aedd3030a",
+      "characters": 3401
+    },
+    {
+      "path": "auditoria/REC19_06_TEMPERAMENTOS.json",
+      "sha": "a5d64bd2e8a2d4da48efe4f9c9cde4dc5e67b346",
+      "characters": 18071
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
   "pending": [
-    "Aprobaciones históricas incompletas",
-    "Temperamentos, interacciones, afinidades, inventarios y diccionario completo",
-    "Auditoría conversiones y pruebas web",
-    "Copia local autónoma y bytes de sprites pendientes"
-  ]
+    "60 temperamentos individuales sin aprobación localizada",
+    "12 códigos especiales sin recuperar",
+    "Condiciones de conversión, favores y trascendencia",
+    "Pruebas navegador y copia autónoma completa"
+  ],
+  "fase": "REC19.06"
 }
