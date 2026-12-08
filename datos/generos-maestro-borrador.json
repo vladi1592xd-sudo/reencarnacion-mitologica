@@ -1,0 +1,952 @@
+{
+  "estado": "borrador_no_activo",
+  "origen": "4b6ba00374a8f3a6d83b30ae800db9418b3c4b9a",
+  "nota": "Géneros nuevos inferidos de denominaciones y perfiles, no de inspección visual de sprites ni aprobación individual.",
+  "personajes": [
+    {
+      "id": "HUM-001",
+      "nombre": "Agricultor",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-002",
+      "nombre": "Pastor",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-003",
+      "nombre": "Pescador",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-004",
+      "nombre": "Viajero",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-005",
+      "nombre": "Mensajero",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-006",
+      "nombre": "Guerrero",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-007",
+      "nombre": "Cazador de la Lanza",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-008",
+      "nombre": "Cazador del Arco",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-009",
+      "nombre": "Comerciante",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-010",
+      "nombre": "Músico",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-011",
+      "nombre": "Herrero",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-012",
+      "nombre": "Luchador",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-013",
+      "nombre": "Ladrón",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-014",
+      "nombre": "Atleta",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-015",
+      "nombre": "Pirata",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-016",
+      "nombre": "Sacerdote",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-017",
+      "nombre": "Hoplita",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-018",
+      "nombre": "Guerrero del Tridente",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-019",
+      "nombre": "Jinete",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-020",
+      "nombre": "Médico",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-021",
+      "nombre": "Asesino",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-022",
+      "nombre": "Oniromante",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-023",
+      "nombre": "Jinete del toro",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-024",
+      "nombre": "Heráclida",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-025",
+      "nombre": "Héroe",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-026",
+      "nombre": "Boréada",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "AMA-001",
+      "nombre": "Guerrera Amazona",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-001",
+      "nombre": "Dríade del Bosque",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-002",
+      "nombre": "Dríade Cazadora",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-003",
+      "nombre": "Dríade de Dioniso",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-004",
+      "nombre": "Dríade Amazona",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-005",
+      "nombre": "Dríade Sacerdotisa",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-006",
+      "nombre": "Dríade Hechicera",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-007",
+      "nombre": "Dríade Centinela",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-008",
+      "nombre": "Dríade de Artemisa",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-009",
+      "nombre": "Dríade del Lince",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-010",
+      "nombre": "Dríade del Ciervo",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-011",
+      "nombre": "Dríade Princesa",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-012",
+      "nombre": "Náyade del Río",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-013",
+      "nombre": "Náyade Marina",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-014",
+      "nombre": "Náyade de Dioniso",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-015",
+      "nombre": "Náyade Cazadora",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-016",
+      "nombre": "Náyade Amazona",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-017",
+      "nombre": "Náyade de la Tortuga",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-018",
+      "nombre": "Náyade Potamoide",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-019",
+      "nombre": "Náyade Sirena",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-020",
+      "nombre": "Náyade Hechicera",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-021",
+      "nombre": "Oréade Heralda",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-022",
+      "nombre": "Oréade Cazadora",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-023",
+      "nombre": "Oréade del Lobo",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-024",
+      "nombre": "Oréade del Jabalí",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-025",
+      "nombre": "Oréade del Monte",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-026",
+      "nombre": "Oréade Hechicera",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-027",
+      "nombre": "Oréade del Oso",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-028",
+      "nombre": "Oréade del Águila",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-029",
+      "nombre": "Alseide del Bosque",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-030",
+      "nombre": "Alseide Floral",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-031",
+      "nombre": "Alseide de Espinas",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-032",
+      "nombre": "Epimélide de los Rebaños",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-033",
+      "nombre": "Epimélide del Carnero",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-034",
+      "nombre": "Epimélide Amazona",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-035",
+      "nombre": "Pléyade",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-036",
+      "nombre": "Pléyade de Artemisa",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-037",
+      "nombre": "Mélíade de los Fresnos",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-038",
+      "nombre": "Híade de la Lluvia",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-039",
+      "nombre": "Lámpade del Inframundo",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-040",
+      "nombre": "Hamadríade",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-041",
+      "nombre": "Helíade",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-042",
+      "nombre": "Néfele de las Nubes",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-043",
+      "nombre": "Hespéride del Atardecer",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-044",
+      "nombre": "Ninfa del Sendero",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-045",
+      "nombre": "Peliónide",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-046",
+      "nombre": "Aura",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "CEN-001",
+      "nombre": "Centauro Guerrero",
+      "raza": "Centauro",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "SAT-001",
+      "nombre": "Sátiro de la Flauta",
+      "raza": "Sátiro",
+      "genero": "Masculino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-027",
+      "nombre": "Aristócrata Griego",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-028",
+      "nombre": "Comandante Militar",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-029",
+      "nombre": "General Griego",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-030",
+      "nombre": "Rey Sabio",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-031",
+      "nombre": "Aedo Griego",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-032",
+      "nombre": "Profeta Iluminado",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-033",
+      "nombre": "Guerrero del Hacha",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-034",
+      "nombre": "Guerrero Bestial",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-035",
+      "nombre": "Terrano de Gea",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-036",
+      "nombre": "Mirmidón",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-037",
+      "nombre": "Lápita",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-038",
+      "nombre": "Héroe Mortal",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-039",
+      "nombre": "Héroe del Río",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-040",
+      "nombre": "Héroe de Dioniso",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-041",
+      "nombre": "Sacerdote Semidiós de Dioniso",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-042",
+      "nombre": "Músico Semidiós",
+      "raza": "Humano",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-043",
+      "nombre": "Princesa Boréada",
+      "raza": "Humano",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-044",
+      "nombre": "Princesa Hechicera",
+      "raza": "Humano",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-045",
+      "nombre": "Ménade",
+      "raza": "Humano",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-046",
+      "nombre": "Ménade del Leopardo",
+      "raza": "Humano",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-047",
+      "nombre": "Ménade Mutada",
+      "raza": "Humano",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "HUM-049",
+      "nombre": "Bruja Tesálica",
+      "raza": "Humano",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-002",
+      "nombre": "Amazona Arquera",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-003",
+      "nombre": "Amazona Jinete",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-004",
+      "nombre": "Amazona Luchadora",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-005",
+      "nombre": "Amazona Herrera",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-006",
+      "nombre": "Amazona Sacerdotisa",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-007",
+      "nombre": "Amazona Chamán",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-008",
+      "nombre": "Amazona Hechicera",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-009",
+      "nombre": "Amazona Oráculo",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-010",
+      "nombre": "Amazona Comandante",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-011",
+      "nombre": "Amazona Princesa",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-012",
+      "nombre": "Amazona Reina",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "AMA-013",
+      "nombre": "Amazona Heroína",
+      "raza": "Amazona",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "CEN-002",
+      "nombre": "Centauro Arquero",
+      "raza": "Centauro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "CEN-003",
+      "nombre": "Centauro Cazador",
+      "raza": "Centauro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "CEN-004",
+      "nombre": "Centauro Campeón",
+      "raza": "Centauro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "CEN-005",
+      "nombre": "Centauro Salvaje",
+      "raza": "Centauro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "CEN-006",
+      "nombre": "Centauro Salvaje del Mazo",
+      "raza": "Centauro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "CEN-007",
+      "nombre": "Centauro de Ares",
+      "raza": "Centauro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "CEN-008",
+      "nombre": "Centauro de Dioniso",
+      "raza": "Centauro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "CEN-009",
+      "nombre": "Centauro Chipriota de Dioniso",
+      "raza": "Centauro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "CEN-010",
+      "nombre": "Centáuride Arquera",
+      "raza": "Centauro",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "CEN-011",
+      "nombre": "Centáuride Amazona",
+      "raza": "Centauro",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "SAT-002",
+      "nombre": "Sátiro Pastor",
+      "raza": "Sátiro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "SAT-003",
+      "nombre": "Sátiro Cazador",
+      "raza": "Sátiro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "SAT-004",
+      "nombre": "Sátiro del Desfogue",
+      "raza": "Sátiro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "SAT-005",
+      "nombre": "Sátiro Dionisíaco",
+      "raza": "Sátiro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "SAT-006",
+      "nombre": "Sátiro de Dioniso",
+      "raza": "Sátiro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "SAT-007",
+      "nombre": "Sileno",
+      "raza": "Sátiro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "SAT-008",
+      "nombre": "Sátiro Arcaico",
+      "raza": "Sátiro",
+      "genero": "Masculino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "NIN-047",
+      "nombre": "Ninfa Dionisíaca",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "NIN-048",
+      "nombre": "Náyade Princesa",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "NIN-049",
+      "nombre": "Oréade Princesa",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "NIN-050",
+      "nombre": "Oréade Sacerdotisa",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "NIN-051",
+      "nombre": "Náyade Sacerdotisa",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "NIN-052",
+      "nombre": "Náyade Maldecida en Sirena",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "NIN-053",
+      "nombre": "Oréade del León",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "NIN-054",
+      "nombre": "Oréade Mutada en Oso",
+      "raza": "Ninfa",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    },
+    {
+      "id": "GIG-003",
+      "nombre": "Semigiganta Amazona",
+      "raza": "Gigante",
+      "genero": "Femenino",
+      "estado": "propuesta_por_denominacion"
+    }
+  ]
+}
