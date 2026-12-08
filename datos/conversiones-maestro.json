@@ -640,133 +640,137 @@
       "destino": "HUM-009",
       "reversible": true,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-027",
       "destino": "HUM-028",
       "reversible": true,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-027",
       "destino": "HUM-030",
       "reversible": false,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-027",
       "destino": "HUM-038",
       "reversible": false,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-045",
       "destino": "HUM-046",
       "reversible": true,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-045",
       "destino": "HUM-047",
       "reversible": false,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-025",
       "destino": "HUM-023",
       "reversible": true,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-025",
       "destino": "HUM-028",
       "reversible": true,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-025",
       "destino": "HUM-042",
       "reversible": true,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-025",
       "destino": "HUM-039",
       "reversible": false,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-025",
       "destino": "HUM-040",
       "reversible": false,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-025",
       "destino": "HUM-041",
       "reversible": false,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-024",
       "destino": "HUM-017",
       "reversible": true,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "aprobado_historicamente"
+      "estadoNormativo": "aprobado_historicamente",
+      "conservarSubrazaOriginal": true
     },
     {
       "origen": "HUM-024",
       "destino": "HUM-028",
       "reversible": true,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "aprobado_historicamente"
+      "estadoNormativo": "aprobado_historicamente",
+      "conservarSubrazaOriginal": true
     },
     {
       "origen": "HUM-024",
       "destino": "HUM-038",
       "reversible": false,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "aprobado_historicamente"
+      "estadoNormativo": "aprobado_historicamente",
+      "conservarSubrazaOriginal": true
     },
     {
       "origen": "HUM-035",
       "destino": "HUM-030",
       "reversible": false,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "aprobado_historicamente"
+      "estadoNormativo": "aprobado_historicamente",
+      "conservarSubrazaOriginal": true
     },
     {
       "origen": "HUM-028",
       "destino": "HUM-029",
       "reversible": true,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-039",
       "destino": "HUM-030",
       "reversible": false,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "HUM-040",
       "destino": "HUM-030",
       "reversible": false,
       "fuente": "datos/conversiones-humanos-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "AMA-004",
