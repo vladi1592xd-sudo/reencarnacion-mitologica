@@ -187,7 +187,7 @@
       "id": "AMA-001",
       "nombre": "Guerrera Amazona",
       "raza": "Amazona",
-      "rareza": "Sin clasificar",
+      "rareza": "Común",
       "estado": "original"
     },
     {
@@ -516,14 +516,14 @@
       "id": "CEN-001",
       "nombre": "Centauro Guerrero",
       "raza": "Centauro",
-      "rareza": "Sin clasificar",
+      "rareza": "Común",
       "estado": "original"
     },
     {
       "id": "SAT-001",
       "nombre": "Sátiro de la Flauta",
       "raza": "Sátiro",
-      "rareza": "Sin clasificar",
+      "rareza": "Común",
       "estado": "original"
     },
     {
@@ -866,7 +866,7 @@
       "id": "SAT-006",
       "nombre": "Sátiro de Dioniso",
       "raza": "Sátiro",
-      "rareza": "Común",
+      "rareza": "Poco común",
       "estado": "asignada_en_fase_CAT"
     },
     {
