@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {crearMotorConversiones} from "./conversiones.mjs";
+const p=["A","B","C"].map(id=>({id,raza:"Humano"}));
+const m=crearMotorConversiones(p,[{origen:"A",destino:"B",reversible:true},{origen:"B",destino:"C",reversible:false}]);
+const s={idActual:"A",enCombate:false,inventario:["objeto"],combatHistory:{victories:3}};
+const fecha="2026-12-07T00:00:00Z";
+test("retorno contextual y conservación",()=>{const b=m.aplicar(s,"B",{fecha});assert.equal(s.idActual,"A");assert.equal(m.aplicar(b,"A",{accion:"retornar",fecha}).idActual,"A");assert.deepEqual(b.inventario,s.inventario);assert.deepEqual(b.combatHistory,s.combatHistory);});
+test("irreversible requiere confirmación y elimina retorno",()=>{const b=m.aplicar(s,"B",{fecha});assert.throws(()=>m.aplicar(b,"C",{fecha}));const c=m.aplicar(b,"C",{fecha,confirmarIrreversible:true});assert.equal(m.opciones(c).length,0);assert.equal(c.historialConversiones.length,2);});
+test("bloqueo combate y ruta inexistente",()=>{assert.throws(()=>m.aplicar({...s,enCombate:true},"B",{fecha}));assert.throws(()=>m.aplicar(s,"C",{fecha}));});
