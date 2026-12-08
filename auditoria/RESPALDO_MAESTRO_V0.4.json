@@ -152,6 +152,11 @@
       "path": "auditoria/REC20_03_04_CIERRE.json",
       "sha": "3c2cd7af6afa6efb09ddd4da21df17e1cc67a0a5",
       "characters": 688
+    },
+    {
+      "path": "auditoria/REC21_01_02_MATRIZ_TERRITORIAL.json",
+      "sha": "f817d798dfdd3794f71d49af1c10d22f3a5bd636",
+      "characters": 27578
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -166,6 +171,6 @@
     "descarga completa bloqueada DNS",
     "verificación gráfica"
   ],
-  "fase": "REC20.04",
+  "fase": "REC21.02",
   "estado": "DOCUMENTAL_VERIFICADO_AUTONOMO_PENDIENTE"
 }
