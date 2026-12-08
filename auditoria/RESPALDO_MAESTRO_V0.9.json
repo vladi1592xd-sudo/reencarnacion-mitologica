@@ -272,6 +272,11 @@
       "path": "auditoria/REC36_AUDITORIA.json",
       "sha": "bf94071b1eb344ca839216ad880211205235e92e",
       "characters": 441
+    },
+    {
+      "path": "auditoria/REC37_AUDITORIA.json",
+      "sha": "c45919897acb319029d1b6f131e3dc843254da79",
+      "characters": 322
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -286,6 +291,6 @@
     "validación visual y navegador",
     "Mapa CDN, contraste hashes gráficos y autonomía funcional pendiente"
   ],
-  "fase": "REC36.04",
-  "estado": "AUDITORIA_ESTRUCTURAL_VALIDADA_AUTONOMIA_PENDIENTE"
+  "fase": "REC37.04",
+  "estado": "PARCIAL"
 }
