@@ -1,0 +1,1086 @@
+{
+  "estado": "borrador_no_activo",
+  "nota": "Las identidades nuevas son propuestas; null indica dato no determinado. La subraza de origen se debe preservar en conversiones cuando corresponda.",
+  "personajes": [
+    {
+      "id": "HUM-001",
+      "nombre": "Agricultor",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Agricultor",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-002",
+      "nombre": "Pastor",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Pastor",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-003",
+      "nombre": "Pescador",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Pescador",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-004",
+      "nombre": "Viajero",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Viajero",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-005",
+      "nombre": "Mensajero",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Mensajero",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-006",
+      "nombre": "Guerrero",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Guerrero",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-007",
+      "nombre": "Cazador de la Lanza",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Cazador",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-008",
+      "nombre": "Cazador del Arco",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Cazador",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-009",
+      "nombre": "Comerciante",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Comerciante",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-010",
+      "nombre": "Músico",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Músico",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-011",
+      "nombre": "Herrero",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Herrero",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-012",
+      "nombre": "Luchador",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Luchador",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-013",
+      "nombre": "Ladrón",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Ladrón",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-014",
+      "nombre": "Atleta",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Atleta",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-015",
+      "nombre": "Pirata",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Pirata",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-016",
+      "nombre": "Sacerdote",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Sacerdote",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-017",
+      "nombre": "Hoplita",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Hoplita",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-018",
+      "nombre": "Guerrero del Tridente",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Guerrero del Tridente",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-019",
+      "nombre": "Jinete",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Jinete de Caballo",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-020",
+      "nombre": "Médico",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Médico",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-021",
+      "nombre": "Asesino",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Asesino",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-022",
+      "nombre": "Oniromante",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Oniromante",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-023",
+      "nombre": "Jinete del toro",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "ocupacion": "Jinete de Toro",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-024",
+      "nombre": "Heráclida",
+      "raza": "Humano",
+      "subraza": "Heráclida",
+      "ocupacion": "Guerrero",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-025",
+      "nombre": "Héroe",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "ocupacion": "Héroe",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-026",
+      "nombre": "Boréada",
+      "raza": "Humano",
+      "subraza": "Boréada",
+      "ocupacion": "Guerrero Alado",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "AMA-001",
+      "nombre": "Guerrera Amazona",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "ocupacion": "Guerrera",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-001",
+      "nombre": "Dríade del Bosque",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "ocupacion": "Guardiana del Bosque",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-002",
+      "nombre": "Dríade Cazadora",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "ocupacion": "Cazadora",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-003",
+      "nombre": "Dríade de Dioniso",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "ocupacion": "Devota de Dioniso",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-004",
+      "nombre": "Dríade Amazona",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "ocupacion": "Guerrera Amazona",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-005",
+      "nombre": "Dríade Sacerdotisa",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "ocupacion": "Sacerdotisa",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-006",
+      "nombre": "Dríade Hechicera",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "ocupacion": "Hechicera",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-007",
+      "nombre": "Dríade Centinela",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "ocupacion": "Centinela",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-008",
+      "nombre": "Dríade de Artemisa",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "ocupacion": "Cazadora consagrada",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-009",
+      "nombre": "Dríade del Lince",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "ocupacion": "Exploradora con Lince",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-010",
+      "nombre": "Dríade del Ciervo",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "ocupacion": "Jinete de Ciervo",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-011",
+      "nombre": "Dríade Princesa",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "ocupacion": "Princesa del Bosque",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-012",
+      "nombre": "Náyade del Río",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Guardiana de Río",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-013",
+      "nombre": "Náyade Marina",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Guardiana del Mar",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-014",
+      "nombre": "Náyade de Dioniso",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Devota de Dioniso",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-015",
+      "nombre": "Náyade Cazadora",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Cazadora",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-016",
+      "nombre": "Náyade Amazona",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Guerrera Amazona",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-017",
+      "nombre": "Náyade de la Tortuga",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Jinete de Tortuga",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-018",
+      "nombre": "Náyade Potamoide",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Guardiana de las Corrientes",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-019",
+      "nombre": "Náyade Sirena",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Maldecida Hipnotizadora",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-020",
+      "nombre": "Náyade Hechicera",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Hechicera",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-021",
+      "nombre": "Oréade Heralda",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Heraldo",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-022",
+      "nombre": "Oréade Cazadora",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Cazadora",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-023",
+      "nombre": "Oréade del Lobo",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Jinete de Lobo",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-024",
+      "nombre": "Oréade del Jabalí",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Jinete de Jabalí",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-025",
+      "nombre": "Oréade del Monte",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Guardiana del Monte",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-026",
+      "nombre": "Oréade Hechicera",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Hechicera",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-027",
+      "nombre": "Oréade del Oso",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Guardiana con Oso",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-028",
+      "nombre": "Oréade del Águila",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Cazadora con Águila",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-029",
+      "nombre": "Alseide del Bosque",
+      "raza": "Ninfa",
+      "subraza": "Alseide",
+      "ocupacion": "Guardiana de Arboledas",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-030",
+      "nombre": "Alseide Floral",
+      "raza": "Ninfa",
+      "subraza": "Alseide",
+      "ocupacion": "Guardiana Floral",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-031",
+      "nombre": "Alseide de Espinas",
+      "raza": "Ninfa",
+      "subraza": "Alseide",
+      "ocupacion": "Guardiana de Espinas",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-032",
+      "nombre": "Epimélide de los Rebaños",
+      "raza": "Ninfa",
+      "subraza": "Epimélide",
+      "ocupacion": "Pastora",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-033",
+      "nombre": "Epimélide del Carnero",
+      "raza": "Ninfa",
+      "subraza": "Epimélide",
+      "ocupacion": "Jinete de Carnero",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-034",
+      "nombre": "Epimélide Amazona",
+      "raza": "Ninfa",
+      "subraza": "Epimélide",
+      "ocupacion": "Guerrera Amazona",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-035",
+      "nombre": "Pléyade",
+      "raza": "Ninfa",
+      "subraza": "Pléyade",
+      "ocupacion": "Astróloga",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-036",
+      "nombre": "Pléyade de Artemisa",
+      "raza": "Ninfa",
+      "subraza": "Pléyade",
+      "ocupacion": "Cazadora consagrada",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-037",
+      "nombre": "Mélíade de los Fresnos",
+      "raza": "Ninfa",
+      "subraza": "Mélíade",
+      "ocupacion": "Guardiana de Fresnos",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-038",
+      "nombre": "Híade de la Lluvia",
+      "raza": "Ninfa",
+      "subraza": "Híade",
+      "ocupacion": "Guardiana de la Lluvia",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-039",
+      "nombre": "Lámpade del Inframundo",
+      "raza": "Ninfa",
+      "subraza": "Lámpade",
+      "ocupacion": "Sacerdotisa de Hécate",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-040",
+      "nombre": "Hamadríade",
+      "raza": "Ninfa",
+      "subraza": "Hamadríade",
+      "ocupacion": "Guardiana del Árbol Sagrado",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-041",
+      "nombre": "Helíade",
+      "raza": "Ninfa",
+      "subraza": "Helíade",
+      "ocupacion": "Pastora Solar",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-042",
+      "nombre": "Néfele de las Nubes",
+      "raza": "Ninfa",
+      "subraza": "Néfele",
+      "ocupacion": "Guardiana de las Nubes",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-043",
+      "nombre": "Hespéride del Atardecer",
+      "raza": "Ninfa",
+      "subraza": "Hespéride",
+      "ocupacion": "Guardiana del Atardecer",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-044",
+      "nombre": "Ninfa del Sendero",
+      "raza": "Ninfa",
+      "subraza": "Sendero",
+      "ocupacion": "Guardiana de los Senderos",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-045",
+      "nombre": "Peliónide",
+      "raza": "Ninfa",
+      "subraza": "Peliónide",
+      "ocupacion": "Guardiana del Monte Pelión",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-046",
+      "nombre": "Aura",
+      "raza": "Ninfa",
+      "subraza": "Aura",
+      "ocupacion": "Guardiana de los Vientos",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "CEN-001",
+      "nombre": "Centauro Guerrero",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "ocupacion": "Guerrero",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "SAT-001",
+      "nombre": "Sátiro de la Flauta",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "ocupacion": "Músico",
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-027",
+      "nombre": "Aristócrata Griego",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Aristócrata",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-028",
+      "nombre": "Comandante Militar",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Comandante Militar",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-029",
+      "nombre": "General Griego",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "General",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-030",
+      "nombre": "Rey Sabio",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Rey",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-031",
+      "nombre": "Aedo Griego",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Aedo",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-032",
+      "nombre": "Profeta Iluminado",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Profeta",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-033",
+      "nombre": "Guerrero del Hacha",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Guerrero del Hacha",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-034",
+      "nombre": "Guerrero Bestial",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Guerrero Bestial",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-035",
+      "nombre": "Terrano de Gea",
+      "raza": "Humano",
+      "subraza": null,
+      "ocupacion": "Terrano de Gea",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-036",
+      "nombre": "Mirmidón",
+      "raza": "Humano",
+      "subraza": null,
+      "ocupacion": "Mirmidón",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-037",
+      "nombre": "Lápita",
+      "raza": "Humano",
+      "subraza": null,
+      "ocupacion": "Lápita",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-038",
+      "nombre": "Héroe Mortal",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Héroe",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-039",
+      "nombre": "Héroe del Río",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "ocupacion": "Héroe del Río",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-040",
+      "nombre": "Héroe de Dioniso",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "ocupacion": "Héroe de Dioniso",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-041",
+      "nombre": "Sacerdote Semidiós de Dioniso",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "ocupacion": "Sacerdote de Dioniso",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-042",
+      "nombre": "Músico Semidiós",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "ocupacion": "Músico",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-043",
+      "nombre": "Princesa Boréada",
+      "raza": "Humano",
+      "subraza": "Boréada",
+      "ocupacion": "Princesa",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-044",
+      "nombre": "Princesa Hechicera",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Princesa Hechicera",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-045",
+      "nombre": "Ménade",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Ménade",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-046",
+      "nombre": "Ménade del Leopardo",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Ménade del Leopardo",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-047",
+      "nombre": "Ménade Mutada",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Ménade Mutada",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-049",
+      "nombre": "Bruja Tesálica",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "ocupacion": "Bruja",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-002",
+      "nombre": "Amazona Arquera",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "ocupacion": "Arquera",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-003",
+      "nombre": "Amazona Jinete",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "ocupacion": "Jinete",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-004",
+      "nombre": "Amazona Luchadora",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "ocupacion": "Luchadora",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-005",
+      "nombre": "Amazona Herrera",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "ocupacion": "Herrera",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-006",
+      "nombre": "Amazona Sacerdotisa",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "ocupacion": "Sacerdotisa",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-007",
+      "nombre": "Amazona Chamán",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "ocupacion": "Chamán",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-008",
+      "nombre": "Amazona Hechicera",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "ocupacion": "Hechicera",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-009",
+      "nombre": "Amazona Oráculo",
+      "raza": "Amazona",
+      "subraza": null,
+      "ocupacion": "Oráculo",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-010",
+      "nombre": "Amazona Comandante",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "ocupacion": "Comandante",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-011",
+      "nombre": "Amazona Princesa",
+      "raza": "Amazona",
+      "subraza": null,
+      "ocupacion": "Princesa",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-012",
+      "nombre": "Amazona Reina",
+      "raza": "Amazona",
+      "subraza": null,
+      "ocupacion": "Reina",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-013",
+      "nombre": "Amazona Heroína",
+      "raza": "Amazona",
+      "subraza": "Semidiós",
+      "ocupacion": "Heroína",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-002",
+      "nombre": "Centauro Arquero",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "ocupacion": "Arquero",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-003",
+      "nombre": "Centauro Cazador",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "ocupacion": "Cazador",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-004",
+      "nombre": "Centauro Campeón",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "ocupacion": "Campeón",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-005",
+      "nombre": "Centauro Salvaje",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "ocupacion": "Salvaje",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-006",
+      "nombre": "Centauro Salvaje del Mazo",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "ocupacion": "Guerrero del Mazo",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-007",
+      "nombre": "Centauro de Ares",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "ocupacion": "Guerrero de Ares",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-008",
+      "nombre": "Centauro de Dioniso",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "ocupacion": "Devoto de Dioniso",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-009",
+      "nombre": "Centauro Chipriota de Dioniso",
+      "raza": "Centauro",
+      "subraza": null,
+      "ocupacion": "Devoto de Dioniso",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-010",
+      "nombre": "Centáuride Arquera",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "ocupacion": "Arquera",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-011",
+      "nombre": "Centáuride Amazona",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "ocupacion": "Guerrera Amazona",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-002",
+      "nombre": "Sátiro Pastor",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "ocupacion": "Pastor",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-003",
+      "nombre": "Sátiro Cazador",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "ocupacion": "Cazador",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-004",
+      "nombre": "Sátiro del Desfogue",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "ocupacion": "Desfogue",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-005",
+      "nombre": "Sátiro Dionisíaco",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "ocupacion": "Devoto de Dioniso",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-006",
+      "nombre": "Sátiro de Dioniso",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "ocupacion": "Devoto de Dioniso",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-007",
+      "nombre": "Sileno",
+      "raza": "Sátiro",
+      "subraza": "Sileno",
+      "ocupacion": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-008",
+      "nombre": "Sátiro Arcaico",
+      "raza": "Sátiro",
+      "subraza": null,
+      "ocupacion": "Arcaico",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-047",
+      "nombre": "Ninfa Dionisíaca",
+      "raza": "Ninfa",
+      "subraza": null,
+      "ocupacion": "Sacerdotisa",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-048",
+      "nombre": "Náyade Princesa",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Princesa",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-049",
+      "nombre": "Oréade Princesa",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Princesa",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-050",
+      "nombre": "Oréade Sacerdotisa",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Sacerdotisa",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-051",
+      "nombre": "Náyade Sacerdotisa",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Sacerdotisa",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-052",
+      "nombre": "Náyade Maldecida en Sirena",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "ocupacion": "Maldita",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-053",
+      "nombre": "Oréade del León",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Jinete del León",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-054",
+      "nombre": "Oréade Mutada en Oso",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "ocupacion": "Oréade Mutada",
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "GIG-003",
+      "nombre": "Semigiganta Amazona",
+      "raza": "Gigante",
+      "subraza": "Semigigante",
+      "ocupacion": "Amazona",
+      "estado": "propuesta_pendiente_contraste"
+    }
+  ]
+}
