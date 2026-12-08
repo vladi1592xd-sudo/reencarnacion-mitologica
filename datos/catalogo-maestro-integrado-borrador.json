@@ -15,7 +15,7 @@
     },
     {
       "path": "datos/identidades-maestro-borrador.json",
-      "sha": "c100fc7bb2db7480bda8dbaf606d9bfd9716947e"
+      "sha": "23655f58447d81883f94e64758f892229eca20e9"
     },
     {
       "path": "datos/habitats-alcances-maestro-borrador.json",
@@ -42,7 +42,7 @@
     "probabilidadGlobal": 100,
     "iniciales": 44,
     "especialesPendientes": 60,
-    "subrazasPendientes": 3,
+    "subrazasPendientes": 2,
     "ocupacionesPendientes": 0,
     "generosPendientes": 0,
     "rarezasSinClasificar": 0,
@@ -8380,7 +8380,7 @@
       "metadatosPendientes": true,
       "rareza": "Épico",
       "subraza": "Centauro",
-      "ocupacion": "Campeón",
+      "ocupacion": "Héroe",
       "habitat": [
         "Tierra"
       ],
@@ -8708,7 +8708,7 @@
       "estado": "pendiente_integracion",
       "metadatosPendientes": true,
       "rareza": "Épico",
-      "subraza": null,
+      "subraza": "Semidiós",
       "ocupacion": "Devoto de Dioniso",
       "habitat": [
         "Tierra"
