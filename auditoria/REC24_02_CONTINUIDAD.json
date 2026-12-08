@@ -1,0 +1,22 @@
+{
+  "fase": "REC23.08-REC24.02",
+  "checks": {
+    "personajes": 135,
+    "atributos": 2025,
+    "rutas": 159,
+    "rutasInvalidas": 0,
+    "propuestas": 60,
+    "aprobados": 6,
+    "fuentesIndexadas": 40
+  },
+  "estado": "ESTRUCTURAL_PARCIAL",
+  "protocolo": [
+    "Leer maestro V0.7 y fuentes indexadas",
+    "Distinguir aprobaciones de propuestas",
+    "Preservar main y partidas",
+    "Verificar hashes de todas las fuentes antes de implementar",
+    "Resolver 54 temperamentos y 60 matrices pendientes",
+    "No publicar sin pruebas de navegador"
+  ],
+  "limites": "No se ejecutaron pruebas de navegador ni auditoría de todos los hashes; respaldo local no autónomo."
+}
