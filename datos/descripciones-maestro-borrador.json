@@ -1,0 +1,1571 @@
+{
+  "estado": "borrador_no_activo",
+  "nota": "Descripciones nuevas originales de redacción propuesta; special null significa pendiente, no ausencia de características. No se conceden habilidades.",
+  "auditoria": {
+    "total": 135,
+    "descripciones": 135,
+    "especialesPendientes": 60,
+    "originales": 75
+  },
+  "personajes": [
+    {
+      "id": "HUM-001",
+      "nombre": "Agricultor",
+      "description": "Humano dedicado al cultivo de la tierra, cuya subsistencia depende de las estaciones y las bendiciones de Deméter.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-002",
+      "nombre": "Pastor",
+      "description": "Guardián de los rebaños que recorre montañas y praderas, familiarizado con los peligros de la naturaleza.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-003",
+      "nombre": "Pescador",
+      "description": "Habitante de las costas que obtiene su sustento del mar, enfrentándose a las cambiantes voluntades de Poseidón.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-004",
+      "nombre": "Viajero",
+      "description": "Caminante errante que recorre tierras desconocidas en busca de aventuras, conocimientos y fortuna.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-005",
+      "nombre": "Mensajero",
+      "description": "Veloz emisario encargado de transmitir noticias entre ciudades, protegido por Hermes durante sus travesías.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-006",
+      "nombre": "Guerrero",
+      "description": "Guerrero entrenado en el manejo de la espada, capaz de enfrentarse a sus enemigos en combate cercano.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-007",
+      "nombre": "Cazador de la Lanza",
+      "description": "Combatiente especializado en el uso de la lanza, que aprovecha su alcance para mantener alejados a sus adversarios.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-008",
+      "nombre": "Cazador del Arco",
+      "description": "Arquero de gran precisión que utiliza la distancia y la agilidad para derrotar a sus enemigos.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-009",
+      "nombre": "Comerciante",
+      "description": "Astuto negociador que recorre ciudades y puertos, intercambiando mercancías y acumulando riquezas.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-010",
+      "nombre": "Músico",
+      "description": "Artista capaz de cautivar corazones mediante melodías inspiradas en Apolo y las Musas.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-011",
+      "nombre": "Herrero",
+      "description": "Artesano del fuego y el metal que fabrica armas y herramientas siguiendo las enseñanzas de Hefesto.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-012",
+      "nombre": "Luchador",
+      "description": "Combatiente que ha convertido su propio cuerpo en un arma mediante la fuerza y el entrenamiento físico.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-013",
+      "nombre": "Ladrón",
+      "description": "Sigiloso individuo que utiliza su astucia, velocidad y destreza para apoderarse de bienes ajenos.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-014",
+      "nombre": "Atleta",
+      "description": "Humano de extraordinaria condición física, entrenado para destacar en las competiciones de la antigua Grecia.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-015",
+      "nombre": "Pirata",
+      "description": "Navegante rebelde que surca los mares en busca de riquezas, desafiando tormentas y embarcaciones enemigas.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-016",
+      "nombre": "Sacerdote",
+      "description": "Devoto servidor de los dioses que realiza ceremonias, ofrendas y rituales para obtener su favor.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-017",
+      "nombre": "Hoplita",
+      "description": "Guerrero disciplinado equipado para combatir en las formaciones militares de las ciudades griegas.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-018",
+      "nombre": "Guerrero del Tridente",
+      "description": "Combatiente especializado en el manejo del tridente, arma estrechamente vinculada al dominio de Poseidón.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-019",
+      "nombre": "Jinete",
+      "description": "Guerrero montado que combina su destreza marcial con la velocidad y movilidad de su caballo.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-020",
+      "nombre": "Médico",
+      "description": "Conocedor de las hierbas medicinales y las artes curativas, inspirado en las enseñanzas de Asclepio.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-021",
+      "nombre": "Asesino",
+      "description": "Combatiente silencioso que emplea el sigilo, la precisión y la sorpresa para eliminar a sus adversarios.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-022",
+      "nombre": "Oniromante",
+      "description": "Intérprete de los sueños que busca descubrir presagios y mensajes ocultos enviados por las divinidades.",
+      "special": [
+        {
+          "code": "C17",
+          "name": "Profecía"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-023",
+      "nombre": "Jinete del toro",
+      "description": "Guerrero excepcional capaz de dominar y montar un poderoso toro, aprovechando su fuerza devastadora.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-024",
+      "nombre": "Heráclida",
+      "description": "Descendiente de Heracles que lleva en su sangre el legado de uno de los mayores héroes de Grecia.",
+      "special": [
+        {
+          "code": "C01",
+          "name": "Fuerza sobrehumana"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-025",
+      "nombre": "Héroe",
+      "description": "Mortal de extraordinario valor y capacidad, destinado a realizar hazañas dignas de las leyendas.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-026",
+      "nombre": "Boréada",
+      "description": "Descendiente de Bóreas, dios del viento del norte, portador de una herencia divina vinculada a los vientos.",
+      "special": [
+        {
+          "code": "C02",
+          "name": "Velocidad sobrehumana"
+        },
+        {
+          "code": "C08",
+          "name": "Vuelo"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental: viento"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "AMA-001",
+      "nombre": "Guerrera Amazona",
+      "description": "Guerrera perteneciente al legendario pueblo de las amazonas, entrenada desde joven en el combate y el dominio de la espada.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-001",
+      "nombre": "Dríade del Bosque",
+      "description": "Espíritu femenino de la naturaleza que habita entre los árboles y protege la vida de los bosques.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-002",
+      "nombre": "Dríade Cazadora",
+      "description": "Ninfa de los bosques que ha desarrollado sus habilidades de cacería siguiendo el ejemplo de Artemisa.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-003",
+      "nombre": "Dríade de Dioniso",
+      "description": "Ninfa entregada al culto de Dioniso, cuya naturaleza festiva se manifiesta mediante la danza, el vino y el frenesí.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-004",
+      "nombre": "Dríade Amazona",
+      "description": "Ninfa guerrera que combina su vínculo con la naturaleza y las técnicas de combate de las amazonas.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-005",
+      "nombre": "Dríade Sacerdotisa",
+      "description": "Ninfa de los bosques consagrada a los rituales sagrados, capaz de sanar y proteger mediante su vínculo con la naturaleza y las divinidades.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        },
+        {
+          "code": "C14",
+          "name": "Curación"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-006",
+      "nombre": "Dríade Hechicera",
+      "description": "Ninfa que ha profundizado en las artes mágicas del bosque, utilizando la vegetación y sus conocimientos sobrenaturales.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        },
+        {
+          "code": "C14",
+          "name": "Curación"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-007",
+      "nombre": "Dríade Centinela",
+      "description": "Vigilante de los bosques que protege sus dominios utilizando la vegetación como instrumento de defensa.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-008",
+      "nombre": "Dríade de Artemisa",
+      "description": "Cazadora consagrada a Artemisa que combina sus sentidos extraordinarios con las artes de la cacería.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        },
+        {
+          "code": "C24",
+          "name": "Sentidos sobrehumanos"
+        },
+        {
+          "code": "C14",
+          "name": "Curación"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-009",
+      "nombre": "Dríade del Lince",
+      "description": "Exploradora de los bosques acompañada por un lince, especializada en el rastreo y las emboscadas.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-010",
+      "nombre": "Dríade del Ciervo",
+      "description": "Ninfa que recorre los bosques montada sobre un ciervo, aprovechando su velocidad y movilidad.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-011",
+      "nombre": "Dríade Princesa",
+      "description": "Ninfa de elevada posición entre los espíritus del bosque, protectora de la naturaleza y sus habitantes.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        },
+        {
+          "code": "C14",
+          "name": "Curación"
+        },
+        {
+          "code": "C18",
+          "name": "Invocación"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-012",
+      "nombre": "Náyade del Río",
+      "description": "Espíritu femenino de las aguas fluviales que protege los ríos y domina sus corrientes.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-013",
+      "nombre": "Náyade Marina",
+      "description": "Ninfa vinculada a las aguas marinas, capaz de desenvolverse tanto en tierra como bajo el agua.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C18",
+          "name": "Invocación"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-014",
+      "nombre": "Náyade de Dioniso",
+      "description": "Ninfa acuática entregada al culto de Dioniso, cuya naturaleza se manifiesta mediante el frenesí ritual.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-015",
+      "nombre": "Náyade Cazadora",
+      "description": "Ninfa de las aguas entrenada en las artes de la cacería y el combate a distancia.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-016",
+      "nombre": "Náyade Amazona",
+      "description": "Guerrera acuática que combina las técnicas marciales de las amazonas con su dominio del agua.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-017",
+      "nombre": "Náyade de la Tortuga",
+      "description": "Ninfa que combate acompañada de su montura de tortuga, aprovechando su resistencia y protección.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-018",
+      "nombre": "Náyade Potamoide",
+      "description": "Guardiana de las corrientes fluviales que posee un dominio avanzado sobre las aguas.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-019",
+      "nombre": "Náyade Sirena",
+      "description": "Ninfa acuática afectada por una maldición, cuyo canto posee facultades hipnóticas.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C16",
+          "name": "Control mental"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-020",
+      "nombre": "Náyade Hechicera",
+      "description": "Ninfa que combina su dominio de las aguas con conocimientos de hechicería y curación.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C09",
+          "name": "Respiración acuática"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C14",
+          "name": "Curación"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-021",
+      "nombre": "Oréade Heralda",
+      "description": "Heraldo de las montañas que emplea el sonido de su trompeta y su vínculo con los elementos terrestres.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C18",
+          "name": "Invocación"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-022",
+      "nombre": "Oréade Cazadora",
+      "description": "Cazadora de las regiones montañosas, especializada en la movilidad y el combate a distancia.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C02",
+          "name": "Velocidad sobrehumana"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-023",
+      "nombre": "Oréade del Lobo",
+      "description": "Ninfa de subraza Oréade, con ocupación de jinete de lobo.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-024",
+      "nombre": "Oréade del Jabalí",
+      "description": "Ninfa que combate montada sobre un jabalí, aprovechando la fuerza y ferocidad de sus embestidas.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-025",
+      "nombre": "Oréade del Monte",
+      "description": "Espíritu femenino de las montañas que protege sus dominios mediante su vínculo con la tierra.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-026",
+      "nombre": "Oréade Hechicera",
+      "description": "Ninfa montañesa especializada en la hechicería, el dominio de la tierra y las artes curativas.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C14",
+          "name": "Curación"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-027",
+      "nombre": "Oréade del Oso",
+      "description": "Ninfa de las montañas acompañada por un oso, especializada en la protección de sus dominios y el combate mediante la fuerza y ferocidad de su compañero animal.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-028",
+      "nombre": "Oréade del Águila",
+      "description": "Cazadora montañesa acompañada por un águila, que amplía sus posibilidades de exploración y combate.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-029",
+      "nombre": "Alseide del Bosque",
+      "description": "Espíritu femenino de las arboledas que protege la vegetación y la vida de sus dominios.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-030",
+      "nombre": "Alseide Floral",
+      "description": "Ninfa vinculada a las flores, especializada en el dominio de la vegetación y la curación.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        },
+        {
+          "code": "C14",
+          "name": "Curación"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-031",
+      "nombre": "Alseide de Espinas",
+      "description": "Guardiana de las arboledas que utiliza la vegetación espinosa como instrumento ofensivo y defensivo.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-032",
+      "nombre": "Epimélide de los Rebaños",
+      "description": "Ninfa protectora de los rebaños, dedicada al cuidado de los animales y sus territorios naturales.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        },
+        {
+          "code": "C18",
+          "name": "Invocación"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-033",
+      "nombre": "Epimélide del Carnero",
+      "description": "Ninfa que combate montada sobre un carnero, aprovechando la potencia de sus embestidas.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-034",
+      "nombre": "Epimélide Amazona",
+      "description": "Protectora de los rebaños entrenada en las técnicas marciales de las amazonas.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-035",
+      "nombre": "Pléyade",
+      "description": "Ninfa vinculada a las estrellas, dedicada a la astrología, la interpretación de presagios y el conocimiento celestial.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C17",
+          "name": "Profecía"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-036",
+      "nombre": "Pléyade de Artemisa",
+      "description": "Cazadora consagrada a Artemisa que combina su naturaleza celestial con una extraordinaria destreza marcial.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        },
+        {
+          "code": "C24",
+          "name": "Sentidos sobrehumanos"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-037",
+      "nombre": "Mélíade de los Fresnos",
+      "description": "Ninfa de los fresnos, vinculada en la tradición mitológica a la sangre de Urano y dotada de una naturaleza vigorosa.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-038",
+      "nombre": "Híade de la Lluvia",
+      "description": "Ninfa vinculada a las lluvias y los fenómenos atmosféricos que favorecen la fertilidad de la tierra.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C30",
+          "name": "Control de fenómenos atmosféricos"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-039",
+      "nombre": "Lámpade del Inframundo",
+      "description": "Sacerdotisa vinculada a Hécate y al Inframundo, portadora de conocimientos mágicos y artefactos sobrenaturales.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        },
+        {
+          "code": "C21",
+          "name": "Artefactos sobrenaturales"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-040",
+      "nombre": "Hamadríade",
+      "description": "Espíritu femenino cuya existencia está estrechamente vinculada a un árbol sagrado que protege mediante sus facultades sobrenaturales.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        },
+        {
+          "code": "C07",
+          "name": "Regeneración"
+        },
+        {
+          "code": "C14",
+          "name": "Curación"
+        },
+        {
+          "code": "C29",
+          "name": "Maldición"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-041",
+      "nombre": "Helíade",
+      "description": "Pastora vinculada al Sol, capaz de aprovechar la energía luminosa mediante sus facultades elementales.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C27",
+          "name": "Absorción de energía"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-042",
+      "nombre": "Néfele de las Nubes",
+      "description": "Espíritu femenino de las nubes, capaz de desplazarse por el cielo y controlar fenómenos atmosféricos.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C30",
+          "name": "Control de fenómenos atmosféricos"
+        },
+        {
+          "code": "C08",
+          "name": "Vuelo"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-043",
+      "nombre": "Hespéride del Atardecer",
+      "description": "Guardiana del atardecer y la vegetación, dotada de facultades curativas y elementales.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        },
+        {
+          "code": "C14",
+          "name": "Curación"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-044",
+      "nombre": "Ninfa del Sendero",
+      "description": "Ninfa protectora de los caminos naturales, familiarizada con los senderos y territorios que atraviesan los viajeros.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-045",
+      "nombre": "Peliónide",
+      "description": "Guardiana del monte Pelión, conocedora de la naturaleza y poseedora de facultades curativas.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C19",
+          "name": "Control de la naturaleza"
+        },
+        {
+          "code": "C14",
+          "name": "Curación"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "NIN-046",
+      "nombre": "Aura",
+      "description": "Ninfa de los vientos, capaz de desplazarse por el cielo con extraordinaria velocidad y controlar las corrientes de aire.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C13",
+          "name": "Control elemental"
+        },
+        {
+          "code": "C08",
+          "name": "Vuelo"
+        },
+        {
+          "code": "C02",
+          "name": "Velocidad sobrehumana"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "CEN-001",
+      "nombre": "Centauro Guerrero",
+      "description": "Ser de torso humano y cuerpo equino que combina su fuerza, velocidad y destreza en el manejo de la espada.",
+      "special": [],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "SAT-001",
+      "nombre": "Sátiro de la Flauta",
+      "description": "Espíritu masculino de la naturaleza, amante de la música, las festividades y los placeres, capaz de cautivar mediante sus melodías.",
+      "special": [
+        {
+          "code": "C04",
+          "name": "Longevidad"
+        },
+        {
+          "code": "C16",
+          "name": "Influencia mental limitada mediante música"
+        }
+      ],
+      "estado": "original_preservado"
+    },
+    {
+      "id": "HUM-027",
+      "nombre": "Aristócrata Griego",
+      "description": "Noble de las ciudades griegas, formado entre los deberes de su linaje y las disputas de poder.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-028",
+      "nombre": "Comandante Militar",
+      "description": "Veterano que dirige a sus tropas mediante disciplina y conocimiento del campo de batalla.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-029",
+      "nombre": "General Griego",
+      "description": "Estratega al frente de ejércitos, capaz de inspirar valor y organizar campañas.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-030",
+      "nombre": "Rey Sabio",
+      "description": "Soberano que gobierna mediante la prudencia, la experiencia y el consejo.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-031",
+      "nombre": "Aedo Griego",
+      "description": "Poeta itinerante que conserva las hazañas de héroes y dioses mediante sus cantos.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-032",
+      "nombre": "Profeta Iluminado",
+      "description": "Intérprete de presagios que busca comprender la voluntad divina.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-033",
+      "nombre": "Guerrero del Hacha",
+      "description": "Combatiente que confía en los golpes poderosos de su hacha.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-034",
+      "nombre": "Guerrero Bestial",
+      "description": "Guerrero que adopta la ferocidad de las bestias como estilo de lucha.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-035",
+      "nombre": "Terrano de Gea",
+      "description": "Devoto de Gea cuya identidad se vincula con la fuerza de la tierra.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-036",
+      "nombre": "Mirmidón",
+      "description": "Combatiente asociado a la tradición guerrera de los mirmidones.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-037",
+      "nombre": "Lápita",
+      "description": "Guerrero de tradición tesalia, heredero de las leyendas de los lápitas.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-038",
+      "nombre": "Héroe Mortal",
+      "description": "Mortal que persigue la gloria mediante sus propias hazañas.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-039",
+      "nombre": "Héroe del Río",
+      "description": "Héroe vinculado a las aguas y a las leyendas de los ríos.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-040",
+      "nombre": "Héroe de Dioniso",
+      "description": "Héroe consagrado a Dioniso, marcado por el fervor de su culto.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-041",
+      "nombre": "Sacerdote Semidiós de Dioniso",
+      "description": "Sacerdote de ascendencia divina dedicado a los misterios de Dioniso.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-042",
+      "nombre": "Músico Semidiós",
+      "description": "Músico de ascendencia divina que cultiva el poder expresivo de la música.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-043",
+      "nombre": "Princesa Boréada",
+      "description": "Princesa del linaje de los Boréadas, vinculada a los vientos.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-044",
+      "nombre": "Princesa Hechicera",
+      "description": "Princesa instruida en los secretos de la hechicería.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-045",
+      "nombre": "Ménade",
+      "description": "Seguidora de Dioniso entregada al fervor de sus celebraciones.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-046",
+      "nombre": "Ménade del Leopardo",
+      "description": "Ménade cuya figura guerrera está asociada al leopardo.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-047",
+      "nombre": "Ménade Mutada",
+      "description": "Ménade transformada cuya apariencia refleja una naturaleza alterada.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "HUM-049",
+      "nombre": "Bruja Tesálica",
+      "description": "Hechicera de Tesalia dedicada a los saberes ocultos.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-002",
+      "nombre": "Amazona Arquera",
+      "description": "Guerrera que domina el arco y la precisión a distancia.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-003",
+      "nombre": "Amazona Jinete",
+      "description": "Amazona que combina la equitación con su formación guerrera.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-004",
+      "nombre": "Amazona Luchadora",
+      "description": "Combatiente entrenada en la lucha corporal.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-005",
+      "nombre": "Amazona Herrera",
+      "description": "Artesana que trabaja el metal al servicio de su pueblo.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-006",
+      "nombre": "Amazona Sacerdotisa",
+      "description": "Guardiana de los ritos sagrados de las amazonas.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-007",
+      "nombre": "Amazona Chamán",
+      "description": "Guía ritual que interpreta los signos de la naturaleza.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-008",
+      "nombre": "Amazona Hechicera",
+      "description": "Amazona dedicada al estudio de las artes mágicas.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-009",
+      "nombre": "Amazona Oráculo",
+      "description": "Intérprete de augurios que orienta a su pueblo.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-010",
+      "nombre": "Amazona Comandante",
+      "description": "Guerrera responsable de dirigir a sus compañeras en batalla.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-011",
+      "nombre": "Amazona Princesa",
+      "description": "Heredera de una casa gobernante amazona.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-012",
+      "nombre": "Amazona Reina",
+      "description": "Soberana que protege a su pueblo y dirige sus guerreras.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "AMA-013",
+      "nombre": "Amazona Heroína",
+      "description": "Heroína amazona de ascendencia divina, llamada a realizar grandes hazañas.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-002",
+      "nombre": "Centauro Arquero",
+      "description": "Centauro que combina su movilidad con el dominio del arco.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-003",
+      "nombre": "Centauro Cazador",
+      "description": "Rastreador de montes y bosques habituado a perseguir presas.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-004",
+      "nombre": "Centauro Campeón",
+      "description": "Combatiente distinguido por sus hazañas entre los centauros.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-005",
+      "nombre": "Centauro Salvaje",
+      "description": "Habitante indómito de parajes apartados.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-006",
+      "nombre": "Centauro Salvaje del Mazo",
+      "description": "Centauro salvaje que combate con un pesado mazo.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-007",
+      "nombre": "Centauro de Ares",
+      "description": "Centauro consagrado a Ares y a la tradición guerrera.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-008",
+      "nombre": "Centauro de Dioniso",
+      "description": "Centauro entregado a las celebraciones de Dioniso.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-009",
+      "nombre": "Centauro Chipriota de Dioniso",
+      "description": "Centauro de tradición chipriota vinculado al culto de Dioniso.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-010",
+      "nombre": "Centáuride Arquera",
+      "description": "Centáuride que practica la arquería.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "CEN-011",
+      "nombre": "Centáuride Amazona",
+      "description": "Centáuride formada en la tradición guerrera de las amazonas.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-002",
+      "nombre": "Sátiro Pastor",
+      "description": "Cuidador de rebaños que recorre praderas y montes.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-003",
+      "nombre": "Sátiro Cazador",
+      "description": "Sátiro habituado a rastrear animales en la espesura.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-004",
+      "nombre": "Sátiro del Desfogue",
+      "description": "Sátiro entregado al desenfreno de las celebraciones.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-005",
+      "nombre": "Sátiro Dionisíaco",
+      "description": "Sátiro cuya identidad se vincula estrechamente con los misterios dionisíacos.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-006",
+      "nombre": "Sátiro de Dioniso",
+      "description": "Compañero de las celebraciones y cortejos de Dioniso.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-007",
+      "nombre": "Sileno",
+      "description": "Figura de la tradición de los silenos, vinculada al séquito de Dioniso.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "SAT-008",
+      "nombre": "Sátiro Arcaico",
+      "description": "Sátiro que evoca las formas antiguas de su estirpe.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-047",
+      "nombre": "Ninfa Dionisíaca",
+      "description": "Ninfa sacerdotisa dedicada a los misterios de Dioniso.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-048",
+      "nombre": "Náyade Princesa",
+      "description": "Princesa de las náyades, vinculada a los dominios acuáticos.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-049",
+      "nombre": "Oréade Princesa",
+      "description": "Princesa de las oréades, vinculada a los montes.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-050",
+      "nombre": "Oréade Sacerdotisa",
+      "description": "Guardiana de los ritos sagrados de las montañas.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-051",
+      "nombre": "Náyade Sacerdotisa",
+      "description": "Sacerdotisa dedicada a los ritos de las aguas.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-052",
+      "nombre": "Náyade Maldecida en Sirena",
+      "description": "Náyade marcada por una maldición que altera su naturaleza en forma de sirena.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-053",
+      "nombre": "Oréade del León",
+      "description": "Oréade que cabalga un león por los dominios montañosos.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "NIN-054",
+      "nombre": "Oréade Mutada en Oso",
+      "description": "Oréade cuya transformación le confiere una apariencia de oso.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    },
+    {
+      "id": "GIG-003",
+      "nombre": "Semigiganta Amazona",
+      "description": "Guerrera amazona de naturaleza semigigante, distinguida por su imponente constitución.",
+      "special": null,
+      "estado": "propuesta_pendiente_contraste"
+    }
+  ]
+}
