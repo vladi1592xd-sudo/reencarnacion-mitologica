@@ -15,7 +15,7 @@
     },
     {
       "path": "datos/identidades-maestro-borrador.json",
-      "sha": "658b43f38862f948fa2b68a9a559aa3bf5e6aea2"
+      "sha": "c100fc7bb2db7480bda8dbaf606d9bfd9716947e"
     },
     {
       "path": "datos/habitats-alcances-maestro-borrador.json",
@@ -42,7 +42,7 @@
     "probabilidadGlobal": 100,
     "iniciales": 44,
     "especialesPendientes": 60,
-    "subrazasPendientes": 6,
+    "subrazasPendientes": 3,
     "ocupacionesPendientes": 0,
     "generosPendientes": 0,
     "rarezasSinClasificar": 0,
@@ -7910,7 +7910,7 @@
       "estado": "pendiente_integracion",
       "metadatosPendientes": true,
       "rareza": "Épico",
-      "subraza": null,
+      "subraza": "Amazona",
       "ocupacion": "Oráculo",
       "habitat": [
         "Tierra"
@@ -8042,7 +8042,7 @@
       "estado": "pendiente_integracion",
       "metadatosPendientes": true,
       "rareza": "Épico",
-      "subraza": null,
+      "subraza": "Semidiós",
       "ocupacion": "Princesa",
       "habitat": [
         "Tierra"
@@ -8110,7 +8110,7 @@
       "estado": "pendiente_integracion",
       "metadatosPendientes": true,
       "rareza": "Épico",
-      "subraza": null,
+      "subraza": "Semidiós",
       "ocupacion": "Reina",
       "habitat": [
         "Tierra"
