@@ -1,0 +1,59 @@
+{
+  "fase": "REC24.03-06",
+  "integridad": {
+    "fuentes": 41,
+    "shaCoincidente": 41,
+    "longitudCoincidente": 41,
+    "metodo": "lectura individual de cada fuente y comparación de SHA Git devuelto y longitud"
+  },
+  "catalogo": {
+    "personajes": 135,
+    "atributos": 2025,
+    "rutas": 159,
+    "propuestas": 60,
+    "aprobaciones": [
+      {
+        "id": "HUM-034",
+        "temperamento": "Violento",
+        "estado": "aprobado_usuario"
+      },
+      {
+        "id": "HUM-046",
+        "temperamento": "Violento",
+        "estado": "aprobado_usuario"
+      },
+      {
+        "id": "HUM-047",
+        "temperamento": "Rabioso",
+        "estado": "aprobado_usuario"
+      },
+      {
+        "id": "NIN-054",
+        "temperamento": "Violento",
+        "estado": "aprobado_usuario"
+      },
+      {
+        "id": "CEN-006",
+        "temperamento": "Violento",
+        "estado": "aprobado_usuario"
+      },
+      {
+        "id": "SAT-008",
+        "temperamento": "Violento",
+        "estado": "aprobado_usuario"
+      }
+    ],
+    "temperamentosPendientes": 54,
+    "matricesPendientes": 60
+  },
+  "reconstruccion": {
+    "estado": "PARCIAL",
+    "bloqueos": [
+      "DNS codeload.github.com",
+      "ZIP local documental",
+      "sprites no verificados visualmente",
+      "pruebas navegador y migración pendientes"
+    ],
+    "instrucciones": "Usar repositorio y maestro V0.8; conservar main y partidas; no implementar propuestas sin aprobación."
+  }
+}
