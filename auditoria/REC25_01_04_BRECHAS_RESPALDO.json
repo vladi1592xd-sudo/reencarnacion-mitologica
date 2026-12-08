@@ -1,0 +1,16 @@
+{
+  "fase": "REC25.01-04",
+  "local": {
+    "archivo": "RM_Maestros_V0.8_REC24_06.zip",
+    "entradas": 38,
+    "crc": "OK",
+    "fuentesExactasPorRuta": 0,
+    "fuentesIndexadasAusentes": 42
+  },
+  "descarga": {
+    "estado": "BLOQUEADA",
+    "error": "curl: (6) Could not resolve host: codeload.github.com"
+  },
+  "autonomia": false,
+  "nota": "ZIP documental no sustituye repositorio. Descargar archivo GitHub fijado y comprobar fuentes; imágenes y pruebas funcionales pendientes."
+}
