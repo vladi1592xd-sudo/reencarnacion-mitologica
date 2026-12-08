@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {crearMotorConversiones} from './conversiones.mjs';
+import {convertirConConfiguracion} from './configuracion-conversion.mjs';
+import {migrarPartida,guardarPartida,cargarPartida,importarLegado,CLAVE} from './persistencia.mjs';
+const read=p=>JSON.parse(readFileSync(new URL('../datos/'+p,import.meta.url),'utf8'));
+const ps=read('catalogo-maestro-integrado-borrador.json').personajes,rs=read('conversiones-maestro.json').rutas;
+const motor=crearMotorConversiones(ps,rs),fecha='2026-12-07T00:00:00Z';
+const get=id=>ps.find(p=>p.id===id);
+const state=id=>({...migrarPartida({id,alive:true,shia:{bag:{Moneda:5}},combatHistory:{victories:3},ascendencia:'prueba'},ps),enCombate:false});
+const apply=(s,r)=>convertirConConfiguracion(motor,s,get(r.destino),{fecha,confirmarIrreversible:true});
+for(const r of rs)test(r.origen+' → '+r.destino,()=>{const s=state(r.origen),before=structuredClone(s),n=apply(s,r);assert.deepEqual(s,before);assert.equal(n.id,r.destino);assert.equal(n.idNacimiento,r.origen);assert.deepEqual(n.shia,s.shia);assert.deepEqual(n.combatHistory,s.combatHistory);assert.equal(n.ascendencia,s.ascendencia);assert.deepEqual(n.attributes,get(r.destino).attributes);assert.equal(n.historialConversiones.length,1);if(r.reversible){const back=convertirConConfiguracion(motor,n,get(r.origen),{fecha,accion:'retornar'});assert.equal(back.id,r.origen)}else{assert.equal(n.pilaRetorno.length,0);assert.throws(()=>motor.aplicar(s,r.destino,{fecha}));}});
+test('bloqueo combate',()=>{const r=rs[0],s=state(r.origen);s.enCombate=true;assert.deepEqual(motor.opciones(s),[]);assert.throws(()=>apply(s,r))});
+test('persistencia y legado intacto',()=>{const m=new Map(),storage={getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v)};const raw=JSON.stringify({id:rs[0].origen,alive:true});m.set('legacy',raw);const s=importarLegado(storage,'legacy',ps);const n=apply({...s,enCombate:false},rs[0]);guardarPartida(storage,n,ps);assert.deepEqual(cargarPartida(storage,ps),n);assert.equal(m.get('legacy'),raw);assert.throws(()=>importarLegado(storage,'legacy',ps))});
+test('fallo almacenamiento no muta estado',()=>{const s=state(rs[0].origen),b=structuredClone(s);assert.throws(()=>guardarPartida({setItem(){throw Error('quota')}},s,ps));assert.deepEqual(s,b)});
