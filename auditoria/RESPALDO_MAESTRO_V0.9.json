@@ -247,6 +247,11 @@
       "path": "auditoria/REC31_RECUPERACION.json",
       "sha": "b969b0c8940a88b8b4fcf516d9d01591a7e7b218",
       "characters": 413
+    },
+    {
+      "path": "auditoria/REC32_RECUPERACION.json",
+      "sha": "743954369efccde66b3c14f435da6f581f2678a8",
+      "characters": 550
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -259,8 +264,8 @@
     "afinidad NPC",
     "interacciones nuevas",
     "validación visual y navegador",
-    "166 sprites locales ausentes y mapa CDN; autonomía funcional pendiente"
+    "126 sprites locales ausentes y mapa CDN; autonomía funcional pendiente"
   ],
-  "fase": "REC31.04",
+  "fase": "REC32.04",
   "estado": "AUTONOMIA_PENDIENTE"
 }
