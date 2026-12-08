@@ -132,6 +132,11 @@
       "path": "auditoria/REC19_07_08_CONDUCTA_EMOCIONES.json",
       "sha": "3151fde8100535e0fcc5cf428ab051bbdd1980aa",
       "characters": 2156
+    },
+    {
+      "path": "auditoria/REC19_09_10_AFINIDAD_ENCUENTROS.json",
+      "sha": "8055ca4d9d20d762cc5f0b138f197028a5a1ffd6",
+      "characters": 5648
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -141,5 +146,5 @@
     "Condiciones de conversión, favores y trascendencia",
     "Pruebas navegador y copia autónoma completa"
   ],
-  "fase": "REC19.08"
+  "fase": "REC19.10"
 }
