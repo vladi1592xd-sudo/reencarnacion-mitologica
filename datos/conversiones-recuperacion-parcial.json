@@ -1,0 +1,35 @@
+{
+  "estado": "recuperacion_parcial_no_activa",
+  "totalHistorico": 159,
+  "reversiblesHistoricas": 86,
+  "irreversiblesHistoricas": 73,
+  "recuperadas": 4,
+  "pendientes": 155,
+  "nota": "Solo rutas con aprobación explícita recuperada en esta etapa; no se infieren rutas faltantes.",
+  "rutas": [
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-017",
+      "reversible": true,
+      "estado": "recuperada_de_aprobacion_previa"
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-038",
+      "reversible": false,
+      "estado": "recuperada_de_aprobacion_previa"
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-028",
+      "reversible": true,
+      "estado": "recuperada_de_aprobacion_previa"
+    },
+    {
+      "origen": "HUM-035",
+      "destino": "HUM-030",
+      "reversible": false,
+      "estado": "recuperada_de_aprobacion_previa"
+    }
+  ]
+}
