@@ -1173,7 +1173,7 @@
       "destino": "NIN-036",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "CEN-003",
