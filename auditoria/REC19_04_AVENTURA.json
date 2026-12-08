@@ -1,0 +1,30 @@
+{
+  "fase": "REC19.04",
+  "sourceSha": "66cfe8b281edd860f740badbf3d59202712fd073",
+  "reglasHistoricas": [
+    "Iniciar aventura desactivado hasta reencarnar",
+    "Aventura irreversible mientras vive; muerte y Aceptar mi destino",
+    "N/S/E/O compactos durante exploración",
+    "Restaurar Explorar tras descansar, entrenar o venerar",
+    "Ocultar acciones no disponibles sin reservar espacio",
+    "Haversine; llegada <=1 km; cercanía <=1000 km"
+  ],
+  "evidence": {
+    "1000": "oot=adv('nearPlaces');root.replaceChildren();const picks=near.filter(p=>p.dist<=1000&&p.dist>1&&p.tipo!=='Frontera').slice(0,3);for(const p of picks){const line=document.createElement('div');line.className='simpleDestination';line.textContent=p.nombre+' · '+p.dist.toFixed(1)+' km · '+bearingLabel(n.",
+    "Aceptar mi destino": "eptar tu destino.</p><button id=\"acceptFate\" style=\"width:100%;margin-top:12px\">Aceptar mi destino</button><p id=\"deathStatus\" aria-live=\"polite\"></p></section></main><script>let races=[];\nconst DRIVE_SPRITES={\"Humano_Cosecha\":[\"1JrGT3RBJZDImD0VXekiaRbA58gWupe5g\",\"1Wk6yhQRPd_tqDoTxDnoiQpZHiOTrSiAC\"]",
+    "setExploring": "DVENTURE_KEY='mythos.activeAdventure.v1';\nfunction openAdventure(item,location){setExploring(false);adv('deathScreen').hidden=true;selected=item;adv('adventureLocation').textContent='Ubicación: '+location;const image=adv('adventureArt'),local='sprites/'+item.key+'_frontal.png',remote=DRIVE_SPRITES[i",
+    "function haversine": "Cartago'];\nconst rad=x=>x*Math.PI/180,clamp=(x,a,b)=>Math.max(a,Math.min(b,x));\nfunction haversine(p,q){const a=Math.sin(rad(q.latitud-p.latitud)/2)**2+Math.cos(rad(p.latitud))*Math.cos(rad(q.latitud))*Math.sin(rad(q.longitud-p.longitud)/2)**2;const z=clamp(a,0,1);return 6371*2*Math.atan2(Math.sqrt(",
+    "temperamento": "tion renderConduct(root,s,e,item){const c=e.conduct;if(!c)return;shiaText(root,'Temperamento: '+c.temperament);shiaText(root,'Estado: '+c.emotion);if(c.phase==='combatPending'){shiaText(root,c.initiator==='npc'?'El personaje ha decidido atacarte. ¡Enfrentamiento obligatorio!':'Has decidido iniciar u",
+    "temperament": "sicion},vigor:item.attributes[2],injuries:[],stock:e.stock||residentStock(item),temperament:TEMPERAMENT_MAP[e.id]??2,affinity:0,history:[],meetings:0,last:s.world.minutes};s.residents[id]=n}const elapsed=Math.max(0,s.world.minutes-n.last);n.vigor=Math.min(item.attributes[2],n.vigor+elapsed/1440*item",
+    "Dejarlo Ir": null,
+    "Rematar": "s manos.');shiaButton(root,'Dejar ir',()=>resolveGrace(false));shiaButton(root,'Rematar',()=>resolveGrace(true));return}shiaButton(root,b.round===1?'Iniciar intercambio':'Continuar peleando',()=>battleTurn('attack'),!battleReach(selected,s));shiaButton(root,'Defender',()=>battleTurn('guard'));shiaBu",
+    "Rechazar": null,
+    "Iniciar aventura": "n id=\"roll\" disabled>Reencarnación</button><button id=\"startAdventure\" disabled>Iniciar aventura</button><section id=\"details\" hidden><p id=\"description\"></p><p class=\"identity\"><small>Género: </small><strong id=\"genero\"></strong></p><p class=\"identity\"><small>Subraza: </small><strong id=\"subraza\"><"
+  },
+  "pendientes": [
+    "Temperamentos individuales",
+    "Interacciones particulares",
+    "Fórmulas de favores y trascendencia"
+  ],
+  "limitacion": "Contraste textual, no prueba funcional; no modificar motor."
+}
