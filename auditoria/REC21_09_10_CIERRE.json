@@ -1,0 +1,19 @@
+{
+  "fase": "REC21.09-10",
+  "personajes": 135,
+  "referencias": 270,
+  "unicas": 270,
+  "discrepancias": [],
+  "estado": "auditoria estructural; acceso y contenido visual no comprobados",
+  "pendientes": [
+    "60 temperamentos",
+    "60 matrices territoriales",
+    "12 nombres especiales sin evidencia original",
+    "condiciones conversiones",
+    "favores y trascendencia",
+    "afinidad NPC",
+    "interacciones nuevas",
+    "validación visual y navegador",
+    "respaldo autónomo local"
+  ]
+}
