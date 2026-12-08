@@ -1131,7 +1131,7 @@
       "id": "SAT-008",
       "nombre": "Sátiro Arcaico",
       "raza": "Sátiro",
-      "subraza": null,
+      "subraza": "Sátiro Arcaico",
       "ocupacion": "Arcaico",
       "estado": "propuesta_pendiente_contraste",
       "genero": "Masculino"
@@ -1140,7 +1140,7 @@
       "id": "NIN-047",
       "nombre": "Ninfa Dionisíaca",
       "raza": "Ninfa",
-      "subraza": null,
+      "subraza": "Semidiós",
       "ocupacion": "Sacerdotisa",
       "estado": "propuesta_pendiente_contraste",
       "genero": "Femenino"
