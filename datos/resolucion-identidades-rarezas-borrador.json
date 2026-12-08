@@ -1,0 +1,295 @@
+{
+  "estado": "borrador_no_activo",
+  "origen": "4b6ba00374a8f3a6d83b30ae800db9418b3c4b9a",
+  "nota": "Propuestas no normativas; no sobrescribir valores originales ni inferir ascendencia definitiva.",
+  "personajes": [
+    {
+      "id": "AMA-001",
+      "nombre": "Guerrera Amazona",
+      "original": {
+        "subraza": "Amazona",
+        "ocupacion": "Guerrera",
+        "rareza": "Sin clasificar"
+      },
+      "propuesta": {
+        "subraza": "Amazona",
+        "ocupacion": "Guerrera",
+        "rareza": "Poco común"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "CEN-001",
+      "nombre": "Centauro Guerrero",
+      "original": {
+        "subraza": "Centauro",
+        "ocupacion": "Guerrero",
+        "rareza": "Sin clasificar"
+      },
+      "propuesta": {
+        "subraza": "Centauro",
+        "ocupacion": "Guerrero",
+        "rareza": "Poco común"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "SAT-001",
+      "nombre": "Sátiro de la Flauta",
+      "original": {
+        "subraza": "Sátiro",
+        "ocupacion": "Músico",
+        "rareza": "Sin clasificar"
+      },
+      "propuesta": {
+        "subraza": "Sátiro",
+        "ocupacion": "Músico",
+        "rareza": "Común"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "HUM-035",
+      "nombre": "Terrano de Gea",
+      "original": {
+        "subraza": null,
+        "ocupacion": "Terrano de Gea",
+        "rareza": "Épico"
+      },
+      "propuesta": {
+        "subraza": "Terrano de Gea",
+        "ocupacion": "Terrano de Gea",
+        "rareza": "Épico"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "HUM-036",
+      "nombre": "Mirmidón",
+      "original": {
+        "subraza": null,
+        "ocupacion": "Mirmidón",
+        "rareza": "Raro"
+      },
+      "propuesta": {
+        "subraza": "Mirmidón",
+        "ocupacion": "Mirmidón",
+        "rareza": "Raro"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "HUM-037",
+      "nombre": "Lápita",
+      "original": {
+        "subraza": null,
+        "ocupacion": "Lápita",
+        "rareza": "Raro"
+      },
+      "propuesta": {
+        "subraza": "Lápita",
+        "ocupacion": "Lápita",
+        "rareza": "Raro"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "AMA-009",
+      "nombre": "Amazona Oráculo",
+      "original": {
+        "subraza": null,
+        "ocupacion": "Oráculo",
+        "rareza": "Épico"
+      },
+      "propuesta": {
+        "subraza": "Amazona",
+        "ocupacion": "Oráculo",
+        "rareza": "Épico"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": "Subraza base propuesta; preservar ascendencia Semidiós cuando proceda por conversión."
+    },
+    {
+      "id": "AMA-011",
+      "nombre": "Amazona Princesa",
+      "original": {
+        "subraza": null,
+        "ocupacion": "Princesa",
+        "rareza": "Épico"
+      },
+      "propuesta": {
+        "subraza": "Amazona",
+        "ocupacion": "Princesa",
+        "rareza": "Épico"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": "Subraza base propuesta; preservar ascendencia Semidiós cuando proceda por conversión."
+    },
+    {
+      "id": "AMA-012",
+      "nombre": "Amazona Reina",
+      "original": {
+        "subraza": null,
+        "ocupacion": "Reina",
+        "rareza": "Épico"
+      },
+      "propuesta": {
+        "subraza": "Amazona",
+        "ocupacion": "Reina",
+        "rareza": "Épico"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": "Subraza base propuesta; preservar ascendencia Semidiós cuando proceda por conversión."
+    },
+    {
+      "id": "CEN-009",
+      "nombre": "Centauro Chipriota de Dioniso",
+      "original": {
+        "subraza": null,
+        "ocupacion": "Devoto de Dioniso",
+        "rareza": "Épico"
+      },
+      "propuesta": {
+        "subraza": "Centauro Chipriota",
+        "ocupacion": "Devoto de Dioniso",
+        "rareza": "Épico"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "SAT-007",
+      "nombre": "Sileno",
+      "original": {
+        "subraza": "Sileno",
+        "ocupacion": null,
+        "rareza": "Épico"
+      },
+      "propuesta": {
+        "subraza": "Sileno",
+        "ocupacion": "Consejero",
+        "rareza": "Épico"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": "Ocupación literaria propuesta, no habilidad."
+    },
+    {
+      "id": "SAT-008",
+      "nombre": "Sátiro Arcaico",
+      "original": {
+        "subraza": null,
+        "ocupacion": "Arcaico",
+        "rareza": "Raro"
+      },
+      "propuesta": {
+        "subraza": "Sátiro Arcaico",
+        "ocupacion": "Arcaico",
+        "rareza": "Raro"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "NIN-047",
+      "nombre": "Ninfa Dionisíaca",
+      "original": {
+        "subraza": null,
+        "ocupacion": "Sacerdotisa",
+        "rareza": "Épico"
+      },
+      "propuesta": {
+        "subraza": "Ninfa Dionisíaca",
+        "ocupacion": "Sacerdotisa",
+        "rareza": "Épico"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "NIN-051",
+      "nombre": "Náyade Sacerdotisa",
+      "original": {
+        "subraza": "Náyade",
+        "ocupacion": "Sacerdotisa",
+        "rareza": "Poco común"
+      },
+      "propuesta": {
+        "subraza": "Náyade",
+        "ocupacion": "Sacerdotisa",
+        "rareza": "Poco común"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "NIN-052",
+      "nombre": "Náyade Maldecida en Sirena",
+      "original": {
+        "subraza": "Náyade",
+        "ocupacion": "Maldita",
+        "rareza": "Raro"
+      },
+      "propuesta": {
+        "subraza": "Náyade",
+        "ocupacion": "Maldita",
+        "rareza": "Raro"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "NIN-053",
+      "nombre": "Oréade del León",
+      "original": {
+        "subraza": "Oréade",
+        "ocupacion": "Jinete del León",
+        "rareza": "Raro"
+      },
+      "propuesta": {
+        "subraza": "Oréade",
+        "ocupacion": "Jinete del León",
+        "rareza": "Raro"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "NIN-054",
+      "nombre": "Oréade Mutada en Oso",
+      "original": {
+        "subraza": "Oréade",
+        "ocupacion": "Oréade Mutada",
+        "rareza": "Épico"
+      },
+      "propuesta": {
+        "subraza": "Oréade",
+        "ocupacion": "Oréade Mutada",
+        "rareza": "Épico"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    },
+    {
+      "id": "GIG-003",
+      "nombre": "Semigiganta Amazona",
+      "original": {
+        "subraza": "Semigigante",
+        "ocupacion": "Amazona",
+        "rareza": "Épico"
+      },
+      "propuesta": {
+        "subraza": "Semigigante",
+        "ocupacion": "Amazona",
+        "rareza": "Épico"
+      },
+      "estado": "pendiente_aprobacion",
+      "nota": null
+    }
+  ]
+}
