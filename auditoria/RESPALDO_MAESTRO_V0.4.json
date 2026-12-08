@@ -1,0 +1,99 @@
+{
+  "version": "V0.4",
+  "branch": "auditoria-cat-08-09-03",
+  "repository": "vladi1592xd-sudo/reencarnacion-mitologica",
+  "sources": [
+    {
+      "path": "index.html",
+      "sha": "66cfe8b281edd860f740badbf3d59202712fd073",
+      "characters": 113367
+    },
+    {
+      "path": "catalogo.json",
+      "sha": "01abb5cae61c88a6eb1b4c7dbebf55bc86cd433f",
+      "characters": 93831
+    },
+    {
+      "path": "datos/catalogo-maestro-integrado-borrador.json",
+      "sha": "a15c1b18ee0bf2979fbf5f60f6356dead4720c8a",
+      "characters": 234397
+    },
+    {
+      "path": "datos/identidades-maestro-borrador.json",
+      "sha": "d4df07454db07cb3952e596884b70427ac3fbfd2",
+      "characters": 31015
+    },
+    {
+      "path": "datos/conversiones-maestro.json",
+      "sha": "28594f0a88f1e859e7235c57806c5ce75ae478e8",
+      "characters": 36841
+    },
+    {
+      "path": "datos/probabilidades-maestro-borrador.json",
+      "sha": "8e35b7673aa1e93e16d0f84cf634525f26822390",
+      "characters": 22001
+    },
+    {
+      "path": "datos/habitats-alcances-maestro-borrador.json",
+      "sha": "a864a74f819367dddf0ffac857ebf0346bc416fb",
+      "characters": 32507
+    },
+    {
+      "path": "datos/danos-maestro-borrador.json",
+      "sha": "9821fc57be4917b4a579cc4641dec68f1080c277",
+      "characters": 46485
+    },
+    {
+      "path": "datos/descripciones-maestro-borrador.json",
+      "sha": "155708e6e65fb023b77fa437112dcd5b5b35feac",
+      "characters": 45024
+    },
+    {
+      "path": "datos/sprites-maestro.json",
+      "sha": "a9c310f3c65ed5a50913ed6e551950ea5e9934e0",
+      "characters": 20335
+    },
+    {
+      "path": "datos/rarezas-maestro.json",
+      "sha": "bdf340cac606ffc2a851d696b6662b81de265dde",
+      "characters": 20637
+    },
+    {
+      "path": "datos/catalogo-ampliado-borrador.json",
+      "sha": "8ea40d92bf6f3b8a380d962a08cbc24b71abf0a2",
+      "characters": 133114
+    },
+    {
+      "path": "auditoria/r08-12/reencarnacion.mjs",
+      "sha": "50d9457b28b723f60fc4afb41270073b1cf75cb8",
+      "characters": 1608
+    },
+    {
+      "path": "auditoria/r08-12/catalogo-candidato.json",
+      "sha": "63e9f379d707a6073b88a3086702f32f2d017010",
+      "characters": 256572
+    },
+    {
+      "path": "auditoria/r08-13/index.html",
+      "sha": "0aaa9c33b5afb768901b3122ec0c3949d0160215",
+      "characters": 118081
+    },
+    {
+      "path": "auditoria/r08-13/informe.json",
+      "sha": "946e5d4fde05ee2becfa90b593581e37c721b20e",
+      "characters": 971
+    },
+    {
+      "path": "auditoria/REC_V0.3_manifest.json",
+      "sha": "3e1ec6bca86ce857fac0c606560debdf2ae3bfc0",
+      "characters": 30137
+    }
+  ],
+  "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
+  "pending": [
+    "Aprobaciones históricas incompletas",
+    "Temperamentos, interacciones, afinidades, inventarios y diccionario completo",
+    "Auditoría conversiones y pruebas web",
+    "Copia local autónoma y bytes de sprites pendientes"
+  ]
+}
