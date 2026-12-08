@@ -1,0 +1,196 @@
+{
+  "version": "V0.5",
+  "branch": "auditoria-cat-08-09-03",
+  "repository": "vladi1592xd-sudo/reencarnacion-mitologica",
+  "sources": [
+    {
+      "path": "index.html",
+      "sha": "66cfe8b281edd860f740badbf3d59202712fd073",
+      "characters": 113367
+    },
+    {
+      "path": "catalogo.json",
+      "sha": "01abb5cae61c88a6eb1b4c7dbebf55bc86cd433f",
+      "characters": 93831
+    },
+    {
+      "path": "datos/catalogo-maestro-integrado-borrador.json",
+      "sha": "a15c1b18ee0bf2979fbf5f60f6356dead4720c8a",
+      "characters": 234397
+    },
+    {
+      "path": "datos/identidades-maestro-borrador.json",
+      "sha": "d4df07454db07cb3952e596884b70427ac3fbfd2",
+      "characters": 31015
+    },
+    {
+      "path": "datos/conversiones-maestro.json",
+      "sha": "71065ae8dc406e4596efc83457a59da8561e23d3",
+      "characters": 40850
+    },
+    {
+      "path": "datos/probabilidades-maestro-borrador.json",
+      "sha": "8e35b7673aa1e93e16d0f84cf634525f26822390",
+      "characters": 22001
+    },
+    {
+      "path": "datos/habitats-alcances-maestro-borrador.json",
+      "sha": "a864a74f819367dddf0ffac857ebf0346bc416fb",
+      "characters": 32507
+    },
+    {
+      "path": "datos/danos-maestro-borrador.json",
+      "sha": "9821fc57be4917b4a579cc4641dec68f1080c277",
+      "characters": 46485
+    },
+    {
+      "path": "datos/descripciones-maestro-borrador.json",
+      "sha": "155708e6e65fb023b77fa437112dcd5b5b35feac",
+      "characters": 45024
+    },
+    {
+      "path": "datos/sprites-maestro.json",
+      "sha": "a9c310f3c65ed5a50913ed6e551950ea5e9934e0",
+      "characters": 20335
+    },
+    {
+      "path": "datos/rarezas-maestro.json",
+      "sha": "bdf340cac606ffc2a851d696b6662b81de265dde",
+      "characters": 20637
+    },
+    {
+      "path": "datos/catalogo-ampliado-borrador.json",
+      "sha": "8ea40d92bf6f3b8a380d962a08cbc24b71abf0a2",
+      "characters": 133114
+    },
+    {
+      "path": "auditoria/r08-12/reencarnacion.mjs",
+      "sha": "50d9457b28b723f60fc4afb41270073b1cf75cb8",
+      "characters": 1608
+    },
+    {
+      "path": "auditoria/r08-12/catalogo-candidato.json",
+      "sha": "63e9f379d707a6073b88a3086702f32f2d017010",
+      "characters": 256572
+    },
+    {
+      "path": "auditoria/r08-13/index.html",
+      "sha": "0aaa9c33b5afb768901b3122ec0c3949d0160215",
+      "characters": 118081
+    },
+    {
+      "path": "auditoria/r08-13/informe.json",
+      "sha": "946e5d4fde05ee2becfa90b593581e37c721b20e",
+      "characters": 971
+    },
+    {
+      "path": "auditoria/REC_V0.3_manifest.json",
+      "sha": "3e1ec6bca86ce857fac0c606560debdf2ae3bfc0",
+      "characters": 30137
+    },
+    {
+      "path": "auditoria/REC11_PROTOCOLO_PERSONAJES.md",
+      "sha": "355a6d270c88c5e03abaa59c0e7b4e376aa6bb17",
+      "characters": 1179
+    },
+    {
+      "path": "auditoria/REC13_DICCIONARIO_RECUPERADO.json",
+      "sha": "c139400358b31621b66158a643dfae5aa9f10103",
+      "characters": 2616
+    },
+    {
+      "path": "auditoria/REC14_CONTRASTE_HISTORICO.json",
+      "sha": "d7b1704abb02eb2df8077e9d0f5f3f4c9099787c",
+      "characters": 923
+    },
+    {
+      "path": "auditoria/REC17_IDENTIDAD.json",
+      "sha": "974eedf9363183ad152e5c58669126be6474dab1",
+      "characters": 4223
+    },
+    {
+      "path": "auditoria/REC18_19_SOV_SHIA.json",
+      "sha": "ba16be8f312da89348f7cb9b1f1392047d0959ad",
+      "characters": 4723
+    },
+    {
+      "path": "auditoria/REC19_04_AVENTURA.json",
+      "sha": "046ff687030fef6534125e6a7be24e34cad5b141",
+      "characters": 3362
+    },
+    {
+      "path": "auditoria/REC19_05_CONDUCTA.json",
+      "sha": "6ad64fe1087c98a794623742a2cc190aedd3030a",
+      "characters": 3401
+    },
+    {
+      "path": "auditoria/REC19_06_TEMPERAMENTOS.json",
+      "sha": "a5d64bd2e8a2d4da48efe4f9c9cde4dc5e67b346",
+      "characters": 18071
+    },
+    {
+      "path": "auditoria/REC19_07_08_CONDUCTA_EMOCIONES.json",
+      "sha": "3151fde8100535e0fcc5cf428ab051bbdd1980aa",
+      "characters": 2156
+    },
+    {
+      "path": "auditoria/REC19_09_10_AFINIDAD_ENCUENTROS.json",
+      "sha": "8055ca4d9d20d762cc5f0b138f197028a5a1ffd6",
+      "characters": 5648
+    },
+    {
+      "path": "auditoria/REC19_11_12_BOTIN_DESCANSO.json",
+      "sha": "c4f90711bf2fb124982b5fc8405242ade634374b",
+      "characters": 9056
+    },
+    {
+      "path": "auditoria/REC20_01_02_AUDITORIA.json",
+      "sha": "9379537a3e7eb7dc448c361ca8517da11e16e51c",
+      "characters": 6458
+    },
+    {
+      "path": "auditoria/REC20_03_04_CIERRE.json",
+      "sha": "3c2cd7af6afa6efb09ddd4da21df17e1cc67a0a5",
+      "characters": 688
+    },
+    {
+      "path": "auditoria/REC21_01_02_MATRIZ_TERRITORIAL.json",
+      "sha": "f817d798dfdd3794f71d49af1c10d22f3a5bd636",
+      "characters": 27578
+    },
+    {
+      "path": "auditoria/REC21_03_04_DICCIONARIO_CONVERSIONES.json",
+      "sha": "07a72db6e65799b97bfea5fd9642026c6e6470b1",
+      "characters": 3315
+    },
+    {
+      "path": "auditoria/REC21_05_06_FAVORES_TRASCENDENCIA.json",
+      "sha": "8ac397d4d9627a3fa9604736f74781b60659059d",
+      "characters": 5206
+    },
+    {
+      "path": "auditoria/REC21_07_08_AFINIDAD_INTERACCIONES.json",
+      "sha": "c1b3af8b5e4443deab282d1ec59c267e8a02d1dc",
+      "characters": 8642
+    },
+    {
+      "path": "auditoria/REC21_09_10_CIERRE.json",
+      "sha": "8b7781006a7f3ff347004b27e4f17cf08c7ce4ff",
+      "characters": 500
+    }
+  ],
+  "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
+  "pending": [
+    "60 temperamentos",
+    "60 matrices territoriales",
+    "12 nombres especiales sin evidencia original",
+    "condiciones conversiones",
+    "favores y trascendencia",
+    "afinidad NPC",
+    "interacciones nuevas",
+    "validación visual y navegador",
+    "respaldo autónomo local"
+  ],
+  "fase": "REC21.10",
+  "estado": "PARCIAL_NO_AUTONOMO"
+}
