@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RM · Conversiones experimentales</title><style>body{font:16px system-ui;background:#f5f1e8;color:#29251f;margin:0}main{max-width:680px;margin:auto;padding:16px}button,select{font:inherit;min-height:44px;width:100%;margin:6px 0}section{background:white;padding:16px;border-radius:12px;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:7px 3px;border-bottom:1px solid #ddd;text-align:right}td:first-child,th:first-child{text-align:left}img{max-width:120px;max-height:150px} .warn{color:#8b351b}</style><main><h1>Conversiones</h1><p class="warn">Entorno experimental. Rutas pendientes de aprobación; no modifica partidas públicas.</p><label for="origen">Personaje de prueba</label><select id="origen"></select><section><h2 id="actual"></h2><label for="ruta">Conversión disponible</label><select id="ruta"></select><div id="detalle"></div><button id="aplicar" disabled>Simular conversión</button><button id="cancelar">Cancelar selección</button></section><p id="estado" role="status" aria-live="polite"></p></main><script type="module">
+import {crearMotorConversiones} from './conversiones.mjs';
+import {convertirConConfiguracion} from './configuracion-conversion.mjs';
+const $=id=>document.getElementById(id);
+const nombres=['Fuerza física','Resistencia física','Vigor','Velocidad','Agilidad','Inteligencia','Inteligencia táctica','Voluntad','Ferocidad','Técnica de combate','Poder mágico','Resistencia mágica','Capacidad ofensiva','Capacidad defensiva','Capacidad evasiva'];
+const cargar=async p=>{const r=await fetch(p);if(!r.ok)throw Error('No se pudo cargar '+p);return r.json()};
+try{
+ const [c,r]=await Promise.all([cargar('../datos/catalogo-maestro-integrado-borrador.json'),cargar('../datos/conversiones-maestro.json')]);
+ const ps=c.personajes,ids=new Map(ps.map(p=>[p.id,p])),motor=crearMotorConversiones(ps,r.rutas);
+ let s,opciones=[];
+ function option(el,v,t){const o=document.createElement('option');o.value=v;o.textContent=t;el.append(o)}
+ for(const p of ps.filter(p=>p.id!=='GIG-003'))option($('origen'),p.id,p.name+' · '+p.id);
+ function reset(){const p=ids.get($('origen').value);s={id:p.id,idActual:p.id,idNacimiento:p.id,raza:p.raza,genero:p.genero,subrazaOriginal:p.subraza,alive:true,enCombate:false,pilaRetorno:[],historialConversiones:[]};render()}
+ function render(){ $('actual').textContent=ids.get(s.idActual).name;opciones=motor.opciones(s);$('ruta').replaceChildren();option($('ruta'),'','Seleccionar destino');opciones.forEach((r,i)=>option($('ruta'),String(i),ids.get(r.destino).name+' · '+(r.accion==='retornar'?'Retorno':r.reversible?'Reversible':'Irreversible')));preview()}
+ function preview(){const root=$('detalle');root.replaceChildren();$('aplicar').disabled=true;if($('ruta').value==='')return;const r=opciones[Number($('ruta').value)],a=ids.get(s.idActual),b=ids.get(r.destino);const p=document.createElement('p');p.textContent=r.reversible?'Cambio reversible':'Cambio irreversible: elimina la pila de retorno';root.append(p);const table=document.createElement('table');for(const row of [['Atributo','Actual','Destino','Cambio'],...nombres.map((n,i)=>[n,a.attributes[i],b.attributes[i],b.attributes[i]-a.attributes[i]])]){const tr=table.insertRow();for(const v of row)tr.insertCell().textContent=v}root.append(table);$('aplicar').disabled=false}
+ $('origen').onchange=reset;$('ruta').onchange=preview;$('cancelar').onclick=()=>{$('ruta').value='';preview()};
+ $('aplicar').onclick=()=>{const r=opciones[Number($('ruta').value)];if(!r||!confirm(r.reversible?'¿Simular cambio?':'¿Simular cambio irreversible?'))return;try{const n=convertirConConfiguracion(motor,s,ids.get(r.destino),{accion:r.accion,confirmarIrreversible:!r.reversible,fecha:new Date().toISOString()});n.id=n.idActual;s=n;render();$('estado').textContent='Simulación realizada. No guardada.'}catch(e){$('estado').textContent=e.message}};
+ reset();
+}catch(e){$('estado').textContent=e.message}
+</script></html>
