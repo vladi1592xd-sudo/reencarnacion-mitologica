@@ -182,6 +182,11 @@
       "path": "auditoria/REC22_01_04_PROPUESTAS_HUM_AMA.json",
       "sha": "2305a6c88a115ede6d1ec256bcf54f9c4042bf39",
       "characters": 11778
+    },
+    {
+      "path": "auditoria/REC22_05_07_PROPUESTAS_NIN_CEN_SAT_GIG.json",
+      "sha": "6bfa3ec1aa1603518e55bbc84449b0863082a5ac",
+      "characters": 5524
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -196,6 +201,6 @@
     "validación visual y navegador",
     "respaldo autónomo local"
   ],
-  "fase": "REC22.04",
+  "fase": "REC22.07",
   "estado": "PARCIAL_NO_AUTONOMO"
 }
