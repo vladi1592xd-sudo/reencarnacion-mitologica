@@ -1,0 +1,35 @@
+{
+  "fase": "REC34.01-04",
+  "recuperados": [
+    "NIN-005",
+    "NIN-006",
+    "NIN-007",
+    "NIN-008",
+    "NIN-009",
+    "NIN-010",
+    "NIN-011",
+    "NIN-012",
+    "NIN-013",
+    "NIN-014",
+    "NIN-015",
+    "NIN-016",
+    "NIN-017",
+    "NIN-018",
+    "NIN-019",
+    "NIN-020",
+    "NIN-021",
+    "NIN-022",
+    "NIN-023",
+    "NIN-024",
+    "NIN-025"
+  ],
+  "vistas": [
+    "frontal",
+    "espalda"
+  ],
+  "nuevos": 42,
+  "local": 228,
+  "pendientes": 42,
+  "estado": "PARCIAL",
+  "nota": "42 PNG comprobados localmente, dimensiones originales variables. PNG solo en respaldo local."
+}
