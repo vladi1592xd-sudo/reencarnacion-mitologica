@@ -1006,7 +1006,7 @@
       "nombre": "Centauro Campeón",
       "raza": "Centauro",
       "subraza": "Centauro",
-      "ocupacion": "Campeón",
+      "ocupacion": "Héroe",
       "estado": "propuesta_pendiente_contraste",
       "genero": "Masculino"
     },
@@ -1050,7 +1050,7 @@
       "id": "CEN-009",
       "nombre": "Centauro Chipriota de Dioniso",
       "raza": "Centauro",
-      "subraza": null,
+      "subraza": "Semidiós",
       "ocupacion": "Devoto de Dioniso",
       "estado": "propuesta_pendiente_contraste",
       "genero": "Masculino"
