@@ -41,7 +41,7 @@
     "spritesUnicos": 270,
     "probabilidadGlobal": 100,
     "iniciales": 44,
-    "especialesPendientes": 26,
+    "especialesPendientes": 16,
     "subrazasPendientes": 2,
     "ocupacionesPendientes": 0,
     "generosPendientes": 0,
@@ -8401,7 +8401,7 @@
         "Metal"
       ],
       "description": "Centauro que combina su movilidad con el dominio del arco.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -8467,7 +8467,7 @@
         "Metal"
       ],
       "description": "Rastreador de montes y bosques habituado a perseguir presas.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 36,
         "global": 3.6,
@@ -8534,7 +8534,7 @@
         "Metal"
       ],
       "description": "Combatiente distinguido por sus hazañas entre los centauros.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -8598,7 +8598,7 @@
         "Corporal"
       ],
       "description": "Habitante indómito de parajes apartados.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 33,
         "global": 3.3,
@@ -8662,7 +8662,7 @@
         "Metal"
       ],
       "description": "Centauro salvaje que combate con un pesado mazo.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -8730,7 +8730,12 @@
         "Magia"
       ],
       "description": "Centauro consagrado a Ares y a la tradición guerrera.",
-      "special": null,
+      "special": [
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -8796,7 +8801,12 @@
         "Magia"
       ],
       "description": "Centauro entregado a las celebraciones de Dioniso.",
-      "special": null,
+      "special": [
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
@@ -8862,7 +8872,16 @@
         "Magia"
       ],
       "description": "Centauro de tradición chipriota vinculado al culto de Dioniso.",
-      "special": null,
+      "special": [
+        {
+          "code": "C01",
+          "name": "Fuerza sobrehumana"
+        },
+        {
+          "code": "C23",
+          "name": "Bendición divina"
+        }
+      ],
       "probabilidadPropuesta": {
         "interna": 1,
         "global": 0.1,
@@ -8929,7 +8948,7 @@
         "Metal"
       ],
       "description": "Centáuride que practica la arquería.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 30,
         "global": 3,
@@ -8996,7 +9015,7 @@
         "Metal"
       ],
       "description": "Centáuride formada en la tradición guerrera de las amazonas.",
-      "special": null,
+      "special": [],
       "probabilidadPropuesta": {
         "interna": 0,
         "global": 0,
