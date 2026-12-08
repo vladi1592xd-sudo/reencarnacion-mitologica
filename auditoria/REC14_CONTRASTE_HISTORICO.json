@@ -1,0 +1,28 @@
+{
+  "fase": "REC-14",
+  "conversionesSha": "28594f0a88f1e859e7235c57806c5ce75ae478e8",
+  "total": 159,
+  "estados": {
+    "pendiente_contraste_original": 131,
+    "aprobado_historicamente": 28
+  },
+  "campos": [
+    "origen",
+    "destino",
+    "reversible",
+    "fuente",
+    "estadoNormativo",
+    "tipo",
+    "conservarAscendencia"
+  ],
+  "pendientes": [
+    "12 códigos C03 C05 C06 C10 C11 C12 C15 C20 C22 C25 C26 C28",
+    "temperamentos e interacciones",
+    "condiciones normativas de conversiones"
+  ],
+  "evidenciaHistorica": {
+    "V18": "75 personajes, 1125 atributos, 46 ninfas, 45 iniciales, 30 reservados, 150 sprites; aprobación usuario 2026-12-06",
+    "veneracion": "Propuesta histórica: templo compatible, radio 1 km, Tierra, ofrenda compatible, una unidad, 10 minutos, fuera de encuentros; aprobación no localizada"
+  },
+  "nota": "No se alteran reglas ni catálogo. Recuperación histórica incompleta."
+}
