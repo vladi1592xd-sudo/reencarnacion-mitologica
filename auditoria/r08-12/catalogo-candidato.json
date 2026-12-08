@@ -5728,7 +5728,7 @@
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
         "rareza": "Raro",
-        "subraza": null,
+        "subraza": "Sátiro Arcaico",
         "ocupacion": "Arcaico",
         "habitat": [
           "Tierra"
@@ -9626,7 +9626,7 @@
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
         "rareza": "Épico",
-        "subraza": null,
+        "subraza": "Semidiós",
         "ocupacion": "Sacerdotisa",
         "habitat": [
           "Tierra"
