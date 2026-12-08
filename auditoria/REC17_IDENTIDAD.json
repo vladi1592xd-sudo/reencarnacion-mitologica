@@ -1,0 +1,135 @@
+{
+  "fase": "REC-17.02-03",
+  "conversionesSha": "3337567c00c0f33cb2c5fa82ea17f18416408a70",
+  "base": 30,
+  "diferencias": [
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-028",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "subrazaOrigen": "Semidiós",
+      "subrazaDestino": "Humano"
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-017",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "conservarSubrazaOriginal": true,
+      "subrazaOrigen": "Heráclida",
+      "subrazaDestino": "Humano"
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-028",
+      "reversible": true,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "conservarSubrazaOriginal": true,
+      "subrazaOrigen": "Heráclida",
+      "subrazaDestino": "Humano"
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-038",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "conservarSubrazaOriginal": true,
+      "subrazaOrigen": "Heráclida",
+      "subrazaDestino": "Humano"
+    },
+    {
+      "origen": "HUM-035",
+      "destino": "HUM-030",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "conservarSubrazaOriginal": true,
+      "subrazaOrigen": "Terrano",
+      "subrazaDestino": "Humano"
+    },
+    {
+      "origen": "HUM-039",
+      "destino": "HUM-030",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "subrazaOrigen": "Semidiós",
+      "subrazaDestino": "Humano"
+    },
+    {
+      "origen": "HUM-040",
+      "destino": "HUM-030",
+      "reversible": false,
+      "fuente": "datos/conversiones-humanos-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "subrazaOrigen": "Semidiós",
+      "subrazaDestino": "Humano"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-010",
+      "reversible": true,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "subrazaOrigen": "Semidiós",
+      "subrazaDestino": "Amazona"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-006",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "subrazaOrigen": "Semidiós",
+      "subrazaDestino": "Amazona"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-007",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "subrazaOrigen": "Semidiós",
+      "subrazaDestino": "Amazona"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-008",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "subrazaOrigen": "Semidiós",
+      "subrazaDestino": "Amazona"
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-009",
+      "reversible": false,
+      "tipo": "directa",
+      "conservarAscendencia": "Semidiós",
+      "fuente": "datos/conversiones-amazonas-maestro.json",
+      "estadoNormativo": "aprobado_historicamente",
+      "subrazaOrigen": "Semidiós",
+      "subrazaDestino": "Amazona"
+    }
+  ],
+  "reglasConfirmadas": [
+    "HUM-024 conserva Heráclida en destinos 017,038,028",
+    "HUM-035 conserva Terrano en destino 030",
+    "AMA-011,012,013 son Semidiós"
+  ],
+  "pendiente": "No inferir personaje base de una ruta múltiple ni extender conservación de ascendencia sin aprobación explícita."
+}
