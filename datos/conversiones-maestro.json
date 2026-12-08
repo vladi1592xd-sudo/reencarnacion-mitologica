@@ -22,7 +22,7 @@
       "sha": "90c7425347d30fc2aafdfcb0bb02b37f480e3eec"
     }
   ],
-  "catalogoSha": "4b6ba00374a8f3a6d83b30ae800db9418b3c4b9a",
+  "catalogoSha": "0e72cacc1befdc0a75c5102d3829c2f4bea3ecc9",
   "auditoria": {
     "total": 159,
     "reversibles": 86,
@@ -32,7 +32,8 @@
     "autorutas": 0,
     "cambiosRaza": 0,
     "diferenciasIdentidad": 10,
-    "ciclosIrreversibles": 0
+    "ciclosIrreversibles": 0,
+    "rutasConDiferenciaGenero": 0
   },
   "diferenciasIdentidad": [
     {
@@ -1254,5 +1255,11 @@
       "fuente": "datos/conversiones-satiros-maestro.json",
       "estadoNormativo": "pendiente_contraste_original"
     }
-  ]
+  ],
+  "reglasGenero": {
+    "conservarGenero": true,
+    "resortearGenero": false,
+    "mutacionOMaldicionCambiaGenero": false,
+    "excepcionRequiereAutorizacion": true
+  }
 }
