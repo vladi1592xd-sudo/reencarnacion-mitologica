@@ -43,7 +43,7 @@
     "iniciales": 44,
     "especialesPendientes": 60,
     "subrazasPendientes": 9,
-    "ocupacionesPendientes": 1,
+    "ocupacionesPendientes": 0,
     "generosPendientes": 60,
     "rarezasSinClasificar": 3,
     "conflictos": 22
@@ -9234,7 +9234,7 @@
       "metadatosPendientes": true,
       "rareza": "Épico",
       "subraza": "Sileno",
-      "ocupacion": null,
+      "ocupacion": "Consejero",
       "habitat": [
         "Tierra"
       ],
