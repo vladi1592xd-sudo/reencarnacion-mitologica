@@ -262,6 +262,11 @@
       "path": "auditoria/REC34_RECUPERACION.json",
       "sha": "ceac11cf75c657dbaa993171b19e58fcba1a23fb",
       "characters": 595
+    },
+    {
+      "path": "auditoria/REC35_RECUPERACION.json",
+      "sha": "47d0093ee8aad7a90d4683f30402cd019afffa51",
+      "characters": 705
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -274,8 +279,8 @@
     "afinidad NPC",
     "interacciones nuevas",
     "validación visual y navegador",
-    "42 sprites locales ausentes y mapa CDN; autonomía funcional pendiente"
+    "Mapa CDN, contraste hashes gráficos y autonomía funcional pendiente"
   ],
-  "fase": "REC34.04",
-  "estado": "AUTONOMIA_PENDIENTE"
+  "fase": "REC35.04",
+  "estado": "RESPALDO_GRAFICO_COMPLETO_AUTONOMIA_PENDIENTE"
 }
