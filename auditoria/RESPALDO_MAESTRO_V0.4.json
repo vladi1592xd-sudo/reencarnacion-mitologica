@@ -162,6 +162,11 @@
       "path": "auditoria/REC21_03_04_DICCIONARIO_CONVERSIONES.json",
       "sha": "07a72db6e65799b97bfea5fd9642026c6e6470b1",
       "characters": 3315
+    },
+    {
+      "path": "auditoria/REC21_05_06_FAVORES_TRASCENDENCIA.json",
+      "sha": "8ac397d4d9627a3fa9604736f74781b60659059d",
+      "characters": 5206
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -176,6 +181,6 @@
     "verificación gráfica",
     "Efectos activos de características especiales sin aprobación específica"
   ],
-  "fase": "REC21.04",
+  "fase": "REC21.06",
   "estado": "DOCUMENTAL_VERIFICADO_AUTONOMO_PENDIENTE"
 }
