@@ -1,0 +1,41 @@
+{
+  "fase": "REC21.05-06",
+  "sourceSha": "66cfe8b281edd860f740badbf3d59202712fd073",
+  "excerpts": [
+    "function trainingOptions(s){const env=encounterEnv(s),w=s.world,period=worldPeriod(w.minutes%1440),a=selected.attributes,options=[];const add=(i,reason)=>{if(a[i]>0&&!options.some(x=>x.i===i))options.push({i,reason})};if(['Ciudad','Pueblo','Puerto'].includes(env)&&['Mañana','Tarde'].includes(period)){add(9,'Práctica técnica en un asentamiento');add(5,'Observación y aprendizaje');add(6,'Estudio de estrategias')}if(['Bosque','Montana','Cueva'].includes(env)){add(4,'Ejercicio en terreno irregular');add(14,'Práctica de evasión');add(1,'Ejercicio de resistencia')}if(['Camino','Campo','Pradera','Isla'].includes(env)&&w.weather==='Despejado'){add(3,'Carrera en terreno abierto');add(0,'Ejercicio físico')}if(['Rio','Lago','Mar','Ribera','Costa'].includes(env)){add(1,'Práctica de resistencia junto al agua');add(4,'Ejercicio de coordinación')}if(env==='Templo'&&['Amanecer','Atardecer'].includes(period)){add(7,'Meditación ritual');if(a[10]>0)add(10,'Concentración mágica')}if(['Noche','Madrugada'].includes(period)&&w.weather==='Despejado')add(7,'Concentración nocturna');if(w.weather==='Viento fuerte'&&env==='Cielo')add(4,'Control del movimiento aéreo');if(w.weather==='Tormenta')return [];return options}",
+    "function offerTraining(action){const s=shiaState();if(!s?.alive)return;const t=ensureTraining(s);if(!validTraining(s))t.offer=null;if(!t.offer&&!s.perception?.encounter&&s.vigorActual>s.vigorMax*.1&&Math.random()<(action==='descansar'?.12:.08)){const opts=trainingOptions(s);if(opts.length){const o=opts[Math.floor(Math.random()*opts.length)];t.offer={...o,env:encounterEnv(s),expires:s.world.minutes+60,cost:Math.max(.15,s.vigorMax*.08)}}}localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));renderTraining(s)}",
+    "function performTraining(){const s=shiaState();if(!validTraining(s))return;const t=s.training,o=t.offer,base=selected.attributes[o.i],before=t.actual[o.i];t.actual[o.i]=Math.min(base,before+.25);t.offer=null;t.last={i:o.i,minute:s.world.minutes};s.vigorActual=Math.max(0,Math.round((s.vigorActual-o.cost)*10000)/10000);advanceWorld(s,20);localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));renderVigor(s);renderWorld(s);adv('adventureStatus').textContent=t.actual[o.i]>before?'Has recuperado parte de '+TRAIN_NAMES[o.i]+'.':'Has practicado '+TRAIN_NAMES[o.i]+'. Conservas tu capacidad natural.';advancePerception('entrenar');renderTraining(shiaState())}",
+    "function divineRank(n){return n===100?'Consagrado':n>=80?'Predilecto':n>=60?'Favorecido':n>=40?'Apreciado':n>=20?'Devoto':n>0?'Reconocido':'Desconocido'}function divineAffinity(s,g){return Math.max(0,Math.min(100,Number(s.worship?.affinity?.[g])||0))}function fillWorship(s,t,opts){const panel=adv('worshipPanel');panel.replaceChildren();shiaText(panel,'Venerar a '+t.god+' · '+t.p.nombre);shiaText(panel,'Relación divina: '+divineRank(divineAffinity(s,t.god)));shiaText(panel,'Elige una ofrenda de tu bolso.');for(const k of opts)shiaButton(panel,k+' × '+s.shia.bag[k],()=>offerWorship(t.p.id,k));shiaButton(panel,'Cancelar',()=>{panel.hidden=true})}",
+    "function offerWorship(id,k){const s=shiaState(),t=worshipTemple(s);if(!t||t.p.id!==id||s.perception?.encounter||!worshipOptions(s,t).includes(k))return;if(!confirm('¿Entregar 1 '+k+' a '+t.god+'?'))return;const w=s.worship||(s.worship={counts:{},last:null});removeOne(s.shia.bag,k);w.counts[t.god]=(w.counts[t.god]||0)+1;w.affinity=w.affinity||{};w.lastAffinityDay=w.lastAffinityDay||{};const day=Math.floor(s.world.minutes/1440);const previous=divineAffinity(s,t.god);const gain=w.lastAffinityDay[t.god]===day?0:Math.min(100-previous,k==='Perla'?3:2);w.affinity[t.god]=previous+gain;if(gain>0)w.lastAffinityDay[t.god]=day;advanceWorld(s,10);w.last={god:t.god,temple:id,item:k,minute:s.world.minutes};localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));adv('worshipPanel').hidden=true;renderSHIA(s);renderWorld(s);renderWorship(s);adv('adventureStatus').textContent='Has entregado '+k+' a '+t.god+'. Tu veneración ha sido registrada. '+(gain>0?'Tu afinidad ha aumentado.':'No ha aumentado tu afinidad.');advancePerception('venerar')}"
+  ],
+  "reglasHistoricas": [
+    {
+      "fecha": "2026-12-06T18:27:57Z",
+      "regla": "Atributos respetan límite racial; mejoras mediante favor divino"
+    },
+    {
+      "fecha": "2026-12-06T18:29:25Z",
+      "regla": "Trascendencia no alcanza nivel divino o casi divino; diferencia estadística humano-semidiós"
+    },
+    {
+      "fecha": "2026-12-06T18:31:14Z",
+      "regla": "Entrenamiento aleatorio condicionado por lugar, hora, clima, favores, enfrentamientos o exploración; solo atributos determinados por oportunidad"
+    }
+  ],
+  "fuenteHistorica": "Resúmenes recuperados de conversaciones, no transcripción original completa",
+  "propuestas": [
+    "Restauración",
+    "Protección",
+    "Inspiración",
+    "Providencia",
+    "Trascendencia"
+  ],
+  "pendiente": [
+    "Probabilidades",
+    "Duración",
+    "Requisitos",
+    "Límites numéricos raciales",
+    "Implementación y pruebas"
+  ],
+  "estado": "reglas históricas recuperadas parcialmente; propuestas no aprobadas específicamente"
+}
