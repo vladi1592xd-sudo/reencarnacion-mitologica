@@ -8,6 +8,7 @@ export function actualizarConfiguracion(estado,destino){
   if(destino[k]==null)throw Error("Configuración pendiente: "+k);
   n[k]=structuredClone(destino[k]);
  }
+ n.id=n.idActual;
  n.attributes=[...destino.attributes];n.total=destino.total;
  // No alterar identidad, subraza, special, salud, modificadores ni progreso.
  return n;
