@@ -1,0 +1,2131 @@
+{
+  "fase": "REC21.01-02",
+  "sourceSha": "66cfe8b281edd860f740badbf3d59202712fd073",
+  "entornos": [
+    "Ciudad",
+    "Pueblo",
+    "Campo",
+    "Pradera",
+    "Camino",
+    "Bosque",
+    "Montana",
+    "Cueva",
+    "Templo",
+    "Costa",
+    "Puerto",
+    "Isla",
+    "Ribera",
+    "Rio",
+    "Lago",
+    "Mar",
+    "Cielo",
+    "Inframundo"
+  ],
+  "personajes": [
+    {
+      "id": "HUM-001",
+      "temperamento": 0,
+      "afinidades": [
+        1,
+        4,
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-002",
+      "temperamento": 0,
+      "afinidades": [
+        1,
+        4,
+        4,
+        10,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-003",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        4,
+        4,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-004",
+      "temperamento": 2,
+      "afinidades": [
+        4,
+        4,
+        1,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-005",
+      "temperamento": 2,
+      "afinidades": [
+        4,
+        4,
+        1,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-006",
+      "temperamento": 2,
+      "afinidades": [
+        10,
+        4,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-007",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-008",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-009",
+      "temperamento": 1,
+      "afinidades": [
+        10,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-010",
+      "temperamento": 1,
+      "afinidades": [
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-011",
+      "temperamento": 2,
+      "afinidades": [
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-012",
+      "temperamento": 2,
+      "afinidades": [
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-013",
+      "temperamento": 3,
+      "afinidades": [
+        10,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-014",
+      "temperamento": 2,
+      "afinidades": [
+        10,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-015",
+      "temperamento": 5,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-016",
+      "temperamento": 0,
+      "afinidades": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-017",
+      "temperamento": 2,
+      "afinidades": [
+        10,
+        1,
+        1,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-018",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        4,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-019",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        4,
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-020",
+      "temperamento": 0,
+      "afinidades": [
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-021",
+      "temperamento": 6,
+      "afinidades": [
+        10,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-022",
+      "temperamento": 3,
+      "afinidades": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-023",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-024",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-025",
+      "temperamento": 2,
+      "afinidades": [
+        4,
+        1,
+        1,
+        1,
+        10,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-026",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        10,
+        0
+      ]
+    },
+    {
+      "id": "AMA-001",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        10,
+        4,
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-001",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-002",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-003",
+      "temperamento": 1,
+      "afinidades": [
+        1,
+        1,
+        4,
+        1,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-004",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-005",
+      "temperamento": 0,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        1,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-006",
+      "temperamento": 3,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-007",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-008",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        4,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-009",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-010",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        10,
+        1,
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-011",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-012",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-013",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        4,
+        4,
+        1,
+        1,
+        1,
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-014",
+      "temperamento": 1,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        10,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-015",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        10,
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-016",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        10,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-017",
+      "temperamento": 0,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        10,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-018",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-019",
+      "temperamento": 5,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        1,
+        4,
+        1,
+        1,
+        1,
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-020",
+      "temperamento": 3,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        10,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-021",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-022",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-023",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-024",
+      "temperamento": 5,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-025",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-026",
+      "temperamento": 3,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-027",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-028",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-029",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-030",
+      "temperamento": 0,
+      "afinidades": [
+        1,
+        1,
+        4,
+        10,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-031",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-032",
+      "temperamento": 0,
+      "afinidades": [
+        1,
+        1,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-033",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        4,
+        10,
+        1,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-034",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        10,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-035",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        1,
+        10,
+        1,
+        1,
+        10,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-036",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        4,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-037",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-038",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-039",
+      "temperamento": 3,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        10
+      ]
+    },
+    {
+      "id": "NIN-040",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-041",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-042",
+      "temperamento": 2,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        10,
+        0
+      ]
+    },
+    {
+      "id": "NIN-043",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        4,
+        1,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-044",
+      "temperamento": 1,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        10,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-045",
+      "temperamento": 4,
+      "afinidades": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "NIN-046",
+      "temperamento": 1,
+      "afinidades": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        10,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        10,
+        0
+      ]
+    },
+    {
+      "id": "CEN-001",
+      "temperamento": 5,
+      "afinidades": [
+        1,
+        1,
+        1,
+        10,
+        1,
+        4,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "SAT-001",
+      "temperamento": 1,
+      "afinidades": [
+        1,
+        1,
+        4,
+        4,
+        1,
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "HUM-027",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-028",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-029",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-030",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-031",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-032",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-033",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-034",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-035",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-036",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-037",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-038",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-039",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-040",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-041",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-042",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-043",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-044",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-045",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-046",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-047",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "HUM-049",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-002",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-003",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-004",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-005",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-006",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-007",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-008",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-009",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-010",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-011",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-012",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "AMA-013",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "CEN-002",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "CEN-003",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "CEN-004",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "CEN-005",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "CEN-006",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "CEN-007",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "CEN-008",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "CEN-009",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "CEN-010",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "CEN-011",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "SAT-002",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "SAT-003",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "SAT-004",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "SAT-005",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "SAT-006",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "SAT-007",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "SAT-008",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "NIN-047",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "NIN-048",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "NIN-049",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "NIN-050",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "NIN-051",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "NIN-052",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "NIN-053",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "NIN-054",
+      "temperamento": null,
+      "afinidades": null
+    },
+    {
+      "id": "GIG-003",
+      "temperamento": null,
+      "afinidades": null
+    }
+  ],
+  "estado": "75 configuraciones observadas; 60 pendientes; búsqueda histórica sin aprobaciones específicas",
+  "validacion": {
+    "filas": 75,
+    "invalidas": []
+  }
+}
