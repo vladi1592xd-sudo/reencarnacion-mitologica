@@ -921,252 +921,252 @@
       "destino": "NIN-002",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-001",
       "destino": "NIN-007",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-001",
       "destino": "NIN-009",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-001",
       "destino": "NIN-010",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-001",
       "destino": "NIN-003",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-001",
       "destino": "NIN-004",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-001",
       "destino": "NIN-005",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-001",
       "destino": "NIN-006",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-001",
       "destino": "NIN-008",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-001",
       "destino": "NIN-011",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-015",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-017",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-013",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-014",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-016",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-018",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-019",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-020",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-048",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-051",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-052",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-025",
       "destino": "NIN-021",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-025",
       "destino": "NIN-022",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-025",
       "destino": "NIN-023",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-025",
       "destino": "NIN-024",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-025",
       "destino": "NIN-027",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-025",
       "destino": "NIN-028",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-025",
       "destino": "NIN-053",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-025",
       "destino": "NIN-026",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-025",
       "destino": "NIN-049",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-025",
       "destino": "NIN-050",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-025",
       "destino": "NIN-054",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-029",
       "destino": "NIN-030",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-029",
       "destino": "NIN-031",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-032",
       "destino": "NIN-033",
       "reversible": true,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-032",
       "destino": "NIN-034",
       "reversible": false,
       "fuente": "datos/conversiones-ninfas-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "NIN-035",
