@@ -1,0 +1,128 @@
+{
+  "fase": "REC-13",
+  "catalogoSha": "a15c1b18ee0bf2979fbf5f60f6356dead4720c8a",
+  "diccionarioObservado": {
+    "C01": [
+      "Fuerza sobrehumana",
+      "Fuerza sobrehumana asociada a la mutación"
+    ],
+    "C02": [
+      "Velocidad sobrehumana"
+    ],
+    "C04": [
+      "Longevidad"
+    ],
+    "C07": [
+      "Regeneración"
+    ],
+    "C08": [
+      "Vuelo"
+    ],
+    "C09": [
+      "Respiración acuática"
+    ],
+    "C13": [
+      "Control elemental: viento",
+      "Control elemental",
+      "Control elemental: tierra",
+      "Control elemental: agua"
+    ],
+    "C14": [
+      "Curación"
+    ],
+    "C16": [
+      "Control mental",
+      "Influencia mental limitada mediante música",
+      "Influencia mental mediante música",
+      "Influencia mental mediante éxtasis dionisíaco",
+      "Influencia mental mediante canto"
+    ],
+    "C17": [
+      "Profecía"
+    ],
+    "C18": [
+      "Invocación"
+    ],
+    "C19": [
+      "Control de la naturaleza"
+    ],
+    "C21": [
+      "Artefactos sobrenaturales"
+    ],
+    "C23": [
+      "Bendición divina"
+    ],
+    "C24": [
+      "Sentidos sobrehumanos",
+      "Sentidos sobrehumanos asociada a la mutación"
+    ],
+    "C27": [
+      "Absorción de energía"
+    ],
+    "C29": [
+      "Maldición",
+      "Maldición de transformación en sirena"
+    ],
+    "C30": [
+      "Control de fenómenos atmosféricos"
+    ]
+  },
+  "codigosNoRecuperados": [
+    "C03",
+    "C05",
+    "C06",
+    "C10",
+    "C11",
+    "C12",
+    "C15",
+    "C20",
+    "C22",
+    "C25",
+    "C26",
+    "C28"
+  ],
+  "escala": {
+    "atributos": 15,
+    "min": 0,
+    "max": 20,
+    "totalMax": 300,
+    "interpretacion": "pendiente"
+  },
+  "reglas": {
+    "representan": "Capacidades extraordinarias, sobrenaturales o biológicas particulares",
+    "ascendenciaDivinaNoImplicaTodas": true,
+    "destrezaOrdinariaRepresentadaEnAtributos": true,
+    "noEquivalenNecesariamenteAHabilidadesActivas": true,
+    "noModificanAutomaticamenteAtributos": true,
+    "cardinalidad": "cero_o_mas"
+  },
+  "personajes": 135,
+  "asignaciones": 218,
+  "danos": [
+    {
+      "id": "CEN-001",
+      "clasificacion": "Físico",
+      "subtipos": [
+        "Contundente",
+        "Cortante",
+        "Perforante",
+        "Arrollamiento"
+      ],
+      "tipos": [
+        "Corporal",
+        "Metal"
+      ]
+    },
+    {
+      "id": "SAT-001",
+      "clasificacion": "Físico",
+      "subtipos": [
+        "Contundente"
+      ],
+      "tipos": [
+        "Corporal"
+      ]
+    }
+  ],
+  "limitacion": "Diccionario observado en catálogo, no equivale a recuperación literal completa. No modificar configuraciones."
+}
