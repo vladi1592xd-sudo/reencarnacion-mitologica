@@ -192,6 +192,11 @@
       "path": "auditoria/REC22_08_10_PROPUESTAS_CONSOLIDADAS.json",
       "sha": "977703e9ec23272fb497c5e5e72439fedc2edef9",
       "characters": 20571
+    },
+    {
+      "path": "auditoria/REC23_01_03_REVISION_PROPUESTAS.json",
+      "sha": "1098304dc7e943da4315c990c5098063796c4f3a",
+      "characters": 31643
     }
   ],
   "policy": "Conservar fuentes completas, aprobaciones y evidencias; no publicar ni modificar main. Actualizar respaldo tras cada fase.",
@@ -206,6 +211,6 @@
     "validación visual y navegador",
     "respaldo autónomo local"
   ],
-  "fase": "REC22.10",
+  "fase": "REC23.03",
   "estado": "PROPUESTAS_COMPLETAS_PENDIENTES_APROBACION_NO_AUTONOMO"
 }
