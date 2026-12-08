@@ -1,0 +1,18 @@
+{
+  "fase": "REC29.01-04",
+  "recuperados": [
+    "HUM-027",
+    "AMA-002",
+    "CEN-002",
+    "SAT-002"
+  ],
+  "vistas": [
+    "frontal",
+    "espalda"
+  ],
+  "nuevos": 8,
+  "local": 76,
+  "pendientes": 194,
+  "estado": "PARCIAL",
+  "nota": "Descarga individual confirmada; PNG solo en respaldo local."
+}
