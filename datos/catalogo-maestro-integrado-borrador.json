@@ -7,7 +7,7 @@
     },
     {
       "path": "datos/rarezas-maestro.json",
-      "sha": "f5ec08ab6ba312fff59da990a80d1668c0952ac6"
+      "sha": "bdf340cac606ffc2a851d696b6662b81de265dde"
     },
     {
       "path": "datos/probabilidades-maestro-borrador.json",
@@ -1953,7 +1953,7 @@
       "key": "Amazona_Espada",
       "name": "Guerrera Amazona",
       "w": 100,
-      "t": "Sin clasificar",
+      "t": "Común",
       "id": "AMA-001",
       "attributes": [
         7,
@@ -5830,7 +5830,7 @@
       "key": "Centauro_Espada",
       "name": "Centauro Guerrero",
       "w": 100,
-      "t": "Sin clasificar",
+      "t": "Común",
       "id": "CEN-001",
       "attributes": [
         10,
@@ -5899,7 +5899,7 @@
       "key": "Satiro_Flauta",
       "name": "Sátiro de la Flauta",
       "w": 100,
-      "t": "Sin clasificar",
+      "t": "Común",
       "id": "SAT-001",
       "attributes": [
         6,
@@ -9166,7 +9166,7 @@
       },
       "estado": "pendiente_integracion",
       "metadatosPendientes": true,
-      "rareza": "Común",
+      "rareza": "Poco común",
       "subraza": "Sátiro",
       "ocupacion": "Devoto de Dioniso",
       "habitat": [
