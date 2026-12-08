@@ -1829,7 +1829,8 @@
         "personajeBaseId": null,
         "w": 8,
         "t": "Poco común",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "HUM-027"
       },
       {
         "id": "HUM-028",
@@ -1898,7 +1899,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-028"
       },
       {
         "id": "HUM-029",
@@ -1967,7 +1969,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-029"
       },
       {
         "id": "HUM-030",
@@ -2033,7 +2036,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-030"
       },
       {
         "id": "HUM-031",
@@ -2099,7 +2103,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-031"
       },
       {
         "id": "HUM-032",
@@ -2173,7 +2178,8 @@
         "personajeBaseId": null,
         "w": 2,
         "t": "Épico",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "HUM-032"
       },
       {
         "id": "HUM-033",
@@ -2242,7 +2248,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-033"
       },
       {
         "id": "HUM-034",
@@ -2309,7 +2316,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-034"
       },
       {
         "id": "HUM-035",
@@ -2384,7 +2392,8 @@
         "personajeBaseId": null,
         "w": 2,
         "t": "Épico",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "HUM-035"
       },
       {
         "id": "HUM-036",
@@ -2453,7 +2462,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-036"
       },
       {
         "id": "HUM-037",
@@ -2522,7 +2532,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-037"
       },
       {
         "id": "HUM-038",
@@ -2591,7 +2602,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-038"
       },
       {
         "id": "HUM-039",
@@ -2671,7 +2683,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-039"
       },
       {
         "id": "HUM-040",
@@ -2747,7 +2760,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-040"
       },
       {
         "id": "HUM-041",
@@ -2825,7 +2839,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-041"
       },
       {
         "id": "HUM-042",
@@ -2900,7 +2915,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-042"
       },
       {
         "id": "HUM-043",
@@ -2985,7 +3001,8 @@
         "personajeBaseId": null,
         "w": 1,
         "t": "Épico",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "HUM-043"
       },
       {
         "id": "HUM-044",
@@ -3063,7 +3080,8 @@
         "personajeBaseId": null,
         "w": 1,
         "t": "Épico",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "HUM-044"
       },
       {
         "id": "HUM-045",
@@ -3137,7 +3155,8 @@
         "personajeBaseId": null,
         "w": 5,
         "t": "Poco común",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "HUM-045"
       },
       {
         "id": "HUM-046",
@@ -3211,7 +3230,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-046"
       },
       {
         "id": "HUM-047",
@@ -3289,7 +3309,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "HUM-047"
       },
       {
         "id": "HUM-049",
@@ -3367,7 +3388,8 @@
         "personajeBaseId": null,
         "w": 1,
         "t": "Épico",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "HUM-049"
       }
     ]
   },
@@ -3511,7 +3533,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Poco común",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "AMA-002"
       },
       {
         "id": "AMA-003",
@@ -3581,7 +3604,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "AMA-003"
       },
       {
         "id": "AMA-004",
@@ -3648,7 +3672,8 @@
         "personajeBaseId": null,
         "w": 94,
         "t": "Común",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "AMA-004"
       },
       {
         "id": "AMA-005",
@@ -3715,7 +3740,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Poco común",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "AMA-005"
       },
       {
         "id": "AMA-006",
@@ -3789,7 +3815,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Poco común",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "AMA-006"
       },
       {
         "id": "AMA-007",
@@ -3867,7 +3894,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "AMA-007"
       },
       {
         "id": "AMA-008",
@@ -3945,7 +3973,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "AMA-008"
       },
       {
         "id": "AMA-009",
@@ -4019,7 +4048,8 @@
         "personajeBaseId": null,
         "w": 1,
         "t": "Épico",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "AMA-009"
       },
       {
         "id": "AMA-010",
@@ -4088,7 +4118,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "AMA-010"
       },
       {
         "id": "AMA-011",
@@ -4164,7 +4195,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "AMA-011"
       },
       {
         "id": "AMA-012",
@@ -4244,7 +4276,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "AMA-012"
       },
       {
         "id": "AMA-013",
@@ -4320,7 +4353,8 @@
         "personajeBaseId": null,
         "w": 5,
         "t": "Épico",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "AMA-013"
       }
     ]
   },
@@ -4465,7 +4499,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Poco común",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "CEN-002"
       },
       {
         "id": "CEN-003",
@@ -4534,7 +4569,8 @@
         "personajeBaseId": null,
         "w": 36,
         "t": "Común",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "CEN-003"
       },
       {
         "id": "CEN-004",
@@ -4604,7 +4640,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "CEN-004"
       },
       {
         "id": "CEN-005",
@@ -4671,7 +4708,8 @@
         "personajeBaseId": null,
         "w": 33,
         "t": "Común",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "CEN-005"
       },
       {
         "id": "CEN-006",
@@ -4738,7 +4776,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "CEN-006"
       },
       {
         "id": "CEN-007",
@@ -4814,7 +4853,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "CEN-007"
       },
       {
         "id": "CEN-008",
@@ -4888,7 +4928,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "CEN-008"
       },
       {
         "id": "CEN-009",
@@ -4966,7 +5007,8 @@
         "personajeBaseId": null,
         "w": 1,
         "t": "Épico",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "CEN-009"
       },
       {
         "id": "CEN-010",
@@ -5036,7 +5078,8 @@
         "personajeBaseId": null,
         "w": 30,
         "t": "Común",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "CEN-010"
       },
       {
         "id": "CEN-011",
@@ -5106,7 +5149,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "CEN-011"
       }
     ]
   },
@@ -5258,7 +5302,8 @@
         "personajeBaseId": null,
         "w": 15,
         "t": "Común",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "SAT-002"
       },
       {
         "id": "SAT-003",
@@ -5336,7 +5381,8 @@
         "personajeBaseId": null,
         "w": 15,
         "t": "Común",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "SAT-003"
       },
       {
         "id": "SAT-004",
@@ -5408,7 +5454,8 @@
         "personajeBaseId": null,
         "w": 20,
         "t": "Común",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "SAT-004"
       },
       {
         "id": "SAT-005",
@@ -5490,7 +5537,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "SAT-005"
       },
       {
         "id": "SAT-006",
@@ -5568,7 +5616,8 @@
         "personajeBaseId": null,
         "w": 25,
         "t": "Poco común",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "SAT-006"
       },
       {
         "id": "SAT-007",
@@ -5646,7 +5695,8 @@
         "personajeBaseId": null,
         "w": 1,
         "t": "Épico",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "SAT-007"
       },
       {
         "id": "SAT-008",
@@ -5728,7 +5778,8 @@
         "personajeBaseId": null,
         "w": 4,
         "t": "Raro",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "SAT-008"
       }
     ]
   },
@@ -9625,7 +9676,8 @@
         "personajeBaseId": null,
         "w": 1,
         "t": "Épico",
-        "reencarnacionInicial": true
+        "reencarnacionInicial": true,
+        "key": "NIN-047"
       },
       {
         "id": "NIN-048",
@@ -9714,7 +9766,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "NIN-048"
       },
       {
         "id": "NIN-049",
@@ -9798,7 +9851,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "NIN-049"
       },
       {
         "id": "NIN-050",
@@ -9882,7 +9936,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Poco común",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "NIN-050"
       },
       {
         "id": "NIN-051",
@@ -9972,7 +10027,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Poco común",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "NIN-051"
       },
       {
         "id": "NIN-052",
@@ -10069,7 +10125,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "NIN-052"
       },
       {
         "id": "NIN-053",
@@ -10149,7 +10206,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Raro",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "NIN-053"
       },
       {
         "id": "NIN-054",
@@ -10237,7 +10295,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "NIN-054"
       }
     ]
   },
@@ -10321,7 +10380,8 @@
         "personajeBaseId": null,
         "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": false
+        "reencarnacionInicial": false,
+        "key": "GIG-003"
       }
     ]
   }
