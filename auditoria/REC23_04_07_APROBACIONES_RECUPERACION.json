@@ -1,0 +1,100 @@
+{
+  "fase": "REC23.04-07",
+  "aprobaciones": [
+    {
+      "id": "HUM-034",
+      "temperamento": "Violento",
+      "estado": "aprobado_usuario"
+    },
+    {
+      "id": "HUM-046",
+      "temperamento": "Violento",
+      "estado": "aprobado_usuario"
+    },
+    {
+      "id": "HUM-047",
+      "temperamento": "Rabioso",
+      "estado": "aprobado_usuario"
+    },
+    {
+      "id": "NIN-054",
+      "temperamento": "Violento",
+      "estado": "aprobado_usuario"
+    },
+    {
+      "id": "CEN-006",
+      "temperamento": "Violento",
+      "estado": "aprobado_usuario"
+    },
+    {
+      "id": "SAT-008",
+      "temperamento": "Violento",
+      "estado": "aprobado_usuario"
+    }
+  ],
+  "conversiones": {
+    "total": 159,
+    "requisitos": "Usuario indicó 2026-12-07 que se definirían después",
+    "confirmadas": [
+      {
+        "origen": "HUM-027",
+        "destino": "HUM-030",
+        "registrada": true
+      },
+      {
+        "origen": "HUM-039",
+        "destino": "HUM-030",
+        "registrada": true
+      },
+      {
+        "origen": "HUM-040",
+        "destino": "HUM-030",
+        "registrada": true
+      },
+      {
+        "origen": "HUM-025",
+        "destino": "HUM-041",
+        "registrada": true
+      },
+      {
+        "origen": "AMA-013",
+        "destino": "AMA-006",
+        "registrada": true
+      },
+      {
+        "origen": "AMA-013",
+        "destino": "AMA-007",
+        "registrada": true
+      },
+      {
+        "origen": "AMA-013",
+        "destino": "AMA-008",
+        "registrada": true
+      },
+      {
+        "origen": "AMA-013",
+        "destino": "AMA-009",
+        "registrada": true
+      },
+      {
+        "origen": "AMA-013",
+        "destino": "AMA-010",
+        "registrada": true
+      }
+    ]
+  },
+  "diccionario": {
+    "estado": "12 nombres adicionales sin fuente original; repetición de asistente no es aprobación"
+  },
+  "interacciones": {
+    "estado": "sin aprobaciones originales nuevas recuperadas"
+  },
+  "favores": {
+    "estado": "sin aprobaciones originales nuevas recuperadas; conservar propuestas"
+  },
+  "pendientes": {
+    "temperamentos": 54,
+    "afinidades": 60
+  },
+  "implementacion": false
+}
