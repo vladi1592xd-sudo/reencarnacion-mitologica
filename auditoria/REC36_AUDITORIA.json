@@ -1,0 +1,17 @@
+{
+  "fase": "REC36.01-04",
+  "localHashes": 270,
+  "coincidenciasInventario": 270,
+  "coincidenciasCatalogo": 270,
+  "pngValidos": 270,
+  "rutasCorrectas": 270,
+  "fuentesPrevias": 53,
+  "driveComparados": 1,
+  "driveCoincidentes": 1,
+  "drivePendientes": 269,
+  "visual": "pendiente",
+  "mapa": "DNS bloqueado",
+  "carga": "rutas estáticas correctas; prioridad Drive con fallback local",
+  "navegador": "pendiente",
+  "estado": "PARCIAL"
+}
