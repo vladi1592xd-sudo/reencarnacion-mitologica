@@ -22,7 +22,7 @@
       "sha": "90c7425347d30fc2aafdfcb0bb02b37f480e3eec"
     }
   ],
-  "catalogoSha": "975cc8208d68f0a9cc806560b5d7fca29c4f7267",
+  "catalogoSha": "405512d9ca9191d006725a7c28a1e8bd4c571147",
   "auditoria": {
     "total": 159,
     "reversibles": 86,
@@ -1225,35 +1225,35 @@
       "destino": "SAT-005",
       "reversible": false,
       "fuente": "datos/conversiones-satiros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "SAT-002",
       "destino": "SAT-005",
       "reversible": false,
       "fuente": "datos/conversiones-satiros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "SAT-003",
       "destino": "SAT-005",
       "reversible": false,
       "fuente": "datos/conversiones-satiros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "SAT-004",
       "destino": "SAT-005",
       "reversible": false,
       "fuente": "datos/conversiones-satiros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     },
     {
       "origen": "SAT-006",
       "destino": "SAT-005",
       "reversible": false,
       "fuente": "datos/conversiones-satiros-maestro.json",
-      "estadoNormativo": "pendiente_contraste_original"
+      "estadoNormativo": "aprobado_historicamente"
     }
   ],
   "reglasGenero": {
