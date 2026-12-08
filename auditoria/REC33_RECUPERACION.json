@@ -1,0 +1,35 @@
+{
+  "fase": "REC33.01-04",
+  "recuperados": [
+    "HUM-038",
+    "HUM-039",
+    "HUM-040",
+    "HUM-041",
+    "HUM-042",
+    "HUM-043",
+    "HUM-044",
+    "HUM-045",
+    "HUM-046",
+    "HUM-047",
+    "HUM-049",
+    "AMA-011",
+    "AMA-012",
+    "AMA-013",
+    "CEN-007",
+    "CEN-008",
+    "CEN-009",
+    "CEN-010",
+    "CEN-011",
+    "SAT-007",
+    "SAT-008"
+  ],
+  "vistas": [
+    "frontal",
+    "espalda"
+  ],
+  "nuevos": 42,
+  "local": 186,
+  "pendientes": 84,
+  "estado": "PARCIAL",
+  "nota": "Descargas originales confirmadas; PNG solo en respaldo local."
+}
