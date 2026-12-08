@@ -8,3 +8,6 @@ Pendiente: pruebas reales navegador móvil, rendimiento, marcadores de hallazgos
 
 ## MAP-01.04
 Marcadores de hallazgo activo y hogar, distancia y rumbo incluso fuera del mapa, actualización tras acciones SHIA. Cinco comprobaciones estructurales: {"finding":true,"home":true,"refresh":true,"distance":true,"finite":true}. Commit 9cc12cc24fc91218721f95dcd2f647e98ed47a05. Botín de combate y pruebas de navegador pendientes; no publicado.
+
+## MAP-01.05
+Botín persistente en mapa, actualización al recoger, tolerancia a rutas vacías o puntos inválidos y listado de lugares bajo demanda. Commit 4a3724a843e9c4c7cfce94e754c45fc1da330831. Pruebas reales y medición de rendimiento pendientes. Sin publicación.
