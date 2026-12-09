@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+const catalog=JSON.parse(readFileSync(new URL('../catalogo.json',import.meta.url),'utf8')).flatMap(r=>r.items);
+const start=html.indexOf('function directionAllowed('),end=html.indexOf('function refreshDirections(',start);
+assert.ok(start>=0&&end>start);
+const ctx=vm.createContext({coastPolygons:[{}],selected:null,landAt:p=>p.longitud<=0,movePosition:(p,d,k)=>({...p,longitud:p.longitud+(d==='E'?k:d==='W'?-k:0)})});
+vm.runInContext(html.slice(start,end),ctx);
+const state=(location='Tierra')=>({alive:true,location,nav:{posicion:{latitud:0,longitud:-.01}}});
+for(const p of catalog) test(p.id+' costa',()=>{
+ ctx.selected=p;ctx.coastPolygons=[{}];
+ assert.equal(ctx.directionAllowed(state(),'W',.1),true);
+ assert.equal(ctx.directionAllowed(state(),'E',.1),p.habitat.includes('Agua'));
+ assert.equal(ctx.directionAllowed({...state(),alive:false},'W',.1),false);
+ assert.equal(ctx.directionAllowed({...state(),perception:{encounter:{}}},'W',.1),false);
+ ctx.coastPolygons=null;
+ assert.equal(ctx.directionAllowed(state(),'W',.1),false);
+});
