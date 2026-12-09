@@ -1,0 +1,31 @@
+import { chromium } from 'playwright';
+import assert from 'node:assert/strict';
+const browser=await chromium.launch({headless:true});
+try {
+const page=await browser.newPage({viewport:{width:393,height:852},isMobile:true,hasTouch:true});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});
+await page.waitForFunction(()=>!document.getElementById('roll').disabled);
+assert.equal(await page.locator('#reincarnationScreen').isVisible(),true);
+console.log('PASS inicio móvil');
+assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+console.log('PASS ancho móvil inicial');
+const key='mythos.activeAdventure.v1';
+await page.evaluate(k=>localStorage.setItem(k,'{'),key);
+await page.reload({waitUntil:'domcontentloaded'});
+await page.waitForFunction(()=>document.getElementById('message').textContent.includes('No se pudo recuperar'));
+assert.equal(await page.evaluate(k=>localStorage.getItem(k),key),'{');
+console.log('PASS partida dañada preservada');
+await page.evaluate(k=>localStorage.setItem(k,JSON.stringify({id:'HUM-001',location:'Tierra',alive:false})),key);
+await page.reload({waitUntil:'domcontentloaded'});
+await page.locator('#deathScreen').waitFor({state:'visible'});
+console.log('PASS restauración fallecido');
+await page.evaluate(k=>localStorage.setItem(k,JSON.stringify({id:'HUM-001',location:'Tierra',alive:true,combatHistory:{victories:4,mercy:2,finish:2,escapes:1,rejected:3}})),key);
+await page.reload({waitUntil:'domcontentloaded'});
+await page.locator('#adventureScreen').waitFor({state:'visible'});
+await page.waitForFunction(k=>JSON.parse(localStorage.getItem(k)).combatHistory?.victories===4,key);
+assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).id,key),'HUM-001');
+console.log('PASS restauración viva y contador');
+assert.deepEqual(errors,[]);
+console.log('PASS sin excepciones de página');
+} finally {await browser.close();}
