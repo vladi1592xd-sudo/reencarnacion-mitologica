@@ -39,6 +39,13 @@ for(let cycle=0;cycle<2;cycle++){
  assert.equal(saved.alive,true);
  console.log('PASS persistencia inventario y cinco contadores recarga '+(cycle+1));
 }
+for(const width of [360,393,412]){
+ await page.setViewportSize({width,height:852});
+ const framing=await page.locator('#adventureArt').evaluate(el=>({fit:getComputedStyle(el).objectFit,width:el.getBoundingClientRect().width,height:el.getBoundingClientRect().height,viewport:innerWidth}));
+ assert.equal(framing.fit,'contain');
+ assert.ok(framing.width>0&&framing.height>0&&framing.width<=framing.viewport);
+ console.log('PASS contenedor gráfico aventura '+width+'px');
+}
 assert.deepEqual(errors,[]);
 console.log('PASS sin excepciones de página');
 } finally {await browser.close();}
