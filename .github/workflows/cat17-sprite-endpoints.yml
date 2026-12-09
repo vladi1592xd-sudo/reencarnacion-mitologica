@@ -1,0 +1,59 @@
+name: CAT17 sprite endpoints
+on:
+  push:
+    branches: [pruebas-cat17-187]
+    paths: ['.github/workflows/cat17-sprite-endpoints.yml']
+permissions:
+  contents: read
+jobs:
+  sprites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 >/tmp/cat17-server.log 2>&1 &
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          import fs from 'node:fs';
+          const items=JSON.parse(fs.readFileSync('catalogo.json','utf8')).flatMap(g=>g.items);
+          const tasks=items.flatMap(i=>['frontal','espalda'].map(view=>({id:i.id,key:i.key,view,drive:i.sprites[view]})));
+          const browser=await chromium.launch();
+          const results=[];
+          try {
+            const pages=await Promise.all(Array.from({length:4},()=>browser.newPage()));
+            await Promise.all(pages.map(async page=>{
+              await page.goto('http://localhost:8765/catalogo.json');
+              while(tasks.length){
+                const t=tasks.shift();
+                const result=await page.evaluate(async t=>{
+                  async function probe(url){
+                    return await new Promise(resolve=>{
+                      const i=new Image();let done=false;
+                      const finish=ok=>{if(done)return;done=true;clearTimeout(timer);resolve({ok,width:i.naturalWidth,height:i.naturalHeight,url});};
+                      const timer=setTimeout(()=>finish(false),12000);
+                      i.onload=()=>finish(i.naturalWidth>0&&i.naturalHeight>0);
+                      i.onerror=()=>finish(false);i.src=url;
+                    });
+                  }
+                  const remote=await probe('https://drive.google.com/thumbnail?id='+t.drive+'&sz=w800');
+                  const direct=await probe('https://drive.google.com/uc?export=view&id='+t.drive);const lh=await probe('https://lh3.googleusercontent.com/d/'+t.drive+'=w800');const local=await probe('/sprites/'+t.key+'_'+t.view+'.png');
+                  return {...t,remote,direct,lh,local,ok:remote.ok||direct.ok||lh.ok||local.ok};
+                },t);
+                results.push(result);
+              }
+            }));
+          } finally {await browser.close();fs.writeFileSync('cat17-sprite-endpoints.json',JSON.stringify(results,null,2));}
+          console.log(JSON.stringify({total:results.length,loaded:results.filter(r=>r.ok).length,remote:results.filter(r=>r.remote.ok).length,direct:results.filter(r=>r.direct.ok).length,lh:results.filter(r=>r.lh.ok).length,local:results.filter(r=>r.local.ok).length,failed:results.filter(r=>!r.ok).map(r=>[r.id,r.view])}));
+          if(results.length!==374||results.some(r=>!r.ok))process.exitCode=1;
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cat17-sprite-endpoints
+          path: cat17-sprite-endpoints.json
