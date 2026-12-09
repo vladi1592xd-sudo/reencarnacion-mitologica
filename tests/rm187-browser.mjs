@@ -72,6 +72,16 @@ for(let cycle=0;cycle<2;cycle++){
  assert.deepEqual(s.combatHistory,progress.combatHistory);
  console.log('PASS persistencia progreso real recarga '+(cycle+1));
 }
+const home=await page.evaluate(k=>{
+ const s=JSON.parse(localStorage.getItem(k));
+ s.shia.home={name:'Refugio improvisado',pos:{...s.nav.posicion},territory:s.location,capacity:10,store:{Moneda:2},key:'rm197-test-home'};
+ s.shia.sites['rm197-test-home']={free:false};
+ localStorage.setItem(k,JSON.stringify(s));return s.shia.home;
+},key);
+await page.reload({waitUntil:'domcontentloaded'});
+await page.locator('#adventureScreen').waitFor({state:'visible'});
+assert.deepEqual(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).shia.home,key),home);
+console.log('PASS persistencia hogar y almacen');
 assert.deepEqual(errors,[]);
 console.log('PASS sin excepciones de página');
 } finally {await browser.close();}
