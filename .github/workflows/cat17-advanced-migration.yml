@@ -1,0 +1,60 @@
+name: CAT17 advanced migration
+on:
+  push:
+    branches: [pruebas-cat17-187]
+    paths: ['.github/workflows/cat17-advanced-migration.yml']
+permissions:
+  contents: read
+jobs:
+  migration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: legacy
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 >/tmp/server.log 2>&1 &
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const items=JSON.parse(fs.readFileSync('legacy/catalogo.json')).flatMap(g=>g.items);
+          const oldKey='mythos.activeAdventure.v1',newKey='mythos.test.cat17.activeAdventure.v1';
+          const browser=await chromium.launch();
+          const results=[];
+          try{
+            const page=await browser.newPage();
+            await page.route('https://drive.google.com/**',r=>r.abort());
+            await page.goto('http://localhost:8765/legacy/');
+            for(const item of items){
+              for(const alive of [true]){
+                try{
+                  await page.evaluate(({oldKey,newKey,item})=>{localStorage.removeItem(newKey);localStorage.setItem(oldKey,JSON.stringify({id:item.id,location:item.habitat[0],alive:true}));},{oldKey,newKey,item});
+                  await page.goto('http://localhost:8765/legacy/');
+                  await page.locator('#adventureScreen').waitFor({state:'visible',timeout:10000});
+                  const before=await page.evaluate(({oldKey,newKey,alive})=>{const s=JSON.parse(localStorage.getItem(oldKey));s.alive=alive;s.vigorActual=alive?s.vigorMax*.6:0;s.nav.pasos=31;s.nav.distanciaTotal=2.5;s.shia.bag={Madera:2,Hierbas:1};s.training.actual[0]+=0.25;s.world.minutes=1800;s.world.nextWeather=2000;s.world.weather='Lluvia';s.injuries=[{kind:'Contusión',zone:'Brazos',level:'Leve',penalty:0.1,until:2100}];s.combatHistory={victories:9,mercy:5,finish:4,escapes:2,rejected:3};localStorage.setItem(oldKey,JSON.stringify(s));localStorage.setItem(newKey,JSON.stringify(s));return s;},{oldKey,newKey,alive});
+                  await page.goto('http://localhost:8765/');
+                  await page.locator(alive?'#adventureScreen':'#deathScreen').waitFor({state:'visible',timeout:10000});
+                  const after=await page.evaluate(({oldKey,newKey})=>({old:JSON.parse(localStorage.getItem(oldKey)),next:JSON.parse(localStorage.getItem(newKey))}),{oldKey,newKey});
+                  assert.deepEqual(after.old,before);
+                  for(const k of Object.keys(before))assert.deepEqual(after.next[k],before[k],k);
+                  results.push({id:item.id,alive,ok:true});
+                }catch(e){results.push({id:item.id,alive,ok:false,error:String(e)});}
+              }
+            }
+          }finally{await browser.close();fs.writeFileSync('advanced-migration.json',JSON.stringify(results,null,2));}
+          if(results.length!==135||results.some(r=>!r.ok))process.exitCode=1;
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cat17-advanced-migration
+          path: advanced-migration.json
