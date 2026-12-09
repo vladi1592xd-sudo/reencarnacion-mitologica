@@ -1,0 +1,23 @@
+name: RM207 habitats
+on:
+  push:
+    branches: [rm206-conversiones]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  habitats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          set -o pipefail
+          node --test tests/rm207-habitats.test.mjs | tee rm207-resultados.tap
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rm207-resultados
+          path: rm207-resultados.tap
