@@ -40,9 +40,11 @@ jobs:
                   await page.evaluate(({oldKey,newKey,item})=>{localStorage.removeItem(newKey);localStorage.setItem(oldKey,JSON.stringify({id:item.id,location:item.habitat[0],alive:true}));},{oldKey,newKey,item});
                   await page.goto('http://localhost:8765/legacy/');
                   await page.locator('#adventureScreen').waitFor({state:'visible',timeout:10000});
+                  await page.waitForFunction(()=>typeof coastPolygons!=='undefined'&&!!coastPolygons,{},{timeout:60000});await page.evaluate(()=>renderNavigation());
                   const before=await page.evaluate(({oldKey,newKey,alive})=>{const s=JSON.parse(localStorage.getItem(oldKey));s.alive=alive;s.vigorActual=alive?s.vigorMax*.6:0;s.nav.pasos=31;s.nav.distanciaTotal=2.5;s.shia.bag={Madera:2,Hierbas:1};s.training.actual[0]+=0.25;s.world.minutes=1800;s.world.nextWeather=2000;s.world.weather='Lluvia';s.injuries=[{kind:'Contusión',zone:'Brazos',level:'Leve',penalty:0.1,until:2100}];s.combatHistory={victories:9,mercy:5,finish:4,escapes:2,rejected:3};localStorage.setItem(oldKey,JSON.stringify(s));localStorage.setItem(newKey,JSON.stringify(s));return s;},{oldKey,newKey,alive});
                   await page.goto('http://localhost:8765/');
                   await page.locator(alive?'#adventureScreen':'#deathScreen').waitFor({state:'visible',timeout:10000});
+                  await page.waitForFunction(()=>typeof coastPolygons!=='undefined'&&!!coastPolygons,{},{timeout:60000});await page.evaluate(()=>renderNavigation());
                   const after=await page.evaluate(({oldKey,newKey})=>({old:JSON.parse(localStorage.getItem(oldKey)),next:JSON.parse(localStorage.getItem(newKey))}),{oldKey,newKey});
                   assert.deepEqual(after.old,before);
                   for(const k of Object.keys(before))assert.deepEqual(after.next[k],before[k],k);
