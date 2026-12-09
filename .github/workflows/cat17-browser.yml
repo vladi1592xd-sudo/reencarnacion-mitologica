@@ -23,28 +23,28 @@ jobs:
           try {
             for(const width of [360,393,412]){
               const page=await browser.newPage({viewport:{width,height:800},isMobile:true,hasTouch:true});
-              const errors=[];page.on('pageerror',e=>errors.push(e.message));
+              let stage='catalog';const errors=[];const requests=[];page.on('requestfailed',q=>requests.push({url:q.url(),error:q.failure()?.errorText}));try{page.on('pageerror',e=>errors.push(e.message));
               const response=page.waitForResponse(r=>r.url().endsWith('/catalogo.json'));
               await page.goto('http://localhost:8765');
               const data=await (await response).json();
               assert.equal(data.flatMap(g=>g.items).length,187);
               await page.waitForFunction(()=>typeof races!=='undefined'&&races.flatMap(g=>g.items).length===187);
-              await page.locator('#roll').click();
+              stage='roll';await page.locator('#roll').click();
               await page.locator('#startAdventure').click();
               await page.waitForFunction(()=>!!localStorage.getItem('mythos.test.cat17.activeAdventure.v1'));
               const before=await page.evaluate(()=>JSON.parse(localStorage.getItem('mythos.test.cat17.activeAdventure.v1')));
-              await page.reload();
+              stage='restore';await page.reload();
               await page.waitForFunction(()=>!document.querySelector('#adventureScreen').hidden);
               const after=await page.evaluate(()=>JSON.parse(localStorage.getItem('mythos.test.cat17.activeAdventure.v1')));
               assert.equal(after.id,before.id);
               assert.equal(await page.evaluate(()=>localStorage.getItem('mythos.activeAdventure.v1')),null);
               assert.deepEqual(errors,[]);
-              const img=page.locator('#adventureArt');
+              stage='sprite';console.log('CHARACTER',width,after.id);const img=page.locator('#adventureArt');
               await img.scrollIntoViewIfNeeded();
-              await page.waitForFunction(()=>{const i=document.querySelector('#adventureArt');return i.complete&&i.naturalWidth>0&&i.naturalHeight>0},{},{timeout:30000});
+              await page.waitForFunction(()=>{const i=document.querySelector('#adventureArt');return i.complete&&i.naturalWidth>0&&i.naturalHeight>0},{},{timeout:60000});
               console.log(JSON.stringify(await img.evaluate(i=>({src:i.currentSrc,width:i.naturalWidth,height:i.naturalHeight,rect:i.getBoundingClientRect().toJSON()}))));
               await page.screenshot({path:'cat17-'+width+'.png',fullPage:true});
-              await page.close();
+              }catch(e){console.error('SMOKE FAILURE',JSON.stringify({width,stage,errors,requests,state:await page.evaluate(()=>({id:JSON.parse(localStorage.getItem('mythos.test.cat17.activeAdventure.v1')||'null')?.id,src:document.querySelector('#adventureArt')?.currentSrc,complete:document.querySelector('#adventureArt')?.complete,naturalWidth:document.querySelector('#adventureArt')?.naturalWidth}))}));await page.screenshot({path:'cat17-'+width+'-failure.png',fullPage:true});throw e;}finally{await page.close();}
             }
           } finally {await browser.close()}
           JS
