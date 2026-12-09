@@ -1,0 +1,58 @@
+name: CAT17 real satyr screens
+on:
+  push:
+    branches: [pruebas-cat17-187]
+    paths: ['.github/workflows/cat17-real-satyr.yml']
+permissions:
+  contents: read
+jobs:
+  screens:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 >/tmp/server.log 2>&1 &
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const sat=JSON.parse(fs.readFileSync('catalogo.json')).find(g=>g.name==='Sátiro').items;
+          const browser=await chromium.launch();
+          const report=[];
+          try {
+            for(const width of [360,393,412])for(const item of sat){
+              const page=await browser.newPage({viewport:{width,height:800},isMobile:true,hasTouch:true});
+              await page.addInitScript(state=>{if(!localStorage.getItem('mythos.test.cat17.activeAdventure.v1'))localStorage.setItem('mythos.test.cat17.activeAdventure.v1',JSON.stringify(state));},{id:item.id,location:item.habitat[0],alive:true});
+              await page.goto('http://localhost:8765');
+              await page.locator('#adventureScreen').waitFor({state:'visible'});
+              await page.waitForFunction(()=>{const i=document.querySelector('#adventureArt');return i.complete&&i.naturalWidth>0});
+              const inspect=sel=>page.locator(sel).evaluateAll(imgs=>imgs.map(i=>{const r=i.getBoundingClientRect();return {src:i.currentSrc,naturalWidth:i.naturalWidth,naturalHeight:i.naturalHeight,width:r.width,height:r.height,fit:getComputedStyle(i).objectFit,visible:r.width>0&&r.height>0};}));
+              const adventure=await inspect('#adventureArt');
+              await page.screenshot({path:item.id+'-'+width+'-adventure.png',fullPage:true});
+              await page.evaluate(id=>{const root=document.createElement('div');root.id='cat17CombatProbe';document.querySelector('#adventureScreen').append(root);renderCombatField(root,races.flatMap(g=>g.items).find(i=>i.id===id));},item.id);
+              await page.waitForFunction(()=>[...document.querySelectorAll('#cat17CombatProbe img')].length===2&&[...document.querySelectorAll('#cat17CombatProbe img')].every(i=>i.complete&&i.naturalWidth>0));
+              const combat=await inspect('#cat17CombatProbe img');
+              await page.locator('#cat17CombatProbe').screenshot({path:item.id+'-'+width+'-combat.png'});
+              assert.ok([...adventure,...combat].every(i=>i.visible&&i.fit==='contain'));
+              const before=await page.evaluate(()=>JSON.parse(localStorage.getItem('mythos.test.cat17.activeAdventure.v1')));
+              await page.reload();
+              await page.locator('#adventureScreen').waitFor({state:'visible'});
+              const after=await page.evaluate(()=>JSON.parse(localStorage.getItem('mythos.test.cat17.activeAdventure.v1')));
+              assert.equal(after.id,item.id);assert.equal(after.alive,true);assert.equal(after.location,before.location);
+              report.push({id:item.id,width,adventure,combat,restored:true});
+              await page.close();
+            }
+          } finally {await browser.close();fs.writeFileSync('satyr-real-report.json',JSON.stringify(report,null,2));}
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cat17-real-satyr
+          path: |
+            SAT-*.png
+            satyr-real-report.json
