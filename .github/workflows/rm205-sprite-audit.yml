@@ -1,0 +1,73 @@
+name: RM205 sprite browser audit
+on:
+  push:
+    branches: [rm205-sprite-browser-audit]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow requests playwright
+      - run: playwright install --with-deps chromium
+      - name: Compare images and inspect full game
+        run: |
+          mkdir -p evidence
+          python - <<'PY'
+          import json, io, requests, pathlib, threading
+          from PIL import Image
+          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          out=pathlib.Path('evidence')
+          groups=json.load(open('catalogo.json'))
+          sat=next(g for g in groups if g['name']=='Sátiro')['items']
+          report=[]
+          for item in sat:
+            for view in ('frontal','espalda'):
+              id=item['sprites'][view]
+              row={'id':item['id'],'view':view}
+              for kind,url in [('original','https://drive.google.com/uc?export=download&id='+id),('thumbnail','https://drive.google.com/thumbnail?id='+id+'&sz=w800')]:
+                try:
+                  r=requests.get(url,timeout=25);r.raise_for_status()
+                  im=Image.open(io.BytesIO(r.content)).convert('RGBA')
+                  im.save(out/(item['id']+'_'+view+'_'+kind+'.png'))
+                  row[kind]={'size':im.size,'alpha_bbox':im.getchannel('A').getbbox()}
+                except Exception as e: row[kind]={'error':str(e)}
+              report.append(row)
+          (out/'images.json').write_text(json.dumps(report,indent=2))
+          server=ThreadingHTTPServer(('127.0.0.1',8765),SimpleHTTPRequestHandler)
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          results=[]
+          with sync_playwright() as p:
+            browser=p.chromium.launch()
+            for w,h in [(360,640),(412,915),(891,411)]:
+              page=browser.new_page(viewport={'width':w,'height':h})
+              errors=[]
+              page.on('pageerror',lambda e:errors.append(str(e)))
+              page.goto('http://127.0.0.1:8765/index.html',wait_until='domcontentloaded')
+              page.wait_for_timeout(1500)
+              page.screenshot(path=str(out/f'game-{w}x{h}.png'),full_page=True)
+              result={'viewport':[w,h],'errors':errors}
+              try:
+                page.wait_for_function("typeof races !== 'undefined' && races.some(r=>r.name==='Sátiro')",timeout=15000)
+                result['combat']=page.evaluate("""() => {const g=races.find(r=>r.name==='Sátiro');selected=g.items[0];openAdventure(selected,'Bosque');const root=document.getElementById('encounterPanel');root.hidden=false;root.replaceChildren();renderCombatField(root,g.items[g.items.length-1]);return root.querySelectorAll('img').length;}""")
+                page.wait_for_timeout(8000)
+                result['images']=page.locator('.combatField img').evaluate_all("""imgs=>imgs.map(i=>({src:i.currentSrc,loaded:i.complete&&i.naturalWidth>0,natural:[i.naturalWidth,i.naturalHeight],rect:i.getBoundingClientRect().toJSON(),fit:getComputedStyle(i).objectFit}))""")
+                page.screenshot(path=str(out/f'combat-{w}x{h}.png'),full_page=True)
+              except Exception as e: result['error']=str(e)
+              results.append(result)
+              page.close()
+            browser.close()
+          (out/'browser.json').write_text(json.dumps(results,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rm205-sprite-evidence
+          path: evidence/
