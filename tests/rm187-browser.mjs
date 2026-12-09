@@ -98,6 +98,24 @@ await page.reload({waitUntil:'domcontentloaded'});
 await page.locator('#adventureScreen').waitFor({state:'visible'});
 assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).shia.bag.Moneda,key),1);
 console.log('PASS recogida real de botin y persistencia');
+await page.evaluate(k=>{
+ const s=JSON.parse(localStorage.getItem(k));
+ s.perception.encounter={id:'HUM-002',origin:'exploración',conduct:{temperament:'Pacífico',emotion:'Normal',hostility:0,attack:false,phase:'peaceful',initiator:null}};
+ localStorage.setItem(k,JSON.stringify(s));
+},key);
+await page.reload({waitUntil:'domcontentloaded'});
+await page.locator('#encounterPanel').waitFor({state:'visible'});
+const first=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+const npc=first.perception.encounter.residentId;
+assert.ok(npc);
+assert.equal(first.residents[npc].model,'HUM-002');
+await page.reload({waitUntil:'domcontentloaded'});
+await page.locator('#encounterPanel').waitFor({state:'visible'});
+const second=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+assert.equal(second.perception.encounter.residentId,npc);
+assert.equal(second.residents[npc].meetings,first.residents[npc].meetings);
+assert.equal(second.residentSequence,first.residentSequence);
+console.log('PASS encuentro y residente persistentes sin duplicacion');
 assert.deepEqual(errors,[]);
 console.log('PASS sin excepciones de página');
 } finally {await browser.close();}
