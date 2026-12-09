@@ -3493,8 +3493,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Minotauro",
-          "frontal": "1uxUvwrdbL51TeuGkYk_0CjO9rntov5bt",
-          "espalda": "1O_xN_6BswbDKts2kpB63eTnuwxdqXs8_"
+          "frontal": "1h7FAFXbDj2yACgHMC1iA0nLgIcHnoqik",
+          "espalda": "1qa9olojfqbH23kZfYeF-z4MJZQ0PCjS7"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -3550,8 +3550,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Minotauro_Hacha",
-          "frontal": "1h7FAFXbDj2yACgHMC1iA0nLgIcHnoqik",
-          "espalda": "1qa9olojfqbH23kZfYeF-z4MJZQ0PCjS7"
+          "frontal": "1uxUvwrdbL51TeuGkYk_0CjO9rntov5bt",
+          "espalda": "1O_xN_6BswbDKts2kpB63eTnuwxdqXs8_"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -3933,8 +3933,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Oraculo_Hecate",
-          "frontal": "1cOicKAY0sCunvq2pt9rShhkxef9xuICR",
-          "espalda": "1PaNCN5lGo7tRxWm0PhFbdVnZHUMVu3CA"
+          "frontal": "1ACj8Y0HjsnVA7FLHoAfBcHNqGuwX9wFx",
+          "espalda": "1VMBlw3NPDeG7BhfUBwYVJhTSB8JCKf_x"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -4045,8 +4045,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Hechicera",
-          "frontal": "1W0693eY4GdS-lGA4SaWEKZUUST9TEHbE",
-          "espalda": "1P-h5-12pY6m1ZjB9hYYOYM-CMOaZn6KZ"
+          "frontal": "1fRU2hYP4rovtCOJyV7Q4RAMitTavqGTM",
+          "espalda": "19aKGK2MVq8I_Iy81xSXd4UCmEPvXg4zu"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -4101,8 +4101,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Hechicera_Perro",
-          "frontal": "1fRU2hYP4rovtCOJyV7Q4RAMitTavqGTM",
-          "espalda": "19aKGK2MVq8I_Iy81xSXd4UCmEPvXg4zu"
+          "frontal": "1W0693eY4GdS-lGA4SaWEKZUUST9TEHbE",
+          "espalda": "1P-h5-12pY6m1ZjB9hYYOYM-CMOaZn6KZ"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -4157,8 +4157,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Bailarina_Hecate",
-          "frontal": "1BkfAXIsf8hnmxKqCRH4d01wKAT8aN6sz",
-          "espalda": "1RCKZly442FqLX7HqR1ObDgt6TYag0wQi"
+          "frontal": "1APscZBlG-lg3zjmI6XIxcOSuiU47WR1q",
+          "espalda": "1vTAZkouNe9R7wxzVMfwm2ZNDTUGRxTit"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -4214,8 +4214,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Princesa_Guerrera",
-          "frontal": "1iNLUX9sV3ddTArcFG-CJSYBXOrAptHrd",
-          "espalda": "1KQtKGsCCRoTlGxwu_NF1xEOWZU5YOPCY"
+          "frontal": "1qlL21ILQGH29qS062iHdQy2dqRwZPjyn",
+          "espalda": "1hah5fnvBSW484MqDJUm_5wB3qvTqkKHA"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -4324,8 +4324,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Oraculo",
-          "frontal": "1ACj8Y0HjsnVA7FLHoAfBcHNqGuwX9wFx",
-          "espalda": "1VMBlw3NPDeG7BhfUBwYVJhTSB8JCKf_x"
+          "frontal": "1cOicKAY0sCunvq2pt9rShhkxef9xuICR",
+          "espalda": "1PaNCN5lGo7tRxWm0PhFbdVnZHUMVu3CA"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -4594,8 +4594,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Bailarina",
-          "frontal": "1APscZBlG-lg3zjmI6XIxcOSuiU47WR1q",
-          "espalda": "1vTAZkouNe9R7wxzVMfwm2ZNDTUGRxTit"
+          "frontal": "1BkfAXIsf8hnmxKqCRH4d01wKAT8aN6sz",
+          "espalda": "1RCKZly442FqLX7HqR1ObDgt6TYag0wQi"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -4921,8 +4921,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Princesa",
-          "frontal": "1qlL21ILQGH29qS062iHdQy2dqRwZPjyn",
-          "espalda": "1hah5fnvBSW484MqDJUm_5wB3qvTqkKHA"
+          "frontal": "1iNLUX9sV3ddTArcFG-CJSYBXOrAptHrd",
+          "espalda": "1KQtKGsCCRoTlGxwu_NF1xEOWZU5YOPCY"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -5372,8 +5372,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Semidios_Hechicera_Perro",
-          "frontal": "1PIsBmzrQQIHPdT6Efw9PkezOeLsJu-H5",
-          "espalda": "1Wu0SmxUoyb6BSVMks9h001OaK4J2i0--"
+          "frontal": "1OPc_HaVX0mRwmF1J5JXGiB2pEJMyn7tj",
+          "espalda": "1TlZKhkOYgaLXmnRWMUruPHUz4_uAC3f3"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -5486,8 +5486,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Semidios_Belleza",
-          "frontal": "1x7afpRYDR4jGdSRDr32d-K0MHz8D576s",
-          "espalda": "1lACw77GzC_-_6dbYdSad7PKi9XVgOjZP"
+          "frontal": "11vAPcowYA1gHnwRGH7P73pOi53OrfIj9",
+          "espalda": "14qfJQGhsqfH1jFLiK1MRcrJkMOc38oxg"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -5543,8 +5543,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Semidios_Cazadora",
-          "frontal": "12q4XmOK-VgOzgsC4Anbqt_WN5xDW3t0v",
-          "espalda": "1JeUO8jzbAJOkMb6yviWidZbn73nzyFao"
+          "frontal": "1x7afpRYDR4jGdSRDr32d-K0MHz8D576s",
+          "espalda": "1lACw77GzC_-_6dbYdSad7PKi9XVgOjZP"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -5600,8 +5600,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Semidios_Guerrera",
-          "frontal": "1OPc_HaVX0mRwmF1J5JXGiB2pEJMyn7tj",
-          "espalda": "1TlZKhkOYgaLXmnRWMUruPHUz4_uAC3f3"
+          "frontal": "12q4XmOK-VgOzgsC4Anbqt_WN5xDW3t0v",
+          "espalda": "1JeUO8jzbAJOkMb6yviWidZbn73nzyFao"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
@@ -5654,8 +5654,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Semidios",
-          "frontal": "11vAPcowYA1gHnwRGH7P73pOi53OrfIj9",
-          "espalda": "14qfJQGhsqfH1jFLiK1MRcrJkMOc38oxg"
+          "frontal": "1PIsBmzrQQIHPdT6Efw9PkezOeLsJu-H5",
+          "espalda": "1Wu0SmxUoyb6BSVMks9h001OaK4J2i0--"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true
