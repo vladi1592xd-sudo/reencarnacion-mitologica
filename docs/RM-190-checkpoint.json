@@ -1,0 +1,53 @@
+{
+  "checkpoint": "RM-190",
+  "date": "2026-12-09",
+  "repository": "vladi1592xd-sudo/reencarnacion-mitologica",
+  "branch": "integracion/rm-187",
+  "validatedCommit": "9ff52abd58153a10231ee282283aedffc09ae8d1",
+  "catalog": {
+    "original": 135,
+    "new": 52,
+    "total": 187,
+    "attributes": 2805,
+    "initial": 44,
+    "sprites": 374,
+    "conversions": {
+      "total": 203,
+      "reversible": 110,
+      "irreversible": 93,
+      "enabled": false
+    }
+  },
+  "evidence": {
+    "catalogMotor": {
+      "run": 48349847365,
+      "catalog": 16,
+      "motor": 15
+    },
+    "browser": {
+      "run": 48349847331,
+      "job": 148467043524,
+      "passed": 8
+    },
+    "sprites": {
+      "run": 48349190352,
+      "artifact": 16307935817,
+      "passed": 374,
+      "sha256": "a76a17f4a2a6252e8580874d2074f6ff6b40a1ffaf946677f8e986001139178f"
+    }
+  },
+  "limitations": [
+    "Inventory fixture persistence only; object pickup/use not verified",
+    "Visual sprite framing not verified",
+    "Full progress persistence not verified",
+    "Not a standalone backup",
+    "Drive backup pending",
+    "Publication pending"
+  ],
+  "next": [
+    "Inspect visual framing",
+    "Verify actual inventory and progress schema",
+    "Consolidate full master and Drive backup",
+    "Final validation before publication"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "estado": "auditoria_estatica_no_prueba_funcional",
+  "base": "13884ffd0ad3bd37a9dbac980037d189994b1b1f",
+  "catalogoBlob": "a8ccebe5b332dfed55c7cdb5abc092b6cc924b41",
+  "checks": {
+    "total": 187,
+    "initial": 44,
+    "baseMissing": [],
+    "baseChangedIdentity": [],
+    "baseChangedHabitat": [],
+    "baseChangedAttributes": [],
+    "invalidHabitat": [],
+    "initialWeights": [
+      [
+        "Humano",
+        30,
+        100
+      ],
+      [
+        "Amazona",
+        20,
+        100
+      ],
+      [
+        "Centauro",
+        10,
+        100
+      ],
+      [
+        "Sátiro",
+        20,
+        100
+      ],
+      [
+        "Ninfa",
+        20,
+        100
+      ]
+    ],
+    "conversionCount": 203,
+    "conversionBlob": "c97f827d77e8c5760346588633bc2c8d52b35fba",
+    "engineBlob": "f7206b05afa555e29d9ccabb15592a23f9397da7"
+  },
+  "pendientes": [
+    "Contraste de discrepancias de conversiones",
+    "Activación de conversiones y reglas de progreso",
+    "Pruebas de navegación y combate en navegador",
+    "Restauración de partidas reales",
+    "Acceso anónimo de sprites"
+  ]
+}

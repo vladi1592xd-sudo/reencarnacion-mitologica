@@ -1,0 +1,51 @@
+{
+  "checkpoint": "RM-196",
+  "enabled": false,
+  "status": "candidate_pending_normative_approval",
+  "source": "datos/conversiones-humanos-maestro.json",
+  "sourceSha": "854137dd891d6ffe96ba92565bfd534b216bc69d",
+  "operations": [
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-022",
+      "reversible": false,
+      "operation": "add_if_absent"
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-022",
+      "reversible": false,
+      "operation": "add_if_absent"
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-022",
+      "reversible": false,
+      "operation": "add_if_absent"
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-023",
+      "reversible": true,
+      "operation": "replace_reversibility"
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-042",
+      "reversible": true,
+      "operation": "replace_reversibility"
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-038",
+      "reversible": false,
+      "operation": "replace_reversibility"
+    }
+  ],
+  "expected": {
+    "total": 206,
+    "reversible": 111,
+    "irreversible": 95
+  },
+  "note": "Proposal only; do not activate or apply automatically."
+}
