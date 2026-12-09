@@ -3390,6 +3390,3013 @@
         "t": "Épico",
         "reencarnacionInicial": true,
         "key": "HUM-049"
+      },
+      {
+        "id": "HUM-050",
+        "key": "Humano_Canibal",
+        "name": "Caníbal",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          10,
+          8,
+          8,
+          6,
+          5,
+          4,
+          3,
+          7,
+          9,
+          5,
+          0,
+          3,
+          9,
+          7,
+          6
+        ],
+        "total": 90,
+        "raza": "Humano",
+        "subraza": "Caníbal",
+        "ocupacion": "Caníbal",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humano_Canibal",
+          "frontal": "1414MOU6ipSG1Cfb55d8VoaMxc6c0ufpR",
+          "espalda": "1ywgyN0-limSkvF8Buqb3Y4sKjWd0WFqg"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-051",
+        "key": "Humano_Minotauro",
+        "name": "Minotauro",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          13,
+          11,
+          11,
+          7,
+          5,
+          3,
+          4,
+          8,
+          12,
+          5,
+          0,
+          4,
+          12,
+          8,
+          4
+        ],
+        "total": 107,
+        "raza": "Humano",
+        "subraza": "Minotauro",
+        "ocupacion": "Salvaje",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humano_Minotauro",
+          "frontal": "1uxUvwrdbL51TeuGkYk_0CjO9rntov5bt",
+          "espalda": "1O_xN_6BswbDKts2kpB63eTnuwxdqXs8_"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-052",
+        "key": "Humano_Minotauro_Hacha",
+        "name": "Minotauro con Hacha",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          13,
+          11,
+          10,
+          6,
+          4,
+          3,
+          5,
+          8,
+          10,
+          8,
+          0,
+          4,
+          14,
+          8,
+          3
+        ],
+        "total": 107,
+        "raza": "Humano",
+        "subraza": "Minotauro",
+        "ocupacion": "Guerrero",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-051",
+        "sprites": {
+          "key": "Humano_Minotauro_Hacha",
+          "frontal": "1h7FAFXbDj2yACgHMC1iA0nLgIcHnoqik",
+          "espalda": "1qa9olojfqbH23kZfYeF-z4MJZQ0PCjS7"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-053",
+        "key": "Humano_Campeon_Bronce",
+        "name": "Campeón de Bronce",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          8,
+          9,
+          8,
+          5,
+          5,
+          6,
+          9,
+          9,
+          6,
+          11,
+          0,
+          4,
+          10,
+          12,
+          5
+        ],
+        "total": 107,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Campeón",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-017",
+        "sprites": {
+          "key": "Humano_Campeon_Bronce",
+          "frontal": "1ilPFKYJYm6KVq1xFJJOzElQoFCbD3Den",
+          "espalda": "16BapaD7B2aX5Sc5UEumYohUSRtxeekgl"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-054",
+        "key": "Humano_Auriga",
+        "name": "Auriga",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          10,
+          8,
+          11,
+          14,
+          5,
+          7,
+          8,
+          8,
+          4,
+          7,
+          0,
+          3,
+          10,
+          5,
+          7
+        ],
+        "total": 107,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Auriga",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-019",
+        "sprites": {
+          "key": "Humano_Auriga",
+          "frontal": "1jOxMYJ5xG3sqTN5IzyT7jdFwG3-JZZ5N",
+          "espalda": "1PBbEA9Tmh1sUBOy19GbT1YGQPzeWtHbe"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-055",
+        "key": "Humano_Domador",
+        "name": "Domador",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          7,
+          6,
+          8,
+          6,
+          7,
+          7,
+          9,
+          10,
+          3,
+          6,
+          0,
+          3,
+          6,
+          6,
+          7
+        ],
+        "total": 91,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Domador",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humano_Domador",
+          "frontal": "1GXAdoaVtB9fukc_FIE91JdrPmZ0dhejp",
+          "espalda": "1Jk0kQUgepJlDfbarzJyVKrQgf7vlPq2D"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-056",
+        "key": "Humano_Sacerdote_Eleusino",
+        "name": "Sacerdote Eleusino",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          3,
+          4,
+          6,
+          4,
+          4,
+          9,
+          6,
+          11,
+          2,
+          3,
+          11,
+          11,
+          5,
+          8,
+          4
+        ],
+        "total": 91,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Sacerdote",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humano_Sacerdote_Eleusino",
+          "frontal": "1J-yF6cjphUW3G2FJ-ABiZYA60q14-h6P",
+          "espalda": "1y4-NY_oXfE_5Km82LJhKgOexZy2FJb-R"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-057",
+        "key": "Humano_Rey_Eleusino",
+        "name": "Rey Eleusino",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          4,
+          5,
+          8,
+          4,
+          4,
+          12,
+          10,
+          14,
+          2,
+          4,
+          13,
+          13,
+          7,
+          11,
+          5
+        ],
+        "total": 116,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Rey",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humano_Rey_Eleusino",
+          "frontal": "12MmZeqz4s4VyV3S9vhYmVYlrqk4WmrsZ",
+          "espalda": "1cGxbbED6yLI311BPulaj091lO6pZky83"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-058",
+        "key": "Humano_Daduco",
+        "name": "Daduco",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          5,
+          5,
+          9,
+          9,
+          8,
+          6,
+          4,
+          10,
+          2,
+          4,
+          8,
+          7,
+          6,
+          3,
+          5
+        ],
+        "total": 91,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Daduco",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humano_Daduco",
+          "frontal": "1KJVD4ucFnEK-erdOrcGRZpt0naQ9KaGn",
+          "espalda": "1Dyyd6G3MX3x_serbuSigYoY8UsiYWf9S"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-059",
+        "key": "Humana_Oraculo_Hecate",
+        "name": "Oráculo de Hécate",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          3,
+          4,
+          6,
+          5,
+          5,
+          13,
+          12,
+          12,
+          2,
+          3,
+          14,
+          13,
+          9,
+          8,
+          7
+        ],
+        "total": 116,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Oráculo",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Oraculo_Hecate",
+          "frontal": "1cOicKAY0sCunvq2pt9rShhkxef9xuICR",
+          "espalda": "1PaNCN5lGo7tRxWm0PhFbdVnZHUMVu3CA"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-060",
+        "key": "Humana_Nigromante",
+        "name": "Nigromante",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          3,
+          4,
+          6,
+          4,
+          4,
+          11,
+          8,
+          12,
+          5,
+          3,
+          13,
+          11,
+          12,
+          7,
+          4
+        ],
+        "total": 107,
+        "raza": "Humano",
+        "subraza": "Hechicera",
+        "ocupacion": "Nigromante",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Nigromante",
+          "frontal": "14AP_noPz7w5edbPZBWh9ZOEj1sgjBBOQ",
+          "espalda": "19MrxPu5JMb-O1VfhaELN5OxEsSzVGSzT"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-061",
+        "key": "Humana_Hechicera",
+        "name": "Hechicera",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          3,
+          4,
+          6,
+          6,
+          7,
+          11,
+          8,
+          10,
+          3,
+          3,
+          13,
+          11,
+          10,
+          6,
+          6
+        ],
+        "total": 107,
+        "raza": "Humano",
+        "subraza": "Hechicera",
+        "ocupacion": "Hechicera",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Hechicera",
+          "frontal": "1W0693eY4GdS-lGA4SaWEKZUUST9TEHbE",
+          "espalda": "1P-h5-12pY6m1ZjB9hYYOYM-CMOaZn6KZ"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-062",
+        "key": "Humana_Hechicera_Perro",
+        "name": "Hechicera con Perro",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          4,
+          4,
+          6,
+          5,
+          6,
+          10,
+          9,
+          9,
+          5,
+          3,
+          13,
+          9,
+          11,
+          8,
+          5
+        ],
+        "total": 107,
+        "raza": "Humano",
+        "subraza": "Hechicera",
+        "ocupacion": "Hechicera",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-061",
+        "sprites": {
+          "key": "Humana_Hechicera_Perro",
+          "frontal": "1fRU2hYP4rovtCOJyV7Q4RAMitTavqGTM",
+          "espalda": "19aKGK2MVq8I_Iy81xSXd4UCmEPvXg4zu"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-063",
+        "key": "Humana_Bailarina_Hecate",
+        "name": "Bailarina de Hécate",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          3,
+          3,
+          7,
+          8,
+          12,
+          7,
+          4,
+          9,
+          1,
+          2,
+          10,
+          8,
+          4,
+          3,
+          10
+        ],
+        "total": 91,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Bailarina",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-071",
+        "sprites": {
+          "key": "Humana_Bailarina_Hecate",
+          "frontal": "1BkfAXIsf8hnmxKqCRH4d01wKAT8aN6sz",
+          "espalda": "1RCKZly442FqLX7HqR1ObDgt6TYag0wQi"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-064",
+        "key": "Humana_Princesa_Guerrera",
+        "name": "Princesa Guerrera",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          8,
+          8,
+          8,
+          7,
+          8,
+          8,
+          10,
+          11,
+          5,
+          12,
+          0,
+          4,
+          11,
+          11,
+          5
+        ],
+        "total": 116,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Guerrera",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-077",
+        "sprites": {
+          "key": "Humana_Princesa_Guerrera",
+          "frontal": "1iNLUX9sV3ddTArcFG-CJSYBXOrAptHrd",
+          "espalda": "1KQtKGsCCRoTlGxwu_NF1xEOWZU5YOPCY"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-065",
+        "key": "Humana_Vendedora",
+        "name": "Vendedora",
+        "w": 0,
+        "t": "Común",
+        "rareza": "Común",
+        "attributes": [
+          4,
+          5,
+          7,
+          6,
+          6,
+          8,
+          5,
+          7,
+          2,
+          2,
+          0,
+          3,
+          3,
+          4,
+          5
+        ],
+        "total": 67,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Vendedora",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Vendedora",
+          "frontal": "12uPqSEi6XsMH8ER8Utyn1eQtW11VUv54",
+          "espalda": "19YA45NzMgiEqtNR5ZLxcJw-LWBSee3gg"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-066",
+        "key": "Humana_Oraculo",
+        "name": "Oráculo",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          2,
+          3,
+          6,
+          5,
+          5,
+          14,
+          13,
+          15,
+          1,
+          2,
+          13,
+          14,
+          5,
+          9,
+          9
+        ],
+        "total": 116,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Oráculo",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Oraculo",
+          "frontal": "1ACj8Y0HjsnVA7FLHoAfBcHNqGuwX9wFx",
+          "espalda": "1VMBlw3NPDeG7BhfUBwYVJhTSB8JCKf_x"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-067",
+        "key": "Humana_AmaCasa",
+        "name": "Ama de casa",
+        "w": 0,
+        "t": "Común",
+        "rareza": "Común",
+        "attributes": [
+          5,
+          6,
+          8,
+          5,
+          5,
+          7,
+          3,
+          9,
+          2,
+          2,
+          0,
+          3,
+          3,
+          5,
+          4
+        ],
+        "total": 67,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Ama de casa",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_AmaCasa",
+          "frontal": "1mKm7QXWvdwXPZoGhJfmAgbb1_KGUtxeA",
+          "espalda": "1ur1_AGQEScSxQUnvxXzs_E3rLXlLJaXl"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-068",
+        "key": "Humana_Tabernera",
+        "name": "Tabernera",
+        "w": 0,
+        "t": "Común",
+        "rareza": "Común",
+        "attributes": [
+          5,
+          6,
+          8,
+          5,
+          5,
+          7,
+          6,
+          7,
+          3,
+          2,
+          0,
+          2,
+          4,
+          3,
+          4
+        ],
+        "total": 67,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Tabernera",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Tabernera",
+          "frontal": "1Cp9v7C6bS54C-VaX4W0-8aZ4LS5bBMgD",
+          "espalda": "1k61zTRGWxyKOCtTmSlHuUyGzWi9ZDz-t"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-069",
+        "key": "Humana_Sacerdotisa",
+        "name": "Sacerdotisa",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          3,
+          4,
+          6,
+          5,
+          5,
+          10,
+          5,
+          12,
+          1,
+          2,
+          10,
+          11,
+          5,
+          7,
+          5
+        ],
+        "total": 91,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Sacerdotisa",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Sacerdotisa",
+          "frontal": "1cKgiST2WjqYOq7-jAEW6cgYg7zrK4fhu",
+          "espalda": "1dNxkgKWjxbM9DIMcuPf4KohmYOmE_Id0"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-070",
+        "key": "Humana_Hetaira",
+        "name": "Hetaira",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          4,
+          5,
+          8,
+          8,
+          11,
+          12,
+          10,
+          10,
+          2,
+          3,
+          0,
+          4,
+          3,
+          3,
+          8
+        ],
+        "total": 91,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Hetaira",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Hetaira",
+          "frontal": "1XIRpMmkOXMWS_uLrYc7RQnuSzCOuW7lu",
+          "espalda": "1Sjtrl7vBYAeXJ_SDWkPmUNW3MqPcrDLd"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-071",
+        "key": "Humana_Bailarina",
+        "name": "Bailarina",
+        "w": 0,
+        "t": "Común",
+        "rareza": "Común",
+        "attributes": [
+          3,
+          4,
+          8,
+          9,
+          12,
+          5,
+          2,
+          6,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          9
+        ],
+        "total": 67,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Bailarina",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Bailarina",
+          "frontal": "1APscZBlG-lg3zjmI6XIxcOSuiU47WR1q",
+          "espalda": "1vTAZkouNe9R7wxzVMfwm2ZNDTUGRxTit"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-072",
+        "key": "Humana_Cazadora",
+        "name": "Cazadora",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          5,
+          5,
+          8,
+          9,
+          10,
+          6,
+          7,
+          6,
+          4,
+          9,
+          0,
+          3,
+          9,
+          3,
+          7
+        ],
+        "total": 91,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Cazadora",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Cazadora",
+          "frontal": "1W3E-bL1oHQXkht9FPQ9kJ5zCeHctNC5s",
+          "espalda": "14IZgg8Xb8wsGeSzTAoNL6wFX9Yd0Unvl"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-073",
+        "key": "Humana_Sanadora",
+        "name": "Sanadora",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          4,
+          6,
+          10,
+          6,
+          7,
+          13,
+          8,
+          12,
+          1,
+          3,
+          0,
+          5,
+          3,
+          6,
+          7
+        ],
+        "total": 91,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Sanadora",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Sanadora",
+          "frontal": "1XTiN1ogoFNSQeOHPL_sKrwpHYJQBrloy",
+          "espalda": "1i10vnz516kKJEkABFyPYoaPQttjxHhZ-"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-074",
+        "key": "Humana_Tejedora",
+        "name": "Tejedora",
+        "w": 0,
+        "t": "Común",
+        "rareza": "Común",
+        "attributes": [
+          4,
+          5,
+          7,
+          4,
+          9,
+          9,
+          4,
+          10,
+          1,
+          2,
+          0,
+          3,
+          2,
+          3,
+          4
+        ],
+        "total": 67,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Tejedora",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Tejedora",
+          "frontal": "1y8jR4G0bwMPmIbp_0dMEseGB_JZis7My",
+          "espalda": "1WiF8kWige5siUCSGLiu9_ePibYovcjR4"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-075",
+        "key": "Humana_Recolectora",
+        "name": "Recolectora",
+        "w": 0,
+        "t": "Común",
+        "rareza": "Común",
+        "attributes": [
+          4,
+          6,
+          9,
+          7,
+          8,
+          6,
+          4,
+          6,
+          2,
+          2,
+          0,
+          2,
+          3,
+          3,
+          5
+        ],
+        "total": 67,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Recolectora",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Recolectora",
+          "frontal": "1zPrV0FdVM90ZLvcStN4zBlGuZoyEVZmH",
+          "espalda": "1z7_tfVADjgnlqoda8qakhx2T1vb6GBLD"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-076",
+        "key": "Humana_Aristocrata",
+        "name": "Aristócrata Griega",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          3,
+          5,
+          6,
+          5,
+          6,
+          9,
+          8,
+          8,
+          3,
+          4,
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        "total": 75,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Aristócrata",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Aristocrata",
+          "frontal": "1T85Xekhx17OyB4B7FxOHZFjI_4ZoAJ5e",
+          "espalda": "1qbGc3o5FVxArxAknYibR975GUpmhhjpM"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-077",
+        "key": "Humana_Princesa",
+        "name": "Princesa",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          4,
+          6,
+          8,
+          7,
+          8,
+          14,
+          13,
+          14,
+          3,
+          5,
+          0,
+          6,
+          5,
+          7,
+          7
+        ],
+        "total": 107,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Princesa",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Princesa",
+          "frontal": "1qlL21ILQGH29qS062iHdQy2dqRwZPjyn",
+          "espalda": "1hah5fnvBSW484MqDJUm_5wB3qvTqkKHA"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-078",
+        "key": "Humano_Semidios_Hermes_Heroe",
+        "name": "Héroe semidiós de Hermes",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          8,
+          7,
+          8,
+          12,
+          12,
+          8,
+          8,
+          8,
+          5,
+          9,
+          5,
+          5,
+          7,
+          5,
+          9
+        ],
+        "total": 116,
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "ocupacion": "Héroe",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humano_Semidios_Hermes_Heroe",
+          "frontal": "16jemcseNU-7jId9tcIXxqDBMi1CfXJJ_",
+          "espalda": "1n6JsLt9s12Nq6RK7PDV6TMbekVijMr7s"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-079",
+        "key": "Humano_Semidios_Hermes_Luchadora",
+        "name": "Luchadora semidiosa de Hermes",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          9,
+          8,
+          9,
+          11,
+          11,
+          7,
+          8,
+          8,
+          7,
+          10,
+          3,
+          5,
+          8,
+          6,
+          6
+        ],
+        "total": 116,
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "ocupacion": "Luchadora",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-090",
+        "sprites": {
+          "key": "Humano_Semidios_Hermes_Luchadora",
+          "frontal": "1iFarHcMSioC9mJ-o_F8wQ41ssf0v8FRG",
+          "espalda": "1u8f9nuyFVT0kk7R5y-3c3WPqR9tBZXQi"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-080",
+        "key": "Humano_Semidios_Hermes_Mensajero",
+        "name": "Mensajero semidiós de Hermes",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          6,
+          6,
+          9,
+          13,
+          12,
+          9,
+          8,
+          9,
+          3,
+          6,
+          7,
+          6,
+          6,
+          5,
+          11
+        ],
+        "total": 116,
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "ocupacion": "Mensajero",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-025",
+        "sprites": {
+          "key": "Humano_Semidios_Hermes_Mensajero",
+          "frontal": "1SttIgIOB51dqvuyhqwPD1NJfSHt__vHE",
+          "espalda": "1k4Ias8lCFKD38KlAJNlPBHRqjUuUZBHL"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-081",
+        "key": "Humano_Semidios_Poseidon_Jinete",
+        "name": "Jinete semidiós de Poseidón",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          12,
+          11,
+          11,
+          9,
+          7,
+          7,
+          8,
+          9,
+          9,
+          9,
+          9,
+          7,
+          11,
+          8,
+          5
+        ],
+        "total": 132,
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "ocupacion": "Jinete",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-025",
+        "sprites": {
+          "key": "Humano_Semidios_Poseidon_Jinete",
+          "frontal": "1Wiyi-mzUEubDtvgcb5WcaM4Nk-HhM6_O",
+          "espalda": "1goLpDKfvGzEZUbNBJW-M57whpSbrOTFt"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-082",
+        "key": "Humano_Semidios_Heroe_Poseidon",
+        "name": "Héroe semidiós de Poseidón",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          11,
+          10,
+          10,
+          8,
+          7,
+          7,
+          8,
+          9,
+          8,
+          10,
+          8,
+          7,
+          10,
+          7,
+          4
+        ],
+        "total": 124,
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "ocupacion": "Héroe",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-025",
+        "sprites": {
+          "key": "Humano_Semidios_Heroe_Poseidon",
+          "frontal": "1yMdHcGlwKpAPk9wgBQhMvY3FgXcXczSp",
+          "espalda": "127XnYs9x7X_i2yy9HaJ_7tekVE4xqdHH"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-083",
+        "key": "Humano_Maldecida_Aracne",
+        "name": "Maldecida de Aracne",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          8,
+          8,
+          9,
+          9,
+          12,
+          7,
+          8,
+          8,
+          9,
+          8,
+          3,
+          6,
+          10,
+          5,
+          8
+        ],
+        "total": 118,
+        "raza": "Humano",
+        "subraza": "Humano",
+        "ocupacion": "Maldecida",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-074",
+        "sprites": {
+          "key": "Humano_Maldecida_Aracne",
+          "frontal": "19Y0h9aPAv6ZOW4iP0xajGV2pnIFz0z4n",
+          "espalda": "1Og4TBsNwwksK__7RNEB55xN9puaSbLmo"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Perforante",
+          "Contundente",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Veneno",
+          "Telaraña"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-084",
+        "key": "Humano_Loto",
+        "name": "Lotófago",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          5,
+          6,
+          7,
+          5,
+          6,
+          7,
+          4,
+          5,
+          2,
+          3,
+          9,
+          8,
+          7,
+          7,
+          10
+        ],
+        "total": 91,
+        "raza": "Humano",
+        "subraza": "Lotófago",
+        "ocupacion": "Lotófago",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humano_Loto",
+          "frontal": "1ljOpLrqDtUCWYNsVglAWr3SJ9NBm2En7",
+          "espalda": "1ncgrR4yxSXyUlm1GUKiRgCiB8qASppit"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Narcótico"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Vegetal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-085",
+        "key": "Humana_Semidios_Hechicera_Perro",
+        "name": "Semidiosa Hechicera de Hécate con Perro",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          6,
+          7,
+          9,
+          8,
+          8,
+          11,
+          9,
+          10,
+          5,
+          7,
+          13,
+          11,
+          10,
+          8,
+          6
+        ],
+        "total": 128,
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "ocupacion": "Hechicera",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-086",
+        "sprites": {
+          "key": "Humana_Semidios_Hechicera_Perro",
+          "frontal": "1PIsBmzrQQIHPdT6Efw9PkezOeLsJu-H5",
+          "espalda": "1Wu0SmxUoyb6BSVMks9h001OaK4J2i0--"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-086",
+        "key": "Humana_Semidios_Hechicera",
+        "name": "Semidiosa Hechicera de Hécate",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          5,
+          6,
+          8,
+          7,
+          8,
+          11,
+          8,
+          10,
+          4,
+          6,
+          13,
+          11,
+          9,
+          7,
+          7
+        ],
+        "total": 120,
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "ocupacion": "Hechicera",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-090",
+        "sprites": {
+          "key": "Humana_Semidios_Hechicera",
+          "frontal": "1ET6dvZPzedsRpenNSU9Dg5Kruk6ul4bz",
+          "espalda": "1b3jn3x7cVFBmcmKnNv0c5BS5SKpNl6Gx"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-087",
+        "key": "Humana_Semidios_Belleza",
+        "name": "Semidiosa de la Belleza",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          4,
+          5,
+          7,
+          7,
+          9,
+          10,
+          7,
+          9,
+          2,
+          4,
+          12,
+          10,
+          7,
+          6,
+          9
+        ],
+        "total": 108,
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "ocupacion": "Semidiosa",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-090",
+        "sprites": {
+          "key": "Humana_Semidios_Belleza",
+          "frontal": "1x7afpRYDR4jGdSRDr32d-K0MHz8D576s",
+          "espalda": "1lACw77GzC_-_6dbYdSad7PKi9XVgOjZP"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-088",
+        "key": "Humana_Semidios_Cazadora",
+        "name": "Semidiosa Cazadora",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          7,
+          7,
+          8,
+          9,
+          10,
+          7,
+          8,
+          8,
+          5,
+          9,
+          3,
+          5,
+          9,
+          5,
+          8
+        ],
+        "total": 108,
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "ocupacion": "Cazadora",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-090",
+        "sprites": {
+          "key": "Humana_Semidios_Cazadora",
+          "frontal": "12q4XmOK-VgOzgsC4Anbqt_WN5xDW3t0v",
+          "espalda": "1JeUO8jzbAJOkMb6yviWidZbn73nzyFao"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-089",
+        "key": "Humana_Semidios_Guerrera",
+        "name": "Semidiosa Guerrera",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          10,
+          9,
+          9,
+          8,
+          8,
+          6,
+          8,
+          9,
+          8,
+          10,
+          2,
+          5,
+          10,
+          7,
+          3
+        ],
+        "total": 112,
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "ocupacion": "Guerrera",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "HUM-090",
+        "sprites": {
+          "key": "Humana_Semidios_Guerrera",
+          "frontal": "1OPc_HaVX0mRwmF1J5JXGiB2pEJMyn7tj",
+          "espalda": "1TlZKhkOYgaLXmnRWMUruPHUz4_uAC3f3"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-090",
+        "key": "Humana_Semidios",
+        "name": "Semidiosa",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          7,
+          7,
+          8,
+          7,
+          8,
+          8,
+          7,
+          9,
+          5,
+          7,
+          6,
+          7,
+          7,
+          5,
+          6
+        ],
+        "total": 104,
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "ocupacion": "Semidiosa",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Humana_Semidios",
+          "frontal": "11vAPcowYA1gHnwRGH7P73pOi53OrfIj9",
+          "espalda": "14qfJQGhsqfH1jFLiK1MRcrJkMOc38oxg"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       }
     ]
   },
@@ -10297,6 +13304,165 @@
         "t": "Épico",
         "reencarnacionInicial": false,
         "key": "NIN-054"
+      },
+      {
+        "id": "NIN-055",
+        "key": "Ninfa_Loto",
+        "name": "Ninfa Lotófaga",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          4,
+          5,
+          8,
+          7,
+          9,
+          8,
+          5,
+          7,
+          2,
+          3,
+          12,
+          10,
+          8,
+          7,
+          10
+        ],
+        "total": 105,
+        "raza": "Ninfa",
+        "subraza": "Lotófaga",
+        "ocupacion": "Lotófaga",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Ninfa_Loto",
+          "frontal": "1VtAmKOzaKYD7NMfibaFHwICx-Aon0Jqy",
+          "espalda": "1Lrimb4xJfUmZhgFgRQsWtAtmSGirl18D"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Narcótico"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Vegetal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "NIN-056",
+        "key": "Ninfa_Nayade_SirenaA",
+        "name": "Náyade Sirena Alada",
+        "w": 0,
+        "t": "Raro",
+        "rareza": "Raro",
+        "attributes": [
+          6,
+          6,
+          9,
+          10,
+          11,
+          8,
+          7,
+          8,
+          6,
+          5,
+          10,
+          8,
+          9,
+          6,
+          9
+        ],
+        "total": 118,
+        "raza": "Ninfa",
+        "subraza": "Náyade",
+        "ocupacion": "Maldecida Hipnotizadora",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "NIN-012",
+        "sprites": {
+          "key": "Ninfa_Nayade_SirenaA",
+          "frontal": "10AAxqn0Ji_OKoM8ak5DCBGO-BsqLkA97",
+          "espalda": "10JfqcALDdhnpK1bKrz5VdFcDstbx8EhW"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "asignados_por_asistente_autorizado_no_recuperados",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "preservado_archivo",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático",
+          "Cielo"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente",
+          "Contención",
+          "Intrusión",
+          "Elemental",
+          "Mental",
+          "Sonoro"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia",
+          "Sonido"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       }
     ]
   },
@@ -10382,6 +13548,708 @@
         "t": "Épico",
         "reencarnacionInicial": false,
         "key": "GIG-003"
+      },
+      {
+        "id": "GIG-004",
+        "key": "Semigigante_Salvaje",
+        "name": "Semigigante Salvaje",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          14,
+          11,
+          9,
+          4,
+          3,
+          4,
+          3,
+          6,
+          7,
+          4,
+          0,
+          3,
+          10,
+          10,
+          3
+        ],
+        "total": 91,
+        "raza": "Gigante",
+        "subraza": "Semigigante",
+        "ocupacion": "Salvaje",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Semigigante_Salvaje",
+          "frontal": "1wWUhVu_-iMOOnrXfiRaWc63IB5PbdZVt",
+          "espalda": "1z268FT-0zn8Nf8X2N0A2IUWDYeFIAd_a"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "GIG-005",
+        "key": "Semigiganta_Salvaje",
+        "name": "Semigiganta Salvaje",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          14,
+          10,
+          9,
+          5,
+          5,
+          4,
+          3,
+          6,
+          7,
+          4,
+          0,
+          3,
+          9,
+          8,
+          4
+        ],
+        "total": 91,
+        "raza": "Gigante",
+        "subraza": "Semigigante",
+        "ocupacion": "Salvaje",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Semigiganta_Salvaje",
+          "frontal": "1gfYcvaubr25P4FWDalQxZ1GCfzmVNSxE",
+          "espalda": "1A2tz9wZCqVl7MxMqkXXeO2Oj98Bg3O21"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "GIG-006",
+        "key": "Semigigante_Ladron",
+        "name": "Semigigante Ladrón",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          14,
+          8,
+          7,
+          5,
+          6,
+          5,
+          6,
+          5,
+          5,
+          6,
+          0,
+          3,
+          9,
+          6,
+          6
+        ],
+        "total": 91,
+        "raza": "Gigante",
+        "subraza": "Semigigante",
+        "ocupacion": "Ladrón",
+        "reencarnacionInicial": false,
+        "personajeBaseId": "GIG-004",
+        "sprites": {
+          "key": "Semigigante_Ladron",
+          "frontal": "1wa9DC8b0qQhEJbkvJd7_E0Cpx72UbBpk",
+          "espalda": "1WP8gfU5PcCQ1qVj68PKWWNnwvpAiTKEs"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      }
+    ]
+  },
+  {
+    "name": "Tetraphalmo",
+    "w": 0,
+    "items": [
+      {
+        "id": "TET-001",
+        "key": "Tetraphalmo_Nomada",
+        "name": "Tetraphalmo",
+        "w": 0,
+        "t": "Épico",
+        "rareza": "Épico",
+        "attributes": [
+          12,
+          7,
+          8,
+          9,
+          8,
+          7,
+          6,
+          8,
+          3,
+          5,
+          11,
+          8,
+          10,
+          7,
+          9
+        ],
+        "total": 118,
+        "raza": "Tetraphalmo",
+        "subraza": "Tetraphalmo",
+        "ocupacion": "Nómada",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Tetraphalmo_Nomada",
+          "frontal": "1Yxsn3rtHw-Y81IMlQisdOV7wZ-tm6Apd",
+          "espalda": "1OfUxbz5PHl404vaNCm_vI890o6oFJbKj"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "preservado_archivo",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      }
+    ]
+  },
+  {
+    "name": "Cinocéfalo",
+    "w": 0,
+    "items": [
+      {
+        "id": "CIN-001",
+        "key": "Cinocefalo_Cazador",
+        "name": "Cinocéfalo Cazador",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          7,
+          6,
+          8,
+          9,
+          9,
+          5,
+          6,
+          6,
+          7,
+          6,
+          0,
+          3,
+          7,
+          4,
+          8
+        ],
+        "total": 91,
+        "raza": "Cinocéfalo",
+        "subraza": "Cinocéfalo",
+        "ocupacion": "Cazador",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Cinocefalo_Cazador",
+          "frontal": "129Psp8rLIXfOLYBLOo5bVNrCLyaLUhje",
+          "espalda": "1QMEOyWXfLb2ya5cchEzx9LS0WB9s-IAF"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      }
+    ]
+  },
+  {
+    "name": "Agripiano",
+    "w": 0,
+    "items": [
+      {
+        "id": "AGR-001",
+        "key": "Agripiano_Cazador",
+        "name": "Agripiano Cazador",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          6,
+          5,
+          7,
+          8,
+          9,
+          7,
+          8,
+          6,
+          4,
+          8,
+          0,
+          3,
+          8,
+          4,
+          8
+        ],
+        "total": 91,
+        "raza": "Agripiano",
+        "subraza": "Agripiano",
+        "ocupacion": "Cazador",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Agripiano_Cazador",
+          "frontal": "1dG8s09TFjySL357pESLOdHqDE9h0HA5v",
+          "espalda": "1fpz58ewX7oXVo3r0v-458XThpBrY0qYH"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      }
+    ]
+  },
+  {
+    "name": "Arimaspo",
+    "w": 0,
+    "items": [
+      {
+        "id": "ARI-001",
+        "key": "Arimaspo_Cazador",
+        "name": "Arimaspo Cazador",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          10,
+          9,
+          9,
+          5,
+          5,
+          4,
+          5,
+          7,
+          8,
+          6,
+          0,
+          3,
+          8,
+          7,
+          5
+        ],
+        "total": 91,
+        "raza": "Arimaspo",
+        "subraza": "Arimaspo",
+        "ocupacion": "Cazador",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Arimaspo_Cazador",
+          "frontal": "12rjEFqMXwVxtFHCF3EKKccpByPf90734",
+          "espalda": "1lp1ax2HPcGTS1fEN30FsTPu4UlaeTE49"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      }
+    ]
+  },
+  {
+    "name": "Harpía",
+    "w": 0,
+    "items": [
+      {
+        "id": "HAR-001",
+        "key": "Harpia_Salvaje",
+        "name": "Harpía Salvaje",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          6,
+          4,
+          8,
+          11,
+          10,
+          5,
+          4,
+          6,
+          8,
+          5,
+          0,
+          3,
+          8,
+          3,
+          10
+        ],
+        "total": 91,
+        "raza": "Harpía",
+        "subraza": "Harpía",
+        "ocupacion": "Salvaje",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Harpia_Salvaje",
+          "frontal": "1xLXli8AT_gJd4MKR0gIYm7nn_emWFY5X",
+          "espalda": "1TrmAF0TU1hauSdFOyKNqIAwoj-EoPrHT"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Femenino",
+        "habitat": [
+          "Tierra",
+          "Cielo"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Cielo"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      }
+    ]
+  },
+  {
+    "name": "Centípede",
+    "w": 0,
+    "items": [
+      {
+        "id": "CTP-001",
+        "key": "Centipede_Salvaje",
+        "name": "Centípede Salvaje",
+        "w": 0,
+        "t": "Poco común",
+        "rareza": "Poco común",
+        "attributes": [
+          8,
+          10,
+          9,
+          7,
+          6,
+          4,
+          4,
+          6,
+          8,
+          4,
+          0,
+          3,
+          8,
+          10,
+          4
+        ],
+        "total": 91,
+        "raza": "Centípede",
+        "subraza": "Centípede",
+        "ocupacion": "Salvaje",
+        "reencarnacionInicial": false,
+        "personajeBaseId": null,
+        "sprites": {
+          "key": "Centipede_Salvaje",
+          "frontal": "19KI3OKmQ7Xhgv9m3ZycQz_vkkkgIEYQK",
+          "espalda": "1uxpg5pKGxCmi8_t01rFXRjmzu579147Z"
+        },
+        "estadoIntegracion": "no_activo",
+        "estado_atributos": "recuperados_verificar_fuente",
+        "procedencia_metadatos": {
+          "ocupacion": "propuesta_preintegracion_no_contrastada",
+          "genero": "propuesta_preintegracion_no_contrastada",
+          "habitat": "propuesta_preintegracion_no_contrastada",
+          "alcance": "propuesta_preintegracion_no_contrastada",
+          "clasificacionDano": "propuesta_preintegracion_no_contrastada",
+          "subtiposDano": "propuesta_preintegracion_no_contrastada",
+          "tiposDano": "propuesta_preintegracion_no_contrastada"
+        },
+        "genero": "Masculino",
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "description": "",
+        "special": [],
+        "estadoMetadatos": {
+          "description": "pendiente_sin_texto_fuente",
+          "special": "sin_habilidades_configuradas"
+        },
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       }
     ]
   }
