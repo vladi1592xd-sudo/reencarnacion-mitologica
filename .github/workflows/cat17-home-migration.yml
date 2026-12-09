@@ -47,10 +47,11 @@ jobs:
                   assert.deepEqual(after.old,before);
                   for(const k of Object.keys(before))assert.deepEqual(after.next[k],before[k],k);
                   results.push({id:item.id,alive,ok:true});
-                }catch(e){results.push({id:item.id,alive,ok:false,error:String(e)});}
+                }catch(e){console.error('CASE FAILURE',item.id,alive,e.stack||String(e));results.push({id:item.id,alive,ok:false,error:String(e)});}
               }
             }
           }finally{await browser.close();fs.writeFileSync('home-migration.json',JSON.stringify(results,null,2));}
+          console.log('SUMMARY',JSON.stringify({total:results.length,passed:results.filter(r=>r.ok).length,failed:results.filter(r=>!r.ok).length}));
           if(results.length!==135||results.some(r=>!r.ok))process.exitCode=1;
           JS
       - uses: actions/upload-artifact@v4
