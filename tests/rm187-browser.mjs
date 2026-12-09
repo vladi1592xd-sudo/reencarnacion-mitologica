@@ -26,6 +26,19 @@ await page.locator('#adventureScreen').waitFor({state:'visible'});
 await page.waitForFunction(k=>JSON.parse(localStorage.getItem(k)).combatHistory?.victories===4,key);
 assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).id,key),'HUM-001');
 console.log('PASS restauración viva y contador');
+const fixture={id:'HUM-001',location:'Tierra',alive:true,inventory:{Moneda:7},combatHistory:{victories:4,mercy:2,finish:2,escapes:1,rejected:3}};
+await page.evaluate(({k,s})=>localStorage.setItem(k,JSON.stringify(s)),{k:key,s:fixture});
+for(let cycle=0;cycle<2;cycle++){
+ await page.reload({waitUntil:'domcontentloaded'});
+ await page.locator('#adventureScreen').waitFor({state:'visible'});
+ const saved=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+ assert.deepEqual(saved.inventory,fixture.inventory);
+ for(const [field,value] of Object.entries(fixture.combatHistory))assert.equal(saved.combatHistory[field],value,field);
+ assert.equal(saved.id,fixture.id);
+ assert.equal(saved.location,fixture.location);
+ assert.equal(saved.alive,true);
+ console.log('PASS persistencia inventario y cinco contadores recarga '+(cycle+1));
+}
 assert.deepEqual(errors,[]);
 console.log('PASS sin excepciones de página');
 } finally {await browser.close();}
