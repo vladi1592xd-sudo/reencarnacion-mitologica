@@ -1,0 +1,20 @@
+name: RM187 validacion
+on:
+  push:
+    branches: [integracion/rm-187]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Catalogo y conversiones
+        run: node tests/rm187-catalogo.mjs
+      - name: Motor y partidas
+        if: always()
+        run: node tests/rm187-motor.mjs
