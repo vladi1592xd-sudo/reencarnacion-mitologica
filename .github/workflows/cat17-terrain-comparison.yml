@@ -41,11 +41,11 @@ jobs:
                   await page.goto('http://localhost:8765/legacy/');
                   await page.locator('#adventureScreen').waitFor({state:'visible',timeout:10000});
                   const before=await page.evaluate(({oldKey,newKey,alive})=>{const s=JSON.parse(localStorage.getItem(oldKey));s.alive=alive;s.vigorActual=alive?s.vigorMax*.6:0;const pos=s.id==='CEN-010'?{latitud:37.4,longitud:25.27}:{latitud:36.85,longitud:10.32};s.nav.posicion=pos;s.nav.route=[pos];s.nav.ubicado=s.id==='CEN-010'?'Delos':'Cartago';s.nav.pasos=31;s.nav.distanciaTotal=2.5;localStorage.setItem(oldKey,JSON.stringify(s));localStorage.setItem(newKey,JSON.stringify(s));return s;},{oldKey,newKey,alive});
-                  await page.reload();await page.locator('#adventureScreen').waitFor({state:'visible'});const legacyAfter=await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),oldKey);
+                  await page.reload();await page.locator('#adventureScreen').waitFor({state:'visible'});await page.waitForFunction(()=>typeof coastPolygons!=='undefined'&&!!coastPolygons,{},{timeout:60000});await page.evaluate(()=>renderNavigation());const legacyAfter=await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),oldKey);
                   await page.goto('http://localhost:8765/');
                   await page.locator(alive?'#adventureScreen':'#deathScreen').waitFor({state:'visible',timeout:10000});
-                  const after=await page.evaluate(({oldKey,newKey})=>({old:JSON.parse(localStorage.getItem(oldKey)),next:JSON.parse(localStorage.getItem(newKey))}),{oldKey,newKey});
-                  console.log('TERRAIN',JSON.stringify({id:item.id,before:before.nav,legacy:legacyAfter.nav,next:after.next.nav}));assert.deepEqual(after.old,legacyAfter);
+                  await page.waitForFunction(()=>typeof coastPolygons!=='undefined'&&!!coastPolygons,{},{timeout:60000});await page.evaluate(()=>renderNavigation());const after=await page.evaluate(({oldKey,newKey})=>({old:JSON.parse(localStorage.getItem(oldKey)),next:JSON.parse(localStorage.getItem(newKey))}),{oldKey,newKey});
+                  console.log('TERRAIN',JSON.stringify({id:item.id,before:before.nav,legacy:legacyAfter.nav,next:after.next.nav}));assert.deepEqual(after.old,legacyAfter);assert.deepEqual(after.next.nav,legacyAfter.nav);
                   for(const k of Object.keys(legacyAfter))assert.deepEqual(after.next[k],legacyAfter[k],k);
                   results.push({id:item.id,alive,ok:true});
                 }catch(e){console.error(item.id,e.stack);results.push({id:item.id,alive,ok:false,error:String(e)});}
