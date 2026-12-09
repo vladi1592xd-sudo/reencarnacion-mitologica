@@ -41,10 +41,12 @@ jobs:
                   await page.evaluate(({oldKey,newKey,item})=>{localStorage.removeItem(newKey);localStorage.setItem(oldKey,JSON.stringify({id:item.id,location:item.habitat[0],alive:true}));},{oldKey,newKey,item});
                   await page.goto('http://localhost:8765/legacy/');
                   await page.locator('#adventureScreen').waitFor({state:'visible',timeout:10000});
+                  await page.waitForFunction(()=>typeof coastPolygons!=='undefined'&&!!coastPolygons,{},{timeout:60000});await page.evaluate(()=>renderNavigation());
                   await page.evaluate(({oldKey,mode})=>{const s=JSON.parse(localStorage.getItem(oldKey));const enemy=races.flatMap(g=>g.items).find(i=>i.id!==s.id&&i.habitat.includes(s.location));if(!enemy)throw Error('No compatible enemy');const e={id:enemy.id,origin:'forzado',conduct:{temperament:'Neutral',emotion:'Normal',hostility:50,attack:true,phase:'combatPending',initiator:'npc'}};s.perception.encounter=e;attachResident(s,e);const b=battleInit(s,e,enemy);b.round=3;b.enemyVigor=b.enemyMax*(mode==='grace'?.05:.6);b.retreatPending=mode==='retreat';b.grace=mode==='grace';localStorage.setItem(oldKey,JSON.stringify(s));},{oldKey,mode});
                   const before=await page.evaluate(({oldKey,newKey,alive})=>{const s=JSON.parse(localStorage.getItem(oldKey));s.alive=alive;s.vigorActual=alive?s.vigorMax*.6:0;s.nav.pasos=31;s.nav.distanciaTotal=2.5;localStorage.setItem(oldKey,JSON.stringify(s));localStorage.setItem(newKey,JSON.stringify(s));return s;},{oldKey,newKey,alive});
                   await page.goto('http://localhost:8765/');
                   await page.locator(alive?'#adventureScreen':'#deathScreen').waitFor({state:'visible',timeout:10000});
+                  await page.waitForFunction(()=>typeof coastPolygons!=='undefined'&&!!coastPolygons,{},{timeout:60000});await page.evaluate(()=>renderNavigation());
                   const after=await page.evaluate(({oldKey,newKey})=>({old:JSON.parse(localStorage.getItem(oldKey)),next:JSON.parse(localStorage.getItem(newKey))}),{oldKey,newKey});
                   await page.locator('#encounterPanel').waitFor({state:'visible'});
                   await page.getByRole('button',{name:mode==='grace'?'Rematar':mode==='retreat'?'Dejarlo huir':'Defender',exact:true}).waitFor({state:'visible'});
@@ -55,6 +57,7 @@ jobs:
               }
             }
           }finally{await browser.close();fs.writeFileSync('combat-migration.json',JSON.stringify(results,null,2));}
+          console.log('SUMMARY',JSON.stringify({total:results.length,passed:results.filter(r=>r.ok).length,failed:results.filter(r=>!r.ok).length}));
           if(results.length!==405||results.some(r=>!r.ok))process.exitCode=1;
           JS
       - uses: actions/upload-artifact@v4
