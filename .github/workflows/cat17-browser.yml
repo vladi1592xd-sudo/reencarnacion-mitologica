@@ -39,6 +39,10 @@ jobs:
               assert.equal(after.id,before.id);
               assert.equal(await page.evaluate(()=>localStorage.getItem('mythos.activeAdventure.v1')),null);
               assert.deepEqual(errors,[]);
+              const img=page.locator('#adventureArt');
+              await img.scrollIntoViewIfNeeded();
+              await page.waitForFunction(()=>{const i=document.querySelector('#adventureArt');return i.complete&&i.naturalWidth>0&&i.naturalHeight>0},{},{timeout:30000});
+              console.log(JSON.stringify(await img.evaluate(i=>({src:i.currentSrc,width:i.naturalWidth,height:i.naturalHeight,rect:i.getBoundingClientRect().toJSON()}))));
               await page.screenshot({path:'cat17-'+width+'.png',fullPage:true});
               await page.close();
             }
