@@ -46,6 +46,32 @@ for(const width of [360,393,412]){
  assert.ok(framing.width>0&&framing.height>0&&framing.width<=framing.viewport);
  console.log('PASS contenedor gráfico aventura '+width+'px');
 }
+// Use the actual initialized save schema rather than a synthetic inventory field.
+const progress=await page.evaluate(k=>{
+ const s=JSON.parse(localStorage.getItem(k));
+ s.shia.bag={Perla:1};
+ s.vigorActual=s.vigorMax*.75;
+ s.world.minutes=780;s.world.nextWeather=960;
+ s.nav.pasos=12;s.nav.distanciaTotal=0.3;
+ s.training.last={i:0,minute:720};
+ s.worship={counts:{Poseidon:2},affinity:{Poseidon:4},lastAffinityDay:{Poseidon:0},last:null};
+ localStorage.setItem(k,JSON.stringify(s));return s;
+},key);
+for(let cycle=0;cycle<2;cycle++){
+ await page.reload({waitUntil:'domcontentloaded'});
+ await page.locator('#adventureScreen').waitFor({state:'visible'});
+ await page.waitForFunction(k=>!!JSON.parse(localStorage.getItem(k)).training,key);
+ const s=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+ assert.deepEqual(s.shia.bag,progress.shia.bag);
+ assert.equal(s.vigorActual,progress.vigorActual);
+ assert.deepEqual(s.world,progress.world);
+ assert.equal(s.nav.pasos,progress.nav.pasos);
+ assert.equal(s.nav.distanciaTotal,progress.nav.distanciaTotal);
+ assert.deepEqual(s.training,progress.training);
+ assert.deepEqual(s.worship,progress.worship);
+ assert.deepEqual(s.combatHistory,progress.combatHistory);
+ console.log('PASS persistencia progreso real recarga '+(cycle+1));
+}
 assert.deepEqual(errors,[]);
 console.log('PASS sin excepciones de página');
 } finally {await browser.close();}
