@@ -82,6 +82,22 @@ await page.reload({waitUntil:'domcontentloaded'});
 await page.locator('#adventureScreen').waitFor({state:'visible'});
 assert.deepEqual(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).shia.home,key),home);
 console.log('PASS persistencia hogar y almacen');
+await page.evaluate(k=>{
+ const s=JSON.parse(localStorage.getItem(k));
+ s.shia.bag={};
+ s.groundLoot=[{id:'rm197-loot',territory:s.location,pos:{...s.nav.posicion},items:{Moneda:1}}];
+ localStorage.setItem(k,JSON.stringify(s));
+},key);
+await page.reload({waitUntil:'domcontentloaded'});
+await page.locator('#adventureScreen').waitFor({state:'visible'});
+await page.getByRole('button',{name:'Recoger Moneda',exact:true}).click();
+const collected=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+assert.equal(collected.shia.bag.Moneda,1);
+assert.equal(collected.groundLoot.some(g=>g.id==='rm197-loot'),false);
+await page.reload({waitUntil:'domcontentloaded'});
+await page.locator('#adventureScreen').waitFor({state:'visible'});
+assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).shia.bag.Moneda,key),1);
+console.log('PASS recogida real de botin y persistencia');
 assert.deepEqual(errors,[]);
 console.log('PASS sin excepciones de página');
 } finally {await browser.close();}
