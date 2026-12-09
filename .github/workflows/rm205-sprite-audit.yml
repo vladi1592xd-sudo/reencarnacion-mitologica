@@ -56,7 +56,7 @@ jobs:
               result={'viewport':[w,h],'errors':errors}
               try:
                 page.wait_for_function("typeof races !== 'undefined' && races.some(r=>r.name==='Sátiro')",timeout=15000)
-                result['combat']=page.evaluate("""() => {const g=races.find(r=>r.name==='Sátiro');selected=g.items[0];openAdventure(selected,'Bosque');const root=document.getElementById('encounterPanel');root.hidden=false;root.replaceChildren();renderCombatField(root,g.items[g.items.length-1]);return root.querySelectorAll('img').length;}""")
+                result['combat']=page.evaluate("""() => {const g=races.find(r=>r.name==='Sátiro');selected=g.items[0];document.querySelector('#roll').click();const root=document.getElementById('encounterPanel');root.hidden=false;root.replaceChildren();renderCombatField(root,g.items[g.items.length-1]);return root.querySelectorAll('img').length;}""")
                 page.wait_for_timeout(8000)
                 result['images']=page.locator('.combatField img').evaluate_all("""imgs=>imgs.map(i=>({src:i.currentSrc,loaded:i.complete&&i.naturalWidth>0,natural:[i.naturalWidth,i.naturalHeight],rect:i.getBoundingClientRect().toJSON(),fit:getComputedStyle(i).objectFit}))""")
                 page.screenshot(path=str(out/f'combat-{w}x{h}.png'),full_page=True)
@@ -65,6 +65,7 @@ jobs:
               page.close()
             browser.close()
           (out/'browser.json').write_text(json.dumps(results,indent=2))
+          if any('error' in x or x['errors'] or not all(i['loaded'] for i in x.get('images',[])) or len(x.get('images',[]))!=2 for x in results): raise SystemExit('Browser validation failed')
           PY
       - uses: actions/upload-artifact@v4
         if: always()
