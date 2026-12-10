@@ -30,10 +30,12 @@ jobs:
           for(const [w,h] of [[160,220],[240,320],[360,480],[480,320]]){
             const page=await browser.newPage({viewport:{width:w*2+20,height:h*2+20}});
             const positions=layout(calibration,w,h);
-            await page.setContent('<body style="margin:0;display:grid;grid-template-columns:repeat(2,'+w+'px);gap:4px;background:#ddd">'+positions.map((p,i)=>'<div style="position:relative;width:'+w+'px;height:'+h+'px;background:#eee"><img src="'+sources[i]+'"></div>').join(''));
+            await page.setContent('<body style="margin:0;display:grid;grid-template-columns:repeat(2,'+w+'px);gap:4px;align-content:start;justify-content:start;background:#ddd">'+positions.map((p,i)=>'<div style="position:relative;width:'+w+'px;height:'+h+'px;background:#eee"><img src="'+sources[i]+'"></div>').join(''));
             await page.evaluate(({positions,source})=>{const fn=eval('('+source+')');document.querySelectorAll('img').forEach((im,i)=>fn(im,positions[i]));},{positions,source:render.toString()});
-            const actual=await page.locator('img').evaluateAll(ims=>ims.map(im=>({w:im.naturalWidth,h:im.naturalHeight,loaded:im.complete&&im.naturalWidth>0,rect:im.getBoundingClientRect().toJSON()})));
-            for(let i=0;i<positions.length;i++){const p=positions[i],a=actual[i];assert(a.loaded);assert.equal(a.w,p.w);assert.equal(a.h,p.h);assert(p.visible.left>=-0.01&&p.visible.top>=-0.01&&p.visible.right<=w+.01&&p.visible.bottom<=h+.01);assert(p.bodyHeight/h>=.70);assert(Math.abs(a.rect.x-(i%2*(w+4)+p.left))<.1);assert(Math.abs(a.rect.y-(Math.floor(i/2)*(h+4)+p.top))<.1);assert(Math.abs(a.rect.width-p.width)<.1&&Math.abs(a.rect.height-p.height)<.1);assert(Math.abs(p.bodyHeight-positions[0].bodyHeight)<.01);assert(Math.abs(p.baseline-positions[0].baseline)<.01);}
+            const actual=await page.locator('img').evaluateAll(ims=>ims.map(im=>({w:im.naturalWidth,h:im.naturalHeight,loaded:im.complete&&im.naturalWidth>0,rect:im.getBoundingClientRect().toJSON(),parent:im.parentElement.getBoundingClientRect().toJSON()})));
+            await page.screenshot({path:"evidencia/"+w+"x"+h+".png"});
+              console.log(JSON.stringify({w,h,positions,actual}));
+              for(let i=0;i<positions.length;i++){const p=positions[i],a=actual[i];assert(a.loaded);assert.equal(a.w,p.w);assert.equal(a.h,p.h);assert(p.visible.left>=-0.01&&p.visible.top>=-0.01&&p.visible.right<=w+.01&&p.visible.bottom<=h+.01);assert(p.bodyHeight/h>=.70);assert(Math.abs(a.rect.x-a.parent.x-p.left)<.1);assert(Math.abs(a.rect.y-a.parent.y-p.top)<.1);assert(Math.abs(a.parent.width-w)<.1&&Math.abs(a.parent.height-h)<.1);assert(Math.abs(a.rect.width-p.width)<.1&&Math.abs(a.rect.height-p.height)<.1);assert(Math.abs(p.bodyHeight-positions[0].bodyHeight)<.01);assert(Math.abs(p.baseline-positions[0].baseline)<.01);}
             await page.screenshot({path:'evidencia/'+w+'x'+h+'.png'});
             results.push({w,h,positions,actual});await page.close();
           }
