@@ -1,0 +1,31 @@
+name: RM-CONV seven sprite integrity audit
+on:
+  push:
+    branches: [rm-convergencia]
+    paths: ['.github/workflows/rm-conv-seven-integrity.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify actual bytes against Drive and manifest
+        run: |
+          python - <<'PY'
+          import json, hashlib, pathlib, subprocess, tempfile
+          m=json.load(open('auditoria/rm-conv-07.03-manifiesto-mismo-origen.json'))
+          assert len(m['candidatos'])==7
+          for c in m['candidatos']:
+              p=pathlib.Path(c['path'])
+              b=p.read_bytes()
+              assert hashlib.sha256(b).hexdigest()==c['sha256']==c['driveSha256']
+              assert len(b)==c['bytes']==c['gitBytes']
+              assert b[:8]==b'\x89PNG\r\n\x1a\n'
+              with tempfile.TemporaryDirectory() as d:
+                  q=pathlib.Path(d)/'candidate.png'
+                  subprocess.run(['curl','--fail','--location','--retry','3','--max-time','180','https://drive.google.com/uc?export=download&id='+c['driveId']+'&confirm=t','-o',str(q)],check=True)
+                  assert q.read_bytes()==b
+              print(c['id'],c['vista'],len(b),c['sha256'],'OK',flush=True)
+          print('7/7 verified; no activation')
+          PY
