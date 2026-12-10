@@ -1,7 +1,7 @@
 {
   "fase": "RMVG-11",
   "base": "d230f56ce352be407da78e728dffd46ea3a436e0",
-  "estado": "prototipo_tecnico_aprobado_visual_pendiente",
+  "estado": "encuadre_aprobado_anclajes_pendientes",
   "criterio": "Cabeza a pies, excluir accesorios, escala isotropica, anclaje pies; no inferir talla racial",
   "total": 406,
   "medidos": 0,
@@ -143,5 +143,23 @@
     ],
     "observacion": "Lienzo transparente horizontal limita talla a 37-38% de altura en tres contenedores; no integrar hasta corregir usando limites visibles y preservar accesorios.",
     "aprobacionVisual": false
+  },
+  "regresion3": {
+    "run": 48672923380,
+    "artifact": 16466239755,
+    "sha256": "9649c9c8f4b8596de6dd9fd4b68b632577821dc12f10f85dc27f0e5a93e536f2",
+    "casos": 16,
+    "aprobados": 16,
+    "capturasInspeccionadas": 4,
+    "alturas": [
+      158.4,
+      230.4,
+      345.6,
+      230.4
+    ],
+    "ocupacion": 0.72,
+    "observacion": "Siluetas completas y pies alineados. Anclajes anatómicos aún provisionales: cabello alto de AMA-004 puede sesgar talla. No certificar talla anatómica ni integrar globalmente sin revisión de originales.",
+    "aprobacionVisualEncuadre": true,
+    "aprobacionAnatomica": false
   }
 }
