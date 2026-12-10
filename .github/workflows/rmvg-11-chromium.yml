@@ -1,4 +1,4 @@
-name: RMVG-11 Chromium prototipo
+name: RMVG-11 Chromium limites visibles
 on:
   push:
     branches: [rmvg-11-normalizacion-corporal]
@@ -33,7 +33,7 @@ jobs:
             await page.setContent('<body style="margin:0;display:grid;grid-template-columns:repeat(2,'+w+'px);gap:4px;background:#ddd">'+positions.map((p,i)=>'<div style="position:relative;width:'+w+'px;height:'+h+'px;background:#eee"><img src="'+sources[i]+'"></div>').join(''));
             await page.evaluate(({positions,source})=>{const fn=eval('('+source+')');document.querySelectorAll('img').forEach((im,i)=>fn(im,positions[i]));},{positions,source:render.toString()});
             const actual=await page.locator('img').evaluateAll(ims=>ims.map(im=>({w:im.naturalWidth,h:im.naturalHeight,loaded:im.complete&&im.naturalWidth>0,rect:im.getBoundingClientRect().toJSON()})));
-            for(let i=0;i<positions.length;i++){const p=positions[i],a=actual[i];assert(a.loaded);assert.equal(a.w,p.w);assert.equal(a.h,p.h);assert(p.left>=-0.01&&p.top>=-0.01&&p.left+p.width<=w+.01&&p.top+p.height<=h+.01);assert(Math.abs(a.rect.width-p.width)<.1&&Math.abs(a.rect.height-p.height)<.1);assert(Math.abs(p.bodyHeight-positions[0].bodyHeight)<.01);assert(Math.abs(p.baseline-positions[0].baseline)<.01);}
+            for(let i=0;i<positions.length;i++){const p=positions[i],a=actual[i];assert(a.loaded);assert.equal(a.w,p.w);assert.equal(a.h,p.h);assert(p.visible.left>=-0.01&&p.visible.top>=-0.01&&p.visible.right<=w+.01&&p.visible.bottom<=h+.01);assert(p.bodyHeight/h>=.70);assert(Math.abs(a.rect.x-(i%2*(w+4)+p.left))<.1);assert(Math.abs(a.rect.y-(Math.floor(i/2)*(h+4)+p.top))<.1);assert(Math.abs(a.rect.width-p.width)<.1&&Math.abs(a.rect.height-p.height)<.1);assert(Math.abs(p.bodyHeight-positions[0].bodyHeight)<.01);assert(Math.abs(p.baseline-positions[0].baseline)<.01);}
             await page.screenshot({path:'evidencia/'+w+'x'+h+'.png'});
             results.push({w,h,positions,actual});await page.close();
           }
