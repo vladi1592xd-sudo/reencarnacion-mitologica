@@ -1,7 +1,7 @@
 {
   "fase": "RMVG-11",
   "base": "d230f56ce352be407da78e728dffd46ea3a436e0",
-  "estado": "calibracion_visual_provisional",
+  "estado": "comparacion_normalizada_provisional",
   "criterio": "Cabeza a pies, excluir accesorios, escala isotropica, anclaje pies; no inferir talla racial",
   "total": 406,
   "medidos": 0,
@@ -102,5 +102,12 @@
     "sha256Zip": "98777cbd8ebba3b7213cd2834887b81d34502e6138a7c0b2466dadbdcbce1f6c",
     "crc": true
   },
-  "medidosProvisionales": 4
+  "medidosProvisionales": 4,
+  "comparacion": {
+    "alturaObjetivo": 290,
+    "baseY": 365,
+    "metodo": "recorte alpha solo para composicion; escala isotropica por anclajes anatomicos provisionales; cuatro PNG originales verificados",
+    "inspeccion": "sin recortes visibles, pies alineados; pendiente validar postura y talla real, y Chromium",
+    "aprobacion": false
+  }
 }
