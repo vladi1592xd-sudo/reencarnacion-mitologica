@@ -1,0 +1,17 @@
+name: RM-CONV fallback aislado
+on:
+  push:
+    branches: [rm-convergencia]
+    paths: ['auditoria/rm-conv-fallback.test.cjs', '.github/workflows/rm-conv-fallback.yml', 'index.html']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fallback:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test auditoria/rm-conv-fallback.test.cjs
