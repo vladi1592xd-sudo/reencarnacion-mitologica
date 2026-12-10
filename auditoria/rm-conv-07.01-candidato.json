@@ -222,5 +222,84 @@
     "aprobacionesNuevas": 0,
     "publicacion": false,
     "siguiente": "RM-CONV-07.02.05: comparar alpha con originales, verificar componentes y resolver discrepancia normativa sin modificar fuentes"
+  },
+  "auditoriaRMCONV07020501": {
+    "originales": 6,
+    "archivosDistintos": 9,
+    "pares": 6,
+    "metodo": "RGBA pixel a pixel, alineación centrada para lienzos ampliados, SHA256 bytes",
+    "resultados": [
+      [
+        "HUM-059/frontal",
+        0,
+        101,
+        0
+      ],
+      [
+        "HUM-062/frontal",
+        0,
+        0,
+        0
+      ],
+      [
+        "HUM-062/espalda",
+        372,
+        0,
+        0
+      ],
+      [
+        "HUM-085/frontal",
+        0,
+        0,
+        0
+      ],
+      [
+        "HUM-085/espalda",
+        0,
+        0,
+        0
+      ],
+      [
+        "HUM-090/frontal",
+        0,
+        0,
+        145
+      ]
+    ],
+    "campos": [
+      "referencia",
+      "pixeles RGBA cambiados en área original",
+      "offset x",
+      "offset y"
+    ],
+    "hum062Espalda": {
+      "eliminados": 372,
+      "bbox": [
+        0,
+        413,
+        7,
+        851
+      ]
+    },
+    "medianaAlphaNoCero": {
+      "HUM062": 253,
+      "HUM085": 253
+    },
+    "decision": "Opacidad preexistente, no introducir corrección global; aprobación documental pendiente; no publicar",
+    "comparaciones": [
+      [
+        36,
+        0
+      ],
+      [
+        36,
+        101
+      ],
+      [
+        26,
+        0
+      ]
+    ],
+    "aprobacionesNuevas": 0
   }
 }
