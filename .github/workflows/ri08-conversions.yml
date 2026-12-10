@@ -1,0 +1,65 @@
+name: RI-08 conversion regression
+on:
+  push:
+    branches: [ri-06-integracion]
+  pull_request:
+    branches: [main]
+jobs:
+  conversions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate inactive conversion registry
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import fs from 'node:fs';
+          import {crearRegistro} from './conversiones.mjs';
+          const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+          const people=read('catalogo.json').flatMap(g=>g.items);
+          const routes=read('conversiones.json');
+          const byId=new Map(people.map(p=>[p.id,p]));
+          const key=r=>r.origen+'>'+r.destino;
+          assert.equal(people.length,203);
+          assert.equal(byId.size,203);
+          assert.equal(routes.length,211);
+          assert.equal(new Set(routes.map(key)).size,211);
+          assert.equal(routes.filter(r=>r.reversible===true).length,112);
+          assert.equal(routes.filter(r=>r.reversible===false).length,99);
+          const historical=read('respaldos/RI-08.02-maestro.json');
+          const old=JSON.parse(historical.files['conversiones.json'].content);
+          assert.equal(old.length,203);
+          assert.deepEqual(routes.slice(0,203),old);
+          const expected=[['HUM-086','HUM-093',false],['HUM-061','HUM-094',false],['TRI-010','TRI-002',true],['TRI-010','TRI-003',false],['TRI-002','TRI-003',false],['TRI-009','TRI-004',true],['TRI-009','TRI-005',false],['TRI-004','TRI-005',false]];
+          assert.deepEqual(routes.slice(203),expected.map(([origen,destino,reversible])=>({origen,destino,reversible})));
+          const registry=crearRegistro(routes,people);
+          const habitats=[...new Set(people.flatMap(p=>p.habitat))];
+          let checks=0,shared=0,disjoint=0;
+          for(const r of routes){
+            const a=byId.get(r.origen),b=byId.get(r.destino);
+            assert.ok(a&&b&&a!==b);
+            assert.equal(typeof r.reversible,'boolean');
+            assert.deepEqual(registry.ruta(r.origen,r.destino),r);
+            assert.ok(registry.consultar(r.origen).some(x=>key(x)===key(r)));
+            assert.ok(a.habitat.length&&b.habitat.length);
+            if(a.habitat.some(h=>b.habitat.includes(h)))shared++;else disjoint++;
+            for(const location of [...habitats,'__INVALID__']){
+              const result=registry.evaluar({id:r.origen,alive:true,location},r.destino);
+              assert.equal(result.permitido,false);
+              assert.equal(result.motivo,b.habitat.includes(location)?'DESBLOQUEO_NO_CONFIGURADO':'HABITAT_INCOMPATIBLE');
+              checks++;
+            }
+            assert.equal(registry.evaluar({id:r.origen,alive:false,location:a.habitat[0]},r.destino).motivo,'PERSONAJE_NO_ACTIVO');
+            assert.equal(registry.evaluar(null,r.destino).motivo,'PERSONAJE_NO_ACTIVO');
+            assert.equal(registry.evaluar({id:r.origen,alive:true,location:a.habitat[0]},'__UNKNOWN__').motivo,'RUTA_NO_REGISTRADA');
+            assert.equal(registry.evaluar({id:r.destino,alive:true,location:b.habitat[0]},r.origen).permitido,false);
+          }
+          assert.throws(()=>crearRegistro([...routes,routes[0]],people));
+          assert.throws(()=>crearRegistro([{origen:'__UNKNOWN__',destino:people[0].id,reversible:false}],people));
+          assert.throws(()=>crearRegistro([{origen:people[0].id,destino:people[0].id,reversible:true}],people));
+          assert.throws(()=>crearRegistro([{...routes[0],reversible:null}],people));
+          console.log(JSON.stringify({routes:routes.length,environmentChecks:checks,sharedHabitat:shared,disjointHabitat:disjoint,execution:'blocked',reversibility:'metadata only'}));
+          JS
