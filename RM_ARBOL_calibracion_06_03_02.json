@@ -1,0 +1,6203 @@
+{
+  "fase": "RM-ÁRBOL-06.03.02",
+  "base": "b26219357734719feda5b9262b93626828b2d3fe",
+  "archivo_base": "RM_ARBOL_checkpoint_06_02_05.json",
+  "estado": "propuesta_no_aprobada_no_activa",
+  "escala": [
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      15,
+      10
+    ],
+    [
+      25,
+      12
+    ]
+  ],
+  "atributos_indices": "0-based; correspondencia pendiente de contraste con catálogo",
+  "reglas": {
+    "map": {
+      "ocupacional": [
+        2,
+        3
+      ],
+      "marcial": [
+        0,
+        9,
+        12
+      ],
+      "oficio": [
+        2,
+        5
+      ],
+      "religiosa": [
+        5,
+        7,
+        10
+      ],
+      "magica": [
+        5,
+        7,
+        10
+      ],
+      "profesional": [
+        5,
+        7
+      ],
+      "jerarquica": [
+        6,
+        7,
+        9
+      ],
+      "transformacion": [
+        2,
+        7,
+        11
+      ],
+      "heroica": [
+        7,
+        9,
+        12
+      ],
+      "linaje": [
+        7,
+        10,
+        11
+      ],
+      "saberes_ocultos": [
+        5,
+        7,
+        10
+      ],
+      "companero": [
+        5,
+        7
+      ],
+      "montura": [
+        4,
+        6,
+        9
+      ],
+      "control_agua": [
+        7,
+        10
+      ],
+      "maldicion": [
+        7,
+        10,
+        11
+      ],
+      "vegetacion_curacion": [
+        5,
+        10
+      ],
+      "vegetacion_combate": [
+        9,
+        10,
+        12
+      ],
+      "tradicion_militar": [
+        6,
+        9,
+        13
+      ]
+    },
+    "nota": "Calibración heurística por progresión y especialización; no implica alcanzabilidad ni aprobación. Requisitos históricos intactos."
+  },
+  "counts": {
+    "1": 23,
+    "2": 77,
+    "3": 82,
+    "4": 105,
+    "5": 5
+  },
+  "checks": {
+    "total": 292,
+    "unique": 292,
+    "fuera_rango": 0,
+    "historicos": 10,
+    "activas": 0
+  },
+  "rows": [
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-004",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-005",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-006",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-007",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-008",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-009",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-010",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-011",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-012",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-013",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-014",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-015",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-016",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-022",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-021",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "0": 8,
+          "9": 8,
+          "12": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-019",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-020",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-031",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-004",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-005",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-006",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-007",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-008",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-009",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-010",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-011",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-012",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-013",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-014",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-015",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-016",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-022",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-021",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "0": 8,
+          "9": 8,
+          "12": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-019",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-020",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-031",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-004",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-005",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-006",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-007",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-008",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-009",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-010",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-011",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-012",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-013",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-014",
+      "nivel": 2,
+      "rango": [
+        1,
+        2
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "2": 6,
+          "5": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-015",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-016",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-022",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-021",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "0": 8,
+          "9": 8,
+          "12": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-019",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-020",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-031",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-072",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-073",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-065",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-069",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-067",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-072",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-073",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-065",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-069",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-067",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-077",
+      "destino": "HUM-064",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-077",
+      "destino": "HUM-044",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-045",
+      "destino": "HUM-046",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-045",
+      "destino": "HUM-047",
+      "nivel": 5,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 25,
+        "atributos": {
+          "2": 12,
+          "7": 12,
+          "11": 12
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-019",
+      "destino": "HUM-054",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-063",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-070",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-009",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-038",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-016",
+      "destino": "HUM-022",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-016",
+      "destino": "HUM-056",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-083",
+      "nivel": 5,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 25,
+        "atributos": {
+          "2": 12,
+          "7": 12,
+          "11": 12
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-028",
+      "destino": "HUM-029",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-023",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-039",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-040",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-041",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-042",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-078",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-080",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-081",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-082",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-090",
+      "destino": "HUM-079",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-090",
+      "destino": "HUM-086",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-090",
+      "destino": "HUM-087",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-090",
+      "destino": "HUM-088",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-090",
+      "destino": "HUM-089",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-086",
+      "destino": "HUM-085",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-086",
+      "destino": "HUM-093",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 20,
+        "atributos": {
+          "5": 11,
+          "7": 10,
+          "10": 13
+        }
+      },
+      "fuente_requisitos": "historico",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-061",
+      "destino": "HUM-060",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-061",
+      "destino": "HUM-049",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": true,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-061",
+      "destino": "HUM-062",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-061",
+      "destino": "HUM-094",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 11,
+          "7": 10,
+          "10": 13
+        }
+      },
+      "fuente_requisitos": "historico",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-039",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-040",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "GIG-004",
+      "destino": "GIG-006",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "4": 6,
+          "6": 6,
+          "9": 6
+        }
+      },
+      "fuente_requisitos": "historico",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "GIG-005",
+      "destino": "GIG-003",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "6": 8,
+          "7": 9,
+          "9": 9
+        }
+      },
+      "fuente_requisitos": "historico",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-005",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-001",
+      "destino": "SAT-005",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-002",
+      "destino": "SAT-005",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-003",
+      "destino": "SAT-005",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-006",
+      "destino": "SAT-005",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-009",
+      "destino": "TRI-004",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "0": 7,
+          "7": 7,
+          "9": 8
+        }
+      },
+      "fuente_requisitos": "historico",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-010",
+      "destino": "TRI-002",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "7": 6,
+          "10": 3
+        }
+      },
+      "fuente_requisitos": "historico",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-010",
+      "destino": "TRI-003",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 5,
+          "7": 6,
+          "10": 3
+        }
+      },
+      "fuente_requisitos": "historico",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-001",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-002",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-004",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-007",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-008",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-005",
+      "destino": "CEN-006",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-010",
+      "destino": "CEN-011",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-001",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-002",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-003",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-005",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-006",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-007",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-008",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-011",
+      "destino": "AMA-012",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-002",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-003",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-004",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-005",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-006",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-007",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-008",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-009",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-010",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "4": 8,
+          "6": 8,
+          "9": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-013",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-014",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-015",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-016",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-017",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "4": 8,
+          "6": 8,
+          "9": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-018",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-019",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "10": 10,
+          "11": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-020",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-051",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-052",
+      "nivel": 5,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 25,
+        "atributos": {
+          "2": 12,
+          "7": 12,
+          "11": 12
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-056",
+      "nivel": 5,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 25,
+        "atributos": {
+          "2": 12,
+          "7": 12,
+          "11": 12
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": true,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-021",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-022",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-023",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "4": 8,
+          "6": 8,
+          "9": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-024",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "4": 8,
+          "6": 8,
+          "9": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-026",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-027",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-028",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-050",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-053",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "4": 8,
+          "6": 8,
+          "9": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-054",
+      "nivel": 5,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 25,
+        "atributos": {
+          "2": 12,
+          "7": 12,
+          "11": 12
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-029",
+      "destino": "NIN-030",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-029",
+      "destino": "NIN-031",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "9": 8,
+          "10": 8,
+          "12": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-032",
+      "destino": "NIN-033",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "4": 8,
+          "6": 8,
+          "9": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-032",
+      "destino": "NIN-034",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-035",
+      "destino": "NIN-036",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-017",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-018",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-033",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-055",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-058",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-034",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-036",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "6": 8,
+          "9": 8,
+          "13": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-037",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "6": 8,
+          "9": 8,
+          "13": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-038",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-017",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-018",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-033",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-055",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-058",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-034",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-036",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "6": 8,
+          "9": 8,
+          "13": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-037",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "6": 8,
+          "9": 8,
+          "13": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-038",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-017",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-018",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-033",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-055",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-058",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-034",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-036",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "6": 8,
+          "9": 8,
+          "13": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-037",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "6": 8,
+          "9": 8,
+          "13": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-038",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": true,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": true,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-017",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-038",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-035",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": true,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-067",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-072",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-073",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-065",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-069",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-069",
+      "destino": "HUM-045",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-017",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": true,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-076",
+      "destino": "HUM-070",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-076",
+      "destino": "HUM-069",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-010",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-010",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-006",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-007",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-008",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-009",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-011",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-012",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-011",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-048",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-049",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-002",
+      "destino": "TRI-003",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 9,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "historico",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-009",
+      "destino": "TRI-005",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 25,
+        "atributos": {
+          "0": 7,
+          "9": 8,
+          "12": 8
+        }
+      },
+      "fuente_requisitos": "historico",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-004",
+      "destino": "TRI-005",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "0": 7,
+          "9": 7,
+          "12": 8
+        }
+      },
+      "fuente_requisitos": "historico",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-017",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-007",
+      "destino": "HUM-017",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-008",
+      "destino": "HUM-017",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-012",
+      "destino": "HUM-017",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-045",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-071",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-045",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-071",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-072",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-073",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-065",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-069",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-067",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-045",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-071",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-007",
+      "destino": "HUM-055",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-008",
+      "destino": "HUM-055",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-012",
+      "destino": "HUM-055",
+      "nivel": 3,
+      "rango": [
+        2,
+        3
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-005",
+      "destino": "HUM-058",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-054",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-055",
+      "destino": "HUM-054",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-018",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-033",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-034",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-092",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-038",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-007",
+      "destino": "HUM-038",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-008",
+      "destino": "HUM-038",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-010",
+      "destino": "HUM-038",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-012",
+      "destino": "HUM-038",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-091",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-085",
+      "destino": "HUM-093",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-062",
+      "destino": "HUM-094",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-051",
+      "destino": "HUM-052",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-063",
+      "destino": "HUM-061",
+      "nivel": 4,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "5": 10,
+          "7": 10,
+          "10": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-023",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-041",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-042",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-078",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-080",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-081",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-082",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-091",
+      "destino": "HUM-030",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-057",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-023",
+      "destino": "HUM-057",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-039",
+      "destino": "HUM-057",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-042",
+      "destino": "HUM-057",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-023",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-023",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-039",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-039",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-040",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-040",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-041",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-041",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-042",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-042",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-078",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-078",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-080",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-080",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-081",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-081",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-082",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-082",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-091",
+      "destino": "HUM-028",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-091",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-053",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-001",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-002",
+      "nivel": 1,
+      "rango": [
+        1,
+        3
+      ],
+      "requisitos": {
+        "victorias": 3,
+        "atributos": {
+          "2": 4,
+          "3": 4
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-003",
+      "nivel": 2,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 5,
+        "atributos": {
+          "0": 6,
+          "9": 6,
+          "12": 6
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-006",
+      "nivel": 3,
+      "rango": [
+        2,
+        4
+      ],
+      "requisitos": {
+        "victorias": 10,
+        "atributos": {
+          "5": 8,
+          "7": 8,
+          "10": 8
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-001",
+      "destino": "AMA-010",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "6": 10,
+          "7": 10,
+          "9": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-011",
+      "destino": "AMA-013",
+      "nivel": 4,
+      "rango": [
+        3,
+        5
+      ],
+      "requisitos": {
+        "victorias": 15,
+        "atributos": {
+          "7": 10,
+          "9": 10,
+          "12": 10
+        }
+      },
+      "fuente_requisitos": "propuesta",
+      "bloqueo_normativo": false,
+      "contexto_pendiente": false,
+      "habilitada": false
+    }
+  ]
+}
