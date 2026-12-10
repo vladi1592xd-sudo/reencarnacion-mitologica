@@ -170,5 +170,82 @@
     "aprobacionesNuevas": 0,
     "regresionGeneralPendiente": 48659586305,
     "publicacion": false
+  },
+  "auditoriaRMCONV070306": {
+    "run": 48661529363,
+    "artifact": 16462895729,
+    "sha256": "6214620eea2aacdc2b79f28432bb997e8e1b374b41ba7638c1c1cbf6098a81bc",
+    "crc": true,
+    "archivos": 9,
+    "hashesCorrectos": 7,
+    "capturasInspeccionadas": 7,
+    "resultados": [
+      {
+        "id": "HUM-055",
+        "vista": "frontal",
+        "http": 200,
+        "sha256": "0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12",
+        "miniaturaHTTP": 200,
+        "render": true,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-059",
+        "vista": "frontal",
+        "http": 200,
+        "sha256": "8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1",
+        "miniaturaHTTP": 200,
+        "render": true,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-062",
+        "vista": "frontal",
+        "http": 200,
+        "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "miniaturaHTTP": 200,
+        "render": false,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-062",
+        "vista": "espalda",
+        "http": 200,
+        "sha256": "d2c5733b761772c3513f23dd30bd0ba2630853ace228f286290f4aa6fcd06a37",
+        "miniaturaHTTP": 200,
+        "render": false,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-085",
+        "vista": "frontal",
+        "http": 200,
+        "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "miniaturaHTTP": 200,
+        "render": false,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-085",
+        "vista": "espalda",
+        "http": 200,
+        "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "miniaturaHTTP": 200,
+        "render": false,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-090",
+        "vista": "frontal",
+        "http": 200,
+        "sha256": "5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b",
+        "miniaturaHTTP": 200,
+        "render": false,
+        "aprobacion": false
+      }
+    ],
+    "causa": "descarga HTTP correcta; causa de fallo de render no determinada",
+    "aprobacionesNuevas": 0,
+    "publicacion": false
   }
 }
