@@ -1,0 +1,9 @@
+{
+  "fase": "RM-CONV-04.02",
+  "html": "15bd6d13f37e1d300a72586ce6ccee5b11421e40",
+  "referencias": 406,
+  "errores": [],
+  "politica": "78 fijadas prioritarias; 328 referencias históricas preservadas, no certificadas",
+  "workflow": ".github/workflows/rm-conv-browser.yml",
+  "pendiente": "resultados Chromium, verificación gráfica real y siete conflictos"
+}
