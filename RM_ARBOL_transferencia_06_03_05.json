@@ -1,0 +1,8495 @@
+{
+  "fase": "RM-ÁRBOL-06.03.05",
+  "base": "d5c6b6570a77df4838f635ca0aa96ddab767781d",
+  "estado": "propuesta_no_aprobada",
+  "reglas": {
+    "base": "inmutable",
+    "crecimiento": "vector individual conservado",
+    "tope": 10,
+    "presupuesto": 21,
+    "retorno": "origen real registrado; solo ruta autorizada",
+    "irreversible": "sin retorno por misma ruta",
+    "heridas": "conservar",
+    "nueva_existencia": "reiniciar crecimiento",
+    "magia": "conservar registro; acceso condicionado a forma y linaje",
+    "nota": "Prueba de identidad de vector, no simulacion del motor ni validacion de ciclos reales."
+  },
+  "stats": {
+    "total": 292,
+    "retorno_simulado": 115,
+    "irreversible_simulado": 101,
+    "pendiente": 76,
+    "conservacion": 292,
+    "ciclos_sin_incremento": 292
+  },
+  "rows": [
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-004",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-005",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-006",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-007",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-008",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-009",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-010",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-011",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-012",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-013",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-014",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-015",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-016",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-022",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "expresa_restauracion"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        4,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-021",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-019",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-020",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-031",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-004",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-005",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-006",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-007",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-008",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-009",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-010",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-011",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-012",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-013",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-014",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-015",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-016",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-022",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "expresa_restauracion"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        4,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-021",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-019",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-020",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-031",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-004",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-005",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-006",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-007",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-008",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-009",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-010",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-011",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-012",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-013",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-014",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-015",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-016",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-022",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "expresa_restauracion"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        3,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-021",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-019",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-020",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-031",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-072",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-073",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-065",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-069",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-067",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-072",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-073",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-065",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-069",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-067",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-077",
+      "destino": "HUM-064",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-077",
+      "destino": "HUM-044",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-045",
+      "destino": "HUM-046",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-045",
+      "destino": "HUM-047",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-019",
+      "destino": "HUM-054",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-063",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-070",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-009",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-038",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        6,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-016",
+      "destino": "HUM-022",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-016",
+      "destino": "HUM-056",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-083",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-028",
+      "destino": "HUM-029",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-023",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "expresa_restauracion"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        6,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-039",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        6,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-040",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        6,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-041",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-042",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "expresa_restauracion"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        6,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-078",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        6,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-080",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        6,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-081",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        6,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-082",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        6,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-090",
+      "destino": "HUM-079",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        4,
+        3,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-090",
+      "destino": "HUM-086",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-090",
+      "destino": "HUM-087",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        4,
+        3,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-090",
+      "destino": "HUM-088",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        4,
+        3,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-090",
+      "destino": "HUM-089",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        4,
+        3,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-086",
+      "destino": "HUM-085",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-086",
+      "destino": "HUM-093",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "expresa"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-061",
+      "destino": "HUM-060",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-061",
+      "destino": "HUM-049",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-061",
+      "destino": "HUM-062",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-061",
+      "destino": "HUM-094",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "expresa"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-039",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-040",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "GIG-004",
+      "destino": "GIG-006",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "provisional"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "GIG-005",
+      "destino": "GIG-003",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "provisional"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        3,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-005",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-001",
+      "destino": "SAT-005",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-002",
+      "destino": "SAT-005",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-003",
+      "destino": "SAT-005",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-006",
+      "destino": "SAT-005",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-009",
+      "destino": "TRI-004",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "expresa"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-010",
+      "destino": "TRI-002",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "expresa"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-010",
+      "destino": "TRI-003",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "expresa"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-001",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-002",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-004",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-007",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-008",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-005",
+      "destino": "CEN-006",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "CEN-010",
+      "destino": "CEN-011",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-001",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-002",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-003",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-005",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-006",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-007",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        3,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-008",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        3,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-011",
+      "destino": "AMA-012",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-002",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-003",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-004",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-005",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-006",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-007",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-008",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-009",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-010",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-013",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-014",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-015",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-016",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-017",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-018",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-019",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        6,
+        5,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-020",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-051",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-052",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-056",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-021",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-022",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-023",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-024",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-026",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        3,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-027",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-050",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-054",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-029",
+      "destino": "NIN-030",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-029",
+      "destino": "NIN-031",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        4,
+        0,
+        4,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-032",
+      "destino": "NIN-033",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-032",
+      "destino": "NIN-034",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-035",
+      "destino": "NIN-036",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-017",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-018",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-033",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-055",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-058",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-034",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-036",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-037",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-001",
+      "destino": "HUM-038",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-017",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-018",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-033",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-055",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-058",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-034",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-036",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-037",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-002",
+      "destino": "HUM-038",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        7,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-017",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-018",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-033",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-055",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-058",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-034",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-036",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-037",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-003",
+      "destino": "HUM-038",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        7,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-017",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-038",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "expresa_restauracion"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-035",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-067",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-072",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-073",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-065",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-071",
+      "destino": "HUM-069",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-069",
+      "destino": "HUM-045",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-017",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-076",
+      "destino": "HUM-070",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-076",
+      "destino": "HUM-069",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-004",
+      "destino": "AMA-010",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        3,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-010",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "reversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-006",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-007",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-008",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-009",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-011",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-013",
+      "destino": "AMA-012",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-001",
+      "destino": "NIN-011",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        3,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-048",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        3,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "NIN-025",
+      "destino": "NIN-049",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "sin_evidencia_recuperada"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        3,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-002",
+      "destino": "TRI-003",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "expresa"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-009",
+      "destino": "TRI-005",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "expresa"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "TRI-004",
+      "destino": "TRI-005",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "expresa"
+      },
+      "modo": "irreversible",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-017",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-007",
+      "destino": "HUM-017",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-008",
+      "destino": "HUM-017",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-012",
+      "destino": "HUM-017",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-045",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-068",
+      "destino": "HUM-071",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-045",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-071",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-072",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-073",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-065",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-069",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-074",
+      "destino": "HUM-067",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-045",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-075",
+      "destino": "HUM-071",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-007",
+      "destino": "HUM-055",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-008",
+      "destino": "HUM-055",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-012",
+      "destino": "HUM-055",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-005",
+      "destino": "HUM-058",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-027",
+      "destino": "HUM-054",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-055",
+      "destino": "HUM-054",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-018",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-033",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-034",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-092",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-006",
+      "destino": "HUM-038",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-007",
+      "destino": "HUM-038",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-008",
+      "destino": "HUM-038",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-010",
+      "destino": "HUM-038",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        9,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-012",
+      "destino": "HUM-038",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-091",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-085",
+      "destino": "HUM-093",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-062",
+      "destino": "HUM-094",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-051",
+      "destino": "HUM-052",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-063",
+      "destino": "HUM-061",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-023",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-041",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-042",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-078",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-080",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-081",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-082",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-091",
+      "destino": "HUM-030",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-057",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-023",
+      "destino": "HUM-057",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-039",
+      "destino": "HUM-057",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-042",
+      "destino": "HUM-057",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-025",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-023",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-023",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-039",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-039",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-040",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-040",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-041",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-041",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-042",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-042",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-078",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-078",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-080",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-080",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        4,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-081",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-081",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-082",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-082",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-091",
+      "destino": "HUM-028",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-091",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "HUM-024",
+      "destino": "HUM-053",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-001",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-002",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-003",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "SAT-004",
+      "destino": "SAT-006",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-001",
+      "destino": "AMA-010",
+      "reversibilidad": {
+        "valor": true,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    },
+    {
+      "origen": "AMA-011",
+      "destino": "AMA-013",
+      "reversibilidad": {
+        "valor": false,
+        "estado": "propuesta_pendiente"
+      },
+      "modo": "pendiente",
+      "crecimiento": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "conservado": true,
+      "retorno_autorizado": false,
+      "habilitada": false
+    }
+  ]
+}
