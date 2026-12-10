@@ -1,7 +1,7 @@
 name: RM187 navegador
 on:
   push:
-    branches: [integracion/rm-187]
+    branches: [integracion/rm-187, ri-06-integracion]
   workflow_dispatch:
 permissions:
   contents: read
