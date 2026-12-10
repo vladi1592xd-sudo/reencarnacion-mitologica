@@ -19274,5 +19274,63 @@
     "bytes": 17281457
   },
   "drive": "transferencia directa bloqueada; pendiente alternativa",
-  "publicacion": false
+  "publicacion": false,
+  "respaldoAdicional": {
+    "driveId": "1BlijrxJpwaLS8_seBONdWEKHj8TBGeQR",
+    "metadata": {
+      "id": "1BlijrxJpwaLS8_seBONdWEKHj8TBGeQR",
+      "title": "RM-CONV-06.01-evidencias-222.zip",
+      "mime_type": "application/zip",
+      "size": "17281457",
+      "url": "https://drive.google.com/file/d/1BlijrxJpwaLS8_seBONdWEKHj8TBGeQR/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1BlijrxJpwaLS8_seBONdWEKHj8TBGeQR/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": "2026-12-10T17:57:13.756Z",
+      "modified_time": "2026-12-10T17:57:13.756Z",
+      "parent_ids": [
+        "1JRdhIxhcj365EietEGAT73ZzHDJaoulh"
+      ],
+      "drive_id": null,
+      "current_user_can_share": true,
+      "has_augmented_permissions": null,
+      "shared": true,
+      "permissions": [
+        {
+          "type": "anyone",
+          "role": "reader",
+          "emailAddress": null,
+          "domain": null,
+          "displayName": null,
+          "allowFileDiscovery": false
+        },
+        {
+          "type": "user",
+          "role": "writer",
+          "emailAddress": "wil.rq.helios@gmail.com",
+          "domain": null,
+          "displayName": "wil.rq.helios",
+          "allowFileDiscovery": null
+        },
+        {
+          "type": "user",
+          "role": "writer",
+          "emailAddress": "fernando_11112@hotmail.com",
+          "domain": null,
+          "displayName": "fernando_11112",
+          "allowFileDiscovery": null
+        },
+        {
+          "type": "user",
+          "role": "owner",
+          "emailAddress": "vladi1592xd@gmail.com",
+          "domain": null,
+          "displayName": "Vladimir Rodriguez",
+          "allowFileDiscovery": null
+        }
+      ],
+      "source_visibility_status": "permission_metadata_available",
+      "md5_checksum": "366246caac35b595091f67d53385ee62",
+      "sha256_checksum": "d5244106363f1064b16a7a5a73cd27f7261ff5fa1c41ac015885954d10203efc"
+    }
+  }
 }
