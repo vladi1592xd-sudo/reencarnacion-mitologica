@@ -1,0 +1,1309 @@
+{
+  "fase": "RM-ÁRBOL-08.05",
+  "estado": "validado algoritmo aislado",
+  "avance": 62.5,
+  "base": "22b1ba689b6efa05ca794fbe7934caea674564fd",
+  "seed": 20261210,
+  "N": 1000000,
+  "prng": "LCG 1664525,1013904223 modulo 2^32",
+  "source": "function pick(a,n=Math.random()*100){const pool=a.filter(x=>Number.isFinite(x.w)&&x.w>0);if(!pool.length)throw Error('Sin candidatos elegibles');const total=pool.reduce((s,x)=>s+x.w,0);let draw=Math.max(0,Math.min(100-Number.EPSILON*100,n))*total/100;for(const x of pool){if(draw<x.w)return x;draw-=x.w}return pool[pool.length-1]}",
+  "chiIndividual": 66.5287125746607,
+  "chiRace": 10.919488863750628,
+  "races": [
+    {
+      "name": "Humano",
+      "expected": 260000,
+      "observed": 260224
+    },
+    {
+      "name": "Amazona",
+      "expected": 170000,
+      "observed": 170449
+    },
+    {
+      "name": "Centauro",
+      "expected": 90000,
+      "observed": 89702
+    },
+    {
+      "name": "Sátiro",
+      "expected": 170000,
+      "observed": 170272
+    },
+    {
+      "name": "Ninfa",
+      "expected": 170000,
+      "observed": 169463
+    },
+    {
+      "name": "Gigante",
+      "expected": 20000,
+      "observed": 19971
+    },
+    {
+      "name": "Tetraphalmo",
+      "expected": 5000,
+      "observed": 5007
+    },
+    {
+      "name": "Cinocéfalo",
+      "expected": 15000,
+      "observed": 14866
+    },
+    {
+      "name": "Agripiano",
+      "expected": 10000,
+      "observed": 10014
+    },
+    {
+      "name": "Arimaspo",
+      "expected": 10000,
+      "observed": 10082
+    },
+    {
+      "name": "Harpía",
+      "expected": 20000,
+      "observed": 20150
+    },
+    {
+      "name": "Centípede",
+      "expected": 10000,
+      "observed": 9890
+    },
+    {
+      "name": "Blemio",
+      "expected": 10000,
+      "observed": 10108
+    },
+    {
+      "name": "Tritón",
+      "expected": 40000,
+      "observed": 39802
+    }
+  ],
+  "rows": [
+    {
+      "id": "HUM-001",
+      "eligible": true,
+      "expected": 29478.45804988662,
+      "observed": 29650
+    },
+    {
+      "id": "HUM-002",
+      "eligible": true,
+      "expected": 29478.45804988662,
+      "observed": 29713
+    },
+    {
+      "id": "HUM-003",
+      "eligible": true,
+      "expected": 29478.45804988662,
+      "observed": 29385
+    },
+    {
+      "id": "HUM-004",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-005",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-006",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-007",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-008",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-009",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-010",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-011",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-012",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-013",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-014",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-015",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-016",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-017",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-018",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-019",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-020",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-021",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-022",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-023",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-024",
+      "eligible": true,
+      "expected": 1179.1383219954648,
+      "observed": 1244
+    },
+    {
+      "id": "HUM-025",
+      "eligible": true,
+      "expected": 1179.1383219954648,
+      "observed": 1201
+    },
+    {
+      "id": "HUM-026",
+      "eligible": true,
+      "expected": 1179.1383219954648,
+      "observed": 1171
+    },
+    {
+      "id": "HUM-027",
+      "eligible": true,
+      "expected": 11791.383219954649,
+      "observed": 11566
+    },
+    {
+      "id": "HUM-028",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-029",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-030",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-031",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-032",
+      "eligible": true,
+      "expected": 1179.1383219954648,
+      "observed": 1221
+    },
+    {
+      "id": "HUM-033",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-034",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-035",
+      "eligible": true,
+      "expected": 1179.1383219954648,
+      "observed": 1136
+    },
+    {
+      "id": "HUM-036",
+      "eligible": true,
+      "expected": 4421.768707482993,
+      "observed": 4342
+    },
+    {
+      "id": "HUM-037",
+      "eligible": true,
+      "expected": 4421.768707482993,
+      "observed": 4451
+    },
+    {
+      "id": "HUM-038",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-039",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-040",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-041",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-042",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-043",
+      "eligible": true,
+      "expected": 1179.1383219954648,
+      "observed": 1189
+    },
+    {
+      "id": "HUM-044",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-045",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-046",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-047",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-049",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-050",
+      "eligible": true,
+      "expected": 11791.383219954649,
+      "observed": 11826
+    },
+    {
+      "id": "HUM-051",
+      "eligible": true,
+      "expected": 4421.768707482993,
+      "observed": 4310
+    },
+    {
+      "id": "HUM-052",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-053",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-054",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-055",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-056",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-057",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-058",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-059",
+      "eligible": true,
+      "expected": 1179.1383219954648,
+      "observed": 1153
+    },
+    {
+      "id": "HUM-060",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-061",
+      "eligible": true,
+      "expected": 4421.768707482993,
+      "observed": 4443
+    },
+    {
+      "id": "HUM-062",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-063",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-064",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-065",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-066",
+      "eligible": true,
+      "expected": 1179.1383219954648,
+      "observed": 1202
+    },
+    {
+      "id": "HUM-067",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-068",
+      "eligible": true,
+      "expected": 29478.45804988662,
+      "observed": 29291
+    },
+    {
+      "id": "HUM-069",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-070",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-071",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-072",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-073",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-074",
+      "eligible": true,
+      "expected": 29478.45804988662,
+      "observed": 29621
+    },
+    {
+      "id": "HUM-075",
+      "eligible": true,
+      "expected": 29478.45804988662,
+      "observed": 29691
+    },
+    {
+      "id": "HUM-076",
+      "eligible": true,
+      "expected": 11791.383219954649,
+      "observed": 11846
+    },
+    {
+      "id": "HUM-077",
+      "eligible": true,
+      "expected": 4421.768707482993,
+      "observed": 4434
+    },
+    {
+      "id": "HUM-078",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-079",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-080",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-081",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-082",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-083",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-084",
+      "eligible": true,
+      "expected": 11791.383219954649,
+      "observed": 11648
+    },
+    {
+      "id": "HUM-085",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-086",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-087",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-088",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-089",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-090",
+      "eligible": true,
+      "expected": 4421.768707482993,
+      "observed": 4490
+    },
+    {
+      "id": "HUM-091",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-092",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-093",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "HUM-094",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "AMA-001",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "AMA-002",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "AMA-003",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "AMA-004",
+      "eligible": true,
+      "expected": 157407.40740740742,
+      "observed": 157843
+    },
+    {
+      "id": "AMA-005",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "AMA-006",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "AMA-007",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "AMA-008",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "AMA-009",
+      "eligible": true,
+      "expected": 6296.2962962962965,
+      "observed": 6294
+    },
+    {
+      "id": "AMA-010",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "AMA-011",
+      "eligible": true,
+      "expected": 6296.2962962962965,
+      "observed": 6312
+    },
+    {
+      "id": "AMA-012",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "AMA-013",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "CEN-001",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "CEN-002",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "CEN-003",
+      "eligible": true,
+      "expected": 29605.263157894737,
+      "observed": 29467
+    },
+    {
+      "id": "CEN-004",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "CEN-005",
+      "eligible": true,
+      "expected": 29605.263157894737,
+      "observed": 29519
+    },
+    {
+      "id": "CEN-006",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "CEN-007",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "CEN-008",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "CEN-009",
+      "eligible": true,
+      "expected": 1184.2105263157896,
+      "observed": 1182
+    },
+    {
+      "id": "CEN-010",
+      "eligible": true,
+      "expected": 29605.263157894737,
+      "observed": 29534
+    },
+    {
+      "id": "CEN-011",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "SAT-001",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "SAT-002",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "SAT-003",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "SAT-004",
+      "eligible": true,
+      "expected": 142857.14285714284,
+      "observed": 143340
+    },
+    {
+      "id": "SAT-005",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "SAT-006",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "SAT-007",
+      "eligible": true,
+      "expected": 5714.285714285714,
+      "observed": 5585
+    },
+    {
+      "id": "SAT-008",
+      "eligible": true,
+      "expected": 21428.571428571428,
+      "observed": 21347
+    },
+    {
+      "id": "NIN-001",
+      "eligible": true,
+      "expected": 25449.101796407187,
+      "observed": 25481
+    },
+    {
+      "id": "NIN-002",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-003",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-004",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-005",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-006",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-007",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-008",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-009",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-010",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-011",
+      "eligible": true,
+      "expected": 1017.9640718562873,
+      "observed": 994
+    },
+    {
+      "id": "NIN-012",
+      "eligible": true,
+      "expected": 25449.101796407187,
+      "observed": 25498
+    },
+    {
+      "id": "NIN-013",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-014",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-015",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-016",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-017",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-018",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-019",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-020",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-021",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-022",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-023",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-024",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-025",
+      "eligible": true,
+      "expected": 10179.640718562874,
+      "observed": 10117
+    },
+    {
+      "id": "NIN-026",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-027",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-028",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-029",
+      "eligible": true,
+      "expected": 25449.101796407187,
+      "observed": 25251
+    },
+    {
+      "id": "NIN-030",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-031",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-032",
+      "eligible": true,
+      "expected": 25449.101796407187,
+      "observed": 25304
+    },
+    {
+      "id": "NIN-033",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-034",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-035",
+      "eligible": true,
+      "expected": 3817.3652694610782,
+      "observed": 3796
+    },
+    {
+      "id": "NIN-036",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-037",
+      "eligible": true,
+      "expected": 1017.9640718562873,
+      "observed": 1049
+    },
+    {
+      "id": "NIN-038",
+      "eligible": true,
+      "expected": 10179.640718562874,
+      "observed": 10144
+    },
+    {
+      "id": "NIN-039",
+      "eligible": true,
+      "expected": 1017.9640718562873,
+      "observed": 956
+    },
+    {
+      "id": "NIN-040",
+      "eligible": true,
+      "expected": 1017.9640718562873,
+      "observed": 1029
+    },
+    {
+      "id": "NIN-041",
+      "eligible": true,
+      "expected": 3817.3652694610782,
+      "observed": 3890
+    },
+    {
+      "id": "NIN-042",
+      "eligible": true,
+      "expected": 3817.3652694610782,
+      "observed": 3762
+    },
+    {
+      "id": "NIN-043",
+      "eligible": true,
+      "expected": 3817.3652694610782,
+      "observed": 3867
+    },
+    {
+      "id": "NIN-044",
+      "eligible": true,
+      "expected": 10179.640718562874,
+      "observed": 10105
+    },
+    {
+      "id": "NIN-045",
+      "eligible": true,
+      "expected": 3817.3652694610782,
+      "observed": 3802
+    },
+    {
+      "id": "NIN-046",
+      "eligible": true,
+      "expected": 3817.3652694610782,
+      "observed": 3786
+    },
+    {
+      "id": "NIN-047",
+      "eligible": true,
+      "expected": 1017.9640718562873,
+      "observed": 1016
+    },
+    {
+      "id": "NIN-048",
+      "eligible": true,
+      "expected": 1017.9640718562873,
+      "observed": 1015
+    },
+    {
+      "id": "NIN-049",
+      "eligible": true,
+      "expected": 1017.9640718562873,
+      "observed": 998
+    },
+    {
+      "id": "NIN-050",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-051",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-052",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-053",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-054",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-055",
+      "eligible": true,
+      "expected": 3817.3652694610782,
+      "observed": 3804
+    },
+    {
+      "id": "NIN-056",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "NIN-057",
+      "eligible": true,
+      "expected": 3817.3652694610782,
+      "observed": 3799
+    },
+    {
+      "id": "GIG-003",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "GIG-004",
+      "eligible": true,
+      "expected": 10000,
+      "observed": 9823
+    },
+    {
+      "id": "GIG-005",
+      "eligible": true,
+      "expected": 10000,
+      "observed": 10148
+    },
+    {
+      "id": "GIG-006",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "TET-001",
+      "eligible": true,
+      "expected": 5000,
+      "observed": 5007
+    },
+    {
+      "id": "CIN-001",
+      "eligible": true,
+      "expected": 15000,
+      "observed": 14866
+    },
+    {
+      "id": "AGR-001",
+      "eligible": true,
+      "expected": 10000,
+      "observed": 10014
+    },
+    {
+      "id": "ARI-001",
+      "eligible": true,
+      "expected": 10000,
+      "observed": 10082
+    },
+    {
+      "id": "HAR-001",
+      "eligible": true,
+      "expected": 20000,
+      "observed": 20150
+    },
+    {
+      "id": "CTP-001",
+      "eligible": true,
+      "expected": 10000,
+      "observed": 9890
+    },
+    {
+      "id": "BLE-001",
+      "eligible": true,
+      "expected": 10000,
+      "observed": 10108
+    },
+    {
+      "id": "TRI-001",
+      "eligible": true,
+      "expected": 9302.32558139535,
+      "observed": 9465
+    },
+    {
+      "id": "TRI-002",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "TRI-003",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "TRI-004",
+      "eligible": false,
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "id": "TRI-005",
+      "eligible": true,
+      "expected": 930.2325581395348,
+      "observed": 891
+    },
+    {
+      "id": "TRI-006",
+      "eligible": true,
+      "expected": 930.2325581395348,
+      "observed": 911
+    },
+    {
+      "id": "TRI-007",
+      "eligible": true,
+      "expected": 9302.32558139535,
+      "observed": 9205
+    },
+    {
+      "id": "TRI-008",
+      "eligible": true,
+      "expected": 930.2325581395348,
+      "observed": 942
+    },
+    {
+      "id": "TRI-009",
+      "eligible": true,
+      "expected": 9302.32558139535,
+      "observed": 9239
+    },
+    {
+      "id": "TRI-010",
+      "eligible": true,
+      "expected": 9302.32558139535,
+      "observed": 9149
+    }
+  ],
+  "limitations": [
+    "No navegador ni partidas reales",
+    "Factores pendientes de aprobación normativa"
+  ],
+  "next": "08.06"
+}
