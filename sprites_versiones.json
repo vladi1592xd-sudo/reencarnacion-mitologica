@@ -11326,12 +11326,12 @@
       "existe": 104,
       "nombre": 104,
       "tamano": 104,
-      "carpeta": null,
+      "carpeta": 104,
       "png": 104,
       "hashRegistrado": 104,
       "carpetaPorListado": 104,
-      "checksumActual": 96,
-      "padreActual": 96
+      "checksumActual": 104,
+      "padreActual": 104
     },
     "archivosCarpeta": 104,
     "extras": [],
@@ -12585,8 +12585,8 @@
         "carpetaPorListado": true
       }
     ],
-    "metodo": "Listado actual completo de carpeta Drive y contraste con hashes históricos registrados; listado no proporciona checksum actual; sin descarga ni recálculo de bytes. Campo parent_ids ausente en los 104 elementos del listado; pertenencia por listado directo, no discrepancia. Muestra de ocho metadatos individuales.",
-    "resultado": "conciliado_con_limitacion_checksum_actual",
+    "metodo": "Listado de carpeta y contraste de metadatos individuales de Google Drive de 104 copias: SHA-256 actual y carpeta padre; sin nueva descarga ni recálculo de bytes ni inspección visual. Se conservan bloqueos gráficos.",
+    "resultado": "conciliado_checksum_actual_y_padre_individual_104_de_104",
     "muestraMetadatos": [
       {
         "id": "HUM-050",
@@ -13513,6 +13513,86 @@
         "vista": "espalda",
         "driveId": "1AQqGe1CTx0negLMUt3jTQk9ID5iFsG8c",
         "sha256Actual": "f9b89761c1551c7adaf9e5cd2a6d32e2fb59d746a196eee56e414d3b818972f3",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "AGR-001",
+        "vista": "frontal",
+        "driveId": "1kdpVMvhjab1xYDaN7cUKAX5Jho2CHOwS",
+        "sha256Actual": "be8330d2b4eadad27b05187be567b1e49a890bf810c4530f07d4287abc252e1e",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "AGR-001",
+        "vista": "espalda",
+        "driveId": "1N9_jOOZe3B-R2NcxvypSaASSRQgpf7os",
+        "sha256Actual": "cd87a61d38ea0996148fc19cb768bd6b72f3730e4da6985b0a9ed019ec143917",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "ARI-001",
+        "vista": "frontal",
+        "driveId": "1x5iYfXNQw-pz-eOW2Nd3qodG3n7JsALG",
+        "sha256Actual": "49d82fdfc2261c8f9c458086e49c43264efbfd63c7c37206224324ed6f77db30",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "ARI-001",
+        "vista": "espalda",
+        "driveId": "14ZM-WQt2-QvMKLgj7FAJM7hE_XHLGAAk",
+        "sha256Actual": "8eb54437aac5ee9060dc00b8e32491bf2778a79b1f0b87cfebdb9ba20728114f",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "HAR-001",
+        "vista": "frontal",
+        "driveId": "1tnRYJD0PHpk1z2tdTPYxXNs6CzqS3rTk",
+        "sha256Actual": "56fcdc9b12c806eebbc847450115ecfee8c28128c22ff87a91e21ea28ea8dd6f",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "HAR-001",
+        "vista": "espalda",
+        "driveId": "1z2fv_ZFIIzv2GtvGo83QXJPL5o-1aQju",
+        "sha256Actual": "f01a2f81ad6b92d54b78742fd528f71935a10820a26500175c126294422d60d5",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "CTP-001",
+        "vista": "frontal",
+        "driveId": "1tQvh7WTXyIXwG4Rti7w6ycDVQnKE6K-J",
+        "sha256Actual": "e075e97540c1a07c7f69d4726c35f8ed0fd83bc27fc9527311c46aa0c6d04767",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "CTP-001",
+        "vista": "espalda",
+        "driveId": "1PiJxUj1k5iSk9AH4YbdUfb2aE52n2clU",
+        "sha256Actual": "6bc7d7a744a5f4e55847ae1048410a85a9cabbfff65fe9c067f97727df81f510",
         "hashActual": true,
         "padre": true,
         "nombre": true,
