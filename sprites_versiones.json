@@ -1403,7 +1403,7 @@
         "frontal": {
           "driveId": "1fQkUg19NnYOx7tV5t6MHOxA6ACewzZvs",
           "revisionId": "0B-Z6rIEE1ZqKMUo2YWUyNzdOZDdXRDB2MXZIRG85M2pCSDFjPQ",
-          "sha256": null,
+          "sha256": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
           "version": null,
           "estado": "discrepancia_revision",
           "actualizacionManualDetectada": true,
@@ -1422,6 +1422,15 @@
             "sha256Descargado": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
             "coincideFechaRevision": false,
             "observacion": "Muy pocos pixeles completamente opacos; revisar alpha y residuos antes de aprobar."
+          },
+          "origenSha256": "archivo_actual_drive_coincidente_descarga_previa",
+          "sha256VerificadoLocalmente": true,
+          "conciliacion": {
+            "fechaArchivo": "2026-12-09T23:10:19.126Z",
+            "revisionActualConfirmada": "0B-Z6rIEE1ZqKMUo2YWUyNzdOZDdXRDB2MXZIRG85M2pCSDFjPQ",
+            "hashRevisionHistoricaVerificado": false,
+            "aprobacionGrafica": false,
+            "observacion": "Hash del archivo actual confirmado; diferencia de fechas conservada y revision historica no verificada por bytes."
           }
         },
         "espalda": {
