@@ -399,5 +399,45 @@
     ],
     "regresionChromiumNueva": false,
     "publicacion": false
+  },
+  "auditoriaRMCONV070208": {
+    "fallback": {
+      "run": 48652618512,
+      "job": 149531792969,
+      "passed": 4,
+      "failed": 0
+    },
+    "hum055": {
+      "original": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
+      "historico": "65c1b5974fae93f5d7f3561323622355ed5beb07359780a4ab41c19200ed27e2",
+      "candidato": "0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12",
+      "eliminados": 531,
+      "bbox": [
+        920,
+        478,
+        930,
+        563
+      ],
+      "bordesAlphaMax": 1,
+      "historicoPublico": false,
+      "candidatoPublico": true,
+      "dictamen": "favorable técnico; aprobación normativa pendiente; conservar referencias"
+    },
+    "comparaciones": [
+      [
+        42,
+        0
+      ],
+      [
+        42,
+        101
+      ],
+      [
+        32,
+        0
+      ]
+    ],
+    "chromiumAmpliado": false,
+    "publicacion": false
   }
 }
