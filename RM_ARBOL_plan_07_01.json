@@ -1,0 +1,634 @@
+{
+  "fase": "RM-ÁRBOL-07.01",
+  "base": "24771dcd56bf450925442f6a68d4327a65d62cbb",
+  "plan": {
+    "10": "pruebas y publicacion",
+    "07": "normalizar probabilidades por raza y principales",
+    "08": "actualizar catalogo",
+    "09": "bitacora"
+  },
+  "fuente_plan": "RM_ARBOL_V1_prompt.txt recuperado del contexto historico",
+  "stats": {
+    "principal": 72,
+    "missing": [],
+    "exclude": 79,
+    "include": 2,
+    "sum": 100,
+    "routes": 292
+  },
+  "rows": [
+    {
+      "raza": "Humano",
+      "peso": 26,
+      "objetivo": 26,
+      "actual": 75,
+      "principal": 24,
+      "excluir": [
+        "HUM-004",
+        "HUM-005",
+        "HUM-006",
+        "HUM-007",
+        "HUM-008",
+        "HUM-009",
+        "HUM-010",
+        "HUM-011",
+        "HUM-012",
+        "HUM-013",
+        "HUM-014",
+        "HUM-015",
+        "HUM-016",
+        "HUM-017",
+        "HUM-018",
+        "HUM-019",
+        "HUM-020",
+        "HUM-021",
+        "HUM-022",
+        "HUM-023",
+        "HUM-028",
+        "HUM-029",
+        "HUM-030",
+        "HUM-031",
+        "HUM-033",
+        "HUM-034",
+        "HUM-038",
+        "HUM-039",
+        "HUM-040",
+        "HUM-041",
+        "HUM-042",
+        "HUM-044",
+        "HUM-045",
+        "HUM-046",
+        "HUM-047",
+        "HUM-049",
+        "HUM-055",
+        "HUM-056",
+        "HUM-057",
+        "HUM-058",
+        "HUM-060",
+        "HUM-065",
+        "HUM-067",
+        "HUM-069",
+        "HUM-070",
+        "HUM-071",
+        "HUM-072",
+        "HUM-073",
+        "HUM-078",
+        "HUM-091",
+        "HUM-092"
+      ],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "HUM-001",
+          "peso_actual": 4.198152812762385,
+          "rareza": "Común"
+        },
+        {
+          "id": "HUM-002",
+          "peso_actual": 4.198152812762385,
+          "rareza": "Común"
+        },
+        {
+          "id": "HUM-003",
+          "peso_actual": 4.198152812762385,
+          "rareza": "Común"
+        },
+        {
+          "id": "HUM-024",
+          "peso_actual": 0.16792611251049538,
+          "rareza": "Épico"
+        },
+        {
+          "id": "HUM-025",
+          "peso_actual": 0.16792611251049538,
+          "rareza": "Épico"
+        },
+        {
+          "id": "HUM-026",
+          "peso_actual": 0.16792611251049538,
+          "rareza": "Épico"
+        },
+        {
+          "id": "HUM-027",
+          "peso_actual": 1.6792611251049538,
+          "rareza": "Poco común"
+        },
+        {
+          "id": "HUM-032",
+          "peso_actual": 0.16792611251049538,
+          "rareza": "Épico"
+        },
+        {
+          "id": "HUM-035",
+          "peso_actual": 0.16792611251049538,
+          "rareza": "Épico"
+        },
+        {
+          "id": "HUM-036",
+          "peso_actual": 0.6297229219143576,
+          "rareza": "Raro"
+        },
+        {
+          "id": "HUM-037",
+          "peso_actual": 0.6297229219143576,
+          "rareza": "Raro"
+        },
+        {
+          "id": "HUM-043",
+          "peso_actual": 0.16792611251049538,
+          "rareza": "Épico"
+        },
+        {
+          "id": "HUM-050",
+          "peso_actual": 1.6792611251049538,
+          "rareza": "Poco común"
+        },
+        {
+          "id": "HUM-051",
+          "peso_actual": 0.6297229219143576,
+          "rareza": "Raro"
+        },
+        {
+          "id": "HUM-059",
+          "peso_actual": 0.16792611251049538,
+          "rareza": "Épico"
+        },
+        {
+          "id": "HUM-061",
+          "peso_actual": 0.6297229219143576,
+          "rareza": "Raro"
+        },
+        {
+          "id": "HUM-066",
+          "peso_actual": 0.16792611251049538,
+          "rareza": "Épico"
+        },
+        {
+          "id": "HUM-068",
+          "peso_actual": 4.198152812762385,
+          "rareza": "Común"
+        },
+        {
+          "id": "HUM-074",
+          "peso_actual": 4.198152812762385,
+          "rareza": "Común"
+        },
+        {
+          "id": "HUM-075",
+          "peso_actual": 4.198152812762385,
+          "rareza": "Común"
+        },
+        {
+          "id": "HUM-076",
+          "peso_actual": 1.6792611251049538,
+          "rareza": "Poco común"
+        },
+        {
+          "id": "HUM-077",
+          "peso_actual": 0.6297229219143576,
+          "rareza": "Raro"
+        },
+        {
+          "id": "HUM-084",
+          "peso_actual": 1.6792611251049538,
+          "rareza": "Poco común"
+        },
+        {
+          "id": "HUM-090",
+          "peso_actual": 0.6297229219143576,
+          "rareza": "Raro"
+        }
+      ]
+    },
+    {
+      "raza": "Amazona",
+      "peso": 17,
+      "objetivo": 17,
+      "actual": 13,
+      "principal": 3,
+      "excluir": [
+        "AMA-001",
+        "AMA-002",
+        "AMA-003",
+        "AMA-005",
+        "AMA-006",
+        "AMA-007",
+        "AMA-008",
+        "AMA-010",
+        "AMA-012",
+        "AMA-013"
+      ],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "AMA-004",
+          "peso_actual": 25.252525252525253,
+          "rareza": "Común"
+        },
+        {
+          "id": "AMA-009",
+          "peso_actual": 1.0101010101010102,
+          "rareza": "Épico"
+        },
+        {
+          "id": "AMA-011",
+          "peso_actual": 1.0101010101010102,
+          "rareza": "Épico"
+        }
+      ]
+    },
+    {
+      "raza": "Centauro",
+      "peso": 9,
+      "objetivo": 9,
+      "actual": 11,
+      "principal": 4,
+      "excluir": [
+        "CEN-001",
+        "CEN-002",
+        "CEN-004",
+        "CEN-006",
+        "CEN-007",
+        "CEN-008",
+        "CEN-011"
+      ],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "CEN-003",
+          "peso_actual": 20.120724346076457,
+          "rareza": "Común"
+        },
+        {
+          "id": "CEN-005",
+          "peso_actual": 20.120724346076457,
+          "rareza": "Común"
+        },
+        {
+          "id": "CEN-009",
+          "peso_actual": 0.8048289738430584,
+          "rareza": "Épico"
+        },
+        {
+          "id": "CEN-010",
+          "peso_actual": 20.120724346076457,
+          "rareza": "Común"
+        }
+      ]
+    },
+    {
+      "raza": "Sátiro",
+      "peso": 17,
+      "objetivo": 17,
+      "actual": 8,
+      "principal": 3,
+      "excluir": [
+        "SAT-001",
+        "SAT-002",
+        "SAT-003",
+        "SAT-005",
+        "SAT-006"
+      ],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "SAT-004",
+          "peso_actual": 21.09704641350211,
+          "rareza": "Común"
+        },
+        {
+          "id": "SAT-007",
+          "peso_actual": 0.8438818565400844,
+          "rareza": "Épico"
+        },
+        {
+          "id": "SAT-008",
+          "peso_actual": 3.1645569620253164,
+          "rareza": "Raro"
+        }
+      ]
+    },
+    {
+      "raza": "Ninfa",
+      "peso": 17,
+      "objetivo": 17,
+      "actual": 26,
+      "principal": 22,
+      "excluir": [
+        "NIN-050",
+        "NIN-051",
+        "NIN-052",
+        "NIN-053",
+        "NIN-054"
+      ],
+      "incluir": [
+        "NIN-011"
+      ],
+      "principales": [
+        {
+          "id": "NIN-001",
+          "peso_actual": 12.853470437017995,
+          "rareza": "Común"
+        },
+        {
+          "id": "NIN-011",
+          "peso_actual": 0,
+          "rareza": "Épico"
+        },
+        {
+          "id": "NIN-012",
+          "peso_actual": 12.853470437017995,
+          "rareza": "Común"
+        },
+        {
+          "id": "NIN-025",
+          "peso_actual": 5.141388174807198,
+          "rareza": "Poco común"
+        },
+        {
+          "id": "NIN-029",
+          "peso_actual": 12.853470437017995,
+          "rareza": "Común"
+        },
+        {
+          "id": "NIN-032",
+          "peso_actual": 12.853470437017995,
+          "rareza": "Común"
+        },
+        {
+          "id": "NIN-035",
+          "peso_actual": 1.9280205655526992,
+          "rareza": "Raro"
+        },
+        {
+          "id": "NIN-037",
+          "peso_actual": 0.5141388174807198,
+          "rareza": "Épico"
+        },
+        {
+          "id": "NIN-038",
+          "peso_actual": 5.141388174807198,
+          "rareza": "Poco común"
+        },
+        {
+          "id": "NIN-039",
+          "peso_actual": 0.5141388174807198,
+          "rareza": "Épico"
+        },
+        {
+          "id": "NIN-040",
+          "peso_actual": 0.5141388174807198,
+          "rareza": "Épico"
+        },
+        {
+          "id": "NIN-041",
+          "peso_actual": 1.9280205655526992,
+          "rareza": "Raro"
+        },
+        {
+          "id": "NIN-042",
+          "peso_actual": 1.9280205655526992,
+          "rareza": "Raro"
+        },
+        {
+          "id": "NIN-043",
+          "peso_actual": 1.9280205655526992,
+          "rareza": "Raro"
+        },
+        {
+          "id": "NIN-044",
+          "peso_actual": 5.141388174807198,
+          "rareza": "Poco común"
+        },
+        {
+          "id": "NIN-045",
+          "peso_actual": 1.9280205655526992,
+          "rareza": "Raro"
+        },
+        {
+          "id": "NIN-046",
+          "peso_actual": 1.9280205655526992,
+          "rareza": "Raro"
+        },
+        {
+          "id": "NIN-047",
+          "peso_actual": 0.5141388174807198,
+          "rareza": "Épico"
+        },
+        {
+          "id": "NIN-048",
+          "peso_actual": 0.5141388174807198,
+          "rareza": "Épico"
+        },
+        {
+          "id": "NIN-049",
+          "peso_actual": 0.5141388174807198,
+          "rareza": "Épico"
+        },
+        {
+          "id": "NIN-055",
+          "peso_actual": 1.9280205655526992,
+          "rareza": "Raro"
+        },
+        {
+          "id": "NIN-057",
+          "peso_actual": 1.9280205655526992,
+          "rareza": "Raro"
+        }
+      ]
+    },
+    {
+      "raza": "Gigante",
+      "peso": 2,
+      "objetivo": 2,
+      "actual": 3,
+      "principal": 2,
+      "excluir": [
+        "GIG-003"
+      ],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "GIG-004",
+          "peso_actual": 47.61904761904762,
+          "rareza": "Poco común"
+        },
+        {
+          "id": "GIG-005",
+          "peso_actual": 47.61904761904762,
+          "rareza": "Poco común"
+        }
+      ]
+    },
+    {
+      "raza": "Tetraphalmo",
+      "peso": 0.5,
+      "objetivo": 0.5,
+      "actual": 1,
+      "principal": 1,
+      "excluir": [],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "TET-001",
+          "peso_actual": 100,
+          "rareza": "Épico"
+        }
+      ]
+    },
+    {
+      "raza": "Cinocéfalo",
+      "peso": 1.5,
+      "objetivo": 1.5,
+      "actual": 1,
+      "principal": 1,
+      "excluir": [],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "CIN-001",
+          "peso_actual": 100,
+          "rareza": "Poco común"
+        }
+      ]
+    },
+    {
+      "raza": "Agripiano",
+      "peso": 1,
+      "objetivo": 1,
+      "actual": 1,
+      "principal": 1,
+      "excluir": [],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "AGR-001",
+          "peso_actual": 100,
+          "rareza": "Poco común"
+        }
+      ]
+    },
+    {
+      "raza": "Arimaspo",
+      "peso": 1,
+      "objetivo": 1,
+      "actual": 1,
+      "principal": 1,
+      "excluir": [],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "ARI-001",
+          "peso_actual": 100,
+          "rareza": "Poco común"
+        }
+      ]
+    },
+    {
+      "raza": "Harpía",
+      "peso": 2,
+      "objetivo": 2,
+      "actual": 1,
+      "principal": 1,
+      "excluir": [],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "HAR-001",
+          "peso_actual": 100,
+          "rareza": "Poco común"
+        }
+      ]
+    },
+    {
+      "raza": "Centípede",
+      "peso": 1,
+      "objetivo": 1,
+      "actual": 1,
+      "principal": 1,
+      "excluir": [],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "CTP-001",
+          "peso_actual": 100,
+          "rareza": "Poco común"
+        }
+      ]
+    },
+    {
+      "raza": "Blemio",
+      "peso": 1,
+      "objetivo": 1,
+      "actual": 1,
+      "principal": 1,
+      "excluir": [],
+      "incluir": [],
+      "principales": [
+        {
+          "id": "BLE-001",
+          "peso_actual": 100,
+          "rareza": "Poco común"
+        }
+      ]
+    },
+    {
+      "raza": "Tritón",
+      "peso": 4,
+      "objetivo": 4,
+      "actual": 6,
+      "principal": 7,
+      "excluir": [],
+      "incluir": [
+        "TRI-005"
+      ],
+      "principales": [
+        {
+          "id": "TRI-001",
+          "peso_actual": 23.80952380952381,
+          "rareza": "Poco común"
+        },
+        {
+          "id": "TRI-005",
+          "peso_actual": 0,
+          "rareza": "Épico"
+        },
+        {
+          "id": "TRI-006",
+          "peso_actual": 2.380952380952381,
+          "rareza": "Épico"
+        },
+        {
+          "id": "TRI-007",
+          "peso_actual": 23.80952380952381,
+          "rareza": "Poco común"
+        },
+        {
+          "id": "TRI-008",
+          "peso_actual": 2.380952380952381,
+          "rareza": "Épico"
+        },
+        {
+          "id": "TRI-009",
+          "peso_actual": 23.80952380952381,
+          "rareza": "Poco común"
+        },
+        {
+          "id": "TRI-010",
+          "peso_actual": 23.80952380952381,
+          "rareza": "Poco común"
+        }
+      ]
+    }
+  ],
+  "pruebas_previstas": [
+    "72 principales elegibles",
+    "131 variantes peso cero",
+    "suma interna 100 por raza",
+    "suma global 100",
+    "292 rutas desactivadas",
+    "preservar datos y motor",
+    "compatibilidad partidas"
+  ],
+  "estado": "auditoria sin cambios al catalogo"
+}
