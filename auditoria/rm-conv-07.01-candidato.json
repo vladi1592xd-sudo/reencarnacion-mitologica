@@ -595,5 +595,50 @@
       "estado": "in_progress"
     },
     "publicacion": false
+  },
+  "auditoriaRMCONV07021201": {
+    "archivosDescargados": 7,
+    "hashesBytesCoincidentes": 7,
+    "pngIntegridad": 7,
+    "alphaExtremos": [
+      0,
+      255
+    ],
+    "dimensiones": [
+      [
+        931,
+        886
+      ],
+      [
+        2208,
+        2859
+      ],
+      [
+        914,
+        886
+      ],
+      [
+        926,
+        886
+      ],
+      [
+        905,
+        886
+      ],
+      [
+        906,
+        886
+      ],
+      [
+        2388,
+        3181
+      ]
+    ],
+    "inspeccion": "lámina de siete sprites inspeccionada; siluetas completas y orientación coherente; no certifica residuos pequeños",
+    "aprobacionesNuevas": 0,
+    "run": 48659586305,
+    "estadoRun": "in_progress",
+    "integracion": false,
+    "publicacion": false
   }
 }
