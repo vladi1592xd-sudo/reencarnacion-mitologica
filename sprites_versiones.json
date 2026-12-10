@@ -13622,5 +13622,31 @@
       "Usar SHA vigente del registro para escrituras, releer commit y comprobar integridad.",
       "No activar consumidor ni publicar sin fase autorizada."
     ]
+  },
+  "cierreRMVG09": {
+    "fase": "RMVG-09.04",
+    "shaBase": "63691103cbe6aaddbbd8ec3250d344c62542256d",
+    "resultado": "auditoria_concluida_con_bloqueos",
+    "controles": {
+      "total": true,
+      "unique": true,
+      "checksumPadre": true,
+      "nombreTamanoListado": true,
+      "partition": true,
+      "copies": true,
+      "hashes": true
+    },
+    "aprobados": 71,
+    "bloqueados": 33,
+    "checksumActual": 104,
+    "padreActual": 104,
+    "hashLocalRegistrado": 95,
+    "fueraAlcance": 302,
+    "limitaciones": [
+      "Verificación acumulada de metadatos de copias, sin nuevas descargas en el cierre.",
+      "Ocho registros de muestra solo consignan checksum y padre individual; nombre y tamaño conciliados por listado.",
+      "Nueve registros sin evidencia local explícita; bloqueos conservados.",
+      "Sin garantía de inmutabilidad absoluta ni validación del consumidor."
+    ]
   }
 }
