@@ -1,0 +1,1120 @@
+[
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-004",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-005",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-006",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-007",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-008",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-009",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-010",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-011",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-012",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-013",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-014",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-015",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-017",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-018",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-019",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-020",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-021",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-033",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-055",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-058",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-016",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-031",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-034",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-036",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-037",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-001",
+    "destino": "HUM-038",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-004",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-005",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-006",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-007",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-008",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-009",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-010",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-011",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-012",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-013",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-014",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-015",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-017",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-018",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-019",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-020",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-021",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-033",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-055",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-058",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-016",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-031",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-034",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-036",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-037",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-002",
+    "destino": "HUM-038",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-004",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-005",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-006",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-007",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-008",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-009",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-010",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-011",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-012",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-013",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-014",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-015",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-017",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-018",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-019",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-020",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-021",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-033",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-055",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-058",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-016",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-031",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-034",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-036",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-037",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-003",
+    "destino": "HUM-038",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-027",
+    "destino": "HUM-009",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-027",
+    "destino": "HUM-028",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-027",
+    "destino": "HUM-030",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-027",
+    "destino": "HUM-038",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-045",
+    "destino": "HUM-046",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-045",
+    "destino": "HUM-047",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-025",
+    "destino": "HUM-028",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-025",
+    "destino": "HUM-023",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-025",
+    "destino": "HUM-042",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-025",
+    "destino": "HUM-039",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-025",
+    "destino": "HUM-040",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-025",
+    "destino": "HUM-041",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-025",
+    "destino": "HUM-078",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-025",
+    "destino": "HUM-080",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-025",
+    "destino": "HUM-081",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-025",
+    "destino": "HUM-082",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-024",
+    "destino": "HUM-017",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-024",
+    "destino": "HUM-028",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-024",
+    "destino": "HUM-038",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-035",
+    "destino": "HUM-030",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-028",
+    "destino": "HUM-029",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-039",
+    "destino": "HUM-030",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-040",
+    "destino": "HUM-030",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-016",
+    "destino": "HUM-022",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-016",
+    "destino": "HUM-056",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-071",
+    "destino": "HUM-070",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-071",
+    "destino": "HUM-063",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-071",
+    "destino": "HUM-067",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-071",
+    "destino": "HUM-072",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-071",
+    "destino": "HUM-073",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-071",
+    "destino": "HUM-065",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-071",
+    "destino": "HUM-069",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-069",
+    "destino": "HUM-045",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-090",
+    "destino": "HUM-079",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-090",
+    "destino": "HUM-087",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-090",
+    "destino": "HUM-088",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-090",
+    "destino": "HUM-089",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-090",
+    "destino": "HUM-086",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-086",
+    "destino": "HUM-085",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-017",
+    "destino": "HUM-053",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-019",
+    "destino": "HUM-054",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-077",
+    "destino": "HUM-064",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-077",
+    "destino": "HUM-044",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-074",
+    "destino": "HUM-083",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-076",
+    "destino": "HUM-070",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-076",
+    "destino": "HUM-069",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-061",
+    "destino": "HUM-062",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-061",
+    "destino": "HUM-049",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-061",
+    "destino": "HUM-060",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-068",
+    "destino": "HUM-067",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-068",
+    "destino": "HUM-072",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-068",
+    "destino": "HUM-073",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-068",
+    "destino": "HUM-065",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-068",
+    "destino": "HUM-069",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-075",
+    "destino": "HUM-067",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-075",
+    "destino": "HUM-072",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-075",
+    "destino": "HUM-073",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-075",
+    "destino": "HUM-065",
+    "reversible": true
+  },
+  {
+    "origen": "HUM-075",
+    "destino": "HUM-069",
+    "reversible": false
+  },
+  {
+    "origen": "AMA-004",
+    "destino": "AMA-001",
+    "reversible": true
+  },
+  {
+    "origen": "AMA-004",
+    "destino": "AMA-002",
+    "reversible": true
+  },
+  {
+    "origen": "AMA-004",
+    "destino": "AMA-003",
+    "reversible": true
+  },
+  {
+    "origen": "AMA-004",
+    "destino": "AMA-005",
+    "reversible": true
+  },
+  {
+    "origen": "AMA-004",
+    "destino": "AMA-010",
+    "reversible": true
+  },
+  {
+    "origen": "AMA-004",
+    "destino": "AMA-006",
+    "reversible": false
+  },
+  {
+    "origen": "AMA-004",
+    "destino": "AMA-007",
+    "reversible": false
+  },
+  {
+    "origen": "AMA-004",
+    "destino": "AMA-008",
+    "reversible": false
+  },
+  {
+    "origen": "AMA-013",
+    "destino": "AMA-010",
+    "reversible": true
+  },
+  {
+    "origen": "AMA-013",
+    "destino": "AMA-006",
+    "reversible": false
+  },
+  {
+    "origen": "AMA-013",
+    "destino": "AMA-007",
+    "reversible": false
+  },
+  {
+    "origen": "AMA-013",
+    "destino": "AMA-008",
+    "reversible": false
+  },
+  {
+    "origen": "AMA-013",
+    "destino": "AMA-009",
+    "reversible": false
+  },
+  {
+    "origen": "AMA-013",
+    "destino": "AMA-011",
+    "reversible": false
+  },
+  {
+    "origen": "AMA-013",
+    "destino": "AMA-012",
+    "reversible": false
+  },
+  {
+    "origen": "AMA-011",
+    "destino": "AMA-012",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-001",
+    "destino": "NIN-002",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-001",
+    "destino": "NIN-007",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-001",
+    "destino": "NIN-009",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-001",
+    "destino": "NIN-010",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-001",
+    "destino": "NIN-003",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-001",
+    "destino": "NIN-004",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-001",
+    "destino": "NIN-005",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-001",
+    "destino": "NIN-006",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-001",
+    "destino": "NIN-008",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-001",
+    "destino": "NIN-011",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-015",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-017",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-013",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-014",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-016",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-018",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-019",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-020",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-048",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-051",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-052",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-012",
+    "destino": "NIN-056",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-025",
+    "destino": "NIN-021",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-025",
+    "destino": "NIN-022",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-025",
+    "destino": "NIN-023",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-025",
+    "destino": "NIN-024",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-025",
+    "destino": "NIN-027",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-025",
+    "destino": "NIN-028",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-025",
+    "destino": "NIN-053",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-025",
+    "destino": "NIN-026",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-025",
+    "destino": "NIN-049",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-025",
+    "destino": "NIN-050",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-025",
+    "destino": "NIN-054",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-029",
+    "destino": "NIN-030",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-029",
+    "destino": "NIN-031",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-032",
+    "destino": "NIN-033",
+    "reversible": true
+  },
+  {
+    "origen": "NIN-032",
+    "destino": "NIN-034",
+    "reversible": false
+  },
+  {
+    "origen": "NIN-035",
+    "destino": "NIN-036",
+    "reversible": false
+  },
+  {
+    "origen": "CEN-003",
+    "destino": "CEN-001",
+    "reversible": true
+  },
+  {
+    "origen": "CEN-003",
+    "destino": "CEN-002",
+    "reversible": true
+  },
+  {
+    "origen": "CEN-003",
+    "destino": "CEN-004",
+    "reversible": false
+  },
+  {
+    "origen": "CEN-003",
+    "destino": "CEN-007",
+    "reversible": false
+  },
+  {
+    "origen": "CEN-003",
+    "destino": "CEN-008",
+    "reversible": false
+  },
+  {
+    "origen": "CEN-005",
+    "destino": "CEN-006",
+    "reversible": true
+  },
+  {
+    "origen": "CEN-010",
+    "destino": "CEN-011",
+    "reversible": false
+  },
+  {
+    "origen": "SAT-001",
+    "destino": "SAT-005",
+    "reversible": false
+  },
+  {
+    "origen": "SAT-002",
+    "destino": "SAT-005",
+    "reversible": false
+  },
+  {
+    "origen": "SAT-003",
+    "destino": "SAT-005",
+    "reversible": false
+  },
+  {
+    "origen": "SAT-004",
+    "destino": "SAT-005",
+    "reversible": false
+  },
+  {
+    "origen": "SAT-006",
+    "destino": "SAT-005",
+    "reversible": false
+  },
+  {
+    "origen": "HUM-086",
+    "destino": "HUM-093",
+    "reversible": false,
+    "requisitos": {
+      "victorias": 20,
+      "atributos": {
+        "5": 11,
+        "7": 10,
+        "10": 13
+      }
+    }
+  },
+  {
+    "origen": "HUM-061",
+    "destino": "HUM-094",
+    "reversible": false,
+    "requisitos": {
+      "victorias": 15,
+      "atributos": {
+        "5": 11,
+        "7": 10,
+        "10": 13
+      }
+    }
+  },
+  {
+    "origen": "TRI-010",
+    "destino": "TRI-002",
+    "reversible": true,
+    "requisitos": {
+      "victorias": 5,
+      "atributos": {
+        "7": 6,
+        "10": 3
+      }
+    }
+  },
+  {
+    "origen": "TRI-010",
+    "destino": "TRI-003",
+    "reversible": false,
+    "requisitos": {
+      "victorias": 10,
+      "atributos": {
+        "5": 5,
+        "7": 6,
+        "10": 3
+      }
+    }
+  },
+  {
+    "origen": "TRI-002",
+    "destino": "TRI-003",
+    "reversible": false,
+    "requisitos": {
+      "victorias": 10,
+      "atributos": {
+        "5": 8,
+        "7": 9,
+        "10": 8
+      }
+    }
+  },
+  {
+    "origen": "TRI-009",
+    "destino": "TRI-004",
+    "reversible": true,
+    "requisitos": {
+      "victorias": 10,
+      "atributos": {
+        "0": 7,
+        "7": 7,
+        "9": 8
+      }
+    }
+  },
+  {
+    "origen": "TRI-009",
+    "destino": "TRI-005",
+    "reversible": false,
+    "requisitos": {
+      "victorias": 25,
+      "atributos": {
+        "0": 7,
+        "9": 8,
+        "12": 8
+      }
+    }
+  },
+  {
+    "origen": "TRI-004",
+    "destino": "TRI-005",
+    "reversible": false,
+    "requisitos": {
+      "victorias": 15,
+      "atributos": {
+        "0": 7,
+        "9": 7,
+        "12": 8
+      }
+    }
+  }
+]

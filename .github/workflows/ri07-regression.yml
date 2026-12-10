@@ -1,0 +1,37 @@
+name: RI-07 regression
+on:
+  push:
+    branches: [ri-06-integracion]
+  pull_request:
+    branches: [main]
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate catalog and spawn
+        run: |
+          node <<'JS'
+          const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+          const groups=JSON.parse(fs.readFileSync('catalogo.json','utf8')), all=groups.flatMap(g=>g.items), html=fs.readFileSync('index.html','utf8');
+          assert.equal(all.length,203);
+          assert.equal(new Set(all.map(p=>p.id)).size,203);
+          assert.equal(all.filter(p=>p.reencarnacionInicial).length,149);
+          assert.equal(all.filter(p=>p.habitat.length===1&&p.habitat[0]==='Agua').length,8);
+          assert.ok(Math.abs(groups.reduce((s,g)=>s+g.w,0)-100)<1e-8);
+          for(const g of groups) assert.ok(Math.abs(g.items.filter(p=>p.reencarnacionInicial).reduce((s,p)=>s+p.w,0)-100)<1e-8);
+          const ids=new Set(all.map(p=>p.id));
+          for(const p of all){assert.equal(p.attributes.length,15);assert.ok(p.sprites.frontal&&p.sprites.espalda);if(p.personajeBaseId)assert.equal(p.reencarnacionInicial,false);for(const o of p.origenesConversion||[])assert.ok(ids.has(o));}
+          const places=JSON.parse(html.match(/const PLACES=(\[[^\n]*?\]);/)[1]);
+          const ctx=vm.createContext({PLACES:places,coastPolygons:null});
+          for(const name of ['spawnPool','spawnOptions','spawn'])vm.runInContext(html.split('\n').find(l=>l.startsWith('function '+name+'(')),ctx);
+          for(const p of all){const options=ctx.spawnOptions(p);assert.ok(options.length,p.id);for(const o of options)assert.ok(p.habitat.includes(o.habitat),p.id);if(p.habitat.length===1&&p.habitat[0]==='Agua')assert.ok(options.every(o=>o.p.tipo==='Mar'),p.id);}
+          console.log('203 catalog and spawn checks passed; coordinate geometry and browser not covered');
+          JS
+      - name: Validate conversion registry and sprite mapping
+        run: node --test tests/ri08-conversiones.test.mjs
+      - name: Validate reincarnation selection
+        run: node --test tests/ri10-reencarnaciones.test.mjs
