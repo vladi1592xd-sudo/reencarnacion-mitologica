@@ -1,0 +1,81 @@
+{
+  "phase": "08.08.01",
+  "state": "respaldo GitHub; observaciones pendientes",
+  "base": "7bdfd49de10d10d05d3fc26f609e30183f908482",
+  "checks": {
+    "ids": 203,
+    "eligible": 72,
+    "zero": 131,
+    "attributes": 3045,
+    "races": 14,
+    "raceSum": 100,
+    "protectedDifferences": 0
+  },
+  "stages": [
+    "08.01 auditoría",
+    "08.02 conciliación",
+    "08.03 catálogo",
+    "08.04 validador",
+    "08.05 simulación",
+    "08.06 regresión",
+    "08.07 Chromium",
+    "08.08 respaldo"
+  ],
+  "evidence": {
+    "run": 48555335754,
+    "artifact": 16410381705
+  },
+  "pending": [
+    "aprobación normativa 100/40/15/4",
+    "sprites RMVG",
+    "respaldo Drive maestro"
+  ],
+  "publication": false,
+  "files": [
+    {
+      "path": "catalogo.json",
+      "sha": "2efded468f22a480ae67a1f152dfd8efe5773bec",
+      "link": "https://github.com/vladi1592xd-sudo/reencarnacion-mitologica/blob/7bdfd49de10d10d05d3fc26f609e30183f908482/catalogo.json"
+    },
+    {
+      "path": "index.html",
+      "sha": "6d544a09e7a9a6df4e323b48ea46a6b0fc19bb44",
+      "link": "https://github.com/vladi1592xd-sudo/reencarnacion-mitologica/blob/7bdfd49de10d10d05d3fc26f609e30183f908482/index.html"
+    },
+    {
+      "path": "RM_ARBOL_maestro_probabilistico_07_08.json",
+      "sha": "6a5912e06f3b10323e524de79a7588ac3199a166",
+      "link": "https://github.com/vladi1592xd-sudo/reencarnacion-mitologica/blob/7bdfd49de10d10d05d3fc26f609e30183f908482/RM_ARBOL_maestro_probabilistico_07_08.json"
+    },
+    {
+      "path": "RM_ARBOL_checkpoint_08_05.json",
+      "sha": "2bedce79fe043c65512fc40ee9e478d61a4703d0",
+      "link": "https://github.com/vladi1592xd-sudo/reencarnacion-mitologica/blob/7bdfd49de10d10d05d3fc26f609e30183f908482/RM_ARBOL_checkpoint_08_05.json"
+    },
+    {
+      "path": "RM_ARBOL_checkpoint_08_06.json",
+      "sha": "aaecaff3c49771308f5d303af09ed1db2c330489",
+      "link": "https://github.com/vladi1592xd-sudo/reencarnacion-mitologica/blob/7bdfd49de10d10d05d3fc26f609e30183f908482/RM_ARBOL_checkpoint_08_06.json"
+    },
+    {
+      "path": "RM_ARBOL_checkpoint_08_07.json",
+      "sha": "a84b1d12a706b6e45e45eaa8f63c6c8885e1a6e5",
+      "link": "https://github.com/vladi1592xd-sudo/reencarnacion-mitologica/blob/7bdfd49de10d10d05d3fc26f609e30183f908482/RM_ARBOL_checkpoint_08_07.json"
+    },
+    {
+      "path": "RM_ARBOL_checkpoint_08_07_03.json",
+      "sha": "57c44a14d7114b4cb445402242304e754ebd12ca",
+      "link": "https://github.com/vladi1592xd-sudo/reencarnacion-mitologica/blob/7bdfd49de10d10d05d3fc26f609e30183f908482/RM_ARBOL_checkpoint_08_07_03.json"
+    },
+    {
+      "path": "tests/rm-arbol-08-browser.cjs",
+      "sha": "01f54fd8e26bd03ad01827fd28b646d1a4706518",
+      "link": "https://github.com/vladi1592xd-sudo/reencarnacion-mitologica/blob/7bdfd49de10d10d05d3fc26f609e30183f908482/tests/rm-arbol-08-browser.cjs"
+    },
+    {
+      "path": ".github/workflows/rm-arbol-08-browser.yml",
+      "sha": "6d17922e9a461b0999927f56155d8927cddf073c",
+      "link": "https://github.com/vladi1592xd-sudo/reencarnacion-mitologica/blob/7bdfd49de10d10d05d3fc26f609e30183f908482/.github/workflows/rm-arbol-08-browser.yml"
+    }
+  ]
+}
