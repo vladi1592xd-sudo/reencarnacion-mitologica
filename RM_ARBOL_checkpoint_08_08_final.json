@@ -1,0 +1,39 @@
+{
+  "phase": "08.08.06",
+  "status": "COMPLETADO_CON_OBSERVACIONES",
+  "progress": 100,
+  "stages": 8,
+  "snapshot": "27f493f5f6c616170de51041df646d13b45dcd5f",
+  "backupRun": 48556798689,
+  "source": {
+    "artifact": 16409274322,
+    "drive": "18duWOriSECvOXCf_uaUX5SIdUl1vAvYV",
+    "bytes": 30212509,
+    "sha256": "e0459bdaf3dd8074a917471697b8a9e925d89640a25ad1373ed2241dbadff61f",
+    "verified": "GitHub artifact digest equals Drive metadata"
+  },
+  "evidence": {
+    "drive": "1BZKMAn98mPl0jB1ycOyMLtxEIvB1kFyC",
+    "bytes": 4932226,
+    "sha256": "83980f09d8de82282ac7074a6fb8d94f6355463dca724df182d0e138f8578ca1"
+  },
+  "checks": {
+    "characters": 203,
+    "eligible": 72,
+    "variants": 131,
+    "attributes": 3045,
+    "races": 14,
+    "simulation": 1000000,
+    "isolatedRegression": 41812,
+    "browser": 86
+  },
+  "pending": [
+    "factores 100/40/15/4 sin aprobación normativa",
+    "validación gráfica RMVG",
+    "sprites externos no incluidos en snapshot",
+    "partidas sintéticas y combate controlado"
+  ],
+  "publish": false,
+  "conversionActivation": false,
+  "nextPhaseAuthorized": false
+}
