@@ -252,5 +252,26 @@
     "incertidumbre": "Mentón posterior inferido; perspectiva y cabello pueden sesgar. Factores intrapersonaje exclusivamente, no certificados.",
     "chromium": false,
     "integracion": false
+  },
+  "comparacionCraneal": {
+    "estado": "inspeccion_visual_experimental",
+    "referenciaPx": 55,
+    "referenciaComunSoloPrueba": true,
+    "sha256Coincidentes": 4,
+    "escalas": [
+      0.8208955223880597,
+      0.5,
+      0.6626506024096386,
+      0.7236842105263158
+    ],
+    "apoyoY": [
+      418,
+      678,
+      494,
+      495
+    ],
+    "observacion": "Mejora coherencia HUM-094; AMA-004 espalda queda mayor que frontal, revisar mentón y perspectiva. No certificar talla relativa. Comparación local JPEG, no Chromium.",
+    "chromium": false,
+    "integracion": false
   }
 }
