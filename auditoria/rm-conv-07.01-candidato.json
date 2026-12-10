@@ -61,5 +61,35 @@
     "regresionNueva": false,
     "publicacion": false,
     "estado": "parcial; no modificar referencias ni publicar"
+  },
+  "auditoriaRMCONV070203": {
+    "artefacto": 16433154715,
+    "run": 48607883921,
+    "sha256": "d5244106363f1064b16a7a5a73cd27f7261ff5fa1c41ac015885954d10203efc",
+    "capturasInspeccionadas": [
+      "HUM-059/frontal",
+      "HUM-062/frontal",
+      "HUM-062/espalda",
+      "HUM-085/frontal",
+      "HUM-085/espalda",
+      "HUM-090/frontal"
+    ],
+    "resultado": "Identidad y orientación visual coherentes; siluetas completas sin residuos evidentes a escala de captura. Capturas RGB no permiten certificar alpha ni márgenes del PNG original.",
+    "aprobacionesNuevas": 0,
+    "comparaciones": {
+      "main": [
+        34,
+        0
+      ],
+      "rmvg": [
+        34,
+        101
+      ],
+      "arbol": [
+        24,
+        0
+      ]
+    },
+    "publicacion": false
   }
 }
