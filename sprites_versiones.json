@@ -10435,5 +10435,861 @@
         "driveIdCopia": "1PiJxUj1k5iSk9AH4YbdUfb2aE52n2clU"
       }
     ]
+  },
+  "cierreRMVG0812": {
+    "fase": "RMVG-08.12",
+    "estado": "consolidado_pendiente_auditoria_RMVG09",
+    "shaRegistroBase": "e82537e1784f95e65e351a3cb0789786fa4e25c2",
+    "conteos": {
+      "total": 406,
+      "prioritarios": 104,
+      "fijados": 71,
+      "bloqueados": 33,
+      "copias": 104,
+      "originalesUnicos": 104,
+      "copiasUnicas": 104,
+      "hashesUnicos": 104,
+      "solapamiento": 0
+    },
+    "fueraAlcance": 302,
+    "aprobados": [
+      {
+        "id": "HUM-050",
+        "vista": "frontal",
+        "version": "v1-0d9965b5f8db621c1953f5d96ad0237a4568e06a33a930f054f34a32039032b2",
+        "sha256": "0d9965b5f8db621c1953f5d96ad0237a4568e06a33a930f054f34a32039032b2",
+        "driveId": "1BdUREYRGAVKwUF2Qyr7sYFPItKrX0GKz"
+      },
+      {
+        "id": "HUM-050",
+        "vista": "espalda",
+        "version": "v1-706d5bb89e057df38b0dcbcd812d0d928e902301d44928ff8c971962079314fd",
+        "sha256": "706d5bb89e057df38b0dcbcd812d0d928e902301d44928ff8c971962079314fd",
+        "driveId": "13CsquDc8T5EQVAgMDRLGN0ArFgqJqZyv"
+      },
+      {
+        "id": "HUM-051",
+        "vista": "frontal",
+        "version": "v1-cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a",
+        "sha256": "cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a",
+        "driveId": "1052DOd0F5r4X68KGQLGxA9WvvaLq1CPq"
+      },
+      {
+        "id": "HUM-051",
+        "vista": "espalda",
+        "version": "v1-47b414e63ccb1df1cd4f2e568c5faaea54d886f0bab3c508ab3250ee813fc153",
+        "sha256": "47b414e63ccb1df1cd4f2e568c5faaea54d886f0bab3c508ab3250ee813fc153",
+        "driveId": "1LQZAoCxGWMro7jAvoxF-eOYIMhbyzksK"
+      },
+      {
+        "id": "HUM-052",
+        "vista": "frontal",
+        "version": "v1-28f0e87d3b23adb2d1ae69375c78ad5a7b07f700babc87c75c2a835db3e52db1",
+        "sha256": "28f0e87d3b23adb2d1ae69375c78ad5a7b07f700babc87c75c2a835db3e52db1",
+        "driveId": "1E1xXK70R3o1a2uYiONc0P9Svta32XeUz"
+      },
+      {
+        "id": "HUM-052",
+        "vista": "espalda",
+        "version": "v1-05b413afa374cbfdbbdae3de18958bce56ce88eaac3b6439feecb9755a872111",
+        "sha256": "05b413afa374cbfdbbdae3de18958bce56ce88eaac3b6439feecb9755a872111",
+        "driveId": "1uqg_oE1NEPDAnZE6Z_D5UCl86w6trX5K"
+      },
+      {
+        "id": "HUM-053",
+        "vista": "frontal",
+        "version": "v1-4cb1afd61f1bf70112ba779a4bb8bdaa6b0cdc021c211bac08529d7dedce4a67",
+        "sha256": "4cb1afd61f1bf70112ba779a4bb8bdaa6b0cdc021c211bac08529d7dedce4a67",
+        "driveId": "17O0DpdVqiKgdnZquuMwxU3qOroFCcWDv"
+      },
+      {
+        "id": "HUM-053",
+        "vista": "espalda",
+        "version": "v1-c70b60aea5a207a4bce21018525081067d236b88fecefcf5d1436399b116056f",
+        "sha256": "c70b60aea5a207a4bce21018525081067d236b88fecefcf5d1436399b116056f",
+        "driveId": "1f1s1GF35FzSD4USnX_l9Fxe8n72cREe9"
+      },
+      {
+        "id": "HUM-056",
+        "vista": "frontal",
+        "version": "v1-45d3cb302f619b81d84bf57613601557f87bfc4a4e74b6d4772ddf7d3711ec0a",
+        "sha256": "45d3cb302f619b81d84bf57613601557f87bfc4a4e74b6d4772ddf7d3711ec0a",
+        "driveId": "1eOB6fpt9yr3DSIThfUU0j5jKapyxGK2H"
+      },
+      {
+        "id": "HUM-056",
+        "vista": "espalda",
+        "version": "v1-7fb2d07d801aa93d8bccc3f1b12571ea803121be0aa52eec6774a5fa1d6aadf9",
+        "sha256": "7fb2d07d801aa93d8bccc3f1b12571ea803121be0aa52eec6774a5fa1d6aadf9",
+        "driveId": "1UPiQZ3u5uY5-yqPP4IaYu8Bzu-MPXNlm"
+      },
+      {
+        "id": "HUM-059",
+        "vista": "espalda",
+        "version": "v1-09ac12fbc9818bddf0fdfa5a44b63d6fafa091d0a243afc66f4bc91a6e91b236",
+        "sha256": "09ac12fbc9818bddf0fdfa5a44b63d6fafa091d0a243afc66f4bc91a6e91b236",
+        "driveId": "14ZH_W5nNvrZxPxT4cKOu-gYMPCUerJEN"
+      },
+      {
+        "id": "HUM-060",
+        "vista": "frontal",
+        "version": "v1-b1be9ecaf894c5a117b646586ba9b2ce6d9b104c93f25b46d30c74aaf7e8ba93",
+        "sha256": "b1be9ecaf894c5a117b646586ba9b2ce6d9b104c93f25b46d30c74aaf7e8ba93",
+        "driveId": "1T5una4nONvXw4bkcQtXGQ5O-eRzxEqYy"
+      },
+      {
+        "id": "HUM-060",
+        "vista": "espalda",
+        "version": "v1-67630029b0356d4a793d074da283523375b53d931cfb89ca3bb1eccbad0ceb94",
+        "sha256": "67630029b0356d4a793d074da283523375b53d931cfb89ca3bb1eccbad0ceb94",
+        "driveId": "1PFpNFuGonAP9Ze9_6UnGUeg-6f07Odz2"
+      },
+      {
+        "id": "HUM-061",
+        "vista": "frontal",
+        "version": "v1-e8d321ebcd0719cf9d0744bf3fb3c8d574db77d858ab107647f3c16d241b0064",
+        "sha256": "e8d321ebcd0719cf9d0744bf3fb3c8d574db77d858ab107647f3c16d241b0064",
+        "driveId": "1scf-GXqMEjCL_SB57KqFsofn6sMQotCR"
+      },
+      {
+        "id": "HUM-061",
+        "vista": "espalda",
+        "version": "v1-7a1553e3caa95f0c21d763eba52e1a59d757a4f8e8a3decd8fb1f91db6f111a6",
+        "sha256": "7a1553e3caa95f0c21d763eba52e1a59d757a4f8e8a3decd8fb1f91db6f111a6",
+        "driveId": "1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V"
+      },
+      {
+        "id": "HUM-063",
+        "vista": "frontal",
+        "version": "v1-591f70c593d3bdd3f6d578262d50e3dfb216791a93d8eaa9cc8217319a671291",
+        "sha256": "591f70c593d3bdd3f6d578262d50e3dfb216791a93d8eaa9cc8217319a671291",
+        "driveId": "1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L"
+      },
+      {
+        "id": "HUM-063",
+        "vista": "espalda",
+        "version": "v1-e02c4a59640d4c2476fe7b4e9edc2fa60bec0b72cc15cf013825851cf6c4fd20",
+        "sha256": "e02c4a59640d4c2476fe7b4e9edc2fa60bec0b72cc15cf013825851cf6c4fd20",
+        "driveId": "126qdWhODXO_LhlR_ekOGESDOysyfU02e"
+      },
+      {
+        "id": "HUM-064",
+        "vista": "frontal",
+        "version": "v1-2594c6fbf301add4d3b8fcdd072a1911aa1864a60b0ed51b24d4d3e1be9f82b5",
+        "sha256": "2594c6fbf301add4d3b8fcdd072a1911aa1864a60b0ed51b24d4d3e1be9f82b5",
+        "driveId": "18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT"
+      },
+      {
+        "id": "HUM-064",
+        "vista": "espalda",
+        "version": "v1-2c8cfcc8919ea6ba69d00e970cc6ac49d55c9ea362c4405f3f6f12c80dd7fd32",
+        "sha256": "2c8cfcc8919ea6ba69d00e970cc6ac49d55c9ea362c4405f3f6f12c80dd7fd32",
+        "driveId": "1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW"
+      },
+      {
+        "id": "HUM-066",
+        "vista": "frontal",
+        "version": "v1-1c95361d99ee7e8a268b07a216dc6c20b54028655eedd06a82a3b62e7dfd7fcb",
+        "sha256": "1c95361d99ee7e8a268b07a216dc6c20b54028655eedd06a82a3b62e7dfd7fcb",
+        "driveId": "1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F"
+      },
+      {
+        "id": "HUM-066",
+        "vista": "espalda",
+        "version": "v1-4ef1a763c9a05e3e9d70bd5717335737da7080bd2f00e12d891a4a3c1e1e9b93",
+        "sha256": "4ef1a763c9a05e3e9d70bd5717335737da7080bd2f00e12d891a4a3c1e1e9b93",
+        "driveId": "1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj"
+      },
+      {
+        "id": "HUM-067",
+        "vista": "frontal",
+        "version": "v1-4e41f6a9016fe9166b029fbafb8a3996e32061b0e5f18f10f729995e57c0e0f1",
+        "sha256": "4e41f6a9016fe9166b029fbafb8a3996e32061b0e5f18f10f729995e57c0e0f1",
+        "driveId": "1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz"
+      },
+      {
+        "id": "HUM-067",
+        "vista": "espalda",
+        "version": "v1-1696ed491afb89bb8f3783fe80f535fa158fed30b6489b1632bcca39357424a0",
+        "sha256": "1696ed491afb89bb8f3783fe80f535fa158fed30b6489b1632bcca39357424a0",
+        "driveId": "1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK"
+      },
+      {
+        "id": "HUM-068",
+        "vista": "frontal",
+        "version": "v1-733addc6579a8084935178a839a849d7d2eac61c76921b0a51dc684f87e61005",
+        "sha256": "733addc6579a8084935178a839a849d7d2eac61c76921b0a51dc684f87e61005",
+        "driveId": "1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y"
+      },
+      {
+        "id": "HUM-068",
+        "vista": "espalda",
+        "version": "v1-a425e6b0a67ee63049f3e8fa43ff92f6fa1ebed27f905d46ae25ceb14dd2fd44",
+        "sha256": "a425e6b0a67ee63049f3e8fa43ff92f6fa1ebed27f905d46ae25ceb14dd2fd44",
+        "driveId": "1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu"
+      },
+      {
+        "id": "HUM-069",
+        "vista": "frontal",
+        "version": "v1-2948b88deb59afb89fb9e5c1381dd4cd893784e3f4cddcb7ad9a47acc3f4de14",
+        "sha256": "2948b88deb59afb89fb9e5c1381dd4cd893784e3f4cddcb7ad9a47acc3f4de14",
+        "driveId": "1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u"
+      },
+      {
+        "id": "HUM-069",
+        "vista": "espalda",
+        "version": "v1-cca25c831946bc14b0da648ef9c599dc5866faa75fa3bc6f90e773722e56a144",
+        "sha256": "cca25c831946bc14b0da648ef9c599dc5866faa75fa3bc6f90e773722e56a144",
+        "driveId": "19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp"
+      },
+      {
+        "id": "HUM-070",
+        "vista": "frontal",
+        "version": "v1-deacd2292d8de42ae84e0294ac2d7dda445cf537e2538f829ed73f194c2e39c7",
+        "sha256": "deacd2292d8de42ae84e0294ac2d7dda445cf537e2538f829ed73f194c2e39c7",
+        "driveId": "1zeWH69manRtGoTbGF4J0RCJJROzrUS5c"
+      },
+      {
+        "id": "HUM-070",
+        "vista": "espalda",
+        "version": "v1-04ee0aa95ce6a1ef405842982fbb445a82619322c67507149bd88a1fa001ef2a",
+        "sha256": "04ee0aa95ce6a1ef405842982fbb445a82619322c67507149bd88a1fa001ef2a",
+        "driveId": "1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5"
+      },
+      {
+        "id": "HUM-071",
+        "vista": "frontal",
+        "version": "v1-02b29a86655b15dae1c7a5e6b8e889413992801af929d004be83adbb409b8e1b",
+        "sha256": "02b29a86655b15dae1c7a5e6b8e889413992801af929d004be83adbb409b8e1b",
+        "driveId": "1G-py7BWxUL2H0lMq20xwACbozUhcovu8"
+      },
+      {
+        "id": "HUM-071",
+        "vista": "espalda",
+        "version": "v1-d73a876a76207d6db4ea395e6ff7f991533eb225622ffaa3edfb9e133226a85a",
+        "sha256": "d73a876a76207d6db4ea395e6ff7f991533eb225622ffaa3edfb9e133226a85a",
+        "driveId": "1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_"
+      },
+      {
+        "id": "HUM-072",
+        "vista": "frontal",
+        "version": "v1-8b187dda6e3c33e8387ffe60fa4ebc21228c22ff9c4fd57c81cb08fc239c40f0",
+        "sha256": "8b187dda6e3c33e8387ffe60fa4ebc21228c22ff9c4fd57c81cb08fc239c40f0",
+        "driveId": "1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex"
+      },
+      {
+        "id": "HUM-072",
+        "vista": "espalda",
+        "version": "v1-4a1a43cfaf061db158580f798ac698cb13702f8d4551ab0d3fc11cf42233d87c",
+        "sha256": "4a1a43cfaf061db158580f798ac698cb13702f8d4551ab0d3fc11cf42233d87c",
+        "driveId": "1o9wWMsUmJ1P8xFvZA5SA7ALt_Tfc9oFk"
+      },
+      {
+        "id": "HUM-075",
+        "vista": "frontal",
+        "version": "v1-05c38bd76968182a63d83a21c16f541948f44cc68a9cbd3cca5ac90b9578cd87",
+        "sha256": "05c38bd76968182a63d83a21c16f541948f44cc68a9cbd3cca5ac90b9578cd87",
+        "driveId": "1HIlnELoWeCwmsDkworrP5U09MXt26njO"
+      },
+      {
+        "id": "HUM-076",
+        "vista": "frontal",
+        "version": "v1-c63747cf6fabce1a94a69c05d617779351da2faab6c327a9302083bbcb47d6d4",
+        "sha256": "c63747cf6fabce1a94a69c05d617779351da2faab6c327a9302083bbcb47d6d4",
+        "driveId": "1_U8ODB8h-LrCdDt5IrysRMhyTbF3J698"
+      },
+      {
+        "id": "HUM-076",
+        "vista": "espalda",
+        "version": "v1-78507979f0442e07a27aa12d9e42aea790c6cbb833cc6075942e83734b1645fc",
+        "sha256": "78507979f0442e07a27aa12d9e42aea790c6cbb833cc6075942e83734b1645fc",
+        "driveId": "19Tp5ENokgHd9zpivn8-oaxCLeNRYqS2s"
+      },
+      {
+        "id": "HUM-077",
+        "vista": "frontal",
+        "version": "v1-ea13946b17eaebd8843adec0ce568d00941f39422ac6b4e9b58c61f72838ddf1",
+        "sha256": "ea13946b17eaebd8843adec0ce568d00941f39422ac6b4e9b58c61f72838ddf1",
+        "driveId": "1OoWs3kKdRP8caQMIISk8-nSOg2-Jrt7c"
+      },
+      {
+        "id": "HUM-077",
+        "vista": "espalda",
+        "version": "v1-7746750f18a07af72210de5306ada5fc6d964423be2b27ea7c0583cdfad3644b",
+        "sha256": "7746750f18a07af72210de5306ada5fc6d964423be2b27ea7c0583cdfad3644b",
+        "driveId": "1xnVoBrxWJpJ5oqnfJOA-hbU0OEac4WUu"
+      },
+      {
+        "id": "HUM-079",
+        "vista": "frontal",
+        "version": "v1-bf18da469976633a1942602be1dea9fa73ed1a002ac9edb20c25ed70f8576d28",
+        "sha256": "bf18da469976633a1942602be1dea9fa73ed1a002ac9edb20c25ed70f8576d28",
+        "driveId": "1A3WAIBiLX6dhAxDTQS52C9Winm7YKIHN"
+      },
+      {
+        "id": "HUM-079",
+        "vista": "espalda",
+        "version": "v1-7b5bffb8fc361ca662321e5666b9c10026fda134ecf34c4e6f682a8635accc89",
+        "sha256": "7b5bffb8fc361ca662321e5666b9c10026fda134ecf34c4e6f682a8635accc89",
+        "driveId": "1vIhDYM0v4uzvbmpNQK6UXzktB4ZEMyg7"
+      },
+      {
+        "id": "HUM-080",
+        "vista": "frontal",
+        "version": "v1-8e5fcc270e6cfe1c808cabac2c1b0e60f3fd96026e108befdf2b6e9aed99baa5",
+        "sha256": "8e5fcc270e6cfe1c808cabac2c1b0e60f3fd96026e108befdf2b6e9aed99baa5",
+        "driveId": "1ugqD5d9UmTU8aXvdsvUWALELPGqthljw"
+      },
+      {
+        "id": "HUM-080",
+        "vista": "espalda",
+        "version": "v1-ff349430411482d4ebbeceaf5190752e976b0b81e10704ae96f65503ac90be80",
+        "sha256": "ff349430411482d4ebbeceaf5190752e976b0b81e10704ae96f65503ac90be80",
+        "driveId": "1AWCzX234WxCo0Jy-zU2CLLp-V_ZxMfz_"
+      },
+      {
+        "id": "HUM-082",
+        "vista": "frontal",
+        "version": "v1-b7e2a5b2e0f71c0849ec9628b221fd9bb2aa7d4615a2cbcdc65b39918706cacb",
+        "sha256": "b7e2a5b2e0f71c0849ec9628b221fd9bb2aa7d4615a2cbcdc65b39918706cacb",
+        "driveId": "1qLu2pFOUUlZ69PqmkBDwDmFVhvlrqg78"
+      },
+      {
+        "id": "HUM-082",
+        "vista": "espalda",
+        "version": "v1-0da4c5ddf49147455729672cc09b16ed90c97494c628daa9d00c21774948b81c",
+        "sha256": "0da4c5ddf49147455729672cc09b16ed90c97494c628daa9d00c21774948b81c",
+        "driveId": "1ZwkYo4chb0GJyD-1di7JAkbNVx5bB5bE"
+      },
+      {
+        "id": "HUM-084",
+        "vista": "frontal",
+        "version": "v1-4a1d04a12ba21af82c87fb178a920c6d195a0afd1ce5acda2ab5ab04ada5f49b",
+        "sha256": "4a1d04a12ba21af82c87fb178a920c6d195a0afd1ce5acda2ab5ab04ada5f49b",
+        "driveId": "1BnJJ0ccXNTcPZY0rH6QX7gpQ97Xv5-U7"
+      },
+      {
+        "id": "HUM-084",
+        "vista": "espalda",
+        "version": "v1-fa76b7884d19db19c477bebb2a20c215ad9c3cacc380ae010986f8c8590b5314",
+        "sha256": "fa76b7884d19db19c477bebb2a20c215ad9c3cacc380ae010986f8c8590b5314",
+        "driveId": "1Z3dHbpV1_JPttwYGIXrNOiA5VCLIIKl4"
+      },
+      {
+        "id": "HUM-086",
+        "vista": "frontal",
+        "version": "v1-e658e043df6dff30bc00af6defbb2376cd3b96d4e71ea71ae9597104e8e780a7",
+        "sha256": "e658e043df6dff30bc00af6defbb2376cd3b96d4e71ea71ae9597104e8e780a7",
+        "driveId": "1bBX7yiMsIG6kVjgtBHEIR6_EPIYQyhgG"
+      },
+      {
+        "id": "HUM-086",
+        "vista": "espalda",
+        "version": "v1-85bd047e4b41e5e312368e99951beed734465eda9fdcc6d739e20c10fba35fe0",
+        "sha256": "85bd047e4b41e5e312368e99951beed734465eda9fdcc6d739e20c10fba35fe0",
+        "driveId": "13tusg0cxdXCCelRGGSjiBfh4rgfsGCAq"
+      },
+      {
+        "id": "HUM-087",
+        "vista": "frontal",
+        "version": "v1-7680261d807d383acb81cf5009efd44227b353e8d964af3bf1ef5dab932f1b2c",
+        "sha256": "7680261d807d383acb81cf5009efd44227b353e8d964af3bf1ef5dab932f1b2c",
+        "driveId": "1K9EBkja5wFcTotqhiwEzZt06Pu20tddJ"
+      },
+      {
+        "id": "HUM-087",
+        "vista": "espalda",
+        "version": "v1-8a244ef028e21fd58d791c6540902294d8c87ab5c8e34da80f8702b8fd9c731f",
+        "sha256": "8a244ef028e21fd58d791c6540902294d8c87ab5c8e34da80f8702b8fd9c731f",
+        "driveId": "1p92YXMBCuGukkjN4IhsKR0GfFeSCIOGG"
+      },
+      {
+        "id": "HUM-088",
+        "vista": "frontal",
+        "version": "v1-33e4c3fa820d856f3daec3f328db99f03624a794faa5462974c51825f9924697",
+        "sha256": "33e4c3fa820d856f3daec3f328db99f03624a794faa5462974c51825f9924697",
+        "driveId": "1KSmvEgKyb2mufASSs3cfUMjCe8kO5W7k"
+      },
+      {
+        "id": "HUM-088",
+        "vista": "espalda",
+        "version": "v1-bc3260b551416ebf6017dd62aa7de30c52bafc91fe7eb1ea35f0a6cd783c6793",
+        "sha256": "bc3260b551416ebf6017dd62aa7de30c52bafc91fe7eb1ea35f0a6cd783c6793",
+        "driveId": "1qaBEvnRGT1dOzRH6RmnVOPDzTPJWGQg7"
+      },
+      {
+        "id": "HUM-089",
+        "vista": "frontal",
+        "version": "v1-a2986bbbb7ba6a406f545b523706fe9a7f267758eef3321f03d5015b756706a5",
+        "sha256": "a2986bbbb7ba6a406f545b523706fe9a7f267758eef3321f03d5015b756706a5",
+        "driveId": "1ocm156ut175u7E5S5rW2_eQLwkf-ICPQ"
+      },
+      {
+        "id": "HUM-089",
+        "vista": "espalda",
+        "version": "v1-409802300731259170a373190caf855b347b1f30479a67ef9f63c40f1e7a7a04",
+        "sha256": "409802300731259170a373190caf855b347b1f30479a67ef9f63c40f1e7a7a04",
+        "driveId": "1wJN4vkf58E3E93_o9E4OXZ300e9V9a-q"
+      },
+      {
+        "id": "HUM-090",
+        "vista": "espalda",
+        "version": "v1-343d9a1222623aa9f3e1f1738c1f4adb95efcc80f0cba329e9bf584d04273aea",
+        "sha256": "343d9a1222623aa9f3e1f1738c1f4adb95efcc80f0cba329e9bf584d04273aea",
+        "driveId": "1WHecXKA2kyFjk7AQfWkuETwvHT57hkzp"
+      },
+      {
+        "id": "NIN-055",
+        "vista": "frontal",
+        "version": "v1-73926b8234ee88d0ce1d0378693ff6a98502e64ddbec5e6b0383deed626a8c70",
+        "sha256": "73926b8234ee88d0ce1d0378693ff6a98502e64ddbec5e6b0383deed626a8c70",
+        "driveId": "1JNIjSGszBsa430Ojozo99qq4U_hv7KRB"
+      },
+      {
+        "id": "NIN-055",
+        "vista": "espalda",
+        "version": "v1-06293a5c3346a465644b5a7c46a88779aa508af72f098216a073c4f6aefa620f",
+        "sha256": "06293a5c3346a465644b5a7c46a88779aa508af72f098216a073c4f6aefa620f",
+        "driveId": "1WmTrZR51DOp9xSn48Z8B5gWiowiCN3iS"
+      },
+      {
+        "id": "GIG-004",
+        "vista": "frontal",
+        "version": "v1-920f7f419b26345def02d49b8da7e8b901b861261dbe1205b48cdc6587ce4d66",
+        "sha256": "920f7f419b26345def02d49b8da7e8b901b861261dbe1205b48cdc6587ce4d66",
+        "driveId": "1SYhGMaFZ4RyV0yHGAfjedvXLg9ccBFnx"
+      },
+      {
+        "id": "GIG-004",
+        "vista": "espalda",
+        "version": "v1-43a72bf9516c9fbccc4c7a59eb4e96ba8b98b5671f8bcdc0fae84b0904cb1cf6",
+        "sha256": "43a72bf9516c9fbccc4c7a59eb4e96ba8b98b5671f8bcdc0fae84b0904cb1cf6",
+        "driveId": "1V1lMLvcPyrQMiTkjR3NIl_RNMY-puPrW"
+      },
+      {
+        "id": "GIG-005",
+        "vista": "frontal",
+        "version": "v1-d074a1875e743cca42b468a1c323f4c9760ade1a8cb8d27d6a4dbe74ae978932",
+        "sha256": "d074a1875e743cca42b468a1c323f4c9760ade1a8cb8d27d6a4dbe74ae978932",
+        "driveId": "12RlP6uWCNCrj3CKZ1zqklC1hlPyaIZxz"
+      },
+      {
+        "id": "GIG-005",
+        "vista": "espalda",
+        "version": "v1-6e1dc44680f47b504e62cf63cd06f3332fde0ba91700f708336cb67e0a07af21",
+        "sha256": "6e1dc44680f47b504e62cf63cd06f3332fde0ba91700f708336cb67e0a07af21",
+        "driveId": "1v8JRbiYbegEuSDwngIaKgtqtxeC7pnD6"
+      },
+      {
+        "id": "GIG-006",
+        "vista": "frontal",
+        "version": "v1-42f6e33d59a9d2e2d8eba0d301669873dfe3a5c381e065e4f0d7afb365176cd9",
+        "sha256": "42f6e33d59a9d2e2d8eba0d301669873dfe3a5c381e065e4f0d7afb365176cd9",
+        "driveId": "1ore4avTYwPYqjsqKquds0aQMH0MpMFN_"
+      },
+      {
+        "id": "GIG-006",
+        "vista": "espalda",
+        "version": "v1-480fb1c07dabe57b27603ee75bf9d884b2f707b7c1063335706790543c29abec",
+        "sha256": "480fb1c07dabe57b27603ee75bf9d884b2f707b7c1063335706790543c29abec",
+        "driveId": "1m5WUg5SvQI4KKDpd4wCvke6IGEqD-Hwt"
+      },
+      {
+        "id": "TET-001",
+        "vista": "frontal",
+        "version": "v1-17499e9ce3ff082150a994b2182e1be234be7194d24f52c9877f144a6c85b22a",
+        "sha256": "17499e9ce3ff082150a994b2182e1be234be7194d24f52c9877f144a6c85b22a",
+        "driveId": "1-dx3E84o_R272JGMhCR2-6SgA_bdJ8oo"
+      },
+      {
+        "id": "TET-001",
+        "vista": "espalda",
+        "version": "v1-121a8ac17a794e2ac5f35841bac853fff9beb9b65ddfdf8b0f53c1725ae4d532",
+        "sha256": "121a8ac17a794e2ac5f35841bac853fff9beb9b65ddfdf8b0f53c1725ae4d532",
+        "driveId": "1dgPTaHY1L1d084kzofgR-PfbOqiTOxBP"
+      },
+      {
+        "id": "CIN-001",
+        "vista": "frontal",
+        "version": "v1-cec3ed967b1628f32d32c51a8888bc887d364f3e5d2f7482f296af29c6504029",
+        "sha256": "cec3ed967b1628f32d32c51a8888bc887d364f3e5d2f7482f296af29c6504029",
+        "driveId": "11QxrAhoWJqTfYKiedSjM6RS63E3OqbkT"
+      },
+      {
+        "id": "CIN-001",
+        "vista": "espalda",
+        "version": "v1-f9b89761c1551c7adaf9e5cd2a6d32e2fb59d746a196eee56e414d3b818972f3",
+        "sha256": "f9b89761c1551c7adaf9e5cd2a6d32e2fb59d746a196eee56e414d3b818972f3",
+        "driveId": "1AQqGe1CTx0negLMUt3jTQk9ID5iFsG8c"
+      },
+      {
+        "id": "AGR-001",
+        "vista": "frontal",
+        "version": "v1-be8330d2b4eadad27b05187be567b1e49a890bf810c4530f07d4287abc252e1e",
+        "sha256": "be8330d2b4eadad27b05187be567b1e49a890bf810c4530f07d4287abc252e1e",
+        "driveId": "1kdpVMvhjab1xYDaN7cUKAX5Jho2CHOwS"
+      },
+      {
+        "id": "AGR-001",
+        "vista": "espalda",
+        "version": "v1-cd87a61d38ea0996148fc19cb768bd6b72f3730e4da6985b0a9ed019ec143917",
+        "sha256": "cd87a61d38ea0996148fc19cb768bd6b72f3730e4da6985b0a9ed019ec143917",
+        "driveId": "1N9_jOOZe3B-R2NcxvypSaASSRQgpf7os"
+      },
+      {
+        "id": "ARI-001",
+        "vista": "frontal",
+        "version": "v1-49d82fdfc2261c8f9c458086e49c43264efbfd63c7c37206224324ed6f77db30",
+        "sha256": "49d82fdfc2261c8f9c458086e49c43264efbfd63c7c37206224324ed6f77db30",
+        "driveId": "1x5iYfXNQw-pz-eOW2Nd3qodG3n7JsALG"
+      },
+      {
+        "id": "ARI-001",
+        "vista": "espalda",
+        "version": "v1-8eb54437aac5ee9060dc00b8e32491bf2778a79b1f0b87cfebdb9ba20728114f",
+        "sha256": "8eb54437aac5ee9060dc00b8e32491bf2778a79b1f0b87cfebdb9ba20728114f",
+        "driveId": "14ZM-WQt2-QvMKLgj7FAJM7hE_XHLGAAk"
+      }
+    ],
+    "bloqueados": [
+      {
+        "id": "HUM-054",
+        "vista": "frontal",
+        "sha256": "580d92cfd655fe5e6a2f88a6bbad4904b17acf1073970d6ff093ecf2339336a2",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "driveIdCopia": "1UZ9qfOdUYh8oPbkhTp7yqme5uvmoTOkK"
+      },
+      {
+        "id": "HUM-054",
+        "vista": "espalda",
+        "sha256": "485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "driveIdCopia": "1-pF-pkdlFSZVkkVGLebfW08XIPgtgrYL"
+      },
+      {
+        "id": "HUM-055",
+        "vista": "frontal",
+        "sha256": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "revision_historica"
+        ],
+        "driveIdCopia": "14t09T-yzs_-LQPEZ10NAwdYFpdjx65Ft"
+      },
+      {
+        "id": "HUM-055",
+        "vista": "espalda",
+        "sha256": "eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "evidencia_local"
+        ],
+        "driveIdCopia": "1iIZhdO9ng6tStA1Mi9GpUY3g0COjJjYP"
+      },
+      {
+        "id": "HUM-057",
+        "vista": "frontal",
+        "sha256": "98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "driveIdCopia": "1w6kaUU32Og1XTsMMjompjTW_A6inLZvl"
+      },
+      {
+        "id": "HUM-057",
+        "vista": "espalda",
+        "sha256": "885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "driveIdCopia": "1mWa1PuUBuno3NaXfqDnfSyF4-UE2OUDc"
+      },
+      {
+        "id": "HUM-058",
+        "vista": "frontal",
+        "sha256": "ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "driveIdCopia": "16P6dPrbViMl4KcaA6GQ_oE7gdnvyQwMh"
+      },
+      {
+        "id": "HUM-058",
+        "vista": "espalda",
+        "sha256": "ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "driveIdCopia": "1jeIPPcbUCBokiSb55kf4G4v8f1UkAZoK"
+      },
+      {
+        "id": "HUM-059",
+        "vista": "frontal",
+        "sha256": "81a06c4534878a37add513df18cb634c28fa7aafa8478855f49cbacd58e01c48",
+        "categorias": [
+          "margenes"
+        ],
+        "driveIdCopia": "1pNfErcb3RXAXKVSR7_xr4sPQ39hG-PLr"
+      },
+      {
+        "id": "HUM-062",
+        "vista": "frontal",
+        "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "driveIdCopia": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v"
+      },
+      {
+        "id": "HUM-062",
+        "vista": "espalda",
+        "sha256": "f80cfc7ce2146b57011ba8e37add2c8d4ab9672a5ea05d8b3023506a61f79da5",
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "evidencia_local"
+        ],
+        "driveIdCopia": "18pYoZxA3VG_7cJOwkong1ZlhTIV5yub2"
+      },
+      {
+        "id": "HUM-065",
+        "vista": "frontal",
+        "sha256": "1554013a547619d0e37f6cc9e59112cbd92268da7997ea0caef7cf68fa63c6bf",
+        "categorias": [
+          "margenes"
+        ],
+        "driveIdCopia": "17B4i4Ff7CT7EH0VTFCvET00qdht5Iz96"
+      },
+      {
+        "id": "HUM-065",
+        "vista": "espalda",
+        "sha256": "80d11afb7a5f3a5c3f7d14efff6e4c056cf34e9e036683afa02006273c61e7fa",
+        "categorias": [
+          "margenes"
+        ],
+        "driveIdCopia": "1R7gm5O0yLn9q6hBuLiajdz8fUI7vN42y"
+      },
+      {
+        "id": "HUM-073",
+        "vista": "frontal",
+        "sha256": "0a1cbdcd53f4fe6adce26688798792fc94fb2186a50004e876ab681a861e464b",
+        "categorias": [
+          "opacidad"
+        ],
+        "driveIdCopia": "1g_QYuj1-ap0o9bE0P0QuAxw8rHyDa6ax"
+      },
+      {
+        "id": "HUM-073",
+        "vista": "espalda",
+        "sha256": "060fccca72c3d88d3d9aebe15dc88d20c2fcda70565f7c1e113c9df453f33d22",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "1WRDipbyoOBx7XwKZuoSksquRpqQ9QmNC"
+      },
+      {
+        "id": "HUM-074",
+        "vista": "frontal",
+        "sha256": "f28f4615a28ff414ce7b2494392dfc12e08a8e2bbb5bfbd1b441bd14c4c6875e",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "1FzE2pG7L_jVYfNurSpl9Muf24y5Oo_yp"
+      },
+      {
+        "id": "HUM-074",
+        "vista": "espalda",
+        "sha256": "92eb75859e84bdeadfcf90ea8f9990cce98d8ac423a467f03dfe4d3be58cd7e3",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "11ofNOno4pFl8g7mGUOQGUuKjF-U_1I7J"
+      },
+      {
+        "id": "HUM-075",
+        "vista": "espalda",
+        "sha256": "62bdcd4304410d8b62664bb663296617e63859a9ab058016b2193748adb9aea2",
+        "categorias": [
+          "margenes"
+        ],
+        "driveIdCopia": "1lg0H44R-O4pzUP9TNMp073Dg0JAOTM8t"
+      },
+      {
+        "id": "HUM-078",
+        "vista": "frontal",
+        "sha256": "23697b8825a931454ed90a43fcf2b2f3732c6eacfffc88e4fbb7eadac4967613",
+        "categorias": [
+          "opacidad"
+        ],
+        "driveIdCopia": "1EoAS3TYt_c2niBD0ToUhb1xT60I4u7H9"
+      },
+      {
+        "id": "HUM-078",
+        "vista": "espalda",
+        "sha256": "8cf99f90bd146f5966c6c0dcda8d3a10d3234218df783978fa765a419a02f325",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "1UFPFtJNeYcxgf1_4Z4I1rE88yep_jt7T"
+      },
+      {
+        "id": "HUM-081",
+        "vista": "frontal",
+        "sha256": "b78abec83e2cc64ad44d90df0cfd9992de882a5f0f9964f42cae629e714c7a66",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "1hIOp8FTfTs072BQzKkVcR5sHLlveas8w"
+      },
+      {
+        "id": "HUM-081",
+        "vista": "espalda",
+        "sha256": "2b3dbdfc60fcb5efb90eacdc5f5bf92e18ef08b0130ee014b97444636f10f7bf",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "15qR2S8_Yt2U_p-dwZWfZYCoFpUQk4dzy"
+      },
+      {
+        "id": "HUM-083",
+        "vista": "frontal",
+        "sha256": "ff7c1606a81fa573766b12476778817d9d2ee034fe801c4fba7cab1f9c2847c0",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "1FH5DddGtv2iED2LJtCfnzdzr-0IxoHmw"
+      },
+      {
+        "id": "HUM-083",
+        "vista": "espalda",
+        "sha256": "a626fb86671f4f2b90441682de4f2e990fba52034ff7ef2bfbf73e740dd79883",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "1yX6EMWs2OWYd1Jxz1rKC5_xs2lobir55"
+      },
+      {
+        "id": "HUM-085",
+        "vista": "frontal",
+        "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "categorias": [
+          "opacidad"
+        ],
+        "driveIdCopia": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD"
+      },
+      {
+        "id": "HUM-085",
+        "vista": "espalda",
+        "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "categorias": [
+          "opacidad"
+        ],
+        "driveIdCopia": "117fPvmFPySMKARcfMGam5RhFbHnda7hj"
+      },
+      {
+        "id": "HUM-090",
+        "vista": "frontal",
+        "sha256": "fae8de06cd410493b818f9bad6577865541b1ae50c0a23d085cd0e90096bbe79",
+        "categorias": [
+          "margenes"
+        ],
+        "driveIdCopia": "1f-_cOJvWKBbutPsspcwhlhD5I3Ex1bXk"
+      },
+      {
+        "id": "NIN-056",
+        "vista": "frontal",
+        "sha256": "660f2aeac6300b512baa86fbc26810de7ee40038e2d4ee30580d7c589150745f",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "1ZAHW0Y1zBAfn6fH06pGDdH5kBgl63juq"
+      },
+      {
+        "id": "NIN-056",
+        "vista": "espalda",
+        "sha256": "ab5a64a999101894dc35a63473039e227348f44db568f94758722d35fb90e71c",
+        "categorias": [
+          "opacidad",
+          "margenes",
+          "residuos"
+        ],
+        "driveIdCopia": "1Th9CE8_1QTLFt9lTMtMquEs_9X_wOgk-"
+      },
+      {
+        "id": "HAR-001",
+        "vista": "frontal",
+        "sha256": "56fcdc9b12c806eebbc847450115ecfee8c28128c22ff87a91e21ea28ea8dd6f",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "1tnRYJD0PHpk1z2tdTPYxXNs6CzqS3rTk"
+      },
+      {
+        "id": "HAR-001",
+        "vista": "espalda",
+        "sha256": "f01a2f81ad6b92d54b78742fd528f71935a10820a26500175c126294422d60d5",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "1z2fv_ZFIIzv2GtvGo83QXJPL5o-1aQju"
+      },
+      {
+        "id": "CTP-001",
+        "vista": "frontal",
+        "sha256": "e075e97540c1a07c7f69d4726c35f8ed0fd83bc27fc9527311c46aa0c6d04767",
+        "categorias": [
+          "opacidad"
+        ],
+        "driveIdCopia": "1tQvh7WTXyIXwG4Rti7w6ycDVQnKE6K-J"
+      },
+      {
+        "id": "CTP-001",
+        "vista": "espalda",
+        "sha256": "6bc7d7a744a5f4e55847ae1048410a85a9cabbfff65fe9c067f97727df81f510",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "driveIdCopia": "1PiJxUj1k5iSk9AH4YbdUfb2aE52n2clU"
+      }
+    ],
+    "protocolo": [
+      "Registrar ID personaje y vista, origen y revisión sin sobrescribir originales.",
+      "Descargar PNG real y calcular SHA-256, tamaño, dimensiones, alpha y límites; inspeccionar identidad, vista y cuerpo completo.",
+      "Crear copia independiente con ID, vista y SHA-256 completo en nombre; verificar hash y tamaño.",
+      "Si hay observaciones, bloquear aprobación y documentar corrección; no asignar versión.",
+      "Si conforme, fijar v1-SHA256 para primera versión y referenciar copia verificada; sustituciones requieren revisión explícita, nueva copia y hash, conservar historial.",
+      "Usar SHA vigente del registro para escrituras, releer commit y comprobar integridad.",
+      "No activar consumidor ni publicar sin fase autorizada."
+    ],
+    "limitaciones": [
+      "Control declarativo; no garantiza inmutabilidad absoluta en Drive ni aplicación por el motor.",
+      "Conciliación de registro existente, sin nuevas descargas ni inspecciones visuales.",
+      "Los sprites fuera del alcance prioritario no quedan certificados."
+    ]
   }
 }
