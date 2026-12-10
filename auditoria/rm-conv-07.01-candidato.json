@@ -461,5 +461,27 @@
       }
     ],
     "publicacion": false
+  },
+  "auditoriaRMCONV07021101": {
+    "originalSHA256": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
+    "bytes": 669322,
+    "dimensiones": [
+      931,
+      886
+    ],
+    "blob": "f54e1a7c099517aaf1d9dfcadd9fea5a9ea5b82c",
+    "ruta": "sprites/Humano_Domador_frontal.png",
+    "commitRespaldo": "9e899a427cbc5eea3476b73851c1ce0c32829ff3",
+    "commitDiagnostico": "5786b671f4d16dba5bbfd8a293c258b912e98119",
+    "runs": [
+      {
+        "id": 48659586305,
+        "name": "RM-CONV Chromium regresion",
+        "status": "in_progress"
+      }
+    ],
+    "validacionChromium": false,
+    "aprobacionCandidato": false,
+    "publicacion": false
   }
 }
