@@ -1,12 +1,12 @@
 [
   {
     "name": "Humano",
-    "w": 30,
+    "w": 26,
     "items": [
       {
         "key": "Humano_Cosecha",
         "name": "Agricultor",
-        "w": 30,
+        "w": 4.198152812762385,
         "t": "Común",
         "id": "HUM-001",
         "attributes": [
@@ -56,8 +56,8 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 30,
-          "global": 9,
+          "interna": 4.198152812762385,
+          "global": 1.09151973131822,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -72,7 +72,7 @@
       {
         "key": "Humano_Pastor",
         "name": "Pastor",
-        "w": 25,
+        "w": 4.198152812762385,
         "t": "Común",
         "id": "HUM-002",
         "attributes": [
@@ -121,8 +121,8 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 25,
-          "global": 7.5,
+          "interna": 4.198152812762385,
+          "global": 1.09151973131822,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -137,7 +137,7 @@
       {
         "key": "Humano_Pescador",
         "name": "Pescador",
-        "w": 20,
+        "w": 4.198152812762385,
         "t": "Común",
         "id": "HUM-003",
         "attributes": [
@@ -187,8 +187,8 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 20,
-          "global": 6,
+          "interna": 4.198152812762385,
+          "global": 1.09151973131822,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -203,7 +203,7 @@
       {
         "key": "Humano_Viajero",
         "name": "Viajero",
-        "w": 0,
+        "w": 4.198152812762385,
         "t": "Común",
         "id": "HUM-004",
         "attributes": [
@@ -242,7 +242,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Viajero",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -252,9 +252,9 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 4.198152812762385,
+          "global": 1.09151973131822,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -268,7 +268,7 @@
       {
         "key": "Humano_Mensajero",
         "name": "Mensajero",
-        "w": 0,
+        "w": 4.198152812762385,
         "t": "Común",
         "id": "HUM-005",
         "attributes": [
@@ -307,7 +307,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Mensajero",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -317,9 +317,9 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 4.198152812762385,
+          "global": 1.09151973131822,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -333,7 +333,7 @@
       {
         "key": "Humano_Espada",
         "name": "Guerrero",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "id": "HUM-006",
         "attributes": [
@@ -375,7 +375,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Guerrero",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -385,9 +385,9 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -401,7 +401,7 @@
       {
         "key": "Humano_Lanza",
         "name": "Cazador de la Lanza",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "id": "HUM-007",
         "attributes": [
@@ -442,7 +442,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Cazador",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -452,9 +452,9 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -468,7 +468,7 @@
       {
         "key": "Humano_Arco",
         "name": "Cazador del Arco",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "id": "HUM-008",
         "attributes": [
@@ -511,7 +511,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Cazador",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -521,9 +521,9 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -537,7 +537,7 @@
       {
         "key": "Humano_Comerciante",
         "name": "Comerciante",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "id": "HUM-009",
         "attributes": [
@@ -576,7 +576,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Comerciante",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -586,9 +586,9 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -602,7 +602,7 @@
       {
         "key": "Humano_Musico",
         "name": "Músico",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "id": "HUM-010",
         "attributes": [
@@ -641,7 +641,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Músico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -651,9 +651,9 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -667,7 +667,7 @@
       {
         "key": "Humano_Herrero",
         "name": "Herrero",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "id": "HUM-011",
         "attributes": [
@@ -707,7 +707,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Herrero",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -717,9 +717,9 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -733,7 +733,7 @@
       {
         "key": "Humano_Luchador",
         "name": "Luchador",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "id": "HUM-012",
         "attributes": [
@@ -773,7 +773,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Luchador",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -783,9 +783,9 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -799,7 +799,7 @@
       {
         "key": "Humano_Ladron",
         "name": "Ladrón",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "id": "HUM-013",
         "attributes": [
@@ -841,7 +841,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Ladrón",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -851,9 +851,9 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -867,7 +867,7 @@
       {
         "key": "Humano_Atleta",
         "name": "Atleta",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "id": "HUM-014",
         "attributes": [
@@ -907,7 +907,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Atleta",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -917,9 +917,9 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -933,7 +933,7 @@
       {
         "key": "Humano_Pirata",
         "name": "Pirata",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "id": "HUM-015",
         "attributes": [
@@ -975,7 +975,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Pirata",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -985,9 +985,9 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -1001,7 +1001,7 @@
       {
         "key": "Humano_Sacerdote",
         "name": "Sacerdote",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "id": "HUM-016",
         "attributes": [
@@ -1040,7 +1040,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Sacerdote",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -1050,9 +1050,9 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -1066,7 +1066,7 @@
       {
         "key": "Humano_Hoplita",
         "name": "Hoplita",
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
         "id": "HUM-017",
         "attributes": [
@@ -1108,7 +1108,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Hoplita",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -1118,9 +1118,9 @@
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -1134,7 +1134,7 @@
       {
         "key": "Humano_Tridente",
         "name": "Guerrero del Tridente",
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
         "id": "HUM-018",
         "attributes": [
@@ -1176,7 +1176,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Guerrero del Tridente",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -1186,9 +1186,9 @@
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -1202,7 +1202,7 @@
       {
         "key": "Humano_Jinete_Caballo",
         "name": "Jinete",
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
         "id": "HUM-019",
         "attributes": [
@@ -1242,7 +1242,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Jinete de Caballo",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -1252,9 +1252,9 @@
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -1268,7 +1268,7 @@
       {
         "key": "Humano_Medico",
         "name": "Médico",
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
         "id": "HUM-020",
         "attributes": [
@@ -1307,7 +1307,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Médico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -1317,9 +1317,9 @@
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -1333,7 +1333,7 @@
       {
         "key": "Humano_Asesino",
         "name": "Asesino",
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
         "id": "HUM-021",
         "attributes": [
@@ -1376,7 +1376,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Asesino",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -1386,9 +1386,9 @@
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -1402,7 +1402,7 @@
       {
         "key": "Humano_Oniromante",
         "name": "Oniromante",
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "id": "HUM-022",
         "attributes": [
@@ -1446,7 +1446,7 @@
         ],
         "subraza": "Humano",
         "ocupacion": "Oniromante",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -1456,9 +1456,9 @@
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -1472,7 +1472,7 @@
       {
         "key": "Humano_Jinete_Toro",
         "name": "Jinete del toro",
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "id": "HUM-023",
         "attributes": [
@@ -1513,7 +1513,7 @@
         ],
         "subraza": "Semidiós",
         "ocupacion": "Jinete de Toro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Humano",
         "sprites": {
@@ -1523,9 +1523,9 @@
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -1539,7 +1539,7 @@
       {
         "key": "Humano_Heraclida",
         "name": "Heráclida",
-        "w": 2,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "id": "HUM-024",
         "attributes": [
@@ -1597,8 +1597,8 @@
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
-          "interna": 2,
-          "global": 0.6,
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -1613,7 +1613,7 @@
       {
         "key": "Humano_Heroe",
         "name": "Héroe",
-        "w": 2,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "id": "HUM-025",
         "attributes": [
@@ -1666,8 +1666,8 @@
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
-          "interna": 2,
-          "global": 0.6,
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -1682,7 +1682,7 @@
       {
         "key": "Humano_Boreada",
         "name": "Boréada",
-        "w": 1,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "id": "HUM-026",
         "attributes": [
@@ -1752,8 +1752,8 @@
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
-          "interna": 1,
-          "global": 0.3,
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -1813,8 +1813,8 @@
         "description": "Noble de las ciudades griegas, formado entre los deberes de su linaje y las disputas de poder.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 8,
-          "global": 2.4,
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -1827,7 +1827,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 8,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "reencarnacionInicial": true,
         "key": "HUM-027"
@@ -1883,9 +1883,9 @@
         "description": "Veterano que dirige a sus tropas mediante disciplina y conocimiento del campo de batalla.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -1897,9 +1897,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-028"
       },
       {
@@ -1953,9 +1953,9 @@
         "description": "Estratega al frente de ejércitos, capaz de inspirar valor y organizar campañas.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -1967,9 +1967,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-029"
       },
       {
@@ -2020,9 +2020,9 @@
         "description": "Soberano que gobierna mediante la prudencia, la experiencia y el consejo.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -2034,9 +2034,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-030"
       },
       {
@@ -2087,9 +2087,9 @@
         "description": "Poeta itinerante que conserva las hazañas de héroes y dioses mediante sus cantos.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -2101,9 +2101,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-031"
       },
       {
@@ -2162,8 +2162,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 2,
-          "global": 0.6,
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -2176,7 +2176,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 2,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "reencarnacionInicial": true,
         "key": "HUM-032"
@@ -2232,9 +2232,9 @@
         "description": "Combatiente que confía en los golpes poderosos de su hacha.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -2246,9 +2246,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-033"
       },
       {
@@ -2300,9 +2300,9 @@
         "description": "Guerrero que adopta la ferocidad de las bestias como estilo de lucha.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -2314,9 +2314,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-034"
       },
       {
@@ -2376,8 +2376,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 2,
-          "global": 0.6,
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -2390,7 +2390,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 2,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "reencarnacionInicial": true,
         "key": "HUM-035"
@@ -2446,9 +2446,9 @@
         "description": "Combatiente asociado a la tradición guerrera de los mirmidones.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -2460,9 +2460,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-036"
       },
       {
@@ -2516,9 +2516,9 @@
         "description": "Guerrero de tradición tesalia, heredero de las leyendas de los lápitas.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -2530,9 +2530,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-037"
       },
       {
@@ -2586,9 +2586,9 @@
         "description": "Mortal que persigue la gloria mediante sus propias hazañas.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -2600,9 +2600,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-038"
       },
       {
@@ -2667,9 +2667,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -2681,9 +2681,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-039"
       },
       {
@@ -2744,9 +2744,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -2758,9 +2758,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-040"
       },
       {
@@ -2823,9 +2823,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -2837,9 +2837,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-041"
       },
       {
@@ -2899,9 +2899,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -2913,9 +2913,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-042"
       },
       {
@@ -2985,8 +2985,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 1,
-          "global": 0.3,
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -2999,7 +2999,7 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 1,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "reencarnacionInicial": true,
         "key": "HUM-043"
@@ -3064,8 +3064,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 1,
-          "global": 0.3,
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -3078,7 +3078,7 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 1,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "reencarnacionInicial": true,
         "key": "HUM-044"
@@ -3139,8 +3139,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 5,
-          "global": 1.5,
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -3153,7 +3153,7 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 5,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "reencarnacionInicial": true,
         "key": "HUM-045"
@@ -3214,9 +3214,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -3228,9 +3228,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-046"
       },
       {
@@ -3293,9 +3293,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -3307,9 +3307,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "HUM-047"
       },
       {
@@ -3372,8 +3372,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 1,
-          "global": 0.3,
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -3386,7 +3386,7 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 1,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "reencarnacionInicial": true,
         "key": "HUM-049"
@@ -3413,10 +3413,10 @@
         "rareza": "Poco común",
         "total": 90,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humano_Canibal",
         "name": "Caníbal",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "attributes": [
           10,
@@ -3443,7 +3443,12 @@
           "espalda": "1ywgyN0-limSkvF8Buqb3Y4sKjWd0WFqg"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-051",
@@ -3467,10 +3472,10 @@
         "rareza": "Raro",
         "total": 107,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humano_Minotauro",
         "name": "Minotauro",
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
         "attributes": [
           13,
@@ -3497,7 +3502,12 @@
           "espalda": "1qa9olojfqbH23kZfYeF-z4MJZQ0PCjS7"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-052",
@@ -3554,7 +3564,12 @@
           "espalda": "1O_xN_6BswbDKts2kpB63eTnuwxdqXs8_"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-053",
@@ -3611,7 +3626,12 @@
           "espalda": "16BapaD7B2aX5Sc5UEumYohUSRtxeekgl"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-054",
@@ -3665,7 +3685,12 @@
           "espalda": "1PBbEA9Tmh1sUBOy19GbT1YGQPzeWtHbe"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-055",
@@ -3689,10 +3714,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humano_Domador",
         "name": "Domador",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "attributes": [
           7,
@@ -3719,7 +3744,12 @@
           "espalda": "1Jk0kQUgepJlDfbarzJyVKrQgf7vlPq2D"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-056",
@@ -3743,10 +3773,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humano_Sacerdote_Eleusino",
         "name": "Sacerdote Eleusino",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "attributes": [
           3,
@@ -3773,7 +3803,12 @@
           "espalda": "1y4-NY_oXfE_5Km82LJhKgOexZy2FJb-R"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-057",
@@ -3797,10 +3832,10 @@
         "rareza": "Épico",
         "total": 116,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humano_Rey_Eleusino",
         "name": "Rey Eleusino",
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "attributes": [
           4,
@@ -3827,7 +3862,12 @@
           "espalda": "1cGxbbED6yLI311BPulaj091lO6pZky83"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-058",
@@ -3851,10 +3891,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humano_Daduco",
         "name": "Daduco",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "attributes": [
           5,
@@ -3881,7 +3921,12 @@
           "espalda": "1Dyyd6G3MX3x_serbuSigYoY8UsiYWf9S"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-059",
@@ -3907,10 +3952,10 @@
         "rareza": "Épico",
         "total": 116,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Oraculo_Hecate",
         "name": "Oráculo de Hécate",
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "attributes": [
           3,
@@ -3937,7 +3982,12 @@
           "espalda": "1VMBlw3NPDeG7BhfUBwYVJhTSB8JCKf_x"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-060",
@@ -3963,10 +4013,10 @@
         "rareza": "Raro",
         "total": 107,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Nigromante",
         "name": "Nigromante",
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
         "attributes": [
           3,
@@ -3993,7 +4043,12 @@
           "espalda": "19MrxPu5JMb-O1VfhaELN5OxEsSzVGSzT"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-061",
@@ -4019,10 +4074,10 @@
         "rareza": "Raro",
         "total": 107,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Hechicera",
         "name": "Hechicera",
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
         "attributes": [
           3,
@@ -4049,7 +4104,12 @@
           "espalda": "19aKGK2MVq8I_Iy81xSXd4UCmEPvXg4zu"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-062",
@@ -4105,7 +4165,12 @@
           "espalda": "1P-h5-12pY6m1ZjB9hYYOYM-CMOaZn6KZ"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-063",
@@ -4161,7 +4226,12 @@
           "espalda": "1vTAZkouNe9R7wxzVMfwm2ZNDTUGRxTit"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-064",
@@ -4218,7 +4288,12 @@
           "espalda": "1hah5fnvBSW484MqDJUm_5wB3qvTqkKHA"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-065",
@@ -4242,10 +4317,10 @@
         "rareza": "Común",
         "total": 67,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Vendedora",
         "name": "Vendedora",
-        "w": 0,
+        "w": 4.198152812762385,
         "t": "Común",
         "attributes": [
           4,
@@ -4272,7 +4347,12 @@
           "espalda": "19YA45NzMgiEqtNR5ZLxcJw-LWBSee3gg"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 4.198152812762385,
+          "global": 1.09151973131822,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-066",
@@ -4298,10 +4378,10 @@
         "rareza": "Épico",
         "total": 116,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Oraculo",
         "name": "Oráculo",
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "attributes": [
           2,
@@ -4328,7 +4408,12 @@
           "espalda": "1PaNCN5lGo7tRxWm0PhFbdVnZHUMVu3CA"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-067",
@@ -4352,10 +4437,10 @@
         "rareza": "Común",
         "total": 67,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_AmaCasa",
         "name": "Ama de casa",
-        "w": 0,
+        "w": 4.198152812762385,
         "t": "Común",
         "attributes": [
           5,
@@ -4382,7 +4467,12 @@
           "espalda": "1ur1_AGQEScSxQUnvxXzs_E3rLXlLJaXl"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 4.198152812762385,
+          "global": 1.09151973131822,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-068",
@@ -4406,10 +4496,10 @@
         "rareza": "Común",
         "total": 67,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Tabernera",
         "name": "Tabernera",
-        "w": 0,
+        "w": 4.198152812762385,
         "t": "Común",
         "attributes": [
           5,
@@ -4436,7 +4526,12 @@
           "espalda": "1k61zTRGWxyKOCtTmSlHuUyGzWi9ZDz-t"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 4.198152812762385,
+          "global": 1.09151973131822,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-069",
@@ -4460,10 +4555,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Sacerdotisa",
         "name": "Sacerdotisa",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "attributes": [
           3,
@@ -4490,7 +4585,12 @@
           "espalda": "1dNxkgKWjxbM9DIMcuPf4KohmYOmE_Id0"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-070",
@@ -4514,10 +4614,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Hetaira",
         "name": "Hetaira",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "attributes": [
           4,
@@ -4544,7 +4644,12 @@
           "espalda": "1Sjtrl7vBYAeXJ_SDWkPmUNW3MqPcrDLd"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-071",
@@ -4568,10 +4673,10 @@
         "rareza": "Común",
         "total": 67,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Bailarina",
         "name": "Bailarina",
-        "w": 0,
+        "w": 4.198152812762385,
         "t": "Común",
         "attributes": [
           3,
@@ -4598,7 +4703,12 @@
           "espalda": "1RCKZly442FqLX7HqR1ObDgt6TYag0wQi"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 4.198152812762385,
+          "global": 1.09151973131822,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-072",
@@ -4625,10 +4735,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Cazadora",
         "name": "Cazadora",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "attributes": [
           5,
@@ -4655,7 +4765,12 @@
           "espalda": "14IZgg8Xb8wsGeSzTAoNL6wFX9Yd0Unvl"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-073",
@@ -4679,10 +4794,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Sanadora",
         "name": "Sanadora",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "attributes": [
           4,
@@ -4709,7 +4824,12 @@
           "espalda": "1i10vnz516kKJEkABFyPYoaPQttjxHhZ-"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-074",
@@ -4733,10 +4853,10 @@
         "rareza": "Común",
         "total": 67,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Tejedora",
         "name": "Tejedora",
-        "w": 0,
+        "w": 4.198152812762385,
         "t": "Común",
         "attributes": [
           4,
@@ -4763,7 +4883,12 @@
           "espalda": "1WiF8kWige5siUCSGLiu9_ePibYovcjR4"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 4.198152812762385,
+          "global": 1.09151973131822,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-075",
@@ -4787,10 +4912,10 @@
         "rareza": "Común",
         "total": 67,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Recolectora",
         "name": "Recolectora",
-        "w": 0,
+        "w": 4.198152812762385,
         "t": "Común",
         "attributes": [
           4,
@@ -4817,7 +4942,12 @@
           "espalda": "1z7_tfVADjgnlqoda8qakhx2T1vb6GBLD"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 4.198152812762385,
+          "global": 1.09151973131822,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-076",
@@ -4841,10 +4971,10 @@
         "rareza": "Poco común",
         "total": 75,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Aristocrata",
         "name": "Aristócrata Griega",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "attributes": [
           3,
@@ -4871,7 +5001,12 @@
           "espalda": "1qbGc3o5FVxArxAknYibR975GUpmhhjpM"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-077",
@@ -4895,10 +5030,10 @@
         "rareza": "Raro",
         "total": 107,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Princesa",
         "name": "Princesa",
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
         "attributes": [
           4,
@@ -4925,7 +5060,12 @@
           "espalda": "1KQtKGsCCRoTlGxwu_NF1xEOWZU5YOPCY"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-078",
@@ -4952,10 +5092,10 @@
         "rareza": "Épico",
         "total": 116,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humano_Semidios_Hermes_Heroe",
         "name": "Héroe semidiós de Hermes",
-        "w": 0,
+        "w": 0.16792611251049538,
         "t": "Épico",
         "attributes": [
           8,
@@ -4982,7 +5122,12 @@
           "espalda": "1n6JsLt9s12Nq6RK7PDV6TMbekVijMr7s"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-079",
@@ -5036,7 +5181,12 @@
           "espalda": "1u8f9nuyFVT0kk7R5y-3c3WPqR9tBZXQi"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-080",
@@ -5090,7 +5240,12 @@
           "espalda": "1k4Ias8lCFKD38KlAJNlPBHRqjUuUZBHL"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-081",
@@ -5147,7 +5302,12 @@
           "espalda": "1goLpDKfvGzEZUbNBJW-M57whpSbrOTFt"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-082",
@@ -5204,7 +5364,12 @@
           "espalda": "127XnYs9x7X_i2yy9HaJ_7tekVE4xqdHH"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-083",
@@ -5262,7 +5427,12 @@
           "espalda": "1Og4TBsNwwksK__7RNEB55xN9puaSbLmo"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-084",
@@ -5288,10 +5458,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humano_Loto",
         "name": "Lotófago",
-        "w": 0,
+        "w": 1.6792611251049538,
         "t": "Poco común",
         "attributes": [
           5,
@@ -5318,7 +5488,12 @@
           "espalda": "1ncgrR4yxSXyUlm1GUKiRgCiB8qASppit"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 1.6792611251049538,
+          "global": 0.436607892527288,
+          "inicial": true
+        }
       },
       {
         "id": "HUM-085",
@@ -5376,7 +5551,12 @@
           "espalda": "1TlZKhkOYgaLXmnRWMUruPHUz4_uAC3f3"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-086",
@@ -5434,7 +5614,12 @@
           "espalda": "1b3jn3x7cVFBmcmKnNv0c5BS5SKpNl6Gx"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-087",
@@ -5490,7 +5675,12 @@
           "espalda": "14qfJQGhsqfH1jFLiK1MRcrJkMOc38oxg"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-088",
@@ -5547,7 +5737,12 @@
           "espalda": "1lACw77GzC_-_6dbYdSad7PKi9XVgOjZP"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-089",
@@ -5604,7 +5799,12 @@
           "espalda": "1JeUO8jzbAJOkMb6yviWidZbn73nzyFao"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       },
       {
         "id": "HUM-090",
@@ -5628,10 +5828,10 @@
         "rareza": "Raro",
         "total": 104,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Humana_Semidios",
         "name": "Semidiosa",
-        "w": 0,
+        "w": 0.6297229219143576,
         "t": "Raro",
         "attributes": [
           7,
@@ -5658,18 +5858,290 @@
           "espalda": "1Wu0SmxUoyb6BSVMks9h001OaK4J2i0--"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
+        }
+      },
+      {
+        "id": "HUM-091",
+        "key": "Humano_Jinete_Heroico",
+        "name": "Jinete Heroico Poseidónida",
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "divinidad": "Poseidón",
+        "rareza": "Épico",
+        "t": "Épico",
+        "ocupacion": "Héroe",
+        "attributes": [
+          12,
+          11,
+          11,
+          10,
+          8,
+          7,
+          9,
+          10,
+          8,
+          11,
+          9,
+          7,
+          12,
+          9,
+          7
+        ],
+        "total": 141,
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Perforante",
+          "Contundente",
+          "Arrollamiento",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal",
+          "Agua",
+          "Magia"
+        ],
+        "sprites": {
+          "key": "Humano_Jinete_Heroico",
+          "espalda": "1TQ-FsOTVWb4CPJc2afhrvD6Ij_wEEl9k",
+          "frontal": "18UrEFaFsrguDRf8GxY6j8l5LPPid2qKf"
+        },
+        "origenesConversion": [],
+        "personajeBaseId": null,
+        "special": [],
+        "description": "",
+        "genero": "Masculino",
+        "reencarnacionInicial": true,
+        "w": 0.16792611251049538,
+        "probabilidadPropuesta": {
+          "interna": 0.16792611251049538,
+          "global": 0.0436607892527288,
+          "inicial": true
+        }
+      },
+      {
+        "id": "HUM-092",
+        "key": "Humano_Guerrero_Poseidon",
+        "name": "Guerrero Consagrado de Poseidón",
+        "raza": "Humano",
+        "subraza": "Humano",
+        "divinidad": "Poseidón",
+        "rareza": "Raro",
+        "t": "Raro",
+        "ocupacion": "Guerrero",
+        "attributes": [
+          8,
+          8,
+          8,
+          6,
+          7,
+          6,
+          8,
+          9,
+          7,
+          10,
+          4,
+          5,
+          10,
+          9,
+          6
+        ],
+        "total": 111,
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal",
+          "Agua",
+          "Magia"
+        ],
+        "sprites": {
+          "key": "Humano_Guerrero_Poseidon",
+          "espalda": "15A44rx3ezOHnMi0qZO-zEZgzfNbFvQix",
+          "frontal": "13TC_JpJb38vSUW8oHqmSXqBQmcKz80Rj"
+        },
+        "origenesConversion": [],
+        "personajeBaseId": null,
+        "special": [],
+        "description": "",
+        "genero": "Masculino",
+        "reencarnacionInicial": true,
+        "w": 0.6297229219143576,
+        "probabilidadPropuesta": {
+          "interna": 0.6297229219143576,
+          "global": 0.163727959697733,
+          "inicial": true
+        }
+      },
+      {
+        "id": "HUM-093",
+        "key": "Hechicera_Semidios_Alta",
+        "name": "Alta Hechicera Semidiosa",
+        "raza": "Humano",
+        "subraza": "Semidiós",
+        "divinidad": "Hécate",
+        "rareza": "Épico",
+        "t": "Épico",
+        "ocupacion": "Hechicera",
+        "attributes": [
+          5,
+          6,
+          9,
+          7,
+          8,
+          13,
+          10,
+          12,
+          4,
+          5,
+          15,
+          13,
+          12,
+          8,
+          7
+        ],
+        "total": 134,
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático",
+          "Cielo"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Elemental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal",
+          "Magia"
+        ],
+        "sprites": {
+          "key": "Hechicera_Semidios_Alta",
+          "espalda": "1gFccdnB_Eodlu8A4CUQtDKdHDVRVcjJg",
+          "frontal": "1FvK7Kr7lSV4hooDXVVdScrLIWEzMDn49"
+        },
+        "origenesConversion": [
+          "HUM-086"
+        ],
+        "personajeBaseId": "HUM-086",
+        "special": [],
+        "description": "",
+        "genero": "Femenino",
+        "reencarnacionInicial": false,
+        "w": 0,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "HUM-094",
+        "key": "Hechicera_Alta",
+        "name": "Alta Hechicera",
+        "raza": "Humano",
+        "subraza": "Hechicera",
+        "divinidad": "Hécate",
+        "rareza": "Épico",
+        "t": "Épico",
+        "ocupacion": "Hechicera",
+        "attributes": [
+          3,
+          4,
+          7,
+          6,
+          7,
+          13,
+          10,
+          12,
+          4,
+          4,
+          15,
+          12,
+          12,
+          7,
+          6
+        ],
+        "total": 122,
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático",
+          "Cielo"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Mental",
+          "Elemental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Magia"
+        ],
+        "sprites": {
+          "key": "Hechicera_Alta",
+          "espalda": "1K5U_tlhPQhHLIpXCjE8kQ_CAkd5c8p29",
+          "frontal": "1okpwuNIFr5L8Afkh-PXbbm7ctXclPNfy"
+        },
+        "origenesConversion": [
+          "HUM-061"
+        ],
+        "personajeBaseId": "HUM-061",
+        "special": [],
+        "description": "",
+        "genero": "Femenino",
+        "reencarnacionInicial": false,
+        "w": 0,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       }
     ]
   },
   {
     "name": "Amazona",
-    "w": 20,
+    "w": 17,
     "items": [
       {
         "key": "Amazona_Espada",
         "name": "Guerrera Amazona",
-        "w": 0,
+        "w": 25.252525252525253,
         "t": "Sin clasificar",
         "id": "AMA-001",
         "attributes": [
@@ -5711,7 +6183,7 @@
         ],
         "subraza": "Amazona",
         "ocupacion": "Guerrera",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Amazona",
         "sprites": {
@@ -5721,9 +6193,9 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 25.252525252525253,
+          "global": 4.292929292929292,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -5786,9 +6258,9 @@
         "description": "Guerrera que domina el arco y la precisión a distancia.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 10.1010101010101,
+          "global": 1.7171717171717171,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -5800,9 +6272,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 10.1010101010101,
         "t": "Poco común",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "AMA-002"
       },
       {
@@ -5857,9 +6329,9 @@
         "description": "Amazona que combina la equitación con su formación guerrera.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 3.787878787878788,
+          "global": 0.6439393939393939,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -5871,9 +6343,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 3.787878787878788,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "AMA-003"
       },
       {
@@ -5925,8 +6397,8 @@
         "description": "Combatiente entrenada en la lucha corporal.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 94,
-          "global": 18.8,
+          "interna": 25.252525252525253,
+          "global": 4.292929292929292,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -5939,7 +6411,7 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 94,
+        "w": 25.252525252525253,
         "t": "Común",
         "reencarnacionInicial": true,
         "key": "AMA-004"
@@ -5993,9 +6465,9 @@
         "description": "Artesana que trabaja el metal al servicio de su pueblo.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 10.1010101010101,
+          "global": 1.7171717171717171,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -6007,9 +6479,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 10.1010101010101,
         "t": "Poco común",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "AMA-005"
       },
       {
@@ -6068,9 +6540,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 10.1010101010101,
+          "global": 1.7171717171717171,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -6082,9 +6554,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 10.1010101010101,
         "t": "Poco común",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "AMA-006"
       },
       {
@@ -6147,9 +6619,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 3.787878787878788,
+          "global": 0.6439393939393939,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -6161,9 +6633,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 3.787878787878788,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "AMA-007"
       },
       {
@@ -6226,9 +6698,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 3.787878787878788,
+          "global": 0.6439393939393939,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -6240,9 +6712,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 3.787878787878788,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "AMA-008"
       },
       {
@@ -6301,8 +6773,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 1,
-          "global": 0.2,
+          "interna": 1.0101010101010102,
+          "global": 0.17171717171717174,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -6315,7 +6787,7 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 1,
+        "w": 1.0101010101010102,
         "t": "Épico",
         "reencarnacionInicial": true,
         "key": "AMA-009"
@@ -6371,9 +6843,9 @@
         "description": "Guerrera responsable de dirigir a sus compañeras en batalla.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 3.787878787878788,
+          "global": 0.6439393939393939,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -6385,9 +6857,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 3.787878787878788,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "AMA-010"
       },
       {
@@ -6448,9 +6920,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.0101010101010102,
+          "global": 0.17171717171717174,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -6462,9 +6934,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 1.0101010101010102,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "AMA-011"
       },
       {
@@ -6529,9 +7001,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.0101010101010102,
+          "global": 0.17171717171717174,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -6543,9 +7015,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 1.0101010101010102,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "AMA-012"
       },
       {
@@ -6606,8 +7078,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 5,
-          "global": 1,
+          "interna": 1.0101010101010102,
+          "global": 0.17171717171717174,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -6620,7 +7092,7 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 5,
+        "w": 1.0101010101010102,
         "t": "Épico",
         "reencarnacionInicial": true,
         "key": "AMA-013"
@@ -6629,12 +7101,12 @@
   },
   {
     "name": "Centauro",
-    "w": 10,
+    "w": 9,
     "items": [
       {
         "key": "Centauro_Espada",
         "name": "Centauro Guerrero",
-        "w": 0,
+        "w": 20.120724346076457,
         "t": "Sin clasificar",
         "id": "CEN-001",
         "attributes": [
@@ -6677,7 +7149,7 @@
         ],
         "subraza": "Centauro",
         "ocupacion": "Guerrero",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "personajeBaseId": null,
         "raza": "Centauro",
         "sprites": {
@@ -6687,9 +7159,9 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 20.120724346076457,
+          "global": 1.8108651911468812,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -6752,9 +7224,9 @@
         "description": "Centauro que combina su movilidad con el dominio del arco.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 8.048289738430583,
+          "global": 0.7243460764587525,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -6766,9 +7238,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 8.048289738430583,
         "t": "Poco común",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "CEN-002"
       },
       {
@@ -6822,8 +7294,8 @@
         "description": "Rastreador de montes y bosques habituado a perseguir presas.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 36,
-          "global": 3.6,
+          "interna": 20.120724346076457,
+          "global": 1.8108651911468812,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -6836,7 +7308,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 36,
+        "w": 20.120724346076457,
         "t": "Común",
         "reencarnacionInicial": true,
         "key": "CEN-003"
@@ -6893,9 +7365,9 @@
         "description": "Combatiente distinguido por sus hazañas entre los centauros.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.8048289738430584,
+          "global": 0.07243460764587525,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -6907,9 +7379,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.8048289738430584,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "CEN-004"
       },
       {
@@ -6961,8 +7433,8 @@
         "description": "Habitante indómito de parajes apartados.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 33,
-          "global": 3.3,
+          "interna": 20.120724346076457,
+          "global": 1.8108651911468812,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -6975,7 +7447,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 33,
+        "w": 20.120724346076457,
         "t": "Común",
         "reencarnacionInicial": true,
         "key": "CEN-005"
@@ -7029,9 +7501,9 @@
         "description": "Centauro salvaje que combate con un pesado mazo.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 3.0181086519114686,
+          "global": 0.2716297786720322,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -7043,9 +7515,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 3.0181086519114686,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "CEN-006"
       },
       {
@@ -7106,9 +7578,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.8048289738430584,
+          "global": 0.07243460764587525,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -7120,9 +7592,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.8048289738430584,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "CEN-007"
       },
       {
@@ -7181,9 +7653,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 3.0181086519114686,
+          "global": 0.2716297786720322,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -7195,9 +7667,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 3.0181086519114686,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "CEN-008"
       },
       {
@@ -7260,8 +7732,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 1,
-          "global": 0.1,
+          "interna": 0.8048289738430584,
+          "global": 0.07243460764587525,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -7274,7 +7746,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 1,
+        "w": 0.8048289738430584,
         "t": "Épico",
         "reencarnacionInicial": true,
         "key": "CEN-009"
@@ -7331,8 +7803,8 @@
         "description": "Centáuride que practica la arquería.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 30,
-          "global": 3,
+          "interna": 20.120724346076457,
+          "global": 1.8108651911468812,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -7345,7 +7817,7 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 30,
+        "w": 20.120724346076457,
         "t": "Común",
         "reencarnacionInicial": true,
         "key": "CEN-010"
@@ -7402,9 +7874,9 @@
         "description": "Centáuride formada en la tradición guerrera de las amazonas.",
         "special": [],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 3.0181086519114686,
+          "global": 0.2716297786720322,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -7416,21 +7888,21 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 3.0181086519114686,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "CEN-011"
       }
     ]
   },
   {
     "name": "Sátiro",
-    "w": 20,
+    "w": 17,
     "items": [
       {
         "key": "Satiro_Flauta",
         "name": "Sátiro de la Flauta",
-        "w": 20,
+        "w": 21.09704641350211,
         "t": "Sin clasificar",
         "id": "SAT-001",
         "attributes": [
@@ -7489,8 +7961,8 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 20,
-          "global": 4,
+          "interna": 21.09704641350211,
+          "global": 3.5864978902953584,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -7555,8 +8027,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 15,
-          "global": 3,
+          "interna": 21.09704641350211,
+          "global": 3.5864978902953584,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -7569,7 +8041,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 15,
+        "w": 21.09704641350211,
         "t": "Común",
         "reencarnacionInicial": true,
         "key": "SAT-002"
@@ -7634,8 +8106,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 15,
-          "global": 3,
+          "interna": 21.09704641350211,
+          "global": 3.5864978902953584,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -7648,7 +8120,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 15,
+        "w": 21.09704641350211,
         "t": "Común",
         "reencarnacionInicial": true,
         "key": "SAT-003"
@@ -7707,8 +8179,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 20,
-          "global": 4,
+          "interna": 21.09704641350211,
+          "global": 3.5864978902953584,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -7721,7 +8193,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 20,
+        "w": 21.09704641350211,
         "t": "Común",
         "reencarnacionInicial": true,
         "key": "SAT-004"
@@ -7790,9 +8262,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 3.1645569620253164,
+          "global": 0.5379746835443038,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -7804,9 +8276,9 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 3.1645569620253164,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "SAT-005"
       },
       {
@@ -7869,8 +8341,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 25,
-          "global": 5,
+          "interna": 8.438818565400844,
+          "global": 1.4345991561181435,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -7883,7 +8355,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 25,
+        "w": 8.438818565400844,
         "t": "Poco común",
         "reencarnacionInicial": true,
         "key": "SAT-006"
@@ -7948,8 +8420,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 1,
-          "global": 0.2,
+          "interna": 0.8438818565400844,
+          "global": 0.14345991561181434,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -7962,7 +8434,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 1,
+        "w": 0.8438818565400844,
         "t": "Épico",
         "reencarnacionInicial": true,
         "key": "SAT-007"
@@ -8031,8 +8503,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 4,
-          "global": 0.8,
+          "interna": 3.1645569620253164,
+          "global": 0.5379746835443038,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -8045,7 +8517,7 @@
         },
         "genero": "Masculino",
         "personajeBaseId": null,
-        "w": 4,
+        "w": 3.1645569620253164,
         "t": "Raro",
         "reencarnacionInicial": true,
         "key": "SAT-008"
@@ -8054,13 +8526,13 @@
   },
   {
     "name": "Ninfa",
-    "w": 20,
+    "w": 17,
     "items": [
       {
         "key": "Ninfa_Driade_Bosque",
         "name": "Dríade del Bosque",
         "id": "NIN-001",
-        "w": 10,
+        "w": 12.853470437017995,
         "t": "Común",
         "attributes": [
           3,
@@ -8121,8 +8593,8 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 10,
-          "global": 2,
+          "interna": 12.853470437017995,
+          "global": 2.185089974293059,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -8964,7 +9436,7 @@
         "key": "Ninfa_Nayade_Rio",
         "name": "Náyade del Río",
         "id": "NIN-012",
-        "w": 9,
+        "w": 12.853470437017995,
         "t": "Común",
         "attributes": [
           3,
@@ -9031,8 +9503,8 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 9,
-          "global": 1.8,
+          "interna": 12.853470437017995,
+          "global": 2.185089974293059,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -10085,7 +10557,7 @@
         "key": "Ninfa_Oreade_Monte",
         "name": "Oréade del Monte",
         "id": "NIN-025",
-        "w": 8,
+        "w": 5.141388174807198,
         "t": "Poco común",
         "attributes": [
           5,
@@ -10147,8 +10619,8 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 8,
-          "global": 1.6,
+          "interna": 5.141388174807198,
+          "global": 0.8740359897172237,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -10411,7 +10883,7 @@
         "key": "Ninfa_Alseide_Bosque",
         "name": "Alseide del Bosque",
         "id": "NIN-029",
-        "w": 10,
+        "w": 12.853470437017995,
         "t": "Común",
         "attributes": [
           2,
@@ -10471,8 +10943,8 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 10,
-          "global": 2,
+          "interna": 12.853470437017995,
+          "global": 2.185089974293059,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -10648,7 +11120,7 @@
         "key": "Ninfa_Epimelide_Pastora",
         "name": "Epimélide de los Rebaños",
         "id": "NIN-032",
-        "w": 9,
+        "w": 12.853470437017995,
         "t": "Común",
         "attributes": [
           3,
@@ -10710,8 +11182,8 @@
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
-          "interna": 9,
-          "global": 1.8,
+          "interna": 12.853470437017995,
+          "global": 2.185089974293059,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -10880,7 +11352,7 @@
         "key": "Ninfa_Pleyade_Estrella",
         "name": "Pléyade",
         "id": "NIN-035",
-        "w": 5,
+        "w": 1.9280205655526992,
         "t": "Raro",
         "attributes": [
           2,
@@ -10942,8 +11414,8 @@
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
-          "interna": 5,
-          "global": 1,
+          "interna": 1.9280205655526992,
+          "global": 0.32776349614395883,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11047,7 +11519,7 @@
         "key": "Ninfa_Meliade",
         "name": "Mélíade de los Fresnos",
         "id": "NIN-037",
-        "w": 5,
+        "w": 0.5141388174807198,
         "t": "Épico",
         "attributes": [
           8,
@@ -11109,8 +11581,8 @@
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
-          "interna": 5,
-          "global": 1,
+          "interna": 0.5141388174807198,
+          "global": 0.08740359897172237,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11126,7 +11598,7 @@
         "key": "Ninfa_Hiade",
         "name": "Híade de la Lluvia",
         "id": "NIN-038",
-        "w": 5,
+        "w": 5.141388174807198,
         "t": "Poco común",
         "attributes": [
           3,
@@ -11186,8 +11658,8 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 5,
-          "global": 1,
+          "interna": 5.141388174807198,
+          "global": 0.8740359897172237,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11203,7 +11675,7 @@
         "key": "Ninfa_Lampade",
         "name": "Lámpade del Inframundo",
         "id": "NIN-039",
-        "w": 2,
+        "w": 0.5141388174807198,
         "t": "Épico",
         "attributes": [
           3,
@@ -11276,8 +11748,8 @@
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
-          "interna": 2,
-          "global": 0.4,
+          "interna": 0.5141388174807198,
+          "global": 0.08740359897172237,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11293,7 +11765,7 @@
         "key": "Ninfa_Hamadriade",
         "name": "Hamadríade",
         "id": "NIN-040",
-        "w": 5,
+        "w": 0.5141388174807198,
         "t": "Épico",
         "attributes": [
           6,
@@ -11367,8 +11839,8 @@
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
-          "interna": 5,
-          "global": 1,
+          "interna": 0.5141388174807198,
+          "global": 0.08740359897172237,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11384,7 +11856,7 @@
         "key": "Ninfa_Heliade",
         "name": "Helíade",
         "id": "NIN-041",
-        "w": 5,
+        "w": 1.9280205655526992,
         "t": "Raro",
         "attributes": [
           3,
@@ -11446,8 +11918,8 @@
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
-          "interna": 5,
-          "global": 1,
+          "interna": 1.9280205655526992,
+          "global": 0.32776349614395883,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11463,7 +11935,7 @@
         "key": "Ninfa_Nefele",
         "name": "Néfele de las Nubes",
         "id": "NIN-042",
-        "w": 5,
+        "w": 1.9280205655526992,
         "t": "Raro",
         "attributes": [
           2,
@@ -11526,8 +11998,8 @@
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
-          "interna": 5,
-          "global": 1,
+          "interna": 1.9280205655526992,
+          "global": 0.32776349614395883,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11543,7 +12015,7 @@
         "key": "Ninfa_Hesperide",
         "name": "Hespéride del Atardecer",
         "id": "NIN-043",
-        "w": 1,
+        "w": 1.9280205655526992,
         "t": "Raro",
         "attributes": [
           3,
@@ -11611,8 +12083,8 @@
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
-          "interna": 1,
-          "global": 0.2,
+          "interna": 1.9280205655526992,
+          "global": 0.32776349614395883,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11628,7 +12100,7 @@
         "key": "Ninfa_Sendero",
         "name": "Ninfa del Sendero",
         "id": "NIN-044",
-        "w": 9,
+        "w": 5.141388174807198,
         "t": "Poco común",
         "attributes": [
           3,
@@ -11686,8 +12158,8 @@
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
-          "interna": 9,
-          "global": 1.8,
+          "interna": 5.141388174807198,
+          "global": 0.8740359897172237,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11703,7 +12175,7 @@
         "key": "Ninfa_Pelionide",
         "name": "Peliónide",
         "id": "NIN-045",
-        "w": 7,
+        "w": 1.9280205655526992,
         "t": "Raro",
         "attributes": [
           4,
@@ -11765,8 +12237,8 @@
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
-          "interna": 7,
-          "global": 1.4,
+          "interna": 1.9280205655526992,
+          "global": 0.32776349614395883,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11782,7 +12254,7 @@
         "key": "Ninfa_Aura",
         "name": "Aura",
         "id": "NIN-046",
-        "w": 4,
+        "w": 1.9280205655526992,
         "t": "Raro",
         "attributes": [
           2,
@@ -11852,8 +12324,8 @@
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
-          "interna": 4,
-          "global": 0.8,
+          "interna": 1.9280205655526992,
+          "global": 0.32776349614395883,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11929,8 +12401,8 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 1,
-          "global": 0.2,
+          "interna": 0.5141388174807198,
+          "global": 0.08740359897172237,
           "inicial": true
         },
         "estadoIntegracion": "no_activo",
@@ -11943,7 +12415,7 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 1,
+        "w": 0.5141388174807198,
         "t": "Épico",
         "reencarnacionInicial": true,
         "key": "NIN-047"
@@ -12019,9 +12491,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.5141388174807198,
+          "global": 0.08740359897172237,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -12033,9 +12505,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.5141388174807198,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "NIN-048"
       },
       {
@@ -12104,9 +12576,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.5141388174807198,
+          "global": 0.08740359897172237,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -12118,9 +12590,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.5141388174807198,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "NIN-049"
       },
       {
@@ -12189,9 +12661,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 5.141388174807198,
+          "global": 0.8740359897172237,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -12203,9 +12675,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 5.141388174807198,
         "t": "Poco común",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "NIN-050"
       },
       {
@@ -12280,9 +12752,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 5.141388174807198,
+          "global": 0.8740359897172237,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -12294,9 +12766,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 5.141388174807198,
         "t": "Poco común",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "NIN-051"
       },
       {
@@ -12378,9 +12850,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.9280205655526992,
+          "global": 0.32776349614395883,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -12392,9 +12864,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 1.9280205655526992,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "NIN-052"
       },
       {
@@ -12459,9 +12931,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 1.9280205655526992,
+          "global": 0.32776349614395883,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -12473,9 +12945,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 1.9280205655526992,
         "t": "Raro",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "NIN-053"
       },
       {
@@ -12548,9 +13020,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 0.5141388174807198,
+          "global": 0.08740359897172237,
+          "inicial": true
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
@@ -12562,9 +13034,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 0.5141388174807198,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "NIN-054"
       },
       {
@@ -12591,10 +13063,10 @@
         "rareza": "Raro",
         "total": 105,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Ninfa_Loto",
         "name": "Ninfa Lotófaga",
-        "w": 0,
+        "w": 1.9280205655526992,
         "t": "Raro",
         "attributes": [
           4,
@@ -12621,7 +13093,12 @@
           "espalda": "1Lrimb4xJfUmZhgFgRQsWtAtmSGirl18D"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 1.9280205655526992,
+          "global": 0.32776349614395883,
+          "inicial": true
+        }
       },
       {
         "id": "NIN-056",
@@ -12688,13 +13165,84 @@
           "espalda": "10JfqcALDdhnpK1bKrz5VdFcDstbx8EhW"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "NIN-057",
+        "key": "Ninfa_Olas",
+        "name": "Ninfa de las Olas",
+        "raza": "Ninfa",
+        "subraza": "Olas",
+        "divinidad": "Poseidón",
+        "rareza": "Raro",
+        "t": "Raro",
+        "ocupacion": "Protectora",
+        "attributes": [
+          3,
+          5,
+          10,
+          9,
+          10,
+          8,
+          6,
+          9,
+          3,
+          3,
+          11,
+          9,
+          7,
+          10,
+          11
+        ],
+        "total": 114,
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Contención",
+          "Intrusión",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia"
+        ],
+        "sprites": {
+          "key": "Ninfa_Olas",
+          "espalda": "1hBiKOhrPrujfVsdKWlnXkKFr45_L-2s6",
+          "frontal": "1a1vw0wHKLe6f-bIH46QhPitf0dSWum-L"
+        },
+        "origenesConversion": [],
+        "personajeBaseId": null,
+        "special": [],
+        "description": "",
+        "genero": "Femenino",
+        "reencarnacionInicial": true,
+        "w": 1.9280205655526992,
+        "probabilidadPropuesta": {
+          "interna": 1.9280205655526992,
+          "global": 0.32776349614395883,
+          "inicial": true
+        }
       }
     ]
   },
   {
     "name": "Gigante",
-    "w": 0,
+    "w": 2,
     "items": [
       {
         "id": "GIG-003",
@@ -12756,9 +13304,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 0,
-          "global": 0,
-          "inicial": false
+          "interna": 4.761904761904762,
+          "global": 0.09523809523809523,
+          "inicial": true
         },
         "estadoIntegracion": "reservado",
         "estadoMetadatos": {
@@ -12770,9 +13318,9 @@
         },
         "genero": "Femenino",
         "personajeBaseId": null,
-        "w": 0,
+        "w": 4.761904761904762,
         "t": "Épico",
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "GIG-003"
       },
       {
@@ -12797,10 +13345,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Semigigante_Salvaje",
         "name": "Semigigante Salvaje",
-        "w": 0,
+        "w": 47.61904761904762,
         "t": "Poco común",
         "attributes": [
           14,
@@ -12827,7 +13375,12 @@
           "espalda": "1z268FT-0zn8Nf8X2N0A2IUWDYeFIAd_a"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 47.61904761904762,
+          "global": 0.9523809523809524,
+          "inicial": true
+        }
       },
       {
         "id": "GIG-005",
@@ -12851,10 +13404,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Semigiganta_Salvaje",
         "name": "Semigiganta Salvaje",
-        "w": 0,
+        "w": 47.61904761904762,
         "t": "Poco común",
         "attributes": [
           14,
@@ -12881,7 +13434,12 @@
           "espalda": "1A2tz9wZCqVl7MxMqkXXeO2Oj98Bg3O21"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 47.61904761904762,
+          "global": 0.9523809523809524,
+          "inicial": true
+        }
       },
       {
         "id": "GIG-006",
@@ -12938,13 +13496,18 @@
           "espalda": "1WP8gfU5PcCQ1qVj68PKWWNnwvpAiTKEs"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
       }
     ]
   },
   {
     "name": "Tetraphalmo",
-    "w": 0,
+    "w": 0.5,
     "items": [
       {
         "id": "TET-001",
@@ -12970,10 +13533,10 @@
         "rareza": "Épico",
         "total": 118,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Tetraphalmo_Nomada",
         "name": "Tetraphalmo",
-        "w": 0,
+        "w": 100,
         "t": "Épico",
         "attributes": [
           12,
@@ -13000,13 +13563,18 @@
           "espalda": "1OfUxbz5PHl404vaNCm_vI890o6oFJbKj"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 100,
+          "global": 0.5,
+          "inicial": true
+        }
       }
     ]
   },
   {
     "name": "Cinocéfalo",
-    "w": 0,
+    "w": 1.5,
     "items": [
       {
         "id": "CIN-001",
@@ -13033,10 +13601,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Cinocefalo_Cazador",
         "name": "Cinocéfalo Cazador",
-        "w": 0,
+        "w": 100,
         "t": "Poco común",
         "attributes": [
           7,
@@ -13063,13 +13631,18 @@
           "espalda": "1QMEOyWXfLb2ya5cchEzx9LS0WB9s-IAF"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 100,
+          "global": 1.5,
+          "inicial": true
+        }
       }
     ]
   },
   {
     "name": "Agripiano",
-    "w": 0,
+    "w": 1,
     "items": [
       {
         "id": "AGR-001",
@@ -13096,10 +13669,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Agripiano_Cazador",
         "name": "Agripiano Cazador",
-        "w": 0,
+        "w": 100,
         "t": "Poco común",
         "attributes": [
           6,
@@ -13126,13 +13699,18 @@
           "espalda": "1fpz58ewX7oXVo3r0v-458XThpBrY0qYH"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 100,
+          "global": 1,
+          "inicial": true
+        }
       }
     ]
   },
   {
     "name": "Arimaspo",
-    "w": 0,
+    "w": 1,
     "items": [
       {
         "id": "ARI-001",
@@ -13159,10 +13737,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Arimaspo_Cazador",
         "name": "Arimaspo Cazador",
-        "w": 0,
+        "w": 100,
         "t": "Poco común",
         "attributes": [
           10,
@@ -13189,13 +13767,18 @@
           "espalda": "1lp1ax2HPcGTS1fEN30FsTPu4UlaeTE49"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 100,
+          "global": 1,
+          "inicial": true
+        }
       }
     ]
   },
   {
     "name": "Harpía",
-    "w": 0,
+    "w": 2,
     "items": [
       {
         "id": "HAR-001",
@@ -13223,10 +13806,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Harpia_Salvaje",
         "name": "Harpía Salvaje",
-        "w": 0,
+        "w": 100,
         "t": "Poco común",
         "attributes": [
           6,
@@ -13253,13 +13836,18 @@
           "espalda": "1TrmAF0TU1hauSdFOyKNqIAwoj-EoPrHT"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 100,
+          "global": 2,
+          "inicial": true
+        }
       }
     ]
   },
   {
     "name": "Centípede",
-    "w": 0,
+    "w": 1,
     "items": [
       {
         "id": "CTP-001",
@@ -13283,10 +13871,10 @@
         "rareza": "Poco común",
         "total": 91,
         "personajeBaseId": null,
-        "reencarnacionInicial": false,
+        "reencarnacionInicial": true,
         "key": "Centipede_Salvaje",
         "name": "Centípede Salvaje",
-        "w": 0,
+        "w": 100,
         "t": "Poco común",
         "attributes": [
           8,
@@ -13313,7 +13901,739 @@
           "espalda": "1uxpg5pKGxCmi8_t01rFXRjmzu579147Z"
         },
         "estadoIntegracion": "candidato_en_pruebas",
-        "metadatosPendientes": true
+        "metadatosPendientes": true,
+        "probabilidadPropuesta": {
+          "interna": 100,
+          "global": 1,
+          "inicial": true
+        }
+      }
+    ]
+  },
+  {
+    "name": "Blemio",
+    "w": 1,
+    "items": [
+      {
+        "id": "BLE-001",
+        "key": "Blemio_Salvaje",
+        "name": "Blemio Salvaje",
+        "raza": "Blemio",
+        "subraza": "Blemio",
+        "divinidad": "Gea",
+        "rareza": "Poco común",
+        "t": "Poco común",
+        "ocupacion": "Salvaje",
+        "attributes": [
+          12,
+          10,
+          9,
+          5,
+          5,
+          3,
+          3,
+          7,
+          10,
+          4,
+          0,
+          3,
+          10,
+          7,
+          6
+        ],
+        "total": 94,
+        "habitat": [
+          "Tierra"
+        ],
+        "alcance": [
+          "Terrestre"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "sprites": {
+          "key": "Blemio_Salvaje",
+          "espalda": "18_bufRKAhEFlK1QQKZnozOdeETgPYh38",
+          "frontal": "1mUvIyqfXdhu9c_jBNqCw5hqpaVgVh30o"
+        },
+        "origenesConversion": [],
+        "personajeBaseId": null,
+        "special": [],
+        "description": "",
+        "genero": "Masculino",
+        "reencarnacionInicial": true,
+        "w": 100,
+        "probabilidadPropuesta": {
+          "interna": 100,
+          "global": 1,
+          "inicial": true
+        }
+      }
+    ]
+  },
+  {
+    "name": "Tritón",
+    "w": 4,
+    "items": [
+      {
+        "id": "TRI-001",
+        "key": "Triton_Carcino",
+        "name": "Tritón Carcino",
+        "raza": "Tritón",
+        "subraza": "Carcinos",
+        "divinidad": "Poseidón",
+        "rareza": "Poco común",
+        "t": "Poco común",
+        "ocupacion": "Luchador",
+        "attributes": [
+          11,
+          11,
+          9,
+          5,
+          4,
+          5,
+          5,
+          7,
+          7,
+          7,
+          0,
+          3,
+          9,
+          11,
+          4
+        ],
+        "total": 98,
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal"
+        ],
+        "sprites": {
+          "key": "Triton_Carcino",
+          "espalda": "1NC8VKhQ0_SEnbgrRhAkviQnZzf594X_r",
+          "frontal": "1jvXgNpI6ruboqyEOY7tBak78s00jcWdW"
+        },
+        "origenesConversion": [],
+        "personajeBaseId": null,
+        "special": [],
+        "description": "",
+        "genero": "Masculino",
+        "reencarnacionInicial": true,
+        "w": 23.80952380952381,
+        "probabilidadPropuesta": {
+          "interna": 23.80952380952381,
+          "global": 0.9523809523809524,
+          "inicial": true
+        }
+      },
+      {
+        "id": "TRI-002",
+        "key": "Tritonide_SerpienteMarina",
+        "name": "Tritónide con Serpiente Marina",
+        "raza": "Tritón",
+        "subraza": "Tritón",
+        "divinidad": "Poseidón",
+        "rareza": "Raro",
+        "t": "Raro",
+        "ocupacion": "Protectora",
+        "attributes": [
+          6,
+          7,
+          9,
+          8,
+          9,
+          8,
+          8,
+          9,
+          5,
+          6,
+          8,
+          8,
+          8,
+          10,
+          8
+        ],
+        "total": 117,
+        "habitat": [
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Contención",
+          "Perforante",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia"
+        ],
+        "sprites": {
+          "key": "Tritonide_SerpienteMarina",
+          "espalda": "1LIELx8u58iU5iJMlArd7obqFf4jbnAfU",
+          "frontal": "1jImHjP7z81CzGpuAQncqHRb7mil4Lq2A"
+        },
+        "origenesConversion": [
+          "TRI-010"
+        ],
+        "personajeBaseId": "TRI-010",
+        "special": [],
+        "description": "",
+        "genero": "Femenino",
+        "reencarnacionInicial": false,
+        "w": 0,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "TRI-003",
+        "key": "Tritonide_Sacerdotisa",
+        "name": "Tritónide Sacerdotisa",
+        "raza": "Tritón",
+        "subraza": "Tritón",
+        "divinidad": "Poseidón",
+        "rareza": "Raro",
+        "t": "Raro",
+        "ocupacion": "Sacerdotisa",
+        "attributes": [
+          4,
+          5,
+          8,
+          7,
+          8,
+          10,
+          7,
+          11,
+          2,
+          3,
+          12,
+          11,
+          7,
+          9,
+          8
+        ],
+        "total": 112,
+        "habitat": [
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mágico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención",
+          "Elemental",
+          "Mental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia"
+        ],
+        "sprites": {
+          "key": "Tritonide_Sacerdotisa",
+          "espalda": "1wauX-zRgW65upZClH4Yhp2CfRUU2OJ4r",
+          "frontal": "1oKrafW-vRhWbpa_YsTWRx2soL_vP2zMj"
+        },
+        "origenesConversion": [
+          "TRI-010",
+          "TRI-002"
+        ],
+        "personajeBaseId": "TRI-010",
+        "special": [],
+        "description": "",
+        "genero": "Femenino",
+        "reencarnacionInicial": false,
+        "w": 0,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "TRI-004",
+        "key": "Triton_Heraldo",
+        "name": "Tritón Heraldo",
+        "raza": "Tritón",
+        "subraza": "Tritón",
+        "divinidad": "Poseidón",
+        "rareza": "Raro",
+        "t": "Raro",
+        "ocupacion": "Heraldo",
+        "attributes": [
+          7,
+          7,
+          9,
+          9,
+          8,
+          8,
+          8,
+          9,
+          4,
+          7,
+          7,
+          7,
+          8,
+          8,
+          9
+        ],
+        "total": 115,
+        "habitat": [
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Elemental",
+          "Sonoro"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia",
+          "Sonido"
+        ],
+        "sprites": {
+          "key": "Triton_Heraldo",
+          "espalda": "1GPRf0NIwWuMBEKeikQ9iVMjPG7JOqkys",
+          "frontal": "1YuTOBcA4RGUEg9CLVU2U1VcE16G8iUu8"
+        },
+        "origenesConversion": [
+          "TRI-009"
+        ],
+        "personajeBaseId": "TRI-009",
+        "special": [],
+        "description": "",
+        "genero": "Masculino",
+        "reencarnacionInicial": false,
+        "w": 0,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "TRI-005",
+        "key": "Triton_Heroico",
+        "name": "Tritón Heroico",
+        "raza": "Tritón",
+        "subraza": "Semidiós",
+        "divinidad": "Poseidón",
+        "rareza": "Épico",
+        "t": "Épico",
+        "ocupacion": "Héroe",
+        "attributes": [
+          11,
+          10,
+          11,
+          9,
+          8,
+          8,
+          9,
+          10,
+          8,
+          11,
+          9,
+          8,
+          11,
+          9,
+          8
+        ],
+        "total": 140,
+        "habitat": [
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Cortante",
+          "Perforante",
+          "Contundente",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal",
+          "Agua",
+          "Magia"
+        ],
+        "sprites": {
+          "key": "Triton_Heroico",
+          "espalda": "1_kgcVacvfXGeIPQ_eVIvJXH-_eAt1LZ_",
+          "frontal": "1HWCkOvT1Yb01vIw6vRMpP3YSzLCfqb2S"
+        },
+        "origenesConversion": [
+          "TRI-009",
+          "TRI-004"
+        ],
+        "personajeBaseId": "TRI-009",
+        "special": [],
+        "description": "",
+        "genero": "Masculino",
+        "reencarnacionInicial": false,
+        "w": 0,
+        "probabilidadPropuesta": {
+          "interna": 0,
+          "global": 0,
+          "inicial": false
+        }
+      },
+      {
+        "id": "TRI-006",
+        "key": "Tritonide_Octopodo_Hechicera",
+        "name": "Tritónide Hechicera",
+        "raza": "Tritón",
+        "subraza": "Octotritón",
+        "divinidad": "Poseidón",
+        "rareza": "Épico",
+        "t": "Épico",
+        "ocupacion": "Hechicera",
+        "attributes": [
+          6,
+          7,
+          9,
+          7,
+          10,
+          12,
+          10,
+          11,
+          4,
+          5,
+          14,
+          12,
+          11,
+          9,
+          9
+        ],
+        "total": 136,
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático",
+          "Cielo"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Contención",
+          "Intrusión",
+          "Mental",
+          "Elemental",
+          "Proyectil"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia"
+        ],
+        "sprites": {
+          "key": "Tritonide_Octopodo_Hechicera",
+          "espalda": "1oWs4_vXqigqTXH8dV9a4P9gJtCSwFcan",
+          "frontal": "1zLhOtF-l5ZF7BluDPYI4OsYdOAfDiu8M"
+        },
+        "origenesConversion": [],
+        "personajeBaseId": null,
+        "special": [],
+        "description": "",
+        "genero": "Femenino",
+        "reencarnacionInicial": true,
+        "w": 2.380952380952381,
+        "probabilidadPropuesta": {
+          "interna": 2.380952380952381,
+          "global": 0.09523809523809523,
+          "inicial": true
+        }
+      },
+      {
+        "id": "TRI-007",
+        "key": "Triton_Octopodo",
+        "name": "Octotritón del Tridente",
+        "raza": "Tritón",
+        "subraza": "Octotritón",
+        "divinidad": "Poseidón",
+        "rareza": "Poco común",
+        "t": "Poco común",
+        "ocupacion": "Guerrero",
+        "attributes": [
+          9,
+          8,
+          9,
+          6,
+          8,
+          5,
+          6,
+          7,
+          6,
+          8,
+          0,
+          4,
+          9,
+          8,
+          6
+        ],
+        "total": 99,
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Perforante",
+          "Contundente",
+          "Contención"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "sprites": {
+          "key": "Triton_Octopodo",
+          "espalda": "1jWZfacAj7BPOmhZmH4DEnSHcEKGuluxX",
+          "frontal": "1LEBCVWOodWDXx5s2KKES3boNCuThiDQH"
+        },
+        "origenesConversion": [],
+        "personajeBaseId": null,
+        "special": [],
+        "description": "",
+        "genero": "Masculino",
+        "reencarnacionInicial": true,
+        "w": 23.80952380952381,
+        "probabilidadPropuesta": {
+          "interna": 23.80952380952381,
+          "global": 0.9523809523809524,
+          "inicial": true
+        }
+      },
+      {
+        "id": "TRI-008",
+        "key": "Triton_Ictiocentauro",
+        "name": "Ictiocentauro",
+        "raza": "Tritón",
+        "subraza": "Ictiocentauro",
+        "divinidad": "Poseidón",
+        "rareza": "Épico",
+        "t": "Épico",
+        "ocupacion": "Héroe",
+        "attributes": [
+          12,
+          11,
+          11,
+          10,
+          8,
+          7,
+          8,
+          10,
+          8,
+          10,
+          8,
+          7,
+          12,
+          10,
+          8
+        ],
+        "total": 140,
+        "habitat": [
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Mixto",
+        "subtiposDano": [
+          "Contundente",
+          "Arrollamiento",
+          "Contención",
+          "Elemental"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua",
+          "Magia"
+        ],
+        "sprites": {
+          "key": "Triton_Ictiocentauro",
+          "espalda": "1N3YTHc0nYyoYao7shKAijiZCHYLoor3v",
+          "frontal": "1riRWjY8G9qmz_F4wFfLNkfm-o9Htt6Ss"
+        },
+        "origenesConversion": [],
+        "personajeBaseId": null,
+        "special": [],
+        "description": "",
+        "genero": "Masculino",
+        "reencarnacionInicial": true,
+        "w": 2.380952380952381,
+        "probabilidadPropuesta": {
+          "interna": 2.380952380952381,
+          "global": 0.09523809523809523,
+          "inicial": true
+        }
+      },
+      {
+        "id": "TRI-009",
+        "key": "Triton_Tridente",
+        "name": "Tritón del Tridente",
+        "raza": "Tritón",
+        "subraza": "Tritón",
+        "divinidad": "Poseidón",
+        "rareza": "Poco común",
+        "t": "Poco común",
+        "ocupacion": "Guerrero",
+        "attributes": [
+          7,
+          7,
+          8,
+          8,
+          7,
+          5,
+          6,
+          7,
+          6,
+          8,
+          0,
+          4,
+          8,
+          7,
+          8
+        ],
+        "total": 96,
+        "habitat": [
+          "Agua"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Perforante",
+          "Contundente"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Metal"
+        ],
+        "sprites": {
+          "key": "Triton_Tridente",
+          "espalda": "1bbT35icaEvLZoZF3ncoNwUBudlbvgyEN",
+          "frontal": "1i59C8TSrhJEdUQl4q7vBSvu4sfSH5GFz"
+        },
+        "origenesConversion": [],
+        "personajeBaseId": null,
+        "special": [],
+        "description": "",
+        "genero": "Masculino",
+        "reencarnacionInicial": true,
+        "w": 23.80952380952381,
+        "probabilidadPropuesta": {
+          "interna": 23.80952380952381,
+          "global": 0.9523809523809524,
+          "inicial": true
+        }
+      },
+      {
+        "id": "TRI-010",
+        "key": "Tritonide_Salvaje",
+        "name": "Tritónide del Mar",
+        "raza": "Tritón",
+        "subraza": "Tritón",
+        "divinidad": "Poseidón",
+        "rareza": "Poco común",
+        "t": "Poco común",
+        "ocupacion": "Salvaje",
+        "attributes": [
+          6,
+          6,
+          8,
+          9,
+          9,
+          5,
+          4,
+          6,
+          8,
+          5,
+          3,
+          4,
+          7,
+          5,
+          9
+        ],
+        "total": 94,
+        "habitat": [
+          "Agua"
+        ],
+        "alcance": [
+          "Acuático"
+        ],
+        "clasificacionDano": "Físico",
+        "subtiposDano": [
+          "Contundente",
+          "Contención",
+          "Intrusión"
+        ],
+        "tiposDano": [
+          "Corporal",
+          "Agua"
+        ],
+        "sprites": {
+          "key": "Tritonide_Salvaje",
+          "espalda": "1q9PtqaKTRwb_NFEEuKbLedfoSqBhul3y",
+          "frontal": "1bsN6ydjMoNPYFZigOkeEUoTboz-Dqn7E"
+        },
+        "origenesConversion": [],
+        "personajeBaseId": null,
+        "special": [],
+        "description": "",
+        "genero": "Femenino",
+        "reencarnacionInicial": true,
+        "w": 23.80952380952381,
+        "probabilidadPropuesta": {
+          "interna": 23.80952380952381,
+          "global": 0.9523809523809524,
+          "inicial": true
+        }
       }
     ]
   }
