@@ -151,5 +151,24 @@
       }
     ],
     "aplicacion": false
+  },
+  "auditoriaRMCONV070304": {
+    "run": 48660979636,
+    "artifact": 16461684501,
+    "sha256": "491400a3f0f35268f79527a7014e385da45bdda20afdf59f09e2087bc7af8a2f",
+    "zipCRC": true,
+    "archivos": 6,
+    "pruebas": 3,
+    "aprobadas": 3,
+    "originalDriveId": "1fQkUg19NnYOx7tV5t6MHOxA6ACewzZvs",
+    "localSha256": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
+    "localHTTP": 200,
+    "remoteThumbnailHTTP": 200,
+    "directError": "net::ERR_BLOCKED_BY_ORB",
+    "disponibilidadResuelta": true,
+    "candidatoHUM055Probado": false,
+    "aprobacionesNuevas": 0,
+    "regresionGeneralPendiente": 48659586305,
+    "publicacion": false
   }
 }
