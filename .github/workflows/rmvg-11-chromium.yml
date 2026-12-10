@@ -1,0 +1,46 @@
+name: RMVG-11 Chromium prototipo
+on:
+  push:
+    branches: [rmvg-11-normalizacion-corporal]
+    paths: ['.github/workflows/rmvg-11-chromium.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - run: |
+          mkdir -p evidencia
+          node --input-type=module <<'JS'
+          import {calibration,layout,render} from './auditoria/rmvg-11-prototipo.mjs';
+          import {chromium} from 'playwright';
+          import {execFileSync} from 'node:child_process';
+          import {readFileSync,writeFileSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          import assert from 'node:assert/strict';
+          const sources=calibration.map(p=>{
+            const b=execFileSync('curl',['-fLsS','--retry','3','https://drive.google.com/uc?export=download&id='+p.driveId]);
+            assert.equal(createHash('sha256').update(b).digest('hex'),p.sha);
+            return 'data:image/png;base64,'+b.toString('base64');
+          });
+          const browser=await chromium.launch({headless:true});
+          const results=[];
+          for(const [w,h] of [[160,220],[240,320],[360,480],[480,320]]){
+            const page=await browser.newPage({viewport:{width:w*2+20,height:h*2+20}});
+            const positions=layout(calibration,w,h);
+            await page.setContent('<body style="margin:0;display:grid;grid-template-columns:repeat(2,'+w+'px);gap:4px;background:#ddd">'+positions.map((p,i)=>'<div style="position:relative;width:'+w+'px;height:'+h+'px;background:#eee"><img src="'+sources[i]+'"></div>').join(''));
+            await page.evaluate(({positions,source})=>{const fn=eval('('+source+')');document.querySelectorAll('img').forEach((im,i)=>fn(im,positions[i]));},{positions,source:render.toString()});
+            const actual=await page.locator('img').evaluateAll(ims=>ims.map(im=>({w:im.naturalWidth,h:im.naturalHeight,loaded:im.complete&&im.naturalWidth>0,rect:im.getBoundingClientRect().toJSON()})));
+            for(let i=0;i<positions.length;i++){const p=positions[i],a=actual[i];assert(a.loaded);assert.equal(a.w,p.w);assert.equal(a.h,p.h);assert(p.left>=-0.01&&p.top>=-0.01&&p.left+p.width<=w+.01&&p.top+p.height<=h+.01);assert(Math.abs(a.rect.width-p.width)<.1&&Math.abs(a.rect.height-p.height)<.1);assert(Math.abs(p.bodyHeight-positions[0].bodyHeight)<.01);assert(Math.abs(p.baseline-positions[0].baseline)<.01);}
+            await page.screenshot({path:'evidencia/'+w+'x'+h+'.png'});
+            results.push({w,h,positions,actual});await page.close();
+          }
+          writeFileSync('evidencia/resultados.json',JSON.stringify(results,null,2));await browser.close();
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rmvg-11-chromium
+          path: evidencia/
