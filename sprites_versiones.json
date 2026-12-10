@@ -1605,26 +1605,44 @@
         "frontal": {
           "driveId": "1ACj8Y0HjsnVA7FLHoAfBcHNqGuwX9wFx",
           "revisionId": "0B10raAaVF5NHQmNTZTRkbWN5c3V1SjFJU2tDa1NPSXZiR0VvPQ",
-          "sha256": null,
+          "sha256": "81a06c4534878a37add513df18cb634c28fa7aafa8478855f49cbacd58e01c48",
           "version": null,
-          "estado": "revision_identificada",
+          "estado": "png_verificado_pendiente_fijacion",
           "actualizacionManualDetectada": true,
           "copiaInmutable": null,
           "fechaRevision": "2026-12-09T21:38:52.374Z",
           "bytes": "4534939",
-          "revisionesDetectadas": 2
+          "revisionesDetectadas": 2,
+          "verificacion": {
+            "ancho": 2006,
+            "alto": 2859,
+            "pixelesTransparentes": 2368065,
+            "pixelesOpacos": 3196431,
+            "cuerpoCompleto": true,
+            "fechaArchivo": "2026-12-09T21:38:52.374Z",
+            "coincideFechaRevision": true
+          }
         },
         "espalda": {
           "driveId": "1VMBlw3NPDeG7BhfUBwYVJhTSB8JCKf_x",
           "revisionId": "0B10raAaVF5NHWFFzRWE0Z2gyMm0yYWc1LzJFbWtyUGQrR2E0PQ",
-          "sha256": null,
+          "sha256": "09ac12fbc9818bddf0fdfa5a44b63d6fafa091d0a243afc66f4bc91a6e91b236",
           "version": null,
-          "estado": "revision_identificada",
+          "estado": "png_verificado_pendiente_fijacion",
           "actualizacionManualDetectada": true,
           "copiaInmutable": null,
           "fechaRevision": "2026-12-09T21:39:01.987Z",
           "bytes": "3728513",
-          "revisionesDetectadas": 2
+          "revisionesDetectadas": 2,
+          "verificacion": {
+            "ancho": 2006,
+            "alto": 2859,
+            "pixelesTransparentes": 2833877,
+            "pixelesOpacos": 2731859,
+            "cuerpoCompleto": true,
+            "fechaArchivo": "2026-12-09T21:39:01.987Z",
+            "coincideFechaRevision": true
+          }
         }
       }
     },
@@ -1635,26 +1653,44 @@
         "frontal": {
           "driveId": "14AP_noPz7w5edbPZBWh9ZOEj1sgjBBOQ",
           "revisionId": "0B10raAaVF5NHQjBNdHNiZEFpbVlNWGxlZXAwdW8zc240ekZjPQ",
-          "sha256": null,
+          "sha256": "b1be9ecaf894c5a117b646586ba9b2ce6d9b104c93f25b46d30c74aaf7e8ba93",
           "version": null,
-          "estado": "revision_identificada",
+          "estado": "png_verificado_pendiente_fijacion",
           "actualizacionManualDetectada": true,
           "copiaInmutable": null,
           "fechaRevision": "2026-12-09T21:10:26.769Z",
           "bytes": "4760200",
-          "revisionesDetectadas": 2
+          "revisionesDetectadas": 2,
+          "verificacion": {
+            "ancho": 2572,
+            "alto": 2897,
+            "pixelesTransparentes": 3988269,
+            "pixelesOpacos": 3226324,
+            "cuerpoCompleto": true,
+            "fechaArchivo": "2026-12-09T21:10:26.769Z",
+            "coincideFechaRevision": true
+          }
         },
         "espalda": {
           "driveId": "19MrxPu5JMb-O1VfhaELN5OxEsSzVGSzT",
           "revisionId": "0B10raAaVF5NHOVZhQnh5MWltQ3JwNHFtOVBhWnJLbk5yQm44PQ",
-          "sha256": null,
+          "sha256": "67630029b0356d4a793d074da283523375b53d931cfb89ca3bb1eccbad0ceb94",
           "version": null,
-          "estado": "revision_identificada",
+          "estado": "png_verificado_pendiente_fijacion",
           "actualizacionManualDetectada": true,
           "copiaInmutable": null,
           "fechaRevision": "2026-12-09T21:10:51.176Z",
           "bytes": "4900718",
-          "revisionesDetectadas": 2
+          "revisionesDetectadas": 2,
+          "verificacion": {
+            "ancho": 2572,
+            "alto": 2897,
+            "pixelesTransparentes": 4646419,
+            "pixelesOpacos": 2645824,
+            "cuerpoCompleto": true,
+            "fechaArchivo": "2026-12-09T21:10:51.176Z",
+            "coincideFechaRevision": true
+          }
         }
       }
     },
@@ -1665,26 +1701,44 @@
         "frontal": {
           "driveId": "1fRU2hYP4rovtCOJyV7Q4RAMitTavqGTM",
           "revisionId": "0B10raAaVF5NHRkV3NHlSWUpiK1pseUR1R1VEOVBrN3kyeWh3PQ",
-          "sha256": null,
+          "sha256": "e8d321ebcd0719cf9d0744bf3fb3c8d574db77d858ab107647f3c16d241b0064",
           "version": null,
-          "estado": "revision_identificada",
+          "estado": "png_verificado_pendiente_fijacion",
           "actualizacionManualDetectada": true,
           "copiaInmutable": null,
           "fechaRevision": "2026-12-09T20:42:06.681Z",
           "bytes": "3729495",
-          "revisionesDetectadas": 2
+          "revisionesDetectadas": 2,
+          "verificacion": {
+            "ancho": 1988,
+            "alto": 2869,
+            "pixelesTransparentes": 2843645,
+            "pixelesOpacos": 2681310,
+            "cuerpoCompleto": true,
+            "fechaArchivo": "2026-12-09T20:42:06.681Z",
+            "coincideFechaRevision": true
+          }
         },
         "espalda": {
           "driveId": "19aKGK2MVq8I_Iy81xSXd4UCmEPvXg4zu",
           "revisionId": "0B10raAaVF5NHMEtLdjVrOTRxMEx0Vm9kYTExd210R2RkNWN3PQ",
-          "sha256": null,
+          "sha256": "7a1553e3caa95f0c21d763eba52e1a59d757a4f8e8a3decd8fb1f91db6f111a6",
           "version": null,
-          "estado": "revision_identificada",
+          "estado": "png_verificado_pendiente_fijacion",
           "actualizacionManualDetectada": true,
           "copiaInmutable": null,
           "fechaRevision": "2026-12-09T20:41:47.938Z",
           "bytes": "3085400",
-          "revisionesDetectadas": 2
+          "revisionesDetectadas": 2,
+          "verificacion": {
+            "ancho": 1988,
+            "alto": 2869,
+            "pixelesTransparentes": 3314278,
+            "pixelesOpacos": 2214493,
+            "cuerpoCompleto": true,
+            "fechaArchivo": "2026-12-09T20:41:47.938Z",
+            "coincideFechaRevision": true
+          }
         }
       }
     },
@@ -1695,26 +1749,46 @@
         "frontal": {
           "driveId": "1W0693eY4GdS-lGA4SaWEKZUUST9TEHbE",
           "revisionId": "0B10raAaVF5NHaDNxYXlEVTFYNTJQcVRrOWJrWWUrYU1kdjg0PQ",
-          "sha256": null,
+          "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
           "version": null,
-          "estado": "revision_identificada",
+          "estado": "png_verificado_pendiente_fijacion",
           "actualizacionManualDetectada": true,
           "copiaInmutable": null,
           "fechaRevision": "2026-12-09T22:44:20.494Z",
           "bytes": "962650",
-          "revisionesDetectadas": 2
+          "revisionesDetectadas": 2,
+          "verificacion": {
+            "ancho": 914,
+            "alto": 886,
+            "pixelesTransparentes": 345013,
+            "pixelesOpacos": 316,
+            "cuerpoCompleto": true,
+            "fechaArchivo": "2026-12-09T22:44:20.494Z",
+            "coincideFechaRevision": true,
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad"
+          }
         },
         "espalda": {
           "driveId": "1P-h5-12pY6m1ZjB9hYYOYM-CMOaZn6KZ",
           "revisionId": "0B10raAaVF5NHUkNHTTV0aWlZMXdaeXc0MVgxeTgrZjJ5YVFVPQ",
-          "sha256": null,
+          "sha256": "f80cfc7ce2146b57011ba8e37add2c8d4ab9672a5ea05d8b3023506a61f79da5",
           "version": null,
-          "estado": "revision_identificada",
+          "estado": "png_verificado_pendiente_fijacion",
           "actualizacionManualDetectada": true,
           "copiaInmutable": null,
           "fechaRevision": "2026-12-09T22:44:30.912Z",
           "bytes": "810040",
-          "revisionesDetectadas": 2
+          "revisionesDetectadas": 2,
+          "verificacion": {
+            "ancho": 926,
+            "alto": 886,
+            "pixelesTransparentes": 429127,
+            "pixelesOpacos": 258,
+            "cuerpoCompleto": true,
+            "fechaArchivo": "2026-12-09T22:44:30.912Z",
+            "coincideFechaRevision": true,
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad y residuos laterales"
+          }
         }
       }
     },
