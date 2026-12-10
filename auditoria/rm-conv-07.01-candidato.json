@@ -380,5 +380,24 @@
     "regresionNueva": false,
     "publicacion": false,
     "decision": "No promover seis candidatos sin aprobación normativa; conservar fallback histórico y distinguir éxito remoto de local en pruebas."
+  },
+  "auditoriaRMCONV070207": {
+    "discrepancia": "HUM-055/frontal",
+    "original": "1fQkUg19NnYOx7tV5t6MHOxA6ACewzZvs",
+    "html": "1GXAdoaVtB9fukc_FIE91JdrPmZ0dhejp",
+    "candidato": "1aFjSOSUdZrSB3VrakpTKAD0BBj3wMGFO",
+    "decision": "conservar tres referencias; selección pendiente de acreditación",
+    "pruebas": "auditoria/rm-conv-fallback.test.cjs",
+    "workflow": ".github/workflows/rm-conv-fallback.yml",
+    "runs": [
+      {
+        "id": 48652618512,
+        "name": "RM-CONV fallback aislado",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "regresionChromiumNueva": false,
+    "publicacion": false
   }
 }
