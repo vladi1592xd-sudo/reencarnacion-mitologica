@@ -1,0 +1,37 @@
+{
+  "fase": "RM-CONV-05.03.01",
+  "html": "15bd6d13f37e1d300a72586ce6ccee5b11421e40",
+  "tests": "2912f5bd87c7cd2e51e322f2cc892fd4d5af3b78",
+  "registro": "8350e1972d94a29dec95d4cddc9bca3a9c82fb31",
+  "arbol": "48797d0057a83d9380451f842d4aba8efbe263a0",
+  "runs": [
+    {
+      "id": 48593083957,
+      "passed": 148,
+      "total": 162,
+      "failed": 14,
+      "artifact": 16429246019,
+      "sha256": "b9a33589800197cbef62ad6a0d931c41d7cd997c86c4fb50931bc03103a6059d",
+      "fallos": {
+        "movimientoNatural": 2,
+        "timeoutGrafico": 12
+      }
+    },
+    {
+      "id": 48593557171,
+      "passed": 216,
+      "total": 216,
+      "artifact": 16428171561,
+      "sha256": "712e0916e95c1cad982296bb68d9381221af7563a3bb2e06275b84218e480e4d",
+      "graficos": 78,
+      "fuenteCoincidente": 78
+    }
+  ],
+  "zipCRC": "ok ambos",
+  "inspeccion": "78 capturas en tres láminas; visibles, sin recorte evidente a escala reducida; no certifica bytes originales ni identidad fina",
+  "pendiente": [
+    "investigar intermitencia de primera ejecución sin modificar mecánicas",
+    "siete conflictos y criterio documental",
+    "respaldo duradero"
+  ]
+}
