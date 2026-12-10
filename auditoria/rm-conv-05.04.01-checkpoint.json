@@ -1,0 +1,461 @@
+{
+  "fase": "RM-CONV-05.04.01",
+  "previo": "98beef7215cb40d99e350e497b69c30b3aed46d3",
+  "fuentes": {
+    "registro": "8350e1972d94a29dec95d4cddc9bca3a9c82fb31",
+    "maestro": "2901950ca97dfd291b22cd3d61dade79b410101f",
+    "html": "15bd6d13f37e1d300a72586ce6ccee5b11421e40",
+    "catalogo": "0f08574e2877b20230f5cecd9a9216d23ce7bb80",
+    "tests": "2912f5bd87c7cd2e51e322f2cc892fd4d5af3b78"
+  },
+  "rows": [
+    {
+      "id": "HUM-055",
+      "v": "frontal",
+      "original": "1fQkUg19NnYOx7tV5t6MHOxA6ACewzZvs",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1aFjSOSUdZrSB3VrakpTKAD0BBj3wMGFO",
+        "sha256": "0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12",
+        "originalSha256": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": true,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      },
+      "remote": {
+        "sha256": "0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12",
+        "bytes": "665445",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "revision_historica"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha y residuos antes de aprobar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+          "Recuperar revisión histórica y verificar hash o aprobar explícitamente nueva revisión."
+        ],
+        "estadoPrevio": "discrepancia_revision",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "pendiente_revision_historica_y_alpha_borde",
+      "local": {
+        "sha256": "0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          931,
+          886
+        ],
+        "bbox": [
+          0,
+          11,
+          931,
+          866
+        ],
+        "bboxAlpha32": [
+          121,
+          15,
+          814,
+          854
+        ],
+        "mediana": 253
+      }
+    },
+    {
+      "id": "HUM-059",
+      "v": "frontal",
+      "original": "1ACj8Y0HjsnVA7FLHoAfBcHNqGuwX9wFx",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "17qaPW2tmj6IC3Z-0Ja0JZIhUZLRXbMVh",
+        "sha256": "8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1",
+        "originalSha256": "81a06c4534878a37add513df18cb634c28fa7aafa8478855f49cbacd58e01c48",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      },
+      "remote": {
+        "sha256": "8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1",
+        "bytes": "3840688",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "RMVG-08.09: alpha alcanza ambos bordes laterales; requiere revisión gráfica, no demuestra recorte.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "apto_candidato",
+      "local": {
+        "sha256": "8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          2208,
+          2859
+        ],
+        "bbox": [
+          101,
+          214,
+          2107,
+          2648
+        ],
+        "bboxAlpha32": [
+          101,
+          215,
+          2107,
+          2645
+        ],
+        "mediana": 255
+      }
+    },
+    {
+      "id": "HUM-062",
+      "v": "frontal",
+      "original": "1W0693eY4GdS-lGA4SaWEKZUUST9TEHbE",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v",
+        "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "originalSha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "modificado": false,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Conservar alpha original; mediana 253/255 según análisis previo"
+      },
+      "remote": {
+        "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "bytes": "962650",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "apto_candidato",
+      "local": {
+        "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          914,
+          886
+        ],
+        "bbox": [
+          25,
+          19,
+          856,
+          870
+        ],
+        "bboxAlpha32": [
+          118,
+          24,
+          853,
+          863
+        ],
+        "mediana": 253
+      }
+    },
+    {
+      "id": "HUM-062",
+      "v": "espalda",
+      "original": "1P-h5-12pY6m1ZjB9hYYOYM-CMOaZn6KZ",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1-srPh1oE-tw3KxTwZB2Y8Wt3NVMQphcD",
+        "sha256": "d2c5733b761772c3513f23dd30bd0ba2630853ace228f286290f4aa6fcd06a37",
+        "originalSha256": "f80cfc7ce2146b57011ba8e37add2c8d4ab9672a5ea05d8b3023506a61f79da5",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      },
+      "remote": {
+        "sha256": "d2c5733b761772c3513f23dd30bd0ba2630853ace228f286290f4aa6fcd06a37",
+        "bytes": "805457",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad y residuos laterales",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "pendiente_residuo_alpha_borde",
+      "local": {
+        "sha256": "d2c5733b761772c3513f23dd30bd0ba2630853ace228f286290f4aa6fcd06a37",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          926,
+          886
+        ],
+        "bbox": [
+          0,
+          20,
+          886,
+          857
+        ],
+        "bboxAlpha32": [
+          69,
+          25,
+          782,
+          855
+        ],
+        "mediana": 253
+      }
+    },
+    {
+      "id": "HUM-085",
+      "v": "frontal",
+      "original": "1OPc_HaVX0mRwmF1J5JXGiB2pEJMyn7tj",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD",
+        "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "originalSha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "modificado": false,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Conservar alpha original; mediana 253/255 según análisis previo"
+      },
+      "remote": {
+        "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "bytes": "1113945",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "apto_candidato",
+      "local": {
+        "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          905,
+          886
+        ],
+        "bbox": [
+          65,
+          31,
+          897,
+          854
+        ],
+        "bboxAlpha32": [
+          71,
+          33,
+          851,
+          843
+        ],
+        "mediana": 253
+      }
+    },
+    {
+      "id": "HUM-085",
+      "v": "espalda",
+      "original": "1TlZKhkOYgaLXmnRWMUruPHUz4_uAC3f3",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "117fPvmFPySMKARcfMGam5RhFbHnda7hj",
+        "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "originalSha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "modificado": false,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Conservar alpha original; mediana 253/255 según análisis previo"
+      },
+      "remote": {
+        "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "bytes": "982629",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "apto_candidato",
+      "local": {
+        "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          906,
+          886
+        ],
+        "bbox": [
+          20,
+          17,
+          896,
+          854
+        ],
+        "bboxAlpha32": [
+          43,
+          27,
+          836,
+          844
+        ],
+        "mediana": 253
+      }
+    },
+    {
+      "id": "HUM-090",
+      "v": "frontal",
+      "original": "1PIsBmzrQQIHPdT6Efw9PkezOeLsJu-H5",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1emBQgINcWBSE2sHosIVo9sROSyeFGi85",
+        "sha256": "5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b",
+        "originalSha256": "fae8de06cd410493b818f9bad6577865541b1ae50c0a23d085cd0e90096bbe79",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      },
+      "remote": {
+        "sha256": "5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b",
+        "bytes": "2865005",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "Contenido alpha alcanza bordes superior e inferior; cuerpo visible completo, revisar margen antes de fijar.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "apto_candidato",
+      "local": {
+        "sha256": "5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          2388,
+          3181
+        ],
+        "bbox": [
+          388,
+          145,
+          2004,
+          3036
+        ],
+        "bboxAlpha32": [
+          389,
+          145,
+          1999,
+          3036
+        ],
+        "mediana": 255
+      }
+    }
+  ],
+  "inspeccion": "lámina de archivos reales; identidad y orientación compatibles visualmente, sin comparación pixel a pixel con originales",
+  "aptosCandidatos": 5,
+  "pendientes": 2,
+  "activados": 0
+}
