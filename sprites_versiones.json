@@ -11291,5 +11291,30 @@
       "Conciliación de registro existente, sin nuevas descargas ni inspecciones visuales.",
       "Los sprites fuera del alcance prioritario no quedan certificados."
     ]
+  },
+  "auditoriaRMVG0901": {
+    "fase": "RMVG-09.01",
+    "shaBase": "e15231887ecd590c793f647a3bdf13c6821d1ae3",
+    "alcance": 104,
+    "controles": {
+      "personajes": true,
+      "referencias": true,
+      "prioritarios": true,
+      "identidad": true,
+      "vistas": true,
+      "hashes": true,
+      "hashUnico": true,
+      "originalUnico": true,
+      "copiaUnica": true,
+      "independencia": true,
+      "copias": true,
+      "bytes": true,
+      "versiones": true,
+      "bloqueos": true,
+      "particion": true,
+      "cierre": true
+    },
+    "resultado": "aprobado",
+    "metodo": "Auditoría estructural del JSON; sin consultas nuevas a Drive ni descarga de PNG."
   }
 }
