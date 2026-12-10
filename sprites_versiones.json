@@ -13599,5 +13599,28 @@
         "tamano": true
       }
     ]
+  },
+  "auditoriaRMVG0903": {
+    "fase": "RMVG-09.03",
+    "shaBase": "845af79123a1b9dda54b4eb67c8ce1df930388d8",
+    "aprobados": 71,
+    "bloqueados": 33,
+    "referenciasUnicas": 104,
+    "total": 406,
+    "errores": [],
+    "resultado": "validado_declarativo",
+    "limitaciones": [
+      "No se ha probado el consumidor del juego ni un guard automático de cambios; no garantiza prevención efectiva de sustituciones.",
+      "Sin nuevas descargas ni cambios de permisos."
+    ],
+    "protocolo": [
+      "Registrar ID personaje y vista, origen y revisión sin sobrescribir originales.",
+      "Descargar PNG real y calcular SHA-256, tamaño, dimensiones, alpha y límites; inspeccionar identidad, vista y cuerpo completo.",
+      "Crear copia independiente con ID, vista y SHA-256 completo en nombre; verificar hash y tamaño.",
+      "Si hay observaciones, bloquear aprobación y documentar corrección; no asignar versión.",
+      "Si conforme, fijar v1-SHA256 para primera versión y referenciar copia verificada; sustituciones requieren revisión explícita, nueva copia y hash, conservar historial.",
+      "Usar SHA vigente del registro para escrituras, releer commit y comprobar integridad.",
+      "No activar consumidor ni publicar sin fase autorizada."
+    ]
   }
 }
