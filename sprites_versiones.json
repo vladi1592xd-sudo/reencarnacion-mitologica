@@ -1594,8 +1594,8 @@
           "driveId": "1jOxMYJ5xG3sqTN5IzyT7jdFwG3-JZZ5N",
           "revisionId": "0B10raAaVF5NHZWhTeUlpUm1SM1dpL24wQTV2b21nM1NzeVRBPQ",
           "sha256": "580d92cfd655fe5e6a2f88a6bbad4904b17acf1073970d6ff093ecf2339336a2",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-23cb020111f3be5d029d463166314a05be17edf1783568160c36850001ceb130",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1UZ9qfOdUYh8oPbkhTp7yqme5uvmoTOkK",
@@ -1618,11 +1618,12 @@
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T23:05:51.087Z",
             "coincideFechaRevision": true,
-            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "sha256Descargado": "580d92cfd655fe5e6a2f88a6bbad4904b17acf1073970d6ff093ecf2339336a2"
           },
           "bloqueoAprobacion": {
             "fase": "RMVG-08.11",
-            "activo": true,
+            "activo": false,
             "categorias": [
               "opacidad",
               "evidencia_local"
@@ -1633,16 +1634,46 @@
               "Descargar PNG y calcular SHA-256 local antes de aprobar."
             ],
             "estadoPrevio": "png_verificado_pendiente_fijacion",
-            "requiereNuevaValidacion": true,
-            "originalPreservado": true
+            "requiereNuevaValidacion": false,
+            "originalPreservado": true,
+            "resueltoEn": "RMVG-10.02.06"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-10.02.06",
+            "version": "v1-23cb020111f3be5d029d463166314a05be17edf1783568160c36850001ceb130",
+            "driveId": "12sH5O3gRRPPG9d8jLWFuzVQeGMVGa0Ys",
+            "sha256": "23cb020111f3be5d029d463166314a05be17edf1783568160c36850001ceb130",
+            "bytes": "764135",
+            "revisionOrigen": "0B10raAaVF5NHZWhTeUlpUm1SM1dpL24wQTV2b21nM1NzeVRBPQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
+          },
+          "recuperacionRMVG10": {
+            "shaOrigen": "580d92cfd655fe5e6a2f88a6bbad4904b17acf1073970d6ff093ecf2339336a2",
+            "corregido": true,
+            "validacion": "RMVG-10.02.05",
+            "alphaMediana": 253,
+            "umbralMargen": 32,
+            "copiaVersionada": {
+              "driveId": "12sH5O3gRRPPG9d8jLWFuzVQeGMVGa0Ys",
+              "nombre": "HUM-054_frontal_23cb020111f3be5d029d463166314a05be17edf1783568160c36850001ceb130.png",
+              "sha256": "23cb020111f3be5d029d463166314a05be17edf1783568160c36850001ceb130",
+              "bytes": "764135",
+              "carpetaDriveId": "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt",
+              "verificada": true,
+              "metodo": "SHA-256 local candidato y metadatos Drive coincidentes",
+              "inmutabilidadAbsoluta": false
+            }
           }
         },
         "espalda": {
           "driveId": "1PBbEA9Tmh1sUBOy19GbT1YGQPzeWtHbe",
           "revisionId": "0B10raAaVF5NHdTFINE10d25OOVVWMUI2RStmL1ZpWU0rV29RPQ",
           "sha256": "485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1-pF-pkdlFSZVkkVGLebfW08XIPgtgrYL",
@@ -1665,11 +1696,12 @@
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T23:06:08.107Z",
             "coincideFechaRevision": true,
-            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "sha256Descargado": "485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6"
           },
           "bloqueoAprobacion": {
             "fase": "RMVG-08.11",
-            "activo": true,
+            "activo": false,
             "categorias": [
               "opacidad",
               "evidencia_local"
@@ -1680,8 +1712,38 @@
               "Descargar PNG y calcular SHA-256 local antes de aprobar."
             ],
             "estadoPrevio": "png_verificado_pendiente_fijacion",
-            "requiereNuevaValidacion": true,
-            "originalPreservado": true
+            "requiereNuevaValidacion": false,
+            "originalPreservado": true,
+            "resueltoEn": "RMVG-10.02.06"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-10.02.06",
+            "version": "v1-485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6",
+            "driveId": "1-pF-pkdlFSZVkkVGLebfW08XIPgtgrYL",
+            "sha256": "485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6",
+            "bytes": "759589",
+            "revisionOrigen": "0B10raAaVF5NHdTFINE10d25OOVVWMUI2RStmL1ZpWU0rV29RPQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
+          },
+          "recuperacionRMVG10": {
+            "shaOrigen": "485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6",
+            "corregido": false,
+            "validacion": "RMVG-10.02.05",
+            "alphaMediana": 253,
+            "umbralMargen": 32,
+            "copiaVersionada": {
+              "driveId": "1-pF-pkdlFSZVkkVGLebfW08XIPgtgrYL",
+              "nombre": "HUM-054_espalda_485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6.png",
+              "sha256": "485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6",
+              "bytes": "759589",
+              "carpetaDriveId": "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt",
+              "verificada": true,
+              "metodo": "checksum SHA-256 y tamaño reportados por Drive",
+              "inmutabilidadAbsoluta": false
+            }
           }
         }
       }
@@ -1756,8 +1818,8 @@
           "driveId": "1Jk0kQUgepJlDfbarzJyVKrQgf7vlPq2D",
           "revisionId": "0B10raAaVF5NHN0hFVlFTaU15WVB1bnBQTnh4MEdWMTRXNU04PQ",
           "sha256": "eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1iIZhdO9ng6tStA1Mi9GpUY3g0COjJjYP",
@@ -1786,7 +1848,7 @@
           },
           "bloqueoAprobacion": {
             "fase": "RMVG-08.11",
-            "activo": true,
+            "activo": false,
             "categorias": [
               "opacidad",
               "residuos",
@@ -1799,8 +1861,38 @@
               "Descargar PNG y calcular SHA-256 local antes de aprobar."
             ],
             "estadoPrevio": "png_verificado_pendiente_fijacion",
-            "requiereNuevaValidacion": true,
-            "originalPreservado": true
+            "requiereNuevaValidacion": false,
+            "originalPreservado": true,
+            "resueltoEn": "RMVG-10.02.06"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-10.02.06",
+            "version": "v1-eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
+            "driveId": "1iIZhdO9ng6tStA1Mi9GpUY3g0COjJjYP",
+            "sha256": "eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
+            "bytes": "647246",
+            "revisionOrigen": "0B10raAaVF5NHN0hFVlFTaU15WVB1bnBQTnh4MEdWMTRXNU04PQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
+          },
+          "recuperacionRMVG10": {
+            "shaOrigen": "eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
+            "corregido": false,
+            "validacion": "RMVG-10.02.05",
+            "alphaMediana": 253,
+            "umbralMargen": 32,
+            "copiaVersionada": {
+              "driveId": "1iIZhdO9ng6tStA1Mi9GpUY3g0COjJjYP",
+              "nombre": "HUM-055_espalda_eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c.png",
+              "sha256": "eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
+              "bytes": "647246",
+              "carpetaDriveId": "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt",
+              "verificada": true,
+              "metodo": "checksum SHA-256 y tamaño reportados por Drive",
+              "inmutabilidadAbsoluta": false
+            }
           }
         }
       }
@@ -1923,8 +2015,8 @@
           "driveId": "12MmZeqz4s4VyV3S9vhYmVYlrqk4WmrsZ",
           "revisionId": "0B10raAaVF5NHdGxQakc5L1E4bno1dk1RQ1U4aDZ6SEhFV2pvPQ",
           "sha256": "98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1w6kaUU32Og1XTsMMjompjTW_A6inLZvl",
@@ -1947,11 +2039,12 @@
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T23:19:32.933Z",
             "coincideFechaRevision": true,
-            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "sha256Descargado": "98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f"
           },
           "bloqueoAprobacion": {
             "fase": "RMVG-08.11",
-            "activo": true,
+            "activo": false,
             "categorias": [
               "opacidad",
               "evidencia_local"
@@ -1962,16 +2055,46 @@
               "Descargar PNG y calcular SHA-256 local antes de aprobar."
             ],
             "estadoPrevio": "png_verificado_pendiente_fijacion",
-            "requiereNuevaValidacion": true,
-            "originalPreservado": true
+            "requiereNuevaValidacion": false,
+            "originalPreservado": true,
+            "resueltoEn": "RMVG-10.02.06"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-10.02.06",
+            "version": "v1-98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f",
+            "driveId": "1w6kaUU32Og1XTsMMjompjTW_A6inLZvl",
+            "sha256": "98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f",
+            "bytes": "707163",
+            "revisionOrigen": "0B10raAaVF5NHdGxQakc5L1E4bno1dk1RQ1U4aDZ6SEhFV2pvPQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
+          },
+          "recuperacionRMVG10": {
+            "shaOrigen": "98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f",
+            "corregido": false,
+            "validacion": "RMVG-10.02.05",
+            "alphaMediana": 253,
+            "umbralMargen": 32,
+            "copiaVersionada": {
+              "driveId": "1w6kaUU32Og1XTsMMjompjTW_A6inLZvl",
+              "nombre": "HUM-057_frontal_98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f.png",
+              "sha256": "98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f",
+              "bytes": "707163",
+              "carpetaDriveId": "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt",
+              "verificada": true,
+              "metodo": "checksum SHA-256 y tamaño reportados por Drive",
+              "inmutabilidadAbsoluta": false
+            }
           }
         },
         "espalda": {
           "driveId": "1cGxbbED6yLI311BPulaj091lO6pZky83",
           "revisionId": "0B10raAaVF5NHc1BWN256NDRXMThxZkdKRG4ra0ZjRzNFaDNZPQ",
           "sha256": "885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1mWa1PuUBuno3NaXfqDnfSyF4-UE2OUDc",
@@ -1994,11 +2117,12 @@
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T23:19:46.064Z",
             "coincideFechaRevision": true,
-            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "sha256Descargado": "885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66"
           },
           "bloqueoAprobacion": {
             "fase": "RMVG-08.11",
-            "activo": true,
+            "activo": false,
             "categorias": [
               "opacidad",
               "evidencia_local"
@@ -2009,8 +2133,38 @@
               "Descargar PNG y calcular SHA-256 local antes de aprobar."
             ],
             "estadoPrevio": "png_verificado_pendiente_fijacion",
-            "requiereNuevaValidacion": true,
-            "originalPreservado": true
+            "requiereNuevaValidacion": false,
+            "originalPreservado": true,
+            "resueltoEn": "RMVG-10.02.06"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-10.02.06",
+            "version": "v1-885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66",
+            "driveId": "1mWa1PuUBuno3NaXfqDnfSyF4-UE2OUDc",
+            "sha256": "885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66",
+            "bytes": "647922",
+            "revisionOrigen": "0B10raAaVF5NHc1BWN256NDRXMThxZkdKRG4ra0ZjRzNFaDNZPQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
+          },
+          "recuperacionRMVG10": {
+            "shaOrigen": "885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66",
+            "corregido": false,
+            "validacion": "RMVG-10.02.05",
+            "alphaMediana": 253,
+            "umbralMargen": 32,
+            "copiaVersionada": {
+              "driveId": "1mWa1PuUBuno3NaXfqDnfSyF4-UE2OUDc",
+              "nombre": "HUM-057_espalda_885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66.png",
+              "sha256": "885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66",
+              "bytes": "647922",
+              "carpetaDriveId": "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt",
+              "verificada": true,
+              "metodo": "checksum SHA-256 y tamaño reportados por Drive",
+              "inmutabilidadAbsoluta": false
+            }
           }
         }
       }
@@ -2023,8 +2177,8 @@
           "driveId": "1KJVD4ucFnEK-erdOrcGRZpt0naQ9KaGn",
           "revisionId": "0B10raAaVF5NHcVhURlRMNkJzb0FmU0ZRZ3BGdXpoMWNxdS80PQ",
           "sha256": "ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "16P6dPrbViMl4KcaA6GQ_oE7gdnvyQwMh",
@@ -2047,11 +2201,12 @@
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T23:06:26.188Z",
             "coincideFechaRevision": true,
-            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "sha256Descargado": "ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271"
           },
           "bloqueoAprobacion": {
             "fase": "RMVG-08.11",
-            "activo": true,
+            "activo": false,
             "categorias": [
               "opacidad",
               "evidencia_local"
@@ -2062,16 +2217,46 @@
               "Descargar PNG y calcular SHA-256 local antes de aprobar."
             ],
             "estadoPrevio": "png_verificado_pendiente_fijacion",
-            "requiereNuevaValidacion": true,
-            "originalPreservado": true
+            "requiereNuevaValidacion": false,
+            "originalPreservado": true,
+            "resueltoEn": "RMVG-10.02.06"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-10.02.06",
+            "version": "v1-ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271",
+            "driveId": "16P6dPrbViMl4KcaA6GQ_oE7gdnvyQwMh",
+            "sha256": "ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271",
+            "bytes": "582541",
+            "revisionOrigen": "0B10raAaVF5NHcVhURlRMNkJzb0FmU0ZRZ3BGdXpoMWNxdS80PQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
+          },
+          "recuperacionRMVG10": {
+            "shaOrigen": "ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271",
+            "corregido": false,
+            "validacion": "RMVG-10.02.05",
+            "alphaMediana": 253,
+            "umbralMargen": 32,
+            "copiaVersionada": {
+              "driveId": "16P6dPrbViMl4KcaA6GQ_oE7gdnvyQwMh",
+              "nombre": "HUM-058_frontal_ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271.png",
+              "sha256": "ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271",
+              "bytes": "582541",
+              "carpetaDriveId": "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt",
+              "verificada": true,
+              "metodo": "checksum SHA-256 y tamaño reportados por Drive",
+              "inmutabilidadAbsoluta": false
+            }
           }
         },
         "espalda": {
           "driveId": "1Dyyd6G3MX3x_serbuSigYoY8UsiYWf9S",
           "revisionId": "0B10raAaVF5NHaEppckhiaG5CNU84NE5YUlNHdjQzNGlnRi9zPQ",
           "sha256": "ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1jeIPPcbUCBokiSb55kf4G4v8f1UkAZoK",
@@ -2094,11 +2279,12 @@
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T23:06:43.367Z",
             "coincideFechaRevision": true,
-            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "sha256Descargado": "ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911"
           },
           "bloqueoAprobacion": {
             "fase": "RMVG-08.11",
-            "activo": true,
+            "activo": false,
             "categorias": [
               "opacidad",
               "evidencia_local"
@@ -2109,8 +2295,38 @@
               "Descargar PNG y calcular SHA-256 local antes de aprobar."
             ],
             "estadoPrevio": "png_verificado_pendiente_fijacion",
-            "requiereNuevaValidacion": true,
-            "originalPreservado": true
+            "requiereNuevaValidacion": false,
+            "originalPreservado": true,
+            "resueltoEn": "RMVG-10.02.06"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-10.02.06",
+            "version": "v1-ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911",
+            "driveId": "1jeIPPcbUCBokiSb55kf4G4v8f1UkAZoK",
+            "sha256": "ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911",
+            "bytes": "515610",
+            "revisionOrigen": "0B10raAaVF5NHaEppckhiaG5CNU84NE5YUlNHdjQzNGlnRi9zPQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
+          },
+          "recuperacionRMVG10": {
+            "shaOrigen": "ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911",
+            "corregido": false,
+            "validacion": "RMVG-10.02.05",
+            "alphaMediana": 253,
+            "umbralMargen": 32,
+            "copiaVersionada": {
+              "driveId": "1jeIPPcbUCBokiSb55kf4G4v8f1UkAZoK",
+              "nombre": "HUM-058_espalda_ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911.png",
+              "sha256": "ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911",
+              "bytes": "515610",
+              "carpetaDriveId": "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt",
+              "verificada": true,
+              "metodo": "checksum SHA-256 y tamaño reportados por Drive",
+              "inmutabilidadAbsoluta": false
+            }
           }
         }
       }
@@ -13648,5 +13864,441 @@
       "Nueve registros sin evidencia local explícita; bloqueos conservados.",
       "Sin garantía de inmutabilidad absoluta ni validación del consumidor."
     ]
+  },
+  "RMVG100206": {
+    "fase": "RMVG-10.02.06",
+    "shaBase": "d2684de097729ed33c3c04cd9e3fd05c02599d1c",
+    "aprobados": 78,
+    "bloqueados": 26,
+    "liberados": [
+      {
+        "id": "HUM-054",
+        "vista": "frontal",
+        "version": "v1-23cb020111f3be5d029d463166314a05be17edf1783568160c36850001ceb130",
+        "sha256": "23cb020111f3be5d029d463166314a05be17edf1783568160c36850001ceb130",
+        "driveId": "12sH5O3gRRPPG9d8jLWFuzVQeGMVGa0Ys"
+      },
+      {
+        "id": "HUM-054",
+        "vista": "espalda",
+        "version": "v1-485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6",
+        "sha256": "485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6",
+        "driveId": "1-pF-pkdlFSZVkkVGLebfW08XIPgtgrYL"
+      },
+      {
+        "id": "HUM-055",
+        "vista": "espalda",
+        "version": "v1-eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
+        "sha256": "eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
+        "driveId": "1iIZhdO9ng6tStA1Mi9GpUY3g0COjJjYP"
+      },
+      {
+        "id": "HUM-057",
+        "vista": "frontal",
+        "version": "v1-98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f",
+        "sha256": "98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f",
+        "driveId": "1w6kaUU32Og1XTsMMjompjTW_A6inLZvl"
+      },
+      {
+        "id": "HUM-057",
+        "vista": "espalda",
+        "version": "v1-885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66",
+        "sha256": "885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66",
+        "driveId": "1mWa1PuUBuno3NaXfqDnfSyF4-UE2OUDc"
+      },
+      {
+        "id": "HUM-058",
+        "vista": "frontal",
+        "version": "v1-ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271",
+        "sha256": "ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271",
+        "driveId": "16P6dPrbViMl4KcaA6GQ_oE7gdnvyQwMh"
+      },
+      {
+        "id": "HUM-058",
+        "vista": "espalda",
+        "version": "v1-ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911",
+        "sha256": "ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911",
+        "driveId": "1jeIPPcbUCBokiSb55kf4G4v8f1UkAZoK"
+      }
+    ],
+    "pendientes": [
+      {
+        "id": "HUM-055",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "revision_historica"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha y residuos antes de aprobar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+          "Recuperar revisión histórica y verificar hash o aprobar explícitamente nueva revisión."
+        ],
+        "sha256": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
+        "driveIdCopia": "14t09T-yzs_-LQPEZ10NAwdYFpdjx65Ft"
+      },
+      {
+        "id": "HUM-059",
+        "vista": "frontal",
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "RMVG-08.09: alpha alcanza ambos bordes laterales; requiere revisión gráfica, no demuestra recorte.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "81a06c4534878a37add513df18cb634c28fa7aafa8478855f49cbacd58e01c48",
+        "driveIdCopia": "1pNfErcb3RXAXKVSR7_xr4sPQ39hG-PLr"
+      },
+      {
+        "id": "HUM-062",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "driveIdCopia": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v"
+      },
+      {
+        "id": "HUM-062",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad y residuos laterales",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "sha256": "f80cfc7ce2146b57011ba8e37add2c8d4ab9672a5ea05d8b3023506a61f79da5",
+        "driveIdCopia": "18pYoZxA3VG_7cJOwkong1ZlhTIV5yub2"
+      },
+      {
+        "id": "HUM-065",
+        "vista": "frontal",
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "Alpha alcanza borde del lienzo; revisar margenes antes de fijar.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "1554013a547619d0e37f6cc9e59112cbd92268da7997ea0caef7cf68fa63c6bf",
+        "driveIdCopia": "17B4i4Ff7CT7EH0VTFCvET00qdht5Iz96"
+      },
+      {
+        "id": "HUM-065",
+        "vista": "espalda",
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "Alpha alcanza borde del lienzo; revisar margenes antes de fijar.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "80d11afb7a5f3a5c3f7d14efff6e4c056cf34e9e036683afa02006273c61e7fa",
+        "driveIdCopia": "1R7gm5O0yLn9q6hBuLiajdz8fUI7vN42y"
+      },
+      {
+        "id": "HUM-073",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "sha256": "0a1cbdcd53f4fe6adce26688798792fc94fb2186a50004e876ab681a861e464b",
+        "driveIdCopia": "1g_QYuj1-ap0o9bE0P0QuAxw8rHyDa6ax"
+      },
+      {
+        "id": "HUM-073",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "060fccca72c3d88d3d9aebe15dc88d20c2fcda70565f7c1e113c9df453f33d22",
+        "driveIdCopia": "1WRDipbyoOBx7XwKZuoSksquRpqQ9QmNC"
+      },
+      {
+        "id": "HUM-074",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "f28f4615a28ff414ce7b2494392dfc12e08a8e2bbb5bfbd1b441bd14c4c6875e",
+        "driveIdCopia": "1FzE2pG7L_jVYfNurSpl9Muf24y5Oo_yp"
+      },
+      {
+        "id": "HUM-074",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "92eb75859e84bdeadfcf90ea8f9990cce98d8ac423a467f03dfe4d3be58cd7e3",
+        "driveIdCopia": "11ofNOno4pFl8g7mGUOQGUuKjF-U_1I7J"
+      },
+      {
+        "id": "HUM-075",
+        "vista": "espalda",
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "Margen superior de un pixel; revisar antes de fijar.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "62bdcd4304410d8b62664bb663296617e63859a9ab058016b2193748adb9aea2",
+        "driveIdCopia": "1lg0H44R-O4pzUP9TNMp073Dg0JAOTM8t"
+      },
+      {
+        "id": "HUM-078",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "sha256": "23697b8825a931454ed90a43fcf2b2f3732c6eacfffc88e4fbb7eadac4967613",
+        "driveIdCopia": "1EoAS3TYt_c2niBD0ToUhb1xT60I4u7H9"
+      },
+      {
+        "id": "HUM-078",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza bordes superior e izquierdo.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "8cf99f90bd146f5966c6c0dcda8d3a10d3234218df783978fa765a419a02f325",
+        "driveIdCopia": "1UFPFtJNeYcxgf1_4Z4I1rE88yep_jt7T"
+      },
+      {
+        "id": "HUM-081",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes izquierdo, derecho e inferior.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "b78abec83e2cc64ad44d90df0cfd9992de882a5f0f9964f42cae629e714c7a66",
+        "driveIdCopia": "1hIOp8FTfTs072BQzKkVcR5sHLlveas8w"
+      },
+      {
+        "id": "HUM-081",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza borde izquierdo.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "2b3dbdfc60fcb5efb90eacdc5f5bf92e18ef08b0130ee014b97444636f10f7bf",
+        "driveIdCopia": "15qR2S8_Yt2U_p-dwZWfZYCoFpUQk4dzy"
+      },
+      {
+        "id": "HUM-083",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes lateral e inferior.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "ff7c1606a81fa573766b12476778817d9d2ee034fe801c4fba7cab1f9c2847c0",
+        "driveIdCopia": "1FH5DddGtv2iED2LJtCfnzdzr-0IxoHmw"
+      },
+      {
+        "id": "HUM-083",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes lateral e inferior.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "a626fb86671f4f2b90441682de4f2e990fba52034ff7ef2bfbf73e740dd79883",
+        "driveIdCopia": "1yX6EMWs2OWYd1Jxz1rKC5_xs2lobir55"
+      },
+      {
+        "id": "HUM-085",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "driveIdCopia": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD"
+      },
+      {
+        "id": "HUM-085",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "driveIdCopia": "117fPvmFPySMKARcfMGam5RhFbHnda7hj"
+      },
+      {
+        "id": "HUM-090",
+        "vista": "frontal",
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "Contenido alpha alcanza bordes superior e inferior; cuerpo visible completo, revisar margen antes de fijar.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "fae8de06cd410493b818f9bad6577865541b1ae50c0a23d085cd0e90096bbe79",
+        "driveIdCopia": "1f-_cOJvWKBbutPsspcwhlhD5I3Ex1bXk"
+      },
+      {
+        "id": "NIN-056",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde derecho.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "660f2aeac6300b512baa86fbc26810de7ee40038e2d4ee30580d7c589150745f",
+        "driveIdCopia": "1ZAHW0Y1zBAfn6fH06pGDdH5kBgl63juq"
+      },
+      {
+        "id": "NIN-056",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes",
+          "residuos"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde izquierdo; fragmento aislado visible a la izquierda.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar.",
+          "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje."
+        ],
+        "sha256": "ab5a64a999101894dc35a63473039e227348f44db568f94758722d35fb90e71c",
+        "driveIdCopia": "1Th9CE8_1QTLFt9lTMtMquEs_9X_wOgk-"
+      },
+      {
+        "id": "HAR-001",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; margen derecho de dos píxeles.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "56fcdc9b12c806eebbc847450115ecfee8c28128c22ff87a91e21ea28ea8dd6f",
+        "driveIdCopia": "1tnRYJD0PHpk1z2tdTPYxXNs6CzqS3rTk"
+      },
+      {
+        "id": "HAR-001",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde izquierdo.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "f01a2f81ad6b92d54b78742fd528f71935a10820a26500175c126294422d60d5",
+        "driveIdCopia": "1z2fv_ZFIIzv2GtvGo83QXJPL5o-1aQju"
+      },
+      {
+        "id": "CTP-001",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha. Identidad y vista verificadas visualmente.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "sha256": "e075e97540c1a07c7f69d4726c35f8ed0fd83bc27fc9527311c46aa0c6d04767",
+        "driveIdCopia": "1tQvh7WTXyIXwG4Rti7w6ycDVQnKE6K-J"
+      },
+      {
+        "id": "CTP-001",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza bordes izquierdo e inferior. Identidad y vista verificadas visualmente.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "6bc7d7a744a5f4e55847ae1048410a85a9cabbfff65fe9c067f97727df81f510",
+        "driveIdCopia": "1PiJxUj1k5iSk9AH4YbdUfb2aE52n2clU"
+      }
+    ],
+    "nota": "Cierres RMVG08/09 históricos conservados; fijacion es referencia vigente. Original y copia previa de HUM-054 frontal conservados. Sin publicación."
   }
 }
