@@ -13,7 +13,7 @@ permissions:
 jobs:
   chromium:
     if: github.ref == 'refs/heads/rm-arbol-v1'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -21,7 +21,9 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright@1.51.1
-      - run: npx playwright install --with-deps chromium
+      - run: mkdir -p rm-browser-evidence
+      - run: npx playwright install --with-deps chromium 2>&1 | tee rm-browser-evidence/install.log
+        shell: bash
       - run: |
           mkdir -p rm-browser-evidence
           python3 -m http.server 8765 > rm-browser-evidence/server.log 2>&1 &
