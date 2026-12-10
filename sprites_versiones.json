@@ -1619,6 +1619,22 @@
             "fechaArchivo": "2026-12-09T23:05:51.087Z",
             "coincideFechaRevision": true,
             "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "evidencia_local"
+            ],
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Descargar PNG y calcular SHA-256 local antes de aprobar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -1650,6 +1666,22 @@
             "fechaArchivo": "2026-12-09T23:06:08.107Z",
             "coincideFechaRevision": true,
             "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "evidencia_local"
+            ],
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Descargar PNG y calcular SHA-256 local antes de aprobar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -1700,6 +1732,24 @@
             "hashRevisionHistoricaVerificado": false,
             "aprobacionGrafica": false,
             "observacion": "Hash del archivo actual confirmado; diferencia de fechas conservada y revision historica no verificada por bytes."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "residuos",
+              "revision_historica"
+            ],
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha y residuos antes de aprobar.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+              "Recuperar revisión histórica y verificar hash o aprobar explícitamente nueva revisión."
+            ],
+            "estadoPrevio": "discrepancia_revision",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -1733,6 +1783,24 @@
             "sha256Descargado": "eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
             "coincideFechaRevision": true,
             "observacion": "Muy pocos pixeles completamente opacos; revisar alpha y residuos antes de aprobar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "residuos",
+              "evidencia_local"
+            ],
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha y residuos antes de aprobar.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+              "Descargar PNG y calcular SHA-256 local antes de aprobar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -1880,6 +1948,22 @@
             "fechaArchivo": "2026-12-09T23:19:32.933Z",
             "coincideFechaRevision": true,
             "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "evidencia_local"
+            ],
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Descargar PNG y calcular SHA-256 local antes de aprobar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -1911,6 +1995,22 @@
             "fechaArchivo": "2026-12-09T23:19:46.064Z",
             "coincideFechaRevision": true,
             "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "evidencia_local"
+            ],
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Descargar PNG y calcular SHA-256 local antes de aprobar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -1948,6 +2048,22 @@
             "fechaArchivo": "2026-12-09T23:06:26.188Z",
             "coincideFechaRevision": true,
             "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "evidencia_local"
+            ],
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Descargar PNG y calcular SHA-256 local antes de aprobar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -1979,6 +2095,22 @@
             "fechaArchivo": "2026-12-09T23:06:43.367Z",
             "coincideFechaRevision": true,
             "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "evidencia_local"
+            ],
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Descargar PNG y calcular SHA-256 local antes de aprobar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -2027,7 +2159,21 @@
             "recuperacionEvidencia": "RMVG-08.09: SHA-256 calculado sobre PNG original descargado; inspección visual histórica conservada",
             "observacion": "RMVG-08.09: alpha alcanza ambos bordes laterales; requiere revisión gráfica, no demuestra recorte."
           },
-          "sha256VerificadoLocalmente": true
+          "sha256VerificadoLocalmente": true,
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "margenes"
+            ],
+            "observacion": "RMVG-08.09: alpha alcanza ambos bordes laterales; requiere revisión gráfica, no demuestra recorte.",
+            "acciones": [
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
+          }
         },
         "espalda": {
           "driveId": "1VMBlw3NPDeG7BhfUBwYVJhTSB8JCKf_x",
@@ -2336,6 +2482,22 @@
             "fechaArchivo": "2026-12-09T22:44:20.494Z",
             "coincideFechaRevision": true,
             "observacion": "Escasos pixeles alfa 255; revisar opacidad"
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "evidencia_local"
+            ],
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Descargar PNG y calcular SHA-256 local antes de aprobar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -2367,6 +2529,24 @@
             "fechaArchivo": "2026-12-09T22:44:30.912Z",
             "coincideFechaRevision": true,
             "observacion": "Escasos pixeles alfa 255; revisar opacidad y residuos laterales"
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "residuos",
+              "evidencia_local"
+            ],
+            "observacion": "Escasos pixeles alfa 255; revisar opacidad y residuos laterales",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+              "Descargar PNG y calcular SHA-256 local antes de aprobar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -2624,6 +2804,20 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "1554013a547619d0e37f6cc9e59112cbd92268da7997ea0caef7cf68fa63c6bf",
             "observacion": "Alpha alcanza borde del lienzo; revisar margenes antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "margenes"
+            ],
+            "observacion": "Alpha alcanza borde del lienzo; revisar margenes antes de fijar.",
+            "acciones": [
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -2663,6 +2857,20 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "80d11afb7a5f3a5c3f7d14efff6e4c056cf34e9e036683afa02006273c61e7fa",
             "observacion": "Alpha alcanza borde del lienzo; revisar margenes antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "margenes"
+            ],
+            "observacion": "Alpha alcanza borde del lienzo; revisar margenes antes de fijar.",
+            "acciones": [
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -3450,6 +3658,20 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "0a1cbdcd53f4fe6adce26688798792fc94fb2186a50004e876ab681a861e464b",
             "observacion": "Muy pocos pixeles completamente opacos; revisar alpha."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad"
+            ],
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -3489,6 +3711,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "060fccca72c3d88d3d9aebe15dc88d20c2fcda70565f7c1e113c9df453f33d22",
             "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -3534,6 +3772,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "f28f4615a28ff414ce7b2494392dfc12e08a8e2bbb5bfbd1b441bd14c4c6875e",
             "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -3573,6 +3827,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "92eb75859e84bdeadfcf90ea8f9990cce98d8ac423a467f03dfe4d3be58cd7e3",
             "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -3668,6 +3938,20 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "62bdcd4304410d8b62664bb663296617e63859a9ab058016b2193748adb9aea2",
             "observacion": "Margen superior de un pixel; revisar antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "margenes"
+            ],
+            "observacion": "Margen superior de un pixel; revisar antes de fijar.",
+            "acciones": [
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -3925,6 +4209,20 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "23697b8825a931454ed90a43fcf2b2f3732c6eacfffc88e4fbb7eadac4967613",
             "observacion": "Muy pocos pixeles completamente opacos; revisar alpha."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad"
+            ],
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -3964,6 +4262,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "8cf99f90bd146f5966c6c0dcda8d3a10d3234218df783978fa765a419a02f325",
             "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza bordes superior e izquierdo."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza bordes superior e izquierdo.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -4221,6 +4535,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "b78abec83e2cc64ad44d90df0cfd9992de882a5f0f9964f42cae629e714c7a66",
             "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes izquierdo, derecho e inferior."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes izquierdo, derecho e inferior.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -4260,6 +4590,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "2b3dbdfc60fcb5efb90eacdc5f5bf92e18ef08b0130ee014b97444636f10f7bf",
             "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza borde izquierdo."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza borde izquierdo.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -4411,6 +4757,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "ff7c1606a81fa573766b12476778817d9d2ee034fe801c4fba7cab1f9c2847c0",
             "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes lateral e inferior."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes lateral e inferior.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -4450,6 +4812,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "a626fb86671f4f2b90441682de4f2e990fba52034ff7ef2bfbf73e740dd79883",
             "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes lateral e inferior."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes lateral e inferior.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -4601,6 +4979,20 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
             "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad"
+            ],
+            "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -4640,6 +5032,20 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
             "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad"
+            ],
+            "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -5109,6 +5515,20 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "fae8de06cd410493b818f9bad6577865541b1ae50c0a23d085cd0e90096bbe79",
             "observacion": "Contenido alpha alcanza bordes superior e inferior; cuerpo visible completo, revisar margen antes de fijar."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "margenes"
+            ],
+            "observacion": "Contenido alpha alcanza bordes superior e inferior; cuerpo visible completo, revisar margen antes de fijar.",
+            "acciones": [
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -7470,6 +7890,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "660f2aeac6300b512baa86fbc26810de7ee40038e2d4ee30580d7c589150745f",
             "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde derecho."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde derecho.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -7509,6 +7945,24 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "ab5a64a999101894dc35a63473039e227348f44db568f94758722d35fb90e71c",
             "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde izquierdo; fragmento aislado visible a la izquierda."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes",
+              "residuos"
+            ],
+            "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde izquierdo; fragmento aislado visible a la izquierda.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar.",
+              "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -8351,6 +8805,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "56fcdc9b12c806eebbc847450115ecfee8c28128c22ff87a91e21ea28ea8dd6f",
             "observacion": "Muy pocos píxeles completamente opacos; margen derecho de dos píxeles."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos píxeles completamente opacos; margen derecho de dos píxeles.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -8390,6 +8860,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "f01a2f81ad6b92d54b78742fd528f71935a10820a26500175c126294422d60d5",
             "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde izquierdo."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde izquierdo.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -8435,6 +8921,20 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "e075e97540c1a07c7f69d4726c35f8ed0fd83bc27fc9527311c46aa0c6d04767",
             "observacion": "Muy pocos pixeles completamente opacos; revisar alpha. Identidad y vista verificadas visualmente."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad"
+            ],
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha. Identidad y vista verificadas visualmente.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         },
         "espalda": {
@@ -8474,6 +8974,22 @@
             "cuerpoCompleto": true,
             "sha256Descargado": "6bc7d7a744a5f4e55847ae1048410a85a9cabbfff65fe9c067f97727df81f510",
             "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza bordes izquierdo e inferior. Identidad y vista verificadas visualmente."
+          },
+          "bloqueoAprobacion": {
+            "fase": "RMVG-08.11",
+            "activo": true,
+            "categorias": [
+              "opacidad",
+              "margenes"
+            ],
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza bordes izquierdo e inferior. Identidad y vista verificadas visualmente.",
+            "acciones": [
+              "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+              "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+            ],
+            "estadoPrevio": "png_verificado_pendiente_fijacion",
+            "requiereNuevaValidacion": true,
+            "originalPreservado": true
           }
         }
       }
@@ -9421,5 +9937,503 @@
     "referencia": "fijacion.driveId",
     "sustitucion": "Requiere revisión explícita, nuevo hash y nueva copia; conservar versión anterior.",
     "alcance": "Control declarativo del registro; no modifica consumidor del juego ni permisos de Drive."
+  },
+  "bloqueosRMVG0811": {
+    "alcance": 104,
+    "fijados": 71,
+    "bloqueados": 33,
+    "conteosNoExcluyentes": {
+      "opacidad": 28,
+      "evidencia_local": 9,
+      "residuos": 4,
+      "revision_historica": 1,
+      "margenes": 18
+    },
+    "criterio": "Bloqueo declarativo de aprobación; no implica recorte confirmado ni modifica el consumidor. Correcciones en nuevas copias, nunca originales. Revalidar identidad, vista, cuerpo completo, alpha, márgenes, hash local y copia antes de fijar.",
+    "registros": [
+      {
+        "id": "HUM-054",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "sha256": "580d92cfd655fe5e6a2f88a6bbad4904b17acf1073970d6ff093ecf2339336a2",
+        "driveIdCopia": "1UZ9qfOdUYh8oPbkhTp7yqme5uvmoTOkK"
+      },
+      {
+        "id": "HUM-054",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "sha256": "485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6",
+        "driveIdCopia": "1-pF-pkdlFSZVkkVGLebfW08XIPgtgrYL"
+      },
+      {
+        "id": "HUM-055",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "revision_historica"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha y residuos antes de aprobar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+          "Recuperar revisión histórica y verificar hash o aprobar explícitamente nueva revisión."
+        ],
+        "sha256": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
+        "driveIdCopia": "14t09T-yzs_-LQPEZ10NAwdYFpdjx65Ft"
+      },
+      {
+        "id": "HUM-055",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "evidencia_local"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha y residuos antes de aprobar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "sha256": "eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
+        "driveIdCopia": "1iIZhdO9ng6tStA1Mi9GpUY3g0COjJjYP"
+      },
+      {
+        "id": "HUM-057",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "sha256": "98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f",
+        "driveIdCopia": "1w6kaUU32Og1XTsMMjompjTW_A6inLZvl"
+      },
+      {
+        "id": "HUM-057",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "sha256": "885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66",
+        "driveIdCopia": "1mWa1PuUBuno3NaXfqDnfSyF4-UE2OUDc"
+      },
+      {
+        "id": "HUM-058",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "sha256": "ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271",
+        "driveIdCopia": "16P6dPrbViMl4KcaA6GQ_oE7gdnvyQwMh"
+      },
+      {
+        "id": "HUM-058",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "sha256": "ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911",
+        "driveIdCopia": "1jeIPPcbUCBokiSb55kf4G4v8f1UkAZoK"
+      },
+      {
+        "id": "HUM-059",
+        "vista": "frontal",
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "RMVG-08.09: alpha alcanza ambos bordes laterales; requiere revisión gráfica, no demuestra recorte.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "81a06c4534878a37add513df18cb634c28fa7aafa8478855f49cbacd58e01c48",
+        "driveIdCopia": "1pNfErcb3RXAXKVSR7_xr4sPQ39hG-PLr"
+      },
+      {
+        "id": "HUM-062",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "driveIdCopia": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v"
+      },
+      {
+        "id": "HUM-062",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad y residuos laterales",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "sha256": "f80cfc7ce2146b57011ba8e37add2c8d4ab9672a5ea05d8b3023506a61f79da5",
+        "driveIdCopia": "18pYoZxA3VG_7cJOwkong1ZlhTIV5yub2"
+      },
+      {
+        "id": "HUM-065",
+        "vista": "frontal",
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "Alpha alcanza borde del lienzo; revisar margenes antes de fijar.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "1554013a547619d0e37f6cc9e59112cbd92268da7997ea0caef7cf68fa63c6bf",
+        "driveIdCopia": "17B4i4Ff7CT7EH0VTFCvET00qdht5Iz96"
+      },
+      {
+        "id": "HUM-065",
+        "vista": "espalda",
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "Alpha alcanza borde del lienzo; revisar margenes antes de fijar.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "80d11afb7a5f3a5c3f7d14efff6e4c056cf34e9e036683afa02006273c61e7fa",
+        "driveIdCopia": "1R7gm5O0yLn9q6hBuLiajdz8fUI7vN42y"
+      },
+      {
+        "id": "HUM-073",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "sha256": "0a1cbdcd53f4fe6adce26688798792fc94fb2186a50004e876ab681a861e464b",
+        "driveIdCopia": "1g_QYuj1-ap0o9bE0P0QuAxw8rHyDa6ax"
+      },
+      {
+        "id": "HUM-073",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "060fccca72c3d88d3d9aebe15dc88d20c2fcda70565f7c1e113c9df453f33d22",
+        "driveIdCopia": "1WRDipbyoOBx7XwKZuoSksquRpqQ9QmNC"
+      },
+      {
+        "id": "HUM-074",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "f28f4615a28ff414ce7b2494392dfc12e08a8e2bbb5bfbd1b441bd14c4c6875e",
+        "driveIdCopia": "1FzE2pG7L_jVYfNurSpl9Muf24y5Oo_yp"
+      },
+      {
+        "id": "HUM-074",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "92eb75859e84bdeadfcf90ea8f9990cce98d8ac423a467f03dfe4d3be58cd7e3",
+        "driveIdCopia": "11ofNOno4pFl8g7mGUOQGUuKjF-U_1I7J"
+      },
+      {
+        "id": "HUM-075",
+        "vista": "espalda",
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "Margen superior de un pixel; revisar antes de fijar.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "62bdcd4304410d8b62664bb663296617e63859a9ab058016b2193748adb9aea2",
+        "driveIdCopia": "1lg0H44R-O4pzUP9TNMp073Dg0JAOTM8t"
+      },
+      {
+        "id": "HUM-078",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "sha256": "23697b8825a931454ed90a43fcf2b2f3732c6eacfffc88e4fbb7eadac4967613",
+        "driveIdCopia": "1EoAS3TYt_c2niBD0ToUhb1xT60I4u7H9"
+      },
+      {
+        "id": "HUM-078",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza bordes superior e izquierdo.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "8cf99f90bd146f5966c6c0dcda8d3a10d3234218df783978fa765a419a02f325",
+        "driveIdCopia": "1UFPFtJNeYcxgf1_4Z4I1rE88yep_jt7T"
+      },
+      {
+        "id": "HUM-081",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes izquierdo, derecho e inferior.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "b78abec83e2cc64ad44d90df0cfd9992de882a5f0f9964f42cae629e714c7a66",
+        "driveIdCopia": "1hIOp8FTfTs072BQzKkVcR5sHLlveas8w"
+      },
+      {
+        "id": "HUM-081",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza borde izquierdo.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "2b3dbdfc60fcb5efb90eacdc5f5bf92e18ef08b0130ee014b97444636f10f7bf",
+        "driveIdCopia": "15qR2S8_Yt2U_p-dwZWfZYCoFpUQk4dzy"
+      },
+      {
+        "id": "HUM-083",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes lateral e inferior.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "ff7c1606a81fa573766b12476778817d9d2ee034fe801c4fba7cab1f9c2847c0",
+        "driveIdCopia": "1FH5DddGtv2iED2LJtCfnzdzr-0IxoHmw"
+      },
+      {
+        "id": "HUM-083",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; alpha alcanza bordes lateral e inferior.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "a626fb86671f4f2b90441682de4f2e990fba52034ff7ef2bfbf73e740dd79883",
+        "driveIdCopia": "1yX6EMWs2OWYd1Jxz1rKC5_xs2lobir55"
+      },
+      {
+        "id": "HUM-085",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "driveIdCopia": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD"
+      },
+      {
+        "id": "HUM-085",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "driveIdCopia": "117fPvmFPySMKARcfMGam5RhFbHnda7hj"
+      },
+      {
+        "id": "HUM-090",
+        "vista": "frontal",
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "Contenido alpha alcanza bordes superior e inferior; cuerpo visible completo, revisar margen antes de fijar.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "fae8de06cd410493b818f9bad6577865541b1ae50c0a23d085cd0e90096bbe79",
+        "driveIdCopia": "1f-_cOJvWKBbutPsspcwhlhD5I3Ex1bXk"
+      },
+      {
+        "id": "NIN-056",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde derecho.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "660f2aeac6300b512baa86fbc26810de7ee40038e2d4ee30580d7c589150745f",
+        "driveIdCopia": "1ZAHW0Y1zBAfn6fH06pGDdH5kBgl63juq"
+      },
+      {
+        "id": "NIN-056",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes",
+          "residuos"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde izquierdo; fragmento aislado visible a la izquierda.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar.",
+          "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje."
+        ],
+        "sha256": "ab5a64a999101894dc35a63473039e227348f44db568f94758722d35fb90e71c",
+        "driveIdCopia": "1Th9CE8_1QTLFt9lTMtMquEs_9X_wOgk-"
+      },
+      {
+        "id": "HAR-001",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; margen derecho de dos píxeles.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "56fcdc9b12c806eebbc847450115ecfee8c28128c22ff87a91e21ea28ea8dd6f",
+        "driveIdCopia": "1tnRYJD0PHpk1z2tdTPYxXNs6CzqS3rTk"
+      },
+      {
+        "id": "HAR-001",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde izquierdo.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "f01a2f81ad6b92d54b78742fd528f71935a10820a26500175c126294422d60d5",
+        "driveIdCopia": "1z2fv_ZFIIzv2GtvGo83QXJPL5o-1aQju"
+      },
+      {
+        "id": "CTP-001",
+        "vista": "frontal",
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha. Identidad y vista verificadas visualmente.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "sha256": "e075e97540c1a07c7f69d4726c35f8ed0fd83bc27fc9527311c46aa0c6d04767",
+        "driveIdCopia": "1tQvh7WTXyIXwG4Rti7w6ycDVQnKE6K-J"
+      },
+      {
+        "id": "CTP-001",
+        "vista": "espalda",
+        "categorias": [
+          "opacidad",
+          "margenes"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza bordes izquierdo e inferior. Identidad y vista verificadas visualmente.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "sha256": "6bc7d7a744a5f4e55847ae1048410a85a9cabbfff65fe9c067f97727df81f510",
+        "driveIdCopia": "1PiJxUj1k5iSk9AH4YbdUfb2aE52n2clU"
+      }
+    ]
   }
 }
