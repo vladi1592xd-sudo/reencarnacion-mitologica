@@ -55,8 +55,52 @@ await page.reload({waitUntil:'domcontentloaded'});await page.locator(mode==='dea
 }catch(e){report.push({name:'combat-'+mode,passed:false,error:String(e),errors});await page.screenshot({path:'rm-browser-evidence/combat-'+mode+'-failure.png'}).catch(()=>{});}finally{await page.close();}
 }}
 
+
+async function expanded(browser,report){
+const page=await browser.newPage({viewport:{width:390,height:844}});
+const base='http://127.0.0.1:8765/';
+async function reset(){
+ await page.goto(base,{waitUntil:'domcontentloaded'});
+ await page.evaluate(()=>localStorage.setItem('mythos.activeAdventure.v1',JSON.stringify({id:'HUM-004',location:'Tierra',alive:true})));
+ await page.reload({waitUntil:'domcontentloaded'});
+ await page.locator('#adventureScreen').waitFor({state:'visible'});
+}
+async function check(name,fn){try{await reset();await fn();report.push({name,passed:true});}catch(e){report.push({name,passed:false,error:String(e)});await page.screenshot({path:'rm-browser-evidence/'+name+'-failure.png'}).catch(()=>{});}}
+async function probe(name,fn,arg){await check(name,async()=>assert.equal(await page.evaluate(fn,arg),true));}
+try{
+for(const dir of ['N','S','E','W']){
+ await probe('explore-coordinate-'+dir,d=>{const p={latitud:37,longitud:23},q=movePosition(p,d,1);return d==='N'?q.latitud>p.latitud:d==='S'?q.latitud<p.latitud:d==='E'?q.longitud>p.longitud:q.longitud<p.longitud},dir);
+ await probe('explore-action-'+dir,d=>{const s=shiaState();s.location='Cielo';s.perception.encounter=null;localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));navigate(d);const a=shiaState();return a.nav.pasos===s.nav.pasos+1&&a.nav.distanciaTotal>s.nav.distanciaTotal&&a.nav.route.length===s.nav.route.length+1},dir);
+}
+for(const h of ['Tierra','Agua','Cielo','Inframundo'])await probe('habitat-'+h,h=>races.flatMap(r=>r.items).every(i=>i.habitat.includes(h)||spawnPool(i,h).length===0),h);
+await probe('habitat-spawn-compatible',()=>races.flatMap(r=>r.items).every(i=>spawnOptions(i).every(o=>i.habitat.includes(o.habitat))));
+await probe('habitat-invalid-direction',()=>!directionAllowed(shiaState(),'INVALID',1));
+await probe('world-clock',()=>{const s=shiaState(),m=s.world.minutes;advanceWorld(s,30);return s.world.minutes===m+30});
+await probe('world-period',()=>worldPeriod(480)==='Mañana'&&worldPeriod(1200)==='Noche');
+await probe('world-weather-refresh',()=>{const s=shiaState();s.world.nextWeather=s.world.minutes;advanceWorld(s,1);return WORLD_WEATHER[s.world.zone].some(([n])=>n===s.world.weather)&&s.world.nextWeather>s.world.minutes});
+await probe('world-injury-expiry',()=>{const s=shiaState();s.injuries=[{until:s.world.minutes+1}];advanceWorld(s,2);return s.injuries.length===0});
+await probe('vigor-initial',()=>{const s=shiaState();return s.vigorActual===s.vigorMax&&s.vigorMax===selected.attributes[2]});
+await probe('vigor-full-no-rest',()=>!canRest(shiaState()));
+await probe('vigor-movement-cost',()=>{const s=shiaState();s.location='Cielo';s.perception.encounter=null;localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));navigate('N');return shiaState().vigorActual<s.vigorActual});
+await probe('vigor-storm-cost',()=>{const s=shiaState();s.world.weather='Despejado';const a=movementProfile(s);s.world.weather='Tormenta';const b=movementProfile(s);return b.cost>a.cost&&b.km<=a.km});
+await probe('vigor-rest',()=>{const s=shiaState();s.vigorActual=s.vigorMax/2;s.perception.encounter=null;const p=spawnOptions(selected).find(o=>{s.nav.ubicado=o.p.nombre;return restRate(s)>0});if(!p)return false;s.nav.ubicado=p.p.nombre;localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));restVigor();return shiaState().vigorActual>s.vigorActual&&shiaState().vigorActual<=s.vigorMax});
+await probe('vigor-zero-death',()=>{const s=shiaState();s.vigorActual=0;localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));initVigor(selected);return shiaState().alive===false});
+for(const [h,t] of [['Tierra','Terrestre'],['Agua','Acuático'],['Cielo','Cielo'],['Inframundo','Inframundo']])await probe('combat-reach-'+h,([h,t])=>{const s=shiaState();s.location=h;return races.flatMap(r=>r.items).every(i=>battleReach(i,s)===i.alcance?.includes(t))},[h,t]);
+await probe('inventory-slots',()=>slots({Moneda:11,Trigo:1})===3);
+await probe('inventory-capacity',()=>!canBag({Moneda:30},'Trigo'));
+await probe('loot-generation',()=>{const s=shiaState(),e={stock:{Moneda:2},battle:{result:'victory',victoryType:'remate'}};Math.random=()=>0;generateBattleLoot(s,e,selected);return s.groundLoot.some(g=>g.id===e.battle.lootId&&g.items.Moneda===1)&&e.stock.Moneda===1});
+await probe('loot-idempotence',()=>{const s=shiaState(),e={stock:{Moneda:2},battle:{result:'victory',victoryType:'remate'}};Math.random=()=>0;generateBattleLoot(s,e,selected);const n=s.groundLoot.length;generateBattleLoot(s,e,selected);return s.groundLoot.length===n});
+for(const k of ['nav','world','shia'])await check('persist-'+k,async()=>{const before=await page.evaluate(k=>shiaState()[k],k);assert.ok(before);await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});assert.deepEqual(await page.evaluate(k=>shiaState()[k],k),before)});
+await check('persist-death',async()=>{assert.equal(await page.evaluate(()=>registerCharacterDeath()),true);await page.reload();await page.locator('#deathScreen').waitFor({state:'visible'});assert.equal(await page.evaluate(()=>shiaState().alive),false)});
+async function imageReady(selector,name){const img=page.locator(selector);await img.waitFor({state:'visible',timeout:30000});await page.waitForFunction(sel=>{const i=document.querySelector(sel);return i?.complete&&i.naturalWidth>0&&i.naturalHeight>0},selector,{timeout:45000});const info=await img.evaluate(i=>({src:i.currentSrc,width:i.naturalWidth,height:i.naturalHeight}));fs.writeFileSync('rm-browser-evidence/'+name+'.json',JSON.stringify(info));await page.screenshot({path:'rm-browser-evidence/'+name+'.png',fullPage:true});}
+await check('sprite-adventure',()=>imageReady('#adventureArt','sprite-adventure'));
+await check('sprite-death',async()=>{await page.evaluate(()=>registerCharacterDeath());await imageReady('#deathArt','sprite-death')});
+for(const [cls,name] of [['.combatEnemy img','sprite-combat-front'],['.combatPlayer img','sprite-combat-back']])await check(name,async()=>{await page.evaluate(()=>{const s=shiaState(),i=races.flatMap(r=>r.items).find(i=>i.id==='HUM-001');s.perception.encounter={id:i.id,origin:'forzado',conduct:{phase:'combatPending',initiator:'player',temperament:'Normal',emotion:'Normal'},battle:{round:1,enemyVigor:i.attributes[2],enemyMax:i.attributes[2],injuries:[],log:''}};localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));renderPerception(s)});await imageReady(cls,name)});
+}finally{await page.close()}
+}
+
 (async()=>{const browser=await chromium.launch({headless:true});const report=[];try{
 for(const [name,viewport] of [['desktop',{width:1440,height:900}],['mobile',{width:390,height:844}]]){
 const page=await browser.newPage({viewport,isMobile:name==='mobile',hasTouch:name==='mobile'});const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try{await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});await page.locator('#roll').waitFor({state:'visible'});await page.waitForFunction(()=>!document.querySelector('#roll').disabled);await page.locator('#roll').click();await page.waitForFunction(()=>!document.querySelector('#startAdventure').disabled&&!document.querySelector('#startAdventure').hidden);const selected=await page.evaluate(()=>({id:selected.id,eligible:selected.reencarnacionInicial}));assert.equal(selected.eligible,true);assert.ok(catalog.flatMap(r=>r.items).some(i=>i.id===selected.id&&i.reencarnacionInicial));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.screenshot({path:'rm-browser-evidence/'+name+'-roll.png',fullPage:true});assert.deepEqual(errors,[]);report.push({name,selected,passed:true});}catch(e){report.push({name,passed:false,error:String(e),errors});await page.screenshot({path:'rm-browser-evidence/'+name+'-failure.png',fullPage:true}).catch(()=>{});}finally{await page.close();}
-}await recovery(browser,report);await combat(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}if(report.length!==86||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
+}await recovery(browser,report);await combat(browser,report);await expanded(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}if(report.length!==126||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
