@@ -1,0 +1,32 @@
+{
+  "fase": "RM-CONV-07.01",
+  "base": "ec065fa668cf6ae20c2c9b7e362def9092d65576",
+  "comparacion": {
+    "ahead": 32,
+    "behind": 0,
+    "files": 19
+  },
+  "blobs": {
+    "html": "85a8787981e1693bc47c7ab322ad060069ab32e9",
+    "catalogo": "83bbf55bd585f023bfb3c046dc1026f2ec815dd2",
+    "tests": "9ea2f46829c1bc4eacc62603e02ffe2d8b9a8c23"
+  },
+  "checks": {
+    "personajes": 203,
+    "elegibles": 72,
+    "variantes": 131,
+    "referencias": 406,
+    "errores": 0,
+    "catalogoNoGraficoIgual": true,
+    "blobsProbadosIguales": true,
+    "regresion": "222/222 previa"
+  },
+  "riesgos": [
+    "302 pendientes y 20 bloqueadas conservan fallback histórico no certificado",
+    "HUM-055 frontal discrepancia documental",
+    "fallback local puede ocultar fallo remoto",
+    "no se ha revalidado publicación ni las 292 rutas individualmente",
+    "respaldo anterior al cierre"
+  ],
+  "decision": "candidato condicionado; no desplegar; revisar política fallback y autorización"
+}
