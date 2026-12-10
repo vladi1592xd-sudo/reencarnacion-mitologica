@@ -1,0 +1,27 @@
+name: RM-CONV respaldo aislado
+on:
+  push:
+    branches: [rm-convergencia]
+    paths: ['.github/workflows/rm-conv-backup.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  backup:
+    if: github.ref == 'refs/heads/rm-convergencia'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Archive tracked source and checkpoints
+        run: |
+          mkdir -p /tmp/rm-backup
+          git archive --format=zip --output=/tmp/rm-backup/RM-CONV-fuentes.zip HEAD
+          cd /tmp/rm-backup
+          sha256sum RM-CONV-fuentes.zip > SHA256SUMS.txt
+          unzip -tq RM-CONV-fuentes.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rm-conv-fuentes
+          path: /tmp/rm-backup/
+          if-no-files-found: error
