@@ -1162,8 +1162,8 @@
           "driveId": "1414MOU6ipSG1Cfb55d8VoaMxc6c0ufpR",
           "revisionId": "0B10raAaVF5NHZWtmN2NLc0hnRDA4VGRNWUpVWEErRjVJRXB3PQ",
           "sha256": "0d9965b5f8db621c1953f5d96ad0237a4568e06a33a930f054f34a32039032b2",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-0d9965b5f8db621c1953f5d96ad0237a4568e06a33a930f054f34a32039032b2",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1BdUREYRGAVKwUF2Qyr7sYFPItKrX0GKz",
@@ -1185,15 +1185,36 @@
             "pixelesOpacos": 2705408,
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T21:07:04.446Z",
-            "coincideFechaRevision": true
+            "coincideFechaRevision": true,
+            "modo": "RGBA",
+            "bbox": [
+              161,
+              216,
+              2411,
+              2712
+            ],
+            "sha256Descargado": "0d9965b5f8db621c1953f5d96ad0237a4568e06a33a930f054f34a32039032b2",
+            "recuperacionEvidencia": "RMVG-08.08: SHA-256 calculado sobre PNG original descargado; inspección visual histórica conservada"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-08.08",
+            "version": "v1-0d9965b5f8db621c1953f5d96ad0237a4568e06a33a930f054f34a32039032b2",
+            "driveId": "1BdUREYRGAVKwUF2Qyr7sYFPItKrX0GKz",
+            "sha256": "0d9965b5f8db621c1953f5d96ad0237a4568e06a33a930f054f34a32039032b2",
+            "bytes": "4012870",
+            "revisionOrigen": "0B10raAaVF5NHZWtmN2NLc0hnRDA4VGRNWUpVWEErRjVJRXB3PQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
           }
         },
         "espalda": {
           "driveId": "1ywgyN0-limSkvF8Buqb3Y4sKjWd0WFqg",
           "revisionId": "0B10raAaVF5NHSklWaVk0Vnp4VEVXWGZLalo0WVVqVTdDZlpJPQ",
           "sha256": "706d5bb89e057df38b0dcbcd812d0d928e902301d44928ff8c971962079314fd",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-706d5bb89e057df38b0dcbcd812d0d928e902301d44928ff8c971962079314fd",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "13CsquDc8T5EQVAgMDRLGN0ArFgqJqZyv",
@@ -1215,7 +1236,28 @@
             "pixelesOpacos": 2329886,
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T21:07:26.274Z",
-            "coincideFechaRevision": true
+            "coincideFechaRevision": true,
+            "modo": "RGBA",
+            "bbox": [
+              189,
+              260,
+              2383,
+              2634
+            ],
+            "sha256Descargado": "706d5bb89e057df38b0dcbcd812d0d928e902301d44928ff8c971962079314fd",
+            "recuperacionEvidencia": "RMVG-08.08: SHA-256 calculado sobre PNG original descargado; inspección visual histórica conservada"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-08.08",
+            "version": "v1-706d5bb89e057df38b0dcbcd812d0d928e902301d44928ff8c971962079314fd",
+            "driveId": "13CsquDc8T5EQVAgMDRLGN0ArFgqJqZyv",
+            "sha256": "706d5bb89e057df38b0dcbcd812d0d928e902301d44928ff8c971962079314fd",
+            "bytes": "3353155",
+            "revisionOrigen": "0B10raAaVF5NHSklWaVk0Vnp4VEVXWGZLalo0WVVqVTdDZlpJPQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
           }
         }
       }
@@ -1228,8 +1270,8 @@
           "driveId": "1h7FAFXbDj2yACgHMC1iA0nLgIcHnoqik",
           "revisionId": "0B10raAaVF5NHNFBvcmViTkxSMVZlT3pXQzZ5U25QQzM3NlJnPQ",
           "sha256": "cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1052DOd0F5r4X68KGQLGxA9WvvaLq1CPq",
@@ -1251,15 +1293,36 @@
             "pixelesOpacos": 2434951,
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T21:06:02.426Z",
-            "coincideFechaRevision": true
+            "coincideFechaRevision": true,
+            "modo": "RGBA",
+            "bbox": [
+              170,
+              219,
+              2401,
+              2675
+            ],
+            "sha256Descargado": "cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a",
+            "recuperacionEvidencia": "RMVG-08.08: SHA-256 calculado sobre PNG original descargado; inspección visual histórica conservada"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-08.08",
+            "version": "v1-cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a",
+            "driveId": "1052DOd0F5r4X68KGQLGxA9WvvaLq1CPq",
+            "sha256": "cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a",
+            "bytes": "3759470",
+            "revisionOrigen": "0B10raAaVF5NHNFBvcmViTkxSMVZlT3pXQzZ5U25QQzM3NlJnPQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
           }
         },
         "espalda": {
           "driveId": "1qa9olojfqbH23kZfYeF-z4MJZQ0PCjS7",
           "revisionId": "0B10raAaVF5NHM0VqN2xoNmpyQUNxZENLY2pVcExmblBvZGxrPQ",
           "sha256": "47b414e63ccb1df1cd4f2e568c5faaea54d886f0bab3c508ab3250ee813fc153",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-47b414e63ccb1df1cd4f2e568c5faaea54d886f0bab3c508ab3250ee813fc153",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1LQZAoCxGWMro7jAvoxF-eOYIMhbyzksK",
@@ -1281,7 +1344,28 @@
             "pixelesOpacos": 2231531,
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T21:06:32.955Z",
-            "coincideFechaRevision": true
+            "coincideFechaRevision": true,
+            "modo": "RGBA",
+            "bbox": [
+              148,
+              194,
+              2424,
+              2681
+            ],
+            "sha256Descargado": "47b414e63ccb1df1cd4f2e568c5faaea54d886f0bab3c508ab3250ee813fc153",
+            "recuperacionEvidencia": "RMVG-08.08: SHA-256 calculado sobre PNG original descargado; inspección visual histórica conservada"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-08.08",
+            "version": "v1-47b414e63ccb1df1cd4f2e568c5faaea54d886f0bab3c508ab3250ee813fc153",
+            "driveId": "1LQZAoCxGWMro7jAvoxF-eOYIMhbyzksK",
+            "sha256": "47b414e63ccb1df1cd4f2e568c5faaea54d886f0bab3c508ab3250ee813fc153",
+            "bytes": "3538577",
+            "revisionOrigen": "0B10raAaVF5NHM0VqN2xoNmpyQUNxZENLY2pVcExmblBvZGxrPQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
           }
         }
       }
@@ -1294,8 +1378,8 @@
           "driveId": "1uxUvwrdbL51TeuGkYk_0CjO9rntov5bt",
           "revisionId": "0B10raAaVF5NHT3U0ZXN6bEk3UnJ4K3JyMWdLU2FwbDNUMzdFPQ",
           "sha256": "28f0e87d3b23adb2d1ae69375c78ad5a7b07f700babc87c75c2a835db3e52db1",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-28f0e87d3b23adb2d1ae69375c78ad5a7b07f700babc87c75c2a835db3e52db1",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1E1xXK70R3o1a2uYiONc0P9Svta32XeUz",
@@ -1317,15 +1401,36 @@
             "pixelesOpacos": 2707818,
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T21:28:40.355Z",
-            "coincideFechaRevision": true
+            "coincideFechaRevision": true,
+            "modo": "RGBA",
+            "bbox": [
+              143,
+              215,
+              2432,
+              2676
+            ],
+            "sha256Descargado": "28f0e87d3b23adb2d1ae69375c78ad5a7b07f700babc87c75c2a835db3e52db1",
+            "recuperacionEvidencia": "RMVG-08.08: SHA-256 calculado sobre PNG original descargado; inspección visual histórica conservada"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-08.08",
+            "version": "v1-28f0e87d3b23adb2d1ae69375c78ad5a7b07f700babc87c75c2a835db3e52db1",
+            "driveId": "1E1xXK70R3o1a2uYiONc0P9Svta32XeUz",
+            "sha256": "28f0e87d3b23adb2d1ae69375c78ad5a7b07f700babc87c75c2a835db3e52db1",
+            "bytes": "4082294",
+            "revisionOrigen": "0B10raAaVF5NHT3U0ZXN6bEk3UnJ4K3JyMWdLU2FwbDNUMzdFPQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
           }
         },
         "espalda": {
           "driveId": "1O_xN_6BswbDKts2kpB63eTnuwxdqXs8_",
           "revisionId": "0B10raAaVF5NHT1VScEVpbm9GaTR1Uk91bzZOUTl0WWZEOTM0PQ",
           "sha256": "05b413afa374cbfdbbdae3de18958bce56ce88eaac3b6439feecb9755a872111",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-05b413afa374cbfdbbdae3de18958bce56ce88eaac3b6439feecb9755a872111",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1uqg_oE1NEPDAnZE6Z_D5UCl86w6trX5K",
@@ -1347,7 +1452,28 @@
             "pixelesOpacos": 2514814,
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T21:28:51.057Z",
-            "coincideFechaRevision": true
+            "coincideFechaRevision": true,
+            "modo": "RGBA",
+            "bbox": [
+              194,
+              215,
+              2375,
+              2679
+            ],
+            "sha256Descargado": "05b413afa374cbfdbbdae3de18958bce56ce88eaac3b6439feecb9755a872111",
+            "recuperacionEvidencia": "RMVG-08.08: SHA-256 calculado sobre PNG original descargado; inspección visual histórica conservada"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-08.08",
+            "version": "v1-05b413afa374cbfdbbdae3de18958bce56ce88eaac3b6439feecb9755a872111",
+            "driveId": "1uqg_oE1NEPDAnZE6Z_D5UCl86w6trX5K",
+            "sha256": "05b413afa374cbfdbbdae3de18958bce56ce88eaac3b6439feecb9755a872111",
+            "bytes": "3745619",
+            "revisionOrigen": "0B10raAaVF5NHT1VScEVpbm9GaTR1Uk91bzZOUTl0WWZEOTM0PQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
           }
         }
       }
@@ -1360,8 +1486,8 @@
           "driveId": "1ilPFKYJYm6KVq1xFJJOzElQoFCbD3Den",
           "revisionId": "0B10raAaVF5NHY2drZndEVHE0anFKZ2N3dXI0VjVuaHRDbXQ4PQ",
           "sha256": "4cb1afd61f1bf70112ba779a4bb8bdaa6b0cdc021c211bac08529d7dedce4a67",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-4cb1afd61f1bf70112ba779a4bb8bdaa6b0cdc021c211bac08529d7dedce4a67",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "17O0DpdVqiKgdnZquuMwxU3qOroFCcWDv",
@@ -1383,15 +1509,36 @@
             "pixelesOpacos": 2982183,
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T21:46:19.847Z",
-            "coincideFechaRevision": true
+            "coincideFechaRevision": true,
+            "modo": "RGBA",
+            "bbox": [
+              246,
+              69,
+              2142,
+              2818
+            ],
+            "sha256Descargado": "4cb1afd61f1bf70112ba779a4bb8bdaa6b0cdc021c211bac08529d7dedce4a67",
+            "recuperacionEvidencia": "RMVG-08.08: SHA-256 calculado sobre PNG original descargado; inspección visual histórica conservada"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-08.08",
+            "version": "v1-4cb1afd61f1bf70112ba779a4bb8bdaa6b0cdc021c211bac08529d7dedce4a67",
+            "driveId": "17O0DpdVqiKgdnZquuMwxU3qOroFCcWDv",
+            "sha256": "4cb1afd61f1bf70112ba779a4bb8bdaa6b0cdc021c211bac08529d7dedce4a67",
+            "bytes": "4175349",
+            "revisionOrigen": "0B10raAaVF5NHY2drZndEVHE0anFKZ2N3dXI0VjVuaHRDbXQ4PQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
           }
         },
         "espalda": {
           "driveId": "16BapaD7B2aX5Sc5UEumYohUSRtxeekgl",
           "revisionId": "0B10raAaVF5NHczhKVHZEc1Q5Q1owZU1Md0gwNnhYenduZmpzPQ",
           "sha256": "c70b60aea5a207a4bce21018525081067d236b88fecefcf5d1436399b116056f",
-          "version": null,
-          "estado": "png_verificado_pendiente_fijacion",
+          "version": "v1-c70b60aea5a207a4bce21018525081067d236b88fecefcf5d1436399b116056f",
+          "estado": "version_definitiva_fijada",
           "actualizacionManualDetectada": true,
           "copiaInmutable": {
             "driveId": "1f1s1GF35FzSD4USnX_l9Fxe8n72cREe9",
@@ -1413,7 +1560,28 @@
             "pixelesOpacos": 2563164,
             "cuerpoCompleto": true,
             "fechaArchivo": "2026-12-09T21:46:29.490Z",
-            "coincideFechaRevision": true
+            "coincideFechaRevision": true,
+            "modo": "RGBA",
+            "bbox": [
+              260,
+              27,
+              2128,
+              2836
+            ],
+            "sha256Descargado": "c70b60aea5a207a4bce21018525081067d236b88fecefcf5d1436399b116056f",
+            "recuperacionEvidencia": "RMVG-08.08: SHA-256 calculado sobre PNG original descargado; inspección visual histórica conservada"
+          },
+          "sha256VerificadoLocalmente": true,
+          "fijacion": {
+            "fase": "RMVG-08.08",
+            "version": "v1-c70b60aea5a207a4bce21018525081067d236b88fecefcf5d1436399b116056f",
+            "driveId": "1f1s1GF35FzSD4USnX_l9Fxe8n72cREe9",
+            "sha256": "c70b60aea5a207a4bce21018525081067d236b88fecefcf5d1436399b116056f",
+            "bytes": "3308272",
+            "revisionOrigen": "0B10raAaVF5NHczhKVHZEc1Q5Q1owZU1Md0gwNnhYenduZmpzPQ",
+            "requiereRevisionExplicitaParaSustituir": true,
+            "referenciaOriginalPreservada": true,
+            "inmutabilidadAbsoluta": false
           }
         }
       }
