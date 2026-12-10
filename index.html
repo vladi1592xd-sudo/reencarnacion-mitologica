@@ -20,7 +20,7 @@ ATTRS.forEach((_,i)=>{const [x,y]=xy(20,i),[tx,ty]=xy(25,i);node('line',{x1:160,
 node('polygon',{points:pts(v),fill:'#e6c987','fill-opacity':'.25',stroke:'#e6c987','stroke-width':2});
 el('special').replaceChildren();for(const s of item.special){const li=document.createElement('li');li.textContent=s.name;el('special').append(li)}el('note').textContent=item.special.length?'Características propuestas; efectos de combate pendientes de definición.':'Sin características especiales registradas.';el('details').hidden=false;
 }
-fetch('./catalogo.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{if(!Array.isArray(data)||data.flatMap(r=>r.items).length!==203||data.some(r=>r.items.some(i=>!Array.isArray(i.attributes)||i.attributes.length!==15)))throw Error('Catálogo incompleto');if(data.flatMap(r=>r.items).filter(i=>i.reencarnacionInicial===true).length!==149||data.some(r=>Math.abs(r.items.filter(i=>i.reencarnacionInicial===true).reduce((s,i)=>s+i.w,0)-(r.w>0?100:0))>1e-8))throw Error('Probabilidades inválidas');races=data;for(const item of races.flatMap(r=>r.items)){const front=item.sprites?.frontal,back=item.sprites?.espalda;if(front&&back)DRIVE_SPRITES[item.key]=[front,back]}renderCharacterLog();restoreAdventure()}).catch(e=>{document.getElementById('message').textContent='No se pudo cargar el catálogo. Actualiza la página.';console.error(e)});
+fetch('./catalogo.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{if(!Array.isArray(data)||data.flatMap(r=>r.items).length!==203||data.some(r=>r.items.some(i=>!Array.isArray(i.attributes)||i.attributes.length!==15)))throw Error('Catálogo incompleto');if(data.flatMap(r=>r.items).filter(i=>i.reencarnacionInicial===true).length!==148||data.some(r=>Math.abs(r.items.filter(i=>i.reencarnacionInicial===true).reduce((s,i)=>s+i.w,0)-(r.w>0?100:0))>1e-8))throw Error('Probabilidades inválidas');races=data;for(const item of races.flatMap(r=>r.items)){const front=item.sprites?.frontal,back=item.sprites?.espalda;if(front&&back)DRIVE_SPRITES[item.key]=[front,back]}renderCharacterLog();restoreAdventure()}).catch(e=>{document.getElementById('message').textContent='No se pudo cargar el catálogo. Actualiza la página.';console.error(e)});
 
 function renderCharacterLog(){
  const panel=document.getElementById('characterLog'),root=document.getElementById('characterLogList'),status=document.getElementById('characterLogStatus');
@@ -42,6 +42,15 @@ function renderCharacterLog(){
  if(first.race!==race){race=first.race;const h=document.createElement('h3');h.textContent=race;root.append(h)}
  const h=document.createElement('h4');h.textContent=first.sub;
  const group=document.createElement('div');group.className='logGroup';root.append(h,group);
+ if(first.race==='Gigante'&&first.sub==='Semigigante'){
+ for(const id of ['GIG-004','GIG-005']){
+ const base=members.find(e=>e.item.id===id);if(!base)continue;
+ group.append(makeCard(base,true));
+ const variants=members.filter(e=>e.item.personajeBaseId===id);
+ if(variants.length){const details=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('div');list.className='logGroup';summary.textContent='Ver variantes de '+base.item.name+' ('+variants.length+')';details.append(summary,list);group.append(details);details.addEventListener('toggle',()=>{if(details.open&&!list.hasChildNodes())for(const e of variants)list.append(makeCard(e))});}
+ }
+ continue;
+ }
  const principal=members.find(e=>cmp.compare(e.item.name,e.sub)===0)||members.find(e=>cmp.compare(e.item.name,e.race)===0)||[...members].sort((a,b)=>cmp.compare(a.item.id||'',b.item.id||''))[0];
  group.append(makeCard(principal,true));
  const variants=members.filter(e=>e!==principal);

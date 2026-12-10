@@ -13303,9 +13303,9 @@
           }
         ],
         "probabilidadPropuesta": {
-          "interna": 4.761904761904762,
-          "global": 0.09523809523809523,
-          "inicial": true
+          "interna": 0,
+          "global": 0,
+          "inicial": false
         },
         "estadoIntegracion": "reservado",
         "estadoMetadatos": {
@@ -13316,10 +13316,10 @@
           "descripcion": "propuesta_pendiente_contraste"
         },
         "genero": "Femenino",
-        "personajeBaseId": null,
-        "w": 4.761904761904762,
+        "personajeBaseId": "GIG-005",
+        "w": 0,
         "t": "Épico",
-        "reencarnacionInicial": true,
+        "reencarnacionInicial": false,
         "key": "GIG-003"
       },
       {
@@ -13347,7 +13347,7 @@
         "reencarnacionInicial": true,
         "key": "Semigigante_Salvaje",
         "name": "Semigigante Salvaje",
-        "w": 47.61904761904762,
+        "w": 50,
         "t": "Poco común",
         "attributes": [
           14,
@@ -13376,8 +13376,8 @@
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
         "probabilidadPropuesta": {
-          "interna": 47.61904761904762,
-          "global": 0.9523809523809524,
+          "interna": 50,
+          "global": 1,
           "inicial": true
         }
       },
@@ -13406,7 +13406,7 @@
         "reencarnacionInicial": true,
         "key": "Semigiganta_Salvaje",
         "name": "Semigiganta Salvaje",
-        "w": 47.61904761904762,
+        "w": 50,
         "t": "Poco común",
         "attributes": [
           14,
@@ -13435,8 +13435,8 @@
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
         "probabilidadPropuesta": {
-          "interna": 47.61904761904762,
-          "global": 0.9523809523809524,
+          "interna": 50,
+          "global": 1,
           "inicial": true
         }
       },
