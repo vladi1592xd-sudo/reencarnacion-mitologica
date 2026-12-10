@@ -273,5 +273,46 @@
     "observacion": "Mejora coherencia HUM-094; AMA-004 espalda queda mayor que frontal, revisar mentón y perspectiva. No certificar talla relativa. Comparación local JPEG, no Chromium.",
     "chromium": false,
     "integracion": false
+  },
+  "regresionHibridaLocal": {
+    "casos": 16,
+    "aprobadosTecnicos": 16,
+    "capturasInspeccionadas": 4,
+    "contenedores": [
+      [
+        160,
+        220
+      ],
+      [
+        240,
+        320
+      ],
+      [
+        360,
+        480
+      ],
+      [
+        480,
+        320
+      ]
+    ],
+    "cabezasProvisionales": [
+      67,
+      110,
+      83,
+      83
+    ],
+    "piesY": [
+      418,
+      678,
+      494,
+      495
+    ],
+    "criterioAMA": "factor 1 provisional por altura proyectada equivalente; no medicion nueva del menton",
+    "referenciaEscala": "72% altura por personaje; limitada por ancho y accesorios",
+    "entorno": "Chromium local, replica de formula del prototipo, PNG originales locales",
+    "observacion": "HUM frontal limitado por ancho en contenedor estrecho; no certifica talla relativa ni estabilidad de escala entre vistas",
+    "integracion": false,
+    "publicar": false
   }
 }
