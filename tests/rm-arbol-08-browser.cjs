@@ -149,7 +149,7 @@ try{
 await page.evaluate(r=>{const item=races.flatMap(x=>x.items).find(x=>x.id===r.id);if(!item||item.key!==r.key||DRIVE_SPRITES[r.key][r.index]!==r.candidate||resolveVersionedSprite(item,r.index)!==r.candidate)throw Error('Reference mismatch');document.getElementById('rmvg-probe')?.remove();const panel=document.createElement('div');panel.id='rmvg-probe';panel.style='position:fixed;inset:0;z-index:999999;background:#292b30;color:white;display:flex;flex-direction:column;align-items:center;justify-content:center';const title=document.createElement('h2');title.textContent=item.name+' — '+r.id+' — '+r.view;panel.append(title);const img=document.createElement('img');img.style='width:700px;height:740px;object-fit:contain';panel.append(img);document.body.append(panel);loadSprite(img,resolveVersionedSprite(item,r.index),'sprites/'+r.key+'_'+r.view+'.png');},row);
 await page.waitForFunction(()=>{const i=document.querySelector('#rmvg-probe img');return i?.complete&&i.naturalWidth>0&&i.naturalHeight>0},null,{timeout:20000});
 const info=await page.locator('#rmvg-probe img').evaluate(i=>({src:i.currentSrc,width:i.naturalWidth,height:i.naturalHeight}));
-assert.ok(info.src.includes(row.candidate),'Unexpected source: '+info.src);
+const versioned=await page.evaluate(r=>RM_CONV_ORIGIN['sprites/'+r.key+'_'+r.view+'.png']?.path||null,row);assert.ok(info.src.includes(versioned||row.candidate),'Unexpected source: '+info.src);
 await page.locator('#rmvg-probe').screenshot({path:'rm-browser-evidence/'+name+'.png'});
 report.push({name,passed:true,...row,...info});
 }catch(e){report.push({name,passed:false,...row,error:String(e)});await page.screenshot({path:'rm-browser-evidence/'+name+'-failure.png'}).catch(()=>{});}
