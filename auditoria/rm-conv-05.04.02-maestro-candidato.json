@@ -1,0 +1,4975 @@
+{
+  "fase": "RM-CONV-05.04.02",
+  "previo": "de7d9ed5079a87691268c131566c740499aaac3f",
+  "fuentes": {
+    "registro": "8350e1972d94a29dec95d4cddc9bca3a9c82fb31",
+    "maestro": "2901950ca97dfd291b22cd3d61dade79b410101f",
+    "html": "15bd6d13f37e1d300a72586ce6ccee5b11421e40",
+    "catalogo": "0f08574e2877b20230f5cecd9a9216d23ce7bb80"
+  },
+  "rows": [
+    {
+      "id": "HUM-055",
+      "v": "frontal",
+      "original": "1fQkUg19NnYOx7tV5t6MHOxA6ACewzZvs",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1aFjSOSUdZrSB3VrakpTKAD0BBj3wMGFO",
+        "sha256": "0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12",
+        "originalSha256": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": true,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      },
+      "remote": {
+        "sha256": "0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12",
+        "bytes": "665445",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "revision_historica"
+        ],
+        "observacion": "Muy pocos pixeles completamente opacos; revisar alpha y residuos antes de aprobar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+          "Recuperar revisión histórica y verificar hash o aprobar explícitamente nueva revisión."
+        ],
+        "estadoPrevio": "discrepancia_revision",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "bloqueo_historico",
+      "local": {
+        "sha256": "0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          931,
+          886
+        ],
+        "bbox": [
+          0,
+          11,
+          931,
+          866
+        ],
+        "bboxAlpha32": [
+          121,
+          15,
+          814,
+          854
+        ],
+        "mediana": 253
+      },
+      "comparison": {
+        "removed": 531,
+        "retainedChanged": 0,
+        "edgePixels": 2,
+        "edgeMax": 1
+      },
+      "version": "v1-0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12"
+    },
+    {
+      "id": "HUM-059",
+      "v": "frontal",
+      "original": "1ACj8Y0HjsnVA7FLHoAfBcHNqGuwX9wFx",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "17qaPW2tmj6IC3Z-0Ja0JZIhUZLRXbMVh",
+        "sha256": "8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1",
+        "originalSha256": "81a06c4534878a37add513df18cb634c28fa7aafa8478855f49cbacd58e01c48",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      },
+      "remote": {
+        "sha256": "8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1",
+        "bytes": "3840688",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "RMVG-08.09: alpha alcanza ambos bordes laterales; requiere revisión gráfica, no demuestra recorte.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "version_definitiva_candidata",
+      "local": {
+        "sha256": "8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          2208,
+          2859
+        ],
+        "bbox": [
+          101,
+          214,
+          2107,
+          2648
+        ],
+        "bboxAlpha32": [
+          101,
+          215,
+          2107,
+          2645
+        ],
+        "mediana": 255
+      },
+      "comparison": {
+        "offset": [
+          101,
+          0
+        ],
+        "changed": 0,
+        "edgePixels": 0
+      },
+      "version": "v1-8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1"
+    },
+    {
+      "id": "HUM-062",
+      "v": "frontal",
+      "original": "1W0693eY4GdS-lGA4SaWEKZUUST9TEHbE",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v",
+        "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "originalSha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "modificado": false,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Conservar alpha original; mediana 253/255 según análisis previo"
+      },
+      "remote": {
+        "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "bytes": "962650",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "opacidad",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "version_definitiva_candidata",
+      "local": {
+        "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          914,
+          886
+        ],
+        "bbox": [
+          25,
+          19,
+          856,
+          870
+        ],
+        "bboxAlpha32": [
+          118,
+          24,
+          853,
+          863
+        ],
+        "mediana": 253
+      },
+      "comparison": {
+        "identicalHash": true
+      },
+      "version": "v1-f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498"
+    },
+    {
+      "id": "HUM-062",
+      "v": "espalda",
+      "original": "1P-h5-12pY6m1ZjB9hYYOYM-CMOaZn6KZ",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1-srPh1oE-tw3KxTwZB2Y8Wt3NVMQphcD",
+        "sha256": "d2c5733b761772c3513f23dd30bd0ba2630853ace228f286290f4aa6fcd06a37",
+        "originalSha256": "f80cfc7ce2146b57011ba8e37add2c8d4ab9672a5ea05d8b3023506a61f79da5",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      },
+      "remote": {
+        "sha256": "d2c5733b761772c3513f23dd30bd0ba2630853ace228f286290f4aa6fcd06a37",
+        "bytes": "805457",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "opacidad",
+          "residuos",
+          "evidencia_local"
+        ],
+        "observacion": "Escasos pixeles alfa 255; revisar opacidad y residuos laterales",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales.",
+          "Inspeccionar y eliminar únicamente fragmentos ajenos al personaje.",
+          "Descargar PNG y calcular SHA-256 local antes de aprobar."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "apto_adicional_pendiente_incorporacion",
+      "local": {
+        "sha256": "d2c5733b761772c3513f23dd30bd0ba2630853ace228f286290f4aa6fcd06a37",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          926,
+          886
+        ],
+        "bbox": [
+          0,
+          20,
+          886,
+          857
+        ],
+        "bboxAlpha32": [
+          69,
+          25,
+          782,
+          855
+        ],
+        "mediana": 253
+      },
+      "comparison": {
+        "removed": 372,
+        "retainedChanged": 0,
+        "edgePixels": 1,
+        "edgeMax": 1
+      },
+      "version": "v1-d2c5733b761772c3513f23dd30bd0ba2630853ace228f286290f4aa6fcd06a37"
+    },
+    {
+      "id": "HUM-085",
+      "v": "frontal",
+      "original": "1OPc_HaVX0mRwmF1J5JXGiB2pEJMyn7tj",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD",
+        "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "originalSha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "modificado": false,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Conservar alpha original; mediana 253/255 según análisis previo"
+      },
+      "remote": {
+        "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "bytes": "1113945",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "version_definitiva_candidata",
+      "local": {
+        "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          905,
+          886
+        ],
+        "bbox": [
+          65,
+          31,
+          897,
+          854
+        ],
+        "bboxAlpha32": [
+          71,
+          33,
+          851,
+          843
+        ],
+        "mediana": 253
+      },
+      "comparison": {
+        "identicalHash": true
+      },
+      "version": "v1-ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e"
+    },
+    {
+      "id": "HUM-085",
+      "v": "espalda",
+      "original": "1TlZKhkOYgaLXmnRWMUruPHUz4_uAC3f3",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "117fPvmFPySMKARcfMGam5RhFbHnda7hj",
+        "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "originalSha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "modificado": false,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Conservar alpha original; mediana 253/255 según análisis previo"
+      },
+      "remote": {
+        "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "bytes": "982629",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "opacidad"
+        ],
+        "observacion": "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar.",
+        "acciones": [
+          "Revisar máscara alpha y opacidad del cuerpo; preservar transparencias intencionales."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "version_definitiva_candidata",
+      "local": {
+        "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          906,
+          886
+        ],
+        "bbox": [
+          20,
+          17,
+          896,
+          854
+        ],
+        "bboxAlpha32": [
+          43,
+          27,
+          836,
+          844
+        ],
+        "mediana": 253
+      },
+      "comparison": {
+        "identicalHash": true
+      },
+      "version": "v1-cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f"
+    },
+    {
+      "id": "HUM-090",
+      "v": "frontal",
+      "original": "1PIsBmzrQQIHPdT6Efw9PkezOeLsJu-H5",
+      "candidate": {
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1emBQgINcWBSE2sHosIVo9sROSyeFGi85",
+        "sha256": "5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b",
+        "originalSha256": "fae8de06cd410493b818f9bad6577865541b1ae50c0a23d085cd0e90096bbe79",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      },
+      "remote": {
+        "sha256": "5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b",
+        "bytes": "2865005",
+        "parent": [
+          "12rheQeQ4t-sVg2zJ1BGIRBjOCBsEwQTt"
+        ],
+        "matches": true
+      },
+      "block": {
+        "fase": "RMVG-08.11",
+        "activo": true,
+        "categorias": [
+          "margenes"
+        ],
+        "observacion": "Contenido alpha alcanza bordes superior e inferior; cuerpo visible completo, revisar margen antes de fijar.",
+        "acciones": [
+          "Revisar silueta y ampliar lienzo o ajustar encuadre sin recortar ni deformar."
+        ],
+        "estadoPrevio": "png_verificado_pendiente_fijacion",
+        "requiereNuevaValidacion": true,
+        "originalPreservado": true
+      },
+      "decision": "version_definitiva_candidata",
+      "local": {
+        "sha256": "5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b",
+        "coincide": true,
+        "modo": "RGBA",
+        "dimensiones": [
+          2388,
+          3181
+        ],
+        "bbox": [
+          388,
+          145,
+          2004,
+          3036
+        ],
+        "bboxAlpha32": [
+          389,
+          145,
+          1999,
+          3036
+        ],
+        "mediana": 255
+      },
+      "comparison": {
+        "offset": [
+          0,
+          145
+        ],
+        "changed": 0,
+        "edgePixels": 0
+      },
+      "version": "v1-5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b"
+    }
+  ],
+  "referencias": [
+    {
+      "id": "HUM-001",
+      "key": "Humano_Cosecha",
+      "vista": "frontal",
+      "original": "1JrGT3RBJZDImD0VXekiaRbA58gWupe5g",
+      "catalogo": "1JrGT3RBJZDImD0VXekiaRbA58gWupe5g",
+      "html": "1JrGT3RBJZDImD0VXekiaRbA58gWupe5g",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-001",
+      "key": "Humano_Cosecha",
+      "vista": "espalda",
+      "original": "1Wk6yhQRPd_tqDoTxDnoiQpZHiOTrSiAC",
+      "catalogo": "1Wk6yhQRPd_tqDoTxDnoiQpZHiOTrSiAC",
+      "html": "1Wk6yhQRPd_tqDoTxDnoiQpZHiOTrSiAC",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-002",
+      "key": "Humano_Pastor",
+      "vista": "frontal",
+      "original": "1SBgnXOcnmB6IRDenqguO9-Fb8g-3CrRm",
+      "catalogo": "1SBgnXOcnmB6IRDenqguO9-Fb8g-3CrRm",
+      "html": "1SBgnXOcnmB6IRDenqguO9-Fb8g-3CrRm",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-002",
+      "key": "Humano_Pastor",
+      "vista": "espalda",
+      "original": "1oi9qNS93IJ_dV7RL1V4qwc2IF4THXZuO",
+      "catalogo": "1oi9qNS93IJ_dV7RL1V4qwc2IF4THXZuO",
+      "html": "1oi9qNS93IJ_dV7RL1V4qwc2IF4THXZuO",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-003",
+      "key": "Humano_Pescador",
+      "vista": "frontal",
+      "original": "1HzCrRBFAk_Lej5q93fWh6VbHKNBgYksj",
+      "catalogo": "1HzCrRBFAk_Lej5q93fWh6VbHKNBgYksj",
+      "html": "1HzCrRBFAk_Lej5q93fWh6VbHKNBgYksj",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-003",
+      "key": "Humano_Pescador",
+      "vista": "espalda",
+      "original": "15Oofez9wLU1Q9HUCrKAEweQjzAzaV9gw",
+      "catalogo": "15Oofez9wLU1Q9HUCrKAEweQjzAzaV9gw",
+      "html": "15Oofez9wLU1Q9HUCrKAEweQjzAzaV9gw",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-004",
+      "key": "Humano_Viajero",
+      "vista": "frontal",
+      "original": "16WveTVmURvN1wPfYWp_DHxouMkdOrJMF",
+      "catalogo": "16WveTVmURvN1wPfYWp_DHxouMkdOrJMF",
+      "html": "16WveTVmURvN1wPfYWp_DHxouMkdOrJMF",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-004",
+      "key": "Humano_Viajero",
+      "vista": "espalda",
+      "original": "1RbxHYON4Jtp527r4MQ-4Pc99KXfS5msn",
+      "catalogo": "1RbxHYON4Jtp527r4MQ-4Pc99KXfS5msn",
+      "html": "1RbxHYON4Jtp527r4MQ-4Pc99KXfS5msn",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-005",
+      "key": "Humano_Mensajero",
+      "vista": "frontal",
+      "original": "1Rw2wEc8M2_rnI6-u3kzjFD24qMhfczJX",
+      "catalogo": "1Rw2wEc8M2_rnI6-u3kzjFD24qMhfczJX",
+      "html": "1Rw2wEc8M2_rnI6-u3kzjFD24qMhfczJX",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-005",
+      "key": "Humano_Mensajero",
+      "vista": "espalda",
+      "original": "1ALZMTiKEi3SpQ0mtg6zuW-b_w1ml48XH",
+      "catalogo": "1ALZMTiKEi3SpQ0mtg6zuW-b_w1ml48XH",
+      "html": "1ALZMTiKEi3SpQ0mtg6zuW-b_w1ml48XH",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-006",
+      "key": "Humano_Espada",
+      "vista": "frontal",
+      "original": "1Ejzb1sa4n0g7jdm_Lukl-Yw3AOoHH6mA",
+      "catalogo": "1Ejzb1sa4n0g7jdm_Lukl-Yw3AOoHH6mA",
+      "html": "1Ejzb1sa4n0g7jdm_Lukl-Yw3AOoHH6mA",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-006",
+      "key": "Humano_Espada",
+      "vista": "espalda",
+      "original": "105OZjOgtdAZRwocPVbtyvZ56qnbbf6NV",
+      "catalogo": "105OZjOgtdAZRwocPVbtyvZ56qnbbf6NV",
+      "html": "105OZjOgtdAZRwocPVbtyvZ56qnbbf6NV",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-007",
+      "key": "Humano_Lanza",
+      "vista": "frontal",
+      "original": "1Px1zUguMLtfTNW5c5gtSdggno36IrL08",
+      "catalogo": "1Px1zUguMLtfTNW5c5gtSdggno36IrL08",
+      "html": "1Px1zUguMLtfTNW5c5gtSdggno36IrL08",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-007",
+      "key": "Humano_Lanza",
+      "vista": "espalda",
+      "original": "1gI-EpeGxa_uYbLS5Z6fwKmyYzHMxMZrV",
+      "catalogo": "1gI-EpeGxa_uYbLS5Z6fwKmyYzHMxMZrV",
+      "html": "1gI-EpeGxa_uYbLS5Z6fwKmyYzHMxMZrV",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-008",
+      "key": "Humano_Arco",
+      "vista": "frontal",
+      "original": "1yD5LEHdUPJwiHuTcbsQiTgD0ydQtKebS",
+      "catalogo": "1yD5LEHdUPJwiHuTcbsQiTgD0ydQtKebS",
+      "html": "1yD5LEHdUPJwiHuTcbsQiTgD0ydQtKebS",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-008",
+      "key": "Humano_Arco",
+      "vista": "espalda",
+      "original": "1yxRs3yhYwjDy-jfDXsSdvJwY_Y9zSKFp",
+      "catalogo": "1yxRs3yhYwjDy-jfDXsSdvJwY_Y9zSKFp",
+      "html": "1yxRs3yhYwjDy-jfDXsSdvJwY_Y9zSKFp",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-009",
+      "key": "Humano_Comerciante",
+      "vista": "frontal",
+      "original": "1GlIL_xn5SjjecTwmtEeMJeRIG6J9BdTu",
+      "catalogo": "1GlIL_xn5SjjecTwmtEeMJeRIG6J9BdTu",
+      "html": "1GlIL_xn5SjjecTwmtEeMJeRIG6J9BdTu",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-009",
+      "key": "Humano_Comerciante",
+      "vista": "espalda",
+      "original": "13_tGtPU1K4VZf0EeRYGazehvz8Cul8E-",
+      "catalogo": "13_tGtPU1K4VZf0EeRYGazehvz8Cul8E-",
+      "html": "13_tGtPU1K4VZf0EeRYGazehvz8Cul8E-",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-010",
+      "key": "Humano_Musico",
+      "vista": "frontal",
+      "original": "1upQJ4rU84Gw4MOpX6omHiiBp-UfHC8fT",
+      "catalogo": "1upQJ4rU84Gw4MOpX6omHiiBp-UfHC8fT",
+      "html": "1upQJ4rU84Gw4MOpX6omHiiBp-UfHC8fT",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-010",
+      "key": "Humano_Musico",
+      "vista": "espalda",
+      "original": "1xN9M3irxNGa5Wh_KHQN3rUzOVIOl3icX",
+      "catalogo": "1xN9M3irxNGa5Wh_KHQN3rUzOVIOl3icX",
+      "html": "1xN9M3irxNGa5Wh_KHQN3rUzOVIOl3icX",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-011",
+      "key": "Humano_Herrero",
+      "vista": "frontal",
+      "original": "1goijbPgK6Yw-hbD4VDno_en_QdDoEeEI",
+      "catalogo": "1goijbPgK6Yw-hbD4VDno_en_QdDoEeEI",
+      "html": "1goijbPgK6Yw-hbD4VDno_en_QdDoEeEI",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-011",
+      "key": "Humano_Herrero",
+      "vista": "espalda",
+      "original": "1cR8p36tAEjrCWDjY04q4lc2RPg-4f5vq",
+      "catalogo": "1cR8p36tAEjrCWDjY04q4lc2RPg-4f5vq",
+      "html": "1cR8p36tAEjrCWDjY04q4lc2RPg-4f5vq",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-012",
+      "key": "Humano_Luchador",
+      "vista": "frontal",
+      "original": "1a74JgHDNDreJoCDsQQTDUnLzzok9wzoh",
+      "catalogo": "1a74JgHDNDreJoCDsQQTDUnLzzok9wzoh",
+      "html": "1a74JgHDNDreJoCDsQQTDUnLzzok9wzoh",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-012",
+      "key": "Humano_Luchador",
+      "vista": "espalda",
+      "original": "1DNO8MXFhFrVsPkoXRXjBYzUgqC86lTNW",
+      "catalogo": "1DNO8MXFhFrVsPkoXRXjBYzUgqC86lTNW",
+      "html": "1DNO8MXFhFrVsPkoXRXjBYzUgqC86lTNW",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-013",
+      "key": "Humano_Ladron",
+      "vista": "frontal",
+      "original": "1L2Qawz_vty6s-llm490JYFoP7Ns-wYbG",
+      "catalogo": "1L2Qawz_vty6s-llm490JYFoP7Ns-wYbG",
+      "html": "1L2Qawz_vty6s-llm490JYFoP7Ns-wYbG",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-013",
+      "key": "Humano_Ladron",
+      "vista": "espalda",
+      "original": "1PN-10p_bJTcHgIR42X_KJKLTCNwZbP1J",
+      "catalogo": "1PN-10p_bJTcHgIR42X_KJKLTCNwZbP1J",
+      "html": "1PN-10p_bJTcHgIR42X_KJKLTCNwZbP1J",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-014",
+      "key": "Humano_Atleta",
+      "vista": "frontal",
+      "original": "1Y2Ixxc370OfmKlqm7OSEotYd8Es8qupE",
+      "catalogo": "1Y2Ixxc370OfmKlqm7OSEotYd8Es8qupE",
+      "html": "1Y2Ixxc370OfmKlqm7OSEotYd8Es8qupE",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-014",
+      "key": "Humano_Atleta",
+      "vista": "espalda",
+      "original": "1SJ1j2p0zcFfYnM4nzGSPSmrU6p2151Zp",
+      "catalogo": "1SJ1j2p0zcFfYnM4nzGSPSmrU6p2151Zp",
+      "html": "1SJ1j2p0zcFfYnM4nzGSPSmrU6p2151Zp",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-015",
+      "key": "Humano_Pirata",
+      "vista": "frontal",
+      "original": "1QhQzeWVoO8ffirIi1bMDYP3Ivoi4GSg_",
+      "catalogo": "1QhQzeWVoO8ffirIi1bMDYP3Ivoi4GSg_",
+      "html": "1QhQzeWVoO8ffirIi1bMDYP3Ivoi4GSg_",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-015",
+      "key": "Humano_Pirata",
+      "vista": "espalda",
+      "original": "1pg93qs-cnB1L9Y_siQ61zeg5OjBQX9mI",
+      "catalogo": "1pg93qs-cnB1L9Y_siQ61zeg5OjBQX9mI",
+      "html": "1pg93qs-cnB1L9Y_siQ61zeg5OjBQX9mI",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-016",
+      "key": "Humano_Sacerdote",
+      "vista": "frontal",
+      "original": "16JYN5tRaWK-aAdr6r6VgB-tb9L1NIm9Y",
+      "catalogo": "16JYN5tRaWK-aAdr6r6VgB-tb9L1NIm9Y",
+      "html": "16JYN5tRaWK-aAdr6r6VgB-tb9L1NIm9Y",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-016",
+      "key": "Humano_Sacerdote",
+      "vista": "espalda",
+      "original": "1Ss_CCfLWzxslBACtI_NzWNQ-ELaabdFX",
+      "catalogo": "1Ss_CCfLWzxslBACtI_NzWNQ-ELaabdFX",
+      "html": "1Ss_CCfLWzxslBACtI_NzWNQ-ELaabdFX",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-017",
+      "key": "Humano_Hoplita",
+      "vista": "frontal",
+      "original": "129MJk4ze1gEw1DTLqx4rKSj1ozYFlO4S",
+      "catalogo": "129MJk4ze1gEw1DTLqx4rKSj1ozYFlO4S",
+      "html": "129MJk4ze1gEw1DTLqx4rKSj1ozYFlO4S",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-017",
+      "key": "Humano_Hoplita",
+      "vista": "espalda",
+      "original": "147BRFnFgRQ4NKEYjNeEF0jq4MuFLpuxP",
+      "catalogo": "147BRFnFgRQ4NKEYjNeEF0jq4MuFLpuxP",
+      "html": "147BRFnFgRQ4NKEYjNeEF0jq4MuFLpuxP",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-018",
+      "key": "Humano_Tridente",
+      "vista": "frontal",
+      "original": "1I74w8Ny5wp0mLMUHTUzVOibPg7Ot7Y5G",
+      "catalogo": "1I74w8Ny5wp0mLMUHTUzVOibPg7Ot7Y5G",
+      "html": "1I74w8Ny5wp0mLMUHTUzVOibPg7Ot7Y5G",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-018",
+      "key": "Humano_Tridente",
+      "vista": "espalda",
+      "original": "19v7-fMxJTnZLLQckZVfU5Yq_qfdehtnI",
+      "catalogo": "19v7-fMxJTnZLLQckZVfU5Yq_qfdehtnI",
+      "html": "19v7-fMxJTnZLLQckZVfU5Yq_qfdehtnI",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-019",
+      "key": "Humano_Jinete_Caballo",
+      "vista": "frontal",
+      "original": "19yDqz-xcioTW0WNJEy5TZ6i-ohTRXRq3",
+      "catalogo": "19yDqz-xcioTW0WNJEy5TZ6i-ohTRXRq3",
+      "html": "19yDqz-xcioTW0WNJEy5TZ6i-ohTRXRq3",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-019",
+      "key": "Humano_Jinete_Caballo",
+      "vista": "espalda",
+      "original": "1LGFwvOE_35KV5EDy4OtOOMIaBlZcD7WB",
+      "catalogo": "1LGFwvOE_35KV5EDy4OtOOMIaBlZcD7WB",
+      "html": "1LGFwvOE_35KV5EDy4OtOOMIaBlZcD7WB",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-020",
+      "key": "Humano_Medico",
+      "vista": "frontal",
+      "original": "1Whf4ulSid4E6Jwxv-aKqU76MaIOf0vLt",
+      "catalogo": "1Whf4ulSid4E6Jwxv-aKqU76MaIOf0vLt",
+      "html": "1Whf4ulSid4E6Jwxv-aKqU76MaIOf0vLt",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-020",
+      "key": "Humano_Medico",
+      "vista": "espalda",
+      "original": "1aCkCtjbJpMSUcqUPu7gSQ31BWgQwOadd",
+      "catalogo": "1aCkCtjbJpMSUcqUPu7gSQ31BWgQwOadd",
+      "html": "1aCkCtjbJpMSUcqUPu7gSQ31BWgQwOadd",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-021",
+      "key": "Humano_Asesino",
+      "vista": "frontal",
+      "original": "1ZmhW-fduVOypXNsuRj68snxA6qsEltm1",
+      "catalogo": "1ZmhW-fduVOypXNsuRj68snxA6qsEltm1",
+      "html": "1ZmhW-fduVOypXNsuRj68snxA6qsEltm1",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-021",
+      "key": "Humano_Asesino",
+      "vista": "espalda",
+      "original": "1YG_Aljn8JVWuN82k9HwnXbl7bGbnXThD",
+      "catalogo": "1YG_Aljn8JVWuN82k9HwnXbl7bGbnXThD",
+      "html": "1YG_Aljn8JVWuN82k9HwnXbl7bGbnXThD",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-022",
+      "key": "Humano_Oniromante",
+      "vista": "frontal",
+      "original": "1BzRVCHdHd7kdKBG6A94l5NnZyXh96vB5",
+      "catalogo": "1BzRVCHdHd7kdKBG6A94l5NnZyXh96vB5",
+      "html": "1BzRVCHdHd7kdKBG6A94l5NnZyXh96vB5",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-022",
+      "key": "Humano_Oniromante",
+      "vista": "espalda",
+      "original": "1VF400-2teoJB4sedSs54o6Mp1J9kNAve",
+      "catalogo": "1VF400-2teoJB4sedSs54o6Mp1J9kNAve",
+      "html": "1VF400-2teoJB4sedSs54o6Mp1J9kNAve",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-023",
+      "key": "Humano_Jinete_Toro",
+      "vista": "frontal",
+      "original": "17G7ZnlKAyVDvfZb1jmD6VyueeNMNSmh0",
+      "catalogo": "17G7ZnlKAyVDvfZb1jmD6VyueeNMNSmh0",
+      "html": "17G7ZnlKAyVDvfZb1jmD6VyueeNMNSmh0",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-023",
+      "key": "Humano_Jinete_Toro",
+      "vista": "espalda",
+      "original": "17JRnQBvyWLaR9H3ceDpZp8ap6WcvE-Eq",
+      "catalogo": "17JRnQBvyWLaR9H3ceDpZp8ap6WcvE-Eq",
+      "html": "17JRnQBvyWLaR9H3ceDpZp8ap6WcvE-Eq",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-024",
+      "key": "Humano_Heraclida",
+      "vista": "frontal",
+      "original": "1rsEtUKJm9T25dvrNE74TmAARFFa5omFf",
+      "catalogo": "1rsEtUKJm9T25dvrNE74TmAARFFa5omFf",
+      "html": "1rsEtUKJm9T25dvrNE74TmAARFFa5omFf",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-024",
+      "key": "Humano_Heraclida",
+      "vista": "espalda",
+      "original": "1DyQTcjMTjxNC68he2d38YYoQsLJqvo7c",
+      "catalogo": "1DyQTcjMTjxNC68he2d38YYoQsLJqvo7c",
+      "html": "1DyQTcjMTjxNC68he2d38YYoQsLJqvo7c",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-025",
+      "key": "Humano_Heroe",
+      "vista": "frontal",
+      "original": "1twe6XtqQmIJiL3joC0C4mn-0pq_y8CiH",
+      "catalogo": "1twe6XtqQmIJiL3joC0C4mn-0pq_y8CiH",
+      "html": "1twe6XtqQmIJiL3joC0C4mn-0pq_y8CiH",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-025",
+      "key": "Humano_Heroe",
+      "vista": "espalda",
+      "original": "1M2PTZhbC97KrxkhWh6yDVfnzvAVZXT-g",
+      "catalogo": "1M2PTZhbC97KrxkhWh6yDVfnzvAVZXT-g",
+      "html": "1M2PTZhbC97KrxkhWh6yDVfnzvAVZXT-g",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-026",
+      "key": "Humano_Boreada",
+      "vista": "frontal",
+      "original": "1vdJRvx3tr901Od1FJbdgtZRWKX4tAdfC",
+      "catalogo": "1vdJRvx3tr901Od1FJbdgtZRWKX4tAdfC",
+      "html": "1vdJRvx3tr901Od1FJbdgtZRWKX4tAdfC",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-026",
+      "key": "Humano_Boreada",
+      "vista": "espalda",
+      "original": "1WPQBG3VRGcaI8vgcZc7Yi3QeWxKVBSs4",
+      "catalogo": "1WPQBG3VRGcaI8vgcZc7Yi3QeWxKVBSs4",
+      "html": "1WPQBG3VRGcaI8vgcZc7Yi3QeWxKVBSs4",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-027",
+      "key": "HUM-027",
+      "vista": "frontal",
+      "original": "1n9Eg4Aw9-j7HoTGuTSUgxJ3iUs0hpjPU",
+      "catalogo": "1n9Eg4Aw9-j7HoTGuTSUgxJ3iUs0hpjPU",
+      "html": "1n9Eg4Aw9-j7HoTGuTSUgxJ3iUs0hpjPU",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-027",
+      "key": "HUM-027",
+      "vista": "espalda",
+      "original": "1ldVDw2clgBv5-Q4khs3bOAhHoHz8zEm6",
+      "catalogo": "1ldVDw2clgBv5-Q4khs3bOAhHoHz8zEm6",
+      "html": "1ldVDw2clgBv5-Q4khs3bOAhHoHz8zEm6",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-028",
+      "key": "HUM-028",
+      "vista": "frontal",
+      "original": "1FBdTEaW24iYNPEfzgKFv8Blie-5kiVWb",
+      "catalogo": "1FBdTEaW24iYNPEfzgKFv8Blie-5kiVWb",
+      "html": "1FBdTEaW24iYNPEfzgKFv8Blie-5kiVWb",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-028",
+      "key": "HUM-028",
+      "vista": "espalda",
+      "original": "1A07a1cfW22_xeUMh_k_iYIdXzNgW1aVW",
+      "catalogo": "1A07a1cfW22_xeUMh_k_iYIdXzNgW1aVW",
+      "html": "1A07a1cfW22_xeUMh_k_iYIdXzNgW1aVW",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-029",
+      "key": "HUM-029",
+      "vista": "frontal",
+      "original": "1Uexpd5j29uu-EIUFqlO_P6OtG2GPaie-",
+      "catalogo": "1Uexpd5j29uu-EIUFqlO_P6OtG2GPaie-",
+      "html": "1Uexpd5j29uu-EIUFqlO_P6OtG2GPaie-",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-029",
+      "key": "HUM-029",
+      "vista": "espalda",
+      "original": "1mGVT0UcNupbStyJvEVfI8ZDceKKBpP3w",
+      "catalogo": "1mGVT0UcNupbStyJvEVfI8ZDceKKBpP3w",
+      "html": "1mGVT0UcNupbStyJvEVfI8ZDceKKBpP3w",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-030",
+      "key": "HUM-030",
+      "vista": "frontal",
+      "original": "1K1j5rVcQG-eUqc2Rb_U7bEegginZ22zb",
+      "catalogo": "1K1j5rVcQG-eUqc2Rb_U7bEegginZ22zb",
+      "html": "1K1j5rVcQG-eUqc2Rb_U7bEegginZ22zb",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-030",
+      "key": "HUM-030",
+      "vista": "espalda",
+      "original": "1pfwuy2T7dOhTM_4RnOQeFtRkZ_Yw2dco",
+      "catalogo": "1pfwuy2T7dOhTM_4RnOQeFtRkZ_Yw2dco",
+      "html": "1pfwuy2T7dOhTM_4RnOQeFtRkZ_Yw2dco",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-031",
+      "key": "HUM-031",
+      "vista": "frontal",
+      "original": "1rC4lqxwF1mQ_Rv89ikfKkTndfWS-61u3",
+      "catalogo": "1rC4lqxwF1mQ_Rv89ikfKkTndfWS-61u3",
+      "html": "1rC4lqxwF1mQ_Rv89ikfKkTndfWS-61u3",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-031",
+      "key": "HUM-031",
+      "vista": "espalda",
+      "original": "10d3PG-6Y36NR0UNKPWDe4cHpKLY72PpY",
+      "catalogo": "10d3PG-6Y36NR0UNKPWDe4cHpKLY72PpY",
+      "html": "10d3PG-6Y36NR0UNKPWDe4cHpKLY72PpY",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-032",
+      "key": "HUM-032",
+      "vista": "frontal",
+      "original": "1NAio3BExaOpbw6XXK1wnFnZb3XkjJNWs",
+      "catalogo": "1NAio3BExaOpbw6XXK1wnFnZb3XkjJNWs",
+      "html": "1NAio3BExaOpbw6XXK1wnFnZb3XkjJNWs",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-032",
+      "key": "HUM-032",
+      "vista": "espalda",
+      "original": "1SdaNrYUUr4No_UFuBENLe0eXutY2gUrZ",
+      "catalogo": "1SdaNrYUUr4No_UFuBENLe0eXutY2gUrZ",
+      "html": "1SdaNrYUUr4No_UFuBENLe0eXutY2gUrZ",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-033",
+      "key": "HUM-033",
+      "vista": "frontal",
+      "original": "1vdtcbFYIUY78F_4yvafLZ8yrKO88jHLH",
+      "catalogo": "1vdtcbFYIUY78F_4yvafLZ8yrKO88jHLH",
+      "html": "1vdtcbFYIUY78F_4yvafLZ8yrKO88jHLH",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-033",
+      "key": "HUM-033",
+      "vista": "espalda",
+      "original": "1_g1Is-6as4LPwY1xpCiROeQvScWtaqBH",
+      "catalogo": "1_g1Is-6as4LPwY1xpCiROeQvScWtaqBH",
+      "html": "1_g1Is-6as4LPwY1xpCiROeQvScWtaqBH",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-034",
+      "key": "HUM-034",
+      "vista": "frontal",
+      "original": "1IeoAZiIfYmTh7fx6UtBkCk0u3p9Lftm3",
+      "catalogo": "1IeoAZiIfYmTh7fx6UtBkCk0u3p9Lftm3",
+      "html": "1IeoAZiIfYmTh7fx6UtBkCk0u3p9Lftm3",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-034",
+      "key": "HUM-034",
+      "vista": "espalda",
+      "original": "1H6hdCG_3RSn9hCUhovejo4eAPSQR6-Bw",
+      "catalogo": "1H6hdCG_3RSn9hCUhovejo4eAPSQR6-Bw",
+      "html": "1H6hdCG_3RSn9hCUhovejo4eAPSQR6-Bw",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-035",
+      "key": "HUM-035",
+      "vista": "frontal",
+      "original": "1Y6NbLz9DJ28B0v-EZuzlkdnrazogSOXN",
+      "catalogo": "1Y6NbLz9DJ28B0v-EZuzlkdnrazogSOXN",
+      "html": "1Y6NbLz9DJ28B0v-EZuzlkdnrazogSOXN",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-035",
+      "key": "HUM-035",
+      "vista": "espalda",
+      "original": "130KLEm5cW9rG93Nnv1_i7t_u8vJMhQnP",
+      "catalogo": "130KLEm5cW9rG93Nnv1_i7t_u8vJMhQnP",
+      "html": "130KLEm5cW9rG93Nnv1_i7t_u8vJMhQnP",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-036",
+      "key": "HUM-036",
+      "vista": "frontal",
+      "original": "1dRsCFwfKiqj_wOvhAL8AaYBSqnIjJfBe",
+      "catalogo": "1dRsCFwfKiqj_wOvhAL8AaYBSqnIjJfBe",
+      "html": "1dRsCFwfKiqj_wOvhAL8AaYBSqnIjJfBe",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-036",
+      "key": "HUM-036",
+      "vista": "espalda",
+      "original": "1wUcjbnquCOys3xVlZm5djnaFyB3EgQRW",
+      "catalogo": "1wUcjbnquCOys3xVlZm5djnaFyB3EgQRW",
+      "html": "1wUcjbnquCOys3xVlZm5djnaFyB3EgQRW",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-037",
+      "key": "HUM-037",
+      "vista": "frontal",
+      "original": "1l92wl9J1eqjuUQa8HEb7JrBwwRP4t37W",
+      "catalogo": "1l92wl9J1eqjuUQa8HEb7JrBwwRP4t37W",
+      "html": "1l92wl9J1eqjuUQa8HEb7JrBwwRP4t37W",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-037",
+      "key": "HUM-037",
+      "vista": "espalda",
+      "original": "1ljeT0AUw-L5NeNVQXOg_r6R9jLQ2126j",
+      "catalogo": "1ljeT0AUw-L5NeNVQXOg_r6R9jLQ2126j",
+      "html": "1ljeT0AUw-L5NeNVQXOg_r6R9jLQ2126j",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-038",
+      "key": "HUM-038",
+      "vista": "frontal",
+      "original": "1ClRes8b_dpf1v1i9lbI8HOjWaZoY17E_",
+      "catalogo": "1ClRes8b_dpf1v1i9lbI8HOjWaZoY17E_",
+      "html": "1ClRes8b_dpf1v1i9lbI8HOjWaZoY17E_",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-038",
+      "key": "HUM-038",
+      "vista": "espalda",
+      "original": "1GauxvmhAL8BBHSnB3YNZ4rBwgRqNV5j9",
+      "catalogo": "1GauxvmhAL8BBHSnB3YNZ4rBwgRqNV5j9",
+      "html": "1GauxvmhAL8BBHSnB3YNZ4rBwgRqNV5j9",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-039",
+      "key": "HUM-039",
+      "vista": "frontal",
+      "original": "1ZVjBoHIha2HPFde7kyCvhuyzGUOjZQYR",
+      "catalogo": "1ZVjBoHIha2HPFde7kyCvhuyzGUOjZQYR",
+      "html": "1ZVjBoHIha2HPFde7kyCvhuyzGUOjZQYR",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-039",
+      "key": "HUM-039",
+      "vista": "espalda",
+      "original": "1phYRxaHiI0_6ggnroIx9FsmklM716cXC",
+      "catalogo": "1phYRxaHiI0_6ggnroIx9FsmklM716cXC",
+      "html": "1phYRxaHiI0_6ggnroIx9FsmklM716cXC",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-040",
+      "key": "HUM-040",
+      "vista": "frontal",
+      "original": "1hdeJdSg90kXk5zRjgMexUaXL-UPudjsE",
+      "catalogo": "1hdeJdSg90kXk5zRjgMexUaXL-UPudjsE",
+      "html": "1hdeJdSg90kXk5zRjgMexUaXL-UPudjsE",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-040",
+      "key": "HUM-040",
+      "vista": "espalda",
+      "original": "1e4AXOckU5gunDQKc9soQDXRxfrAlW8xQ",
+      "catalogo": "1e4AXOckU5gunDQKc9soQDXRxfrAlW8xQ",
+      "html": "1e4AXOckU5gunDQKc9soQDXRxfrAlW8xQ",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-041",
+      "key": "HUM-041",
+      "vista": "frontal",
+      "original": "1jTkZXijugaOIAWJT-viNpVfNmRZfirQq",
+      "catalogo": "1jTkZXijugaOIAWJT-viNpVfNmRZfirQq",
+      "html": "1jTkZXijugaOIAWJT-viNpVfNmRZfirQq",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-041",
+      "key": "HUM-041",
+      "vista": "espalda",
+      "original": "1ysojmfavJK6R9FS1QBQFy7ziiCvcrLd6",
+      "catalogo": "1ysojmfavJK6R9FS1QBQFy7ziiCvcrLd6",
+      "html": "1ysojmfavJK6R9FS1QBQFy7ziiCvcrLd6",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-042",
+      "key": "HUM-042",
+      "vista": "frontal",
+      "original": "1KqZk08ZZKMqUVadxM_lC8oEH32ZsC_U1",
+      "catalogo": "1KqZk08ZZKMqUVadxM_lC8oEH32ZsC_U1",
+      "html": "1KqZk08ZZKMqUVadxM_lC8oEH32ZsC_U1",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-042",
+      "key": "HUM-042",
+      "vista": "espalda",
+      "original": "1tbouE1Iunm-rkO4dA-Pf0L93XhqHlvhL",
+      "catalogo": "1tbouE1Iunm-rkO4dA-Pf0L93XhqHlvhL",
+      "html": "1tbouE1Iunm-rkO4dA-Pf0L93XhqHlvhL",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-043",
+      "key": "HUM-043",
+      "vista": "frontal",
+      "original": "1PqFSpiujh8jYJY4N6cZjpFxGmPZuRsTI",
+      "catalogo": "1PqFSpiujh8jYJY4N6cZjpFxGmPZuRsTI",
+      "html": "1PqFSpiujh8jYJY4N6cZjpFxGmPZuRsTI",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-043",
+      "key": "HUM-043",
+      "vista": "espalda",
+      "original": "1koyv3XbuZcDOjDwtnOv_2KeiaTECv0mU",
+      "catalogo": "1koyv3XbuZcDOjDwtnOv_2KeiaTECv0mU",
+      "html": "1koyv3XbuZcDOjDwtnOv_2KeiaTECv0mU",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-044",
+      "key": "HUM-044",
+      "vista": "frontal",
+      "original": "1V2tMNJ-Jspnu4w1IsuFRXpb0fYnI4QtY",
+      "catalogo": "1V2tMNJ-Jspnu4w1IsuFRXpb0fYnI4QtY",
+      "html": "1V2tMNJ-Jspnu4w1IsuFRXpb0fYnI4QtY",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-044",
+      "key": "HUM-044",
+      "vista": "espalda",
+      "original": "1AFcliIObIU0Frbpx8E1MYJG7wcoGqjMN",
+      "catalogo": "1AFcliIObIU0Frbpx8E1MYJG7wcoGqjMN",
+      "html": "1AFcliIObIU0Frbpx8E1MYJG7wcoGqjMN",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-045",
+      "key": "HUM-045",
+      "vista": "frontal",
+      "original": "1BlYb3l9ASfYzAy-OyKdGwFarqve1IqJ5",
+      "catalogo": "1BlYb3l9ASfYzAy-OyKdGwFarqve1IqJ5",
+      "html": "1BlYb3l9ASfYzAy-OyKdGwFarqve1IqJ5",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-045",
+      "key": "HUM-045",
+      "vista": "espalda",
+      "original": "1f5m22Auqp3u36ilMDGybxvVkdydFyl0c",
+      "catalogo": "1f5m22Auqp3u36ilMDGybxvVkdydFyl0c",
+      "html": "1f5m22Auqp3u36ilMDGybxvVkdydFyl0c",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-046",
+      "key": "HUM-046",
+      "vista": "frontal",
+      "original": "1ozqUUpLXWtEaQHGQBJ0DUhFIXeGK8vj9",
+      "catalogo": "1ozqUUpLXWtEaQHGQBJ0DUhFIXeGK8vj9",
+      "html": "1ozqUUpLXWtEaQHGQBJ0DUhFIXeGK8vj9",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-046",
+      "key": "HUM-046",
+      "vista": "espalda",
+      "original": "1hlEgvtgi0XbuvrlTsbfvEqZ564N6EZ3T",
+      "catalogo": "1hlEgvtgi0XbuvrlTsbfvEqZ564N6EZ3T",
+      "html": "1hlEgvtgi0XbuvrlTsbfvEqZ564N6EZ3T",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-047",
+      "key": "HUM-047",
+      "vista": "frontal",
+      "original": "1tJUZkgjtREQDCgTyneWzMh6VfjV4_3XN",
+      "catalogo": "1tJUZkgjtREQDCgTyneWzMh6VfjV4_3XN",
+      "html": "1tJUZkgjtREQDCgTyneWzMh6VfjV4_3XN",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-047",
+      "key": "HUM-047",
+      "vista": "espalda",
+      "original": "1j826LqMdGYLZgkAblTdBrKxM8qLsilbu",
+      "catalogo": "1j826LqMdGYLZgkAblTdBrKxM8qLsilbu",
+      "html": "1j826LqMdGYLZgkAblTdBrKxM8qLsilbu",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-049",
+      "key": "HUM-049",
+      "vista": "frontal",
+      "original": "1ablt1nYYNzGOorGCf2YIqaKaRFGk3S-S",
+      "catalogo": "1ablt1nYYNzGOorGCf2YIqaKaRFGk3S-S",
+      "html": "1ablt1nYYNzGOorGCf2YIqaKaRFGk3S-S",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-049",
+      "key": "HUM-049",
+      "vista": "espalda",
+      "original": "1H_JDVXXGVINPZv2bYcuRZ-GxK6-_CfqA",
+      "catalogo": "1H_JDVXXGVINPZv2bYcuRZ-GxK6-_CfqA",
+      "html": "1H_JDVXXGVINPZv2bYcuRZ-GxK6-_CfqA",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-050",
+      "key": "Humano_Canibal",
+      "vista": "frontal",
+      "original": "1414MOU6ipSG1Cfb55d8VoaMxc6c0ufpR",
+      "catalogo": "1414MOU6ipSG1Cfb55d8VoaMxc6c0ufpR",
+      "html": "1414MOU6ipSG1Cfb55d8VoaMxc6c0ufpR",
+      "estado": "fijado",
+      "candidato": "1BdUREYRGAVKwUF2Qyr7sYFPItKrX0GKz",
+      "sha256": "0d9965b5f8db621c1953f5d96ad0237a4568e06a33a930f054f34a32039032b2"
+    },
+    {
+      "id": "HUM-050",
+      "key": "Humano_Canibal",
+      "vista": "espalda",
+      "original": "1ywgyN0-limSkvF8Buqb3Y4sKjWd0WFqg",
+      "catalogo": "1ywgyN0-limSkvF8Buqb3Y4sKjWd0WFqg",
+      "html": "1ywgyN0-limSkvF8Buqb3Y4sKjWd0WFqg",
+      "estado": "fijado",
+      "candidato": "13CsquDc8T5EQVAgMDRLGN0ArFgqJqZyv",
+      "sha256": "706d5bb89e057df38b0dcbcd812d0d928e902301d44928ff8c971962079314fd"
+    },
+    {
+      "id": "HUM-051",
+      "key": "Humano_Minotauro",
+      "vista": "frontal",
+      "original": "1h7FAFXbDj2yACgHMC1iA0nLgIcHnoqik",
+      "catalogo": "1052DOd0F5r4X68KGQLGxA9WvvaLq1CPq",
+      "html": "1052DOd0F5r4X68KGQLGxA9WvvaLq1CPq",
+      "estado": "fijado",
+      "candidato": "1052DOd0F5r4X68KGQLGxA9WvvaLq1CPq",
+      "sha256": "cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a"
+    },
+    {
+      "id": "HUM-051",
+      "key": "Humano_Minotauro",
+      "vista": "espalda",
+      "original": "1qa9olojfqbH23kZfYeF-z4MJZQ0PCjS7",
+      "catalogo": "1LQZAoCxGWMro7jAvoxF-eOYIMhbyzksK",
+      "html": "1LQZAoCxGWMro7jAvoxF-eOYIMhbyzksK",
+      "estado": "fijado",
+      "candidato": "1LQZAoCxGWMro7jAvoxF-eOYIMhbyzksK",
+      "sha256": "47b414e63ccb1df1cd4f2e568c5faaea54d886f0bab3c508ab3250ee813fc153"
+    },
+    {
+      "id": "HUM-052",
+      "key": "Humano_Minotauro_Hacha",
+      "vista": "frontal",
+      "original": "1uxUvwrdbL51TeuGkYk_0CjO9rntov5bt",
+      "catalogo": "1E1xXK70R3o1a2uYiONc0P9Svta32XeUz",
+      "html": "1E1xXK70R3o1a2uYiONc0P9Svta32XeUz",
+      "estado": "fijado",
+      "candidato": "1E1xXK70R3o1a2uYiONc0P9Svta32XeUz",
+      "sha256": "28f0e87d3b23adb2d1ae69375c78ad5a7b07f700babc87c75c2a835db3e52db1"
+    },
+    {
+      "id": "HUM-052",
+      "key": "Humano_Minotauro_Hacha",
+      "vista": "espalda",
+      "original": "1O_xN_6BswbDKts2kpB63eTnuwxdqXs8_",
+      "catalogo": "1uqg_oE1NEPDAnZE6Z_D5UCl86w6trX5K",
+      "html": "1uqg_oE1NEPDAnZE6Z_D5UCl86w6trX5K",
+      "estado": "fijado",
+      "candidato": "1uqg_oE1NEPDAnZE6Z_D5UCl86w6trX5K",
+      "sha256": "05b413afa374cbfdbbdae3de18958bce56ce88eaac3b6439feecb9755a872111"
+    },
+    {
+      "id": "HUM-053",
+      "key": "Humano_Campeon_Bronce",
+      "vista": "frontal",
+      "original": "1ilPFKYJYm6KVq1xFJJOzElQoFCbD3Den",
+      "catalogo": "1ilPFKYJYm6KVq1xFJJOzElQoFCbD3Den",
+      "html": "1ilPFKYJYm6KVq1xFJJOzElQoFCbD3Den",
+      "estado": "fijado",
+      "candidato": "17O0DpdVqiKgdnZquuMwxU3qOroFCcWDv",
+      "sha256": "4cb1afd61f1bf70112ba779a4bb8bdaa6b0cdc021c211bac08529d7dedce4a67"
+    },
+    {
+      "id": "HUM-053",
+      "key": "Humano_Campeon_Bronce",
+      "vista": "espalda",
+      "original": "16BapaD7B2aX5Sc5UEumYohUSRtxeekgl",
+      "catalogo": "16BapaD7B2aX5Sc5UEumYohUSRtxeekgl",
+      "html": "16BapaD7B2aX5Sc5UEumYohUSRtxeekgl",
+      "estado": "fijado",
+      "candidato": "1f1s1GF35FzSD4USnX_l9Fxe8n72cREe9",
+      "sha256": "c70b60aea5a207a4bce21018525081067d236b88fecefcf5d1436399b116056f"
+    },
+    {
+      "id": "HUM-054",
+      "key": "Humano_Auriga",
+      "vista": "frontal",
+      "original": "1jOxMYJ5xG3sqTN5IzyT7jdFwG3-JZZ5N",
+      "catalogo": "1jOxMYJ5xG3sqTN5IzyT7jdFwG3-JZZ5N",
+      "html": "1jOxMYJ5xG3sqTN5IzyT7jdFwG3-JZZ5N",
+      "estado": "fijado",
+      "candidato": "12sH5O3gRRPPG9d8jLWFuzVQeGMVGa0Ys",
+      "sha256": "23cb020111f3be5d029d463166314a05be17edf1783568160c36850001ceb130"
+    },
+    {
+      "id": "HUM-054",
+      "key": "Humano_Auriga",
+      "vista": "espalda",
+      "original": "1PBbEA9Tmh1sUBOy19GbT1YGQPzeWtHbe",
+      "catalogo": "1PBbEA9Tmh1sUBOy19GbT1YGQPzeWtHbe",
+      "html": "1PBbEA9Tmh1sUBOy19GbT1YGQPzeWtHbe",
+      "estado": "fijado",
+      "candidato": "1-pF-pkdlFSZVkkVGLebfW08XIPgtgrYL",
+      "sha256": "485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6"
+    },
+    {
+      "id": "HUM-055",
+      "key": "Humano_Domador",
+      "vista": "frontal",
+      "original": "1fQkUg19NnYOx7tV5t6MHOxA6ACewzZvs",
+      "catalogo": "1fQkUg19NnYOx7tV5t6MHOxA6ACewzZvs",
+      "html": "1GXAdoaVtB9fukc_FIE91JdrPmZ0dhejp",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-055",
+      "key": "Humano_Domador",
+      "vista": "espalda",
+      "original": "1Jk0kQUgepJlDfbarzJyVKrQgf7vlPq2D",
+      "catalogo": "1Jk0kQUgepJlDfbarzJyVKrQgf7vlPq2D",
+      "html": "1Jk0kQUgepJlDfbarzJyVKrQgf7vlPq2D",
+      "estado": "fijado",
+      "candidato": "1iIZhdO9ng6tStA1Mi9GpUY3g0COjJjYP",
+      "sha256": "eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c"
+    },
+    {
+      "id": "HUM-056",
+      "key": "Humano_Sacerdote_Eleusino",
+      "vista": "frontal",
+      "original": "1J-yF6cjphUW3G2FJ-ABiZYA60q14-h6P",
+      "catalogo": "1J-yF6cjphUW3G2FJ-ABiZYA60q14-h6P",
+      "html": "1J-yF6cjphUW3G2FJ-ABiZYA60q14-h6P",
+      "estado": "fijado",
+      "candidato": "1eOB6fpt9yr3DSIThfUU0j5jKapyxGK2H",
+      "sha256": "45d3cb302f619b81d84bf57613601557f87bfc4a4e74b6d4772ddf7d3711ec0a"
+    },
+    {
+      "id": "HUM-056",
+      "key": "Humano_Sacerdote_Eleusino",
+      "vista": "espalda",
+      "original": "1y4-NY_oXfE_5Km82LJhKgOexZy2FJb-R",
+      "catalogo": "1y4-NY_oXfE_5Km82LJhKgOexZy2FJb-R",
+      "html": "1y4-NY_oXfE_5Km82LJhKgOexZy2FJb-R",
+      "estado": "fijado",
+      "candidato": "1UPiQZ3u5uY5-yqPP4IaYu8Bzu-MPXNlm",
+      "sha256": "7fb2d07d801aa93d8bccc3f1b12571ea803121be0aa52eec6774a5fa1d6aadf9"
+    },
+    {
+      "id": "HUM-057",
+      "key": "Humano_Rey_Eleusino",
+      "vista": "frontal",
+      "original": "12MmZeqz4s4VyV3S9vhYmVYlrqk4WmrsZ",
+      "catalogo": "12MmZeqz4s4VyV3S9vhYmVYlrqk4WmrsZ",
+      "html": "12MmZeqz4s4VyV3S9vhYmVYlrqk4WmrsZ",
+      "estado": "fijado",
+      "candidato": "1w6kaUU32Og1XTsMMjompjTW_A6inLZvl",
+      "sha256": "98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f"
+    },
+    {
+      "id": "HUM-057",
+      "key": "Humano_Rey_Eleusino",
+      "vista": "espalda",
+      "original": "1cGxbbED6yLI311BPulaj091lO6pZky83",
+      "catalogo": "1cGxbbED6yLI311BPulaj091lO6pZky83",
+      "html": "1cGxbbED6yLI311BPulaj091lO6pZky83",
+      "estado": "fijado",
+      "candidato": "1mWa1PuUBuno3NaXfqDnfSyF4-UE2OUDc",
+      "sha256": "885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66"
+    },
+    {
+      "id": "HUM-058",
+      "key": "Humano_Daduco",
+      "vista": "frontal",
+      "original": "1KJVD4ucFnEK-erdOrcGRZpt0naQ9KaGn",
+      "catalogo": "1KJVD4ucFnEK-erdOrcGRZpt0naQ9KaGn",
+      "html": "1KJVD4ucFnEK-erdOrcGRZpt0naQ9KaGn",
+      "estado": "fijado",
+      "candidato": "16P6dPrbViMl4KcaA6GQ_oE7gdnvyQwMh",
+      "sha256": "ee4c88de1993e0665ba420287ae2aa2f573817d9426cfd58635bde68b1c44271"
+    },
+    {
+      "id": "HUM-058",
+      "key": "Humano_Daduco",
+      "vista": "espalda",
+      "original": "1Dyyd6G3MX3x_serbuSigYoY8UsiYWf9S",
+      "catalogo": "1Dyyd6G3MX3x_serbuSigYoY8UsiYWf9S",
+      "html": "1Dyyd6G3MX3x_serbuSigYoY8UsiYWf9S",
+      "estado": "fijado",
+      "candidato": "1jeIPPcbUCBokiSb55kf4G4v8f1UkAZoK",
+      "sha256": "ba4baa842aefe362fc808da69cd777cc397dcb010c4b38f52adc6216eee61911"
+    },
+    {
+      "id": "HUM-059",
+      "key": "Humana_Oraculo_Hecate",
+      "vista": "frontal",
+      "original": "1ACj8Y0HjsnVA7FLHoAfBcHNqGuwX9wFx",
+      "catalogo": "1ACj8Y0HjsnVA7FLHoAfBcHNqGuwX9wFx",
+      "html": "1cOicKAY0sCunvq2pt9rShhkxef9xuICR",
+      "estado": "fijado",
+      "candidato": "17qaPW2tmj6IC3Z-0Ja0JZIhUZLRXbMVh",
+      "sha256": "8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1"
+    },
+    {
+      "id": "HUM-059",
+      "key": "Humana_Oraculo_Hecate",
+      "vista": "espalda",
+      "original": "1VMBlw3NPDeG7BhfUBwYVJhTSB8JCKf_x",
+      "catalogo": "14ZH_W5nNvrZxPxT4cKOu-gYMPCUerJEN",
+      "html": "14ZH_W5nNvrZxPxT4cKOu-gYMPCUerJEN",
+      "estado": "fijado",
+      "candidato": "14ZH_W5nNvrZxPxT4cKOu-gYMPCUerJEN",
+      "sha256": "09ac12fbc9818bddf0fdfa5a44b63d6fafa091d0a243afc66f4bc91a6e91b236"
+    },
+    {
+      "id": "HUM-060",
+      "key": "Humana_Nigromante",
+      "vista": "frontal",
+      "original": "14AP_noPz7w5edbPZBWh9ZOEj1sgjBBOQ",
+      "catalogo": "14AP_noPz7w5edbPZBWh9ZOEj1sgjBBOQ",
+      "html": "14AP_noPz7w5edbPZBWh9ZOEj1sgjBBOQ",
+      "estado": "fijado",
+      "candidato": "1T5una4nONvXw4bkcQtXGQ5O-eRzxEqYy",
+      "sha256": "b1be9ecaf894c5a117b646586ba9b2ce6d9b104c93f25b46d30c74aaf7e8ba93"
+    },
+    {
+      "id": "HUM-060",
+      "key": "Humana_Nigromante",
+      "vista": "espalda",
+      "original": "19MrxPu5JMb-O1VfhaELN5OxEsSzVGSzT",
+      "catalogo": "19MrxPu5JMb-O1VfhaELN5OxEsSzVGSzT",
+      "html": "19MrxPu5JMb-O1VfhaELN5OxEsSzVGSzT",
+      "estado": "fijado",
+      "candidato": "1PFpNFuGonAP9Ze9_6UnGUeg-6f07Odz2",
+      "sha256": "67630029b0356d4a793d074da283523375b53d931cfb89ca3bb1eccbad0ceb94"
+    },
+    {
+      "id": "HUM-061",
+      "key": "Humana_Hechicera",
+      "vista": "frontal",
+      "original": "1fRU2hYP4rovtCOJyV7Q4RAMitTavqGTM",
+      "catalogo": "1scf-GXqMEjCL_SB57KqFsofn6sMQotCR",
+      "html": "1scf-GXqMEjCL_SB57KqFsofn6sMQotCR",
+      "estado": "fijado",
+      "candidato": "1scf-GXqMEjCL_SB57KqFsofn6sMQotCR",
+      "sha256": "e8d321ebcd0719cf9d0744bf3fb3c8d574db77d858ab107647f3c16d241b0064"
+    },
+    {
+      "id": "HUM-061",
+      "key": "Humana_Hechicera",
+      "vista": "espalda",
+      "original": "19aKGK2MVq8I_Iy81xSXd4UCmEPvXg4zu",
+      "catalogo": "1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V",
+      "html": "1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V",
+      "estado": "fijado",
+      "candidato": "1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V",
+      "sha256": "7a1553e3caa95f0c21d763eba52e1a59d757a4f8e8a3decd8fb1f91db6f111a6"
+    },
+    {
+      "id": "HUM-062",
+      "key": "Humana_Hechicera_Perro",
+      "vista": "frontal",
+      "original": "1W0693eY4GdS-lGA4SaWEKZUUST9TEHbE",
+      "catalogo": "1W0693eY4GdS-lGA4SaWEKZUUST9TEHbE",
+      "html": "1fRU2hYP4rovtCOJyV7Q4RAMitTavqGTM",
+      "estado": "fijado",
+      "candidato": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v",
+      "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498"
+    },
+    {
+      "id": "HUM-062",
+      "key": "Humana_Hechicera_Perro",
+      "vista": "espalda",
+      "original": "1P-h5-12pY6m1ZjB9hYYOYM-CMOaZn6KZ",
+      "catalogo": "1P-h5-12pY6m1ZjB9hYYOYM-CMOaZn6KZ",
+      "html": "19aKGK2MVq8I_Iy81xSXd4UCmEPvXg4zu",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-063",
+      "key": "Humana_Bailarina_Hecate",
+      "vista": "frontal",
+      "original": "1APscZBlG-lg3zjmI6XIxcOSuiU47WR1q",
+      "catalogo": "1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L",
+      "html": "1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L",
+      "estado": "fijado",
+      "candidato": "1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L",
+      "sha256": "591f70c593d3bdd3f6d578262d50e3dfb216791a93d8eaa9cc8217319a671291"
+    },
+    {
+      "id": "HUM-063",
+      "key": "Humana_Bailarina_Hecate",
+      "vista": "espalda",
+      "original": "1vTAZkouNe9R7wxzVMfwm2ZNDTUGRxTit",
+      "catalogo": "126qdWhODXO_LhlR_ekOGESDOysyfU02e",
+      "html": "126qdWhODXO_LhlR_ekOGESDOysyfU02e",
+      "estado": "fijado",
+      "candidato": "126qdWhODXO_LhlR_ekOGESDOysyfU02e",
+      "sha256": "e02c4a59640d4c2476fe7b4e9edc2fa60bec0b72cc15cf013825851cf6c4fd20"
+    },
+    {
+      "id": "HUM-064",
+      "key": "Humana_Princesa_Guerrera",
+      "vista": "frontal",
+      "original": "1qlL21ILQGH29qS062iHdQy2dqRwZPjyn",
+      "catalogo": "18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT",
+      "html": "18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT",
+      "estado": "fijado",
+      "candidato": "18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT",
+      "sha256": "2594c6fbf301add4d3b8fcdd072a1911aa1864a60b0ed51b24d4d3e1be9f82b5"
+    },
+    {
+      "id": "HUM-064",
+      "key": "Humana_Princesa_Guerrera",
+      "vista": "espalda",
+      "original": "1hah5fnvBSW484MqDJUm_5wB3qvTqkKHA",
+      "catalogo": "1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW",
+      "html": "1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW",
+      "estado": "fijado",
+      "candidato": "1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW",
+      "sha256": "2c8cfcc8919ea6ba69d00e970cc6ac49d55c9ea362c4405f3f6f12c80dd7fd32"
+    },
+    {
+      "id": "HUM-065",
+      "key": "Humana_Vendedora",
+      "vista": "frontal",
+      "original": "12uPqSEi6XsMH8ER8Utyn1eQtW11VUv54",
+      "catalogo": "12uPqSEi6XsMH8ER8Utyn1eQtW11VUv54",
+      "html": "12uPqSEi6XsMH8ER8Utyn1eQtW11VUv54",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-065",
+      "key": "Humana_Vendedora",
+      "vista": "espalda",
+      "original": "19YA45NzMgiEqtNR5ZLxcJw-LWBSee3gg",
+      "catalogo": "19YA45NzMgiEqtNR5ZLxcJw-LWBSee3gg",
+      "html": "19YA45NzMgiEqtNR5ZLxcJw-LWBSee3gg",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-066",
+      "key": "Humana_Oraculo",
+      "vista": "frontal",
+      "original": "1cOicKAY0sCunvq2pt9rShhkxef9xuICR",
+      "catalogo": "1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F",
+      "html": "1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F",
+      "estado": "fijado",
+      "candidato": "1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F",
+      "sha256": "1c95361d99ee7e8a268b07a216dc6c20b54028655eedd06a82a3b62e7dfd7fcb"
+    },
+    {
+      "id": "HUM-066",
+      "key": "Humana_Oraculo",
+      "vista": "espalda",
+      "original": "1PaNCN5lGo7tRxWm0PhFbdVnZHUMVu3CA",
+      "catalogo": "1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj",
+      "html": "1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj",
+      "estado": "fijado",
+      "candidato": "1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj",
+      "sha256": "4ef1a763c9a05e3e9d70bd5717335737da7080bd2f00e12d891a4a3c1e1e9b93"
+    },
+    {
+      "id": "HUM-067",
+      "key": "Humana_AmaCasa",
+      "vista": "frontal",
+      "original": "1mKm7QXWvdwXPZoGhJfmAgbb1_KGUtxeA",
+      "catalogo": "1mKm7QXWvdwXPZoGhJfmAgbb1_KGUtxeA",
+      "html": "1mKm7QXWvdwXPZoGhJfmAgbb1_KGUtxeA",
+      "estado": "fijado",
+      "candidato": "1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz",
+      "sha256": "4e41f6a9016fe9166b029fbafb8a3996e32061b0e5f18f10f729995e57c0e0f1"
+    },
+    {
+      "id": "HUM-067",
+      "key": "Humana_AmaCasa",
+      "vista": "espalda",
+      "original": "1ur1_AGQEScSxQUnvxXzs_E3rLXlLJaXl",
+      "catalogo": "1ur1_AGQEScSxQUnvxXzs_E3rLXlLJaXl",
+      "html": "1ur1_AGQEScSxQUnvxXzs_E3rLXlLJaXl",
+      "estado": "fijado",
+      "candidato": "1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK",
+      "sha256": "1696ed491afb89bb8f3783fe80f535fa158fed30b6489b1632bcca39357424a0"
+    },
+    {
+      "id": "HUM-068",
+      "key": "Humana_Tabernera",
+      "vista": "frontal",
+      "original": "1Cp9v7C6bS54C-VaX4W0-8aZ4LS5bBMgD",
+      "catalogo": "1Cp9v7C6bS54C-VaX4W0-8aZ4LS5bBMgD",
+      "html": "1Cp9v7C6bS54C-VaX4W0-8aZ4LS5bBMgD",
+      "estado": "fijado",
+      "candidato": "1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y",
+      "sha256": "733addc6579a8084935178a839a849d7d2eac61c76921b0a51dc684f87e61005"
+    },
+    {
+      "id": "HUM-068",
+      "key": "Humana_Tabernera",
+      "vista": "espalda",
+      "original": "1k61zTRGWxyKOCtTmSlHuUyGzWi9ZDz-t",
+      "catalogo": "1k61zTRGWxyKOCtTmSlHuUyGzWi9ZDz-t",
+      "html": "1k61zTRGWxyKOCtTmSlHuUyGzWi9ZDz-t",
+      "estado": "fijado",
+      "candidato": "1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu",
+      "sha256": "a425e6b0a67ee63049f3e8fa43ff92f6fa1ebed27f905d46ae25ceb14dd2fd44"
+    },
+    {
+      "id": "HUM-069",
+      "key": "Humana_Sacerdotisa",
+      "vista": "frontal",
+      "original": "1cKgiST2WjqYOq7-jAEW6cgYg7zrK4fhu",
+      "catalogo": "1cKgiST2WjqYOq7-jAEW6cgYg7zrK4fhu",
+      "html": "1cKgiST2WjqYOq7-jAEW6cgYg7zrK4fhu",
+      "estado": "fijado",
+      "candidato": "1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u",
+      "sha256": "2948b88deb59afb89fb9e5c1381dd4cd893784e3f4cddcb7ad9a47acc3f4de14"
+    },
+    {
+      "id": "HUM-069",
+      "key": "Humana_Sacerdotisa",
+      "vista": "espalda",
+      "original": "1dNxkgKWjxbM9DIMcuPf4KohmYOmE_Id0",
+      "catalogo": "1dNxkgKWjxbM9DIMcuPf4KohmYOmE_Id0",
+      "html": "1dNxkgKWjxbM9DIMcuPf4KohmYOmE_Id0",
+      "estado": "fijado",
+      "candidato": "19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp",
+      "sha256": "cca25c831946bc14b0da648ef9c599dc5866faa75fa3bc6f90e773722e56a144"
+    },
+    {
+      "id": "HUM-070",
+      "key": "Humana_Hetaira",
+      "vista": "frontal",
+      "original": "1XIRpMmkOXMWS_uLrYc7RQnuSzCOuW7lu",
+      "catalogo": "1XIRpMmkOXMWS_uLrYc7RQnuSzCOuW7lu",
+      "html": "1XIRpMmkOXMWS_uLrYc7RQnuSzCOuW7lu",
+      "estado": "fijado",
+      "candidato": "1zeWH69manRtGoTbGF4J0RCJJROzrUS5c",
+      "sha256": "deacd2292d8de42ae84e0294ac2d7dda445cf537e2538f829ed73f194c2e39c7"
+    },
+    {
+      "id": "HUM-070",
+      "key": "Humana_Hetaira",
+      "vista": "espalda",
+      "original": "1Sjtrl7vBYAeXJ_SDWkPmUNW3MqPcrDLd",
+      "catalogo": "1Sjtrl7vBYAeXJ_SDWkPmUNW3MqPcrDLd",
+      "html": "1Sjtrl7vBYAeXJ_SDWkPmUNW3MqPcrDLd",
+      "estado": "fijado",
+      "candidato": "1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5",
+      "sha256": "04ee0aa95ce6a1ef405842982fbb445a82619322c67507149bd88a1fa001ef2a"
+    },
+    {
+      "id": "HUM-071",
+      "key": "Humana_Bailarina",
+      "vista": "frontal",
+      "original": "1BkfAXIsf8hnmxKqCRH4d01wKAT8aN6sz",
+      "catalogo": "1G-py7BWxUL2H0lMq20xwACbozUhcovu8",
+      "html": "1G-py7BWxUL2H0lMq20xwACbozUhcovu8",
+      "estado": "fijado",
+      "candidato": "1G-py7BWxUL2H0lMq20xwACbozUhcovu8",
+      "sha256": "02b29a86655b15dae1c7a5e6b8e889413992801af929d004be83adbb409b8e1b"
+    },
+    {
+      "id": "HUM-071",
+      "key": "Humana_Bailarina",
+      "vista": "espalda",
+      "original": "1RCKZly442FqLX7HqR1ObDgt6TYag0wQi",
+      "catalogo": "1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_",
+      "html": "1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_",
+      "estado": "fijado",
+      "candidato": "1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_",
+      "sha256": "d73a876a76207d6db4ea395e6ff7f991533eb225622ffaa3edfb9e133226a85a"
+    },
+    {
+      "id": "HUM-072",
+      "key": "Humana_Cazadora",
+      "vista": "frontal",
+      "original": "1W3E-bL1oHQXkht9FPQ9kJ5zCeHctNC5s",
+      "catalogo": "1W3E-bL1oHQXkht9FPQ9kJ5zCeHctNC5s",
+      "html": "1W3E-bL1oHQXkht9FPQ9kJ5zCeHctNC5s",
+      "estado": "fijado",
+      "candidato": "1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex",
+      "sha256": "8b187dda6e3c33e8387ffe60fa4ebc21228c22ff9c4fd57c81cb08fc239c40f0"
+    },
+    {
+      "id": "HUM-072",
+      "key": "Humana_Cazadora",
+      "vista": "espalda",
+      "original": "14IZgg8Xb8wsGeSzTAoNL6wFX9Yd0Unvl",
+      "catalogo": "14IZgg8Xb8wsGeSzTAoNL6wFX9Yd0Unvl",
+      "html": "14IZgg8Xb8wsGeSzTAoNL6wFX9Yd0Unvl",
+      "estado": "fijado",
+      "candidato": "1o9wWMsUmJ1P8xFvZA5SA7ALt_Tfc9oFk",
+      "sha256": "4a1a43cfaf061db158580f798ac698cb13702f8d4551ab0d3fc11cf42233d87c"
+    },
+    {
+      "id": "HUM-073",
+      "key": "Humana_Sanadora",
+      "vista": "frontal",
+      "original": "1XTiN1ogoFNSQeOHPL_sKrwpHYJQBrloy",
+      "catalogo": "1XTiN1ogoFNSQeOHPL_sKrwpHYJQBrloy",
+      "html": "1XTiN1ogoFNSQeOHPL_sKrwpHYJQBrloy",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-073",
+      "key": "Humana_Sanadora",
+      "vista": "espalda",
+      "original": "1i10vnz516kKJEkABFyPYoaPQttjxHhZ-",
+      "catalogo": "1i10vnz516kKJEkABFyPYoaPQttjxHhZ-",
+      "html": "1i10vnz516kKJEkABFyPYoaPQttjxHhZ-",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-074",
+      "key": "Humana_Tejedora",
+      "vista": "frontal",
+      "original": "1y8jR4G0bwMPmIbp_0dMEseGB_JZis7My",
+      "catalogo": "1y8jR4G0bwMPmIbp_0dMEseGB_JZis7My",
+      "html": "1y8jR4G0bwMPmIbp_0dMEseGB_JZis7My",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-074",
+      "key": "Humana_Tejedora",
+      "vista": "espalda",
+      "original": "1WiF8kWige5siUCSGLiu9_ePibYovcjR4",
+      "catalogo": "1WiF8kWige5siUCSGLiu9_ePibYovcjR4",
+      "html": "1WiF8kWige5siUCSGLiu9_ePibYovcjR4",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-075",
+      "key": "Humana_Recolectora",
+      "vista": "frontal",
+      "original": "1zPrV0FdVM90ZLvcStN4zBlGuZoyEVZmH",
+      "catalogo": "1zPrV0FdVM90ZLvcStN4zBlGuZoyEVZmH",
+      "html": "1zPrV0FdVM90ZLvcStN4zBlGuZoyEVZmH",
+      "estado": "fijado",
+      "candidato": "1HIlnELoWeCwmsDkworrP5U09MXt26njO",
+      "sha256": "05c38bd76968182a63d83a21c16f541948f44cc68a9cbd3cca5ac90b9578cd87"
+    },
+    {
+      "id": "HUM-075",
+      "key": "Humana_Recolectora",
+      "vista": "espalda",
+      "original": "1z7_tfVADjgnlqoda8qakhx2T1vb6GBLD",
+      "catalogo": "1z7_tfVADjgnlqoda8qakhx2T1vb6GBLD",
+      "html": "1z7_tfVADjgnlqoda8qakhx2T1vb6GBLD",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-076",
+      "key": "Humana_Aristocrata",
+      "vista": "frontal",
+      "original": "1T85Xekhx17OyB4B7FxOHZFjI_4ZoAJ5e",
+      "catalogo": "1T85Xekhx17OyB4B7FxOHZFjI_4ZoAJ5e",
+      "html": "1T85Xekhx17OyB4B7FxOHZFjI_4ZoAJ5e",
+      "estado": "fijado",
+      "candidato": "1_U8ODB8h-LrCdDt5IrysRMhyTbF3J698",
+      "sha256": "c63747cf6fabce1a94a69c05d617779351da2faab6c327a9302083bbcb47d6d4"
+    },
+    {
+      "id": "HUM-076",
+      "key": "Humana_Aristocrata",
+      "vista": "espalda",
+      "original": "1qbGc3o5FVxArxAknYibR975GUpmhhjpM",
+      "catalogo": "1qbGc3o5FVxArxAknYibR975GUpmhhjpM",
+      "html": "1qbGc3o5FVxArxAknYibR975GUpmhhjpM",
+      "estado": "fijado",
+      "candidato": "19Tp5ENokgHd9zpivn8-oaxCLeNRYqS2s",
+      "sha256": "78507979f0442e07a27aa12d9e42aea790c6cbb833cc6075942e83734b1645fc"
+    },
+    {
+      "id": "HUM-077",
+      "key": "Humana_Princesa",
+      "vista": "frontal",
+      "original": "1iNLUX9sV3ddTArcFG-CJSYBXOrAptHrd",
+      "catalogo": "1OoWs3kKdRP8caQMIISk8-nSOg2-Jrt7c",
+      "html": "1OoWs3kKdRP8caQMIISk8-nSOg2-Jrt7c",
+      "estado": "fijado",
+      "candidato": "1OoWs3kKdRP8caQMIISk8-nSOg2-Jrt7c",
+      "sha256": "ea13946b17eaebd8843adec0ce568d00941f39422ac6b4e9b58c61f72838ddf1"
+    },
+    {
+      "id": "HUM-077",
+      "key": "Humana_Princesa",
+      "vista": "espalda",
+      "original": "1KQtKGsCCRoTlGxwu_NF1xEOWZU5YOPCY",
+      "catalogo": "1xnVoBrxWJpJ5oqnfJOA-hbU0OEac4WUu",
+      "html": "1xnVoBrxWJpJ5oqnfJOA-hbU0OEac4WUu",
+      "estado": "fijado",
+      "candidato": "1xnVoBrxWJpJ5oqnfJOA-hbU0OEac4WUu",
+      "sha256": "7746750f18a07af72210de5306ada5fc6d964423be2b27ea7c0583cdfad3644b"
+    },
+    {
+      "id": "HUM-078",
+      "key": "Humano_Semidios_Hermes_Heroe",
+      "vista": "frontal",
+      "original": "16jemcseNU-7jId9tcIXxqDBMi1CfXJJ_",
+      "catalogo": "16jemcseNU-7jId9tcIXxqDBMi1CfXJJ_",
+      "html": "16jemcseNU-7jId9tcIXxqDBMi1CfXJJ_",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-078",
+      "key": "Humano_Semidios_Hermes_Heroe",
+      "vista": "espalda",
+      "original": "1n6JsLt9s12Nq6RK7PDV6TMbekVijMr7s",
+      "catalogo": "1n6JsLt9s12Nq6RK7PDV6TMbekVijMr7s",
+      "html": "1n6JsLt9s12Nq6RK7PDV6TMbekVijMr7s",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-079",
+      "key": "Humano_Semidios_Hermes_Luchadora",
+      "vista": "frontal",
+      "original": "1iFarHcMSioC9mJ-o_F8wQ41ssf0v8FRG",
+      "catalogo": "1iFarHcMSioC9mJ-o_F8wQ41ssf0v8FRG",
+      "html": "1iFarHcMSioC9mJ-o_F8wQ41ssf0v8FRG",
+      "estado": "fijado",
+      "candidato": "1A3WAIBiLX6dhAxDTQS52C9Winm7YKIHN",
+      "sha256": "bf18da469976633a1942602be1dea9fa73ed1a002ac9edb20c25ed70f8576d28"
+    },
+    {
+      "id": "HUM-079",
+      "key": "Humano_Semidios_Hermes_Luchadora",
+      "vista": "espalda",
+      "original": "1u8f9nuyFVT0kk7R5y-3c3WPqR9tBZXQi",
+      "catalogo": "1u8f9nuyFVT0kk7R5y-3c3WPqR9tBZXQi",
+      "html": "1u8f9nuyFVT0kk7R5y-3c3WPqR9tBZXQi",
+      "estado": "fijado",
+      "candidato": "1vIhDYM0v4uzvbmpNQK6UXzktB4ZEMyg7",
+      "sha256": "7b5bffb8fc361ca662321e5666b9c10026fda134ecf34c4e6f682a8635accc89"
+    },
+    {
+      "id": "HUM-080",
+      "key": "Humano_Semidios_Hermes_Mensajero",
+      "vista": "frontal",
+      "original": "1SttIgIOB51dqvuyhqwPD1NJfSHt__vHE",
+      "catalogo": "1SttIgIOB51dqvuyhqwPD1NJfSHt__vHE",
+      "html": "1SttIgIOB51dqvuyhqwPD1NJfSHt__vHE",
+      "estado": "fijado",
+      "candidato": "1ugqD5d9UmTU8aXvdsvUWALELPGqthljw",
+      "sha256": "8e5fcc270e6cfe1c808cabac2c1b0e60f3fd96026e108befdf2b6e9aed99baa5"
+    },
+    {
+      "id": "HUM-080",
+      "key": "Humano_Semidios_Hermes_Mensajero",
+      "vista": "espalda",
+      "original": "1k4Ias8lCFKD38KlAJNlPBHRqjUuUZBHL",
+      "catalogo": "1k4Ias8lCFKD38KlAJNlPBHRqjUuUZBHL",
+      "html": "1k4Ias8lCFKD38KlAJNlPBHRqjUuUZBHL",
+      "estado": "fijado",
+      "candidato": "1AWCzX234WxCo0Jy-zU2CLLp-V_ZxMfz_",
+      "sha256": "ff349430411482d4ebbeceaf5190752e976b0b81e10704ae96f65503ac90be80"
+    },
+    {
+      "id": "HUM-081",
+      "key": "Humano_Semidios_Poseidon_Jinete",
+      "vista": "frontal",
+      "original": "1Wiyi-mzUEubDtvgcb5WcaM4Nk-HhM6_O",
+      "catalogo": "1Wiyi-mzUEubDtvgcb5WcaM4Nk-HhM6_O",
+      "html": "1Wiyi-mzUEubDtvgcb5WcaM4Nk-HhM6_O",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-081",
+      "key": "Humano_Semidios_Poseidon_Jinete",
+      "vista": "espalda",
+      "original": "1goLpDKfvGzEZUbNBJW-M57whpSbrOTFt",
+      "catalogo": "1goLpDKfvGzEZUbNBJW-M57whpSbrOTFt",
+      "html": "1goLpDKfvGzEZUbNBJW-M57whpSbrOTFt",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-082",
+      "key": "Humano_Semidios_Heroe_Poseidon",
+      "vista": "frontal",
+      "original": "1yMdHcGlwKpAPk9wgBQhMvY3FgXcXczSp",
+      "catalogo": "1yMdHcGlwKpAPk9wgBQhMvY3FgXcXczSp",
+      "html": "1yMdHcGlwKpAPk9wgBQhMvY3FgXcXczSp",
+      "estado": "fijado",
+      "candidato": "1qLu2pFOUUlZ69PqmkBDwDmFVhvlrqg78",
+      "sha256": "b7e2a5b2e0f71c0849ec9628b221fd9bb2aa7d4615a2cbcdc65b39918706cacb"
+    },
+    {
+      "id": "HUM-082",
+      "key": "Humano_Semidios_Heroe_Poseidon",
+      "vista": "espalda",
+      "original": "127XnYs9x7X_i2yy9HaJ_7tekVE4xqdHH",
+      "catalogo": "127XnYs9x7X_i2yy9HaJ_7tekVE4xqdHH",
+      "html": "127XnYs9x7X_i2yy9HaJ_7tekVE4xqdHH",
+      "estado": "fijado",
+      "candidato": "1ZwkYo4chb0GJyD-1di7JAkbNVx5bB5bE",
+      "sha256": "0da4c5ddf49147455729672cc09b16ed90c97494c628daa9d00c21774948b81c"
+    },
+    {
+      "id": "HUM-083",
+      "key": "Humano_Maldecida_Aracne",
+      "vista": "frontal",
+      "original": "19Y0h9aPAv6ZOW4iP0xajGV2pnIFz0z4n",
+      "catalogo": "19Y0h9aPAv6ZOW4iP0xajGV2pnIFz0z4n",
+      "html": "19Y0h9aPAv6ZOW4iP0xajGV2pnIFz0z4n",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-083",
+      "key": "Humano_Maldecida_Aracne",
+      "vista": "espalda",
+      "original": "1Og4TBsNwwksK__7RNEB55xN9puaSbLmo",
+      "catalogo": "1Og4TBsNwwksK__7RNEB55xN9puaSbLmo",
+      "html": "1Og4TBsNwwksK__7RNEB55xN9puaSbLmo",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-084",
+      "key": "Humano_Loto",
+      "vista": "frontal",
+      "original": "1ljOpLrqDtUCWYNsVglAWr3SJ9NBm2En7",
+      "catalogo": "1ljOpLrqDtUCWYNsVglAWr3SJ9NBm2En7",
+      "html": "1ljOpLrqDtUCWYNsVglAWr3SJ9NBm2En7",
+      "estado": "fijado",
+      "candidato": "1BnJJ0ccXNTcPZY0rH6QX7gpQ97Xv5-U7",
+      "sha256": "4a1d04a12ba21af82c87fb178a920c6d195a0afd1ce5acda2ab5ab04ada5f49b"
+    },
+    {
+      "id": "HUM-084",
+      "key": "Humano_Loto",
+      "vista": "espalda",
+      "original": "1ncgrR4yxSXyUlm1GUKiRgCiB8qASppit",
+      "catalogo": "1ncgrR4yxSXyUlm1GUKiRgCiB8qASppit",
+      "html": "1ncgrR4yxSXyUlm1GUKiRgCiB8qASppit",
+      "estado": "fijado",
+      "candidato": "1Z3dHbpV1_JPttwYGIXrNOiA5VCLIIKl4",
+      "sha256": "fa76b7884d19db19c477bebb2a20c215ad9c3cacc380ae010986f8c8590b5314"
+    },
+    {
+      "id": "HUM-085",
+      "key": "Humana_Semidios_Hechicera_Perro",
+      "vista": "frontal",
+      "original": "1OPc_HaVX0mRwmF1J5JXGiB2pEJMyn7tj",
+      "catalogo": "1OPc_HaVX0mRwmF1J5JXGiB2pEJMyn7tj",
+      "html": "1PIsBmzrQQIHPdT6Efw9PkezOeLsJu-H5",
+      "estado": "fijado",
+      "candidato": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD",
+      "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e"
+    },
+    {
+      "id": "HUM-085",
+      "key": "Humana_Semidios_Hechicera_Perro",
+      "vista": "espalda",
+      "original": "1TlZKhkOYgaLXmnRWMUruPHUz4_uAC3f3",
+      "catalogo": "1TlZKhkOYgaLXmnRWMUruPHUz4_uAC3f3",
+      "html": "1Wu0SmxUoyb6BSVMks9h001OaK4J2i0--",
+      "estado": "fijado",
+      "candidato": "117fPvmFPySMKARcfMGam5RhFbHnda7hj",
+      "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f"
+    },
+    {
+      "id": "HUM-086",
+      "key": "Humana_Semidios_Hechicera",
+      "vista": "frontal",
+      "original": "1ET6dvZPzedsRpenNSU9Dg5Kruk6ul4bz",
+      "catalogo": "1ET6dvZPzedsRpenNSU9Dg5Kruk6ul4bz",
+      "html": "1ET6dvZPzedsRpenNSU9Dg5Kruk6ul4bz",
+      "estado": "fijado",
+      "candidato": "1bBX7yiMsIG6kVjgtBHEIR6_EPIYQyhgG",
+      "sha256": "e658e043df6dff30bc00af6defbb2376cd3b96d4e71ea71ae9597104e8e780a7"
+    },
+    {
+      "id": "HUM-086",
+      "key": "Humana_Semidios_Hechicera",
+      "vista": "espalda",
+      "original": "1b3jn3x7cVFBmcmKnNv0c5BS5SKpNl6Gx",
+      "catalogo": "1b3jn3x7cVFBmcmKnNv0c5BS5SKpNl6Gx",
+      "html": "1b3jn3x7cVFBmcmKnNv0c5BS5SKpNl6Gx",
+      "estado": "fijado",
+      "candidato": "13tusg0cxdXCCelRGGSjiBfh4rgfsGCAq",
+      "sha256": "85bd047e4b41e5e312368e99951beed734465eda9fdcc6d739e20c10fba35fe0"
+    },
+    {
+      "id": "HUM-087",
+      "key": "Humana_Semidios_Belleza",
+      "vista": "frontal",
+      "original": "11vAPcowYA1gHnwRGH7P73pOi53OrfIj9",
+      "catalogo": "1K9EBkja5wFcTotqhiwEzZt06Pu20tddJ",
+      "html": "1K9EBkja5wFcTotqhiwEzZt06Pu20tddJ",
+      "estado": "fijado",
+      "candidato": "1K9EBkja5wFcTotqhiwEzZt06Pu20tddJ",
+      "sha256": "7680261d807d383acb81cf5009efd44227b353e8d964af3bf1ef5dab932f1b2c"
+    },
+    {
+      "id": "HUM-087",
+      "key": "Humana_Semidios_Belleza",
+      "vista": "espalda",
+      "original": "14qfJQGhsqfH1jFLiK1MRcrJkMOc38oxg",
+      "catalogo": "1p92YXMBCuGukkjN4IhsKR0GfFeSCIOGG",
+      "html": "1p92YXMBCuGukkjN4IhsKR0GfFeSCIOGG",
+      "estado": "fijado",
+      "candidato": "1p92YXMBCuGukkjN4IhsKR0GfFeSCIOGG",
+      "sha256": "8a244ef028e21fd58d791c6540902294d8c87ab5c8e34da80f8702b8fd9c731f"
+    },
+    {
+      "id": "HUM-088",
+      "key": "Humana_Semidios_Cazadora",
+      "vista": "frontal",
+      "original": "1x7afpRYDR4jGdSRDr32d-K0MHz8D576s",
+      "catalogo": "1KSmvEgKyb2mufASSs3cfUMjCe8kO5W7k",
+      "html": "1KSmvEgKyb2mufASSs3cfUMjCe8kO5W7k",
+      "estado": "fijado",
+      "candidato": "1KSmvEgKyb2mufASSs3cfUMjCe8kO5W7k",
+      "sha256": "33e4c3fa820d856f3daec3f328db99f03624a794faa5462974c51825f9924697"
+    },
+    {
+      "id": "HUM-088",
+      "key": "Humana_Semidios_Cazadora",
+      "vista": "espalda",
+      "original": "1lACw77GzC_-_6dbYdSad7PKi9XVgOjZP",
+      "catalogo": "1qaBEvnRGT1dOzRH6RmnVOPDzTPJWGQg7",
+      "html": "1qaBEvnRGT1dOzRH6RmnVOPDzTPJWGQg7",
+      "estado": "fijado",
+      "candidato": "1qaBEvnRGT1dOzRH6RmnVOPDzTPJWGQg7",
+      "sha256": "bc3260b551416ebf6017dd62aa7de30c52bafc91fe7eb1ea35f0a6cd783c6793"
+    },
+    {
+      "id": "HUM-089",
+      "key": "Humana_Semidios_Guerrera",
+      "vista": "frontal",
+      "original": "12q4XmOK-VgOzgsC4Anbqt_WN5xDW3t0v",
+      "catalogo": "1ocm156ut175u7E5S5rW2_eQLwkf-ICPQ",
+      "html": "1ocm156ut175u7E5S5rW2_eQLwkf-ICPQ",
+      "estado": "fijado",
+      "candidato": "1ocm156ut175u7E5S5rW2_eQLwkf-ICPQ",
+      "sha256": "a2986bbbb7ba6a406f545b523706fe9a7f267758eef3321f03d5015b756706a5"
+    },
+    {
+      "id": "HUM-089",
+      "key": "Humana_Semidios_Guerrera",
+      "vista": "espalda",
+      "original": "1JeUO8jzbAJOkMb6yviWidZbn73nzyFao",
+      "catalogo": "1wJN4vkf58E3E93_o9E4OXZ300e9V9a-q",
+      "html": "1wJN4vkf58E3E93_o9E4OXZ300e9V9a-q",
+      "estado": "fijado",
+      "candidato": "1wJN4vkf58E3E93_o9E4OXZ300e9V9a-q",
+      "sha256": "409802300731259170a373190caf855b347b1f30479a67ef9f63c40f1e7a7a04"
+    },
+    {
+      "id": "HUM-090",
+      "key": "Humana_Semidios",
+      "vista": "frontal",
+      "original": "1PIsBmzrQQIHPdT6Efw9PkezOeLsJu-H5",
+      "catalogo": "1PIsBmzrQQIHPdT6Efw9PkezOeLsJu-H5",
+      "html": "11vAPcowYA1gHnwRGH7P73pOi53OrfIj9",
+      "estado": "fijado",
+      "candidato": "1emBQgINcWBSE2sHosIVo9sROSyeFGi85",
+      "sha256": "5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b"
+    },
+    {
+      "id": "HUM-090",
+      "key": "Humana_Semidios",
+      "vista": "espalda",
+      "original": "1Wu0SmxUoyb6BSVMks9h001OaK4J2i0--",
+      "catalogo": "1WHecXKA2kyFjk7AQfWkuETwvHT57hkzp",
+      "html": "1WHecXKA2kyFjk7AQfWkuETwvHT57hkzp",
+      "estado": "fijado",
+      "candidato": "1WHecXKA2kyFjk7AQfWkuETwvHT57hkzp",
+      "sha256": "343d9a1222623aa9f3e1f1738c1f4adb95efcc80f0cba329e9bf584d04273aea"
+    },
+    {
+      "id": "HUM-091",
+      "key": "Humano_Jinete_Heroico",
+      "vista": "frontal",
+      "original": "18UrEFaFsrguDRf8GxY6j8l5LPPid2qKf",
+      "catalogo": "18UrEFaFsrguDRf8GxY6j8l5LPPid2qKf",
+      "html": "18UrEFaFsrguDRf8GxY6j8l5LPPid2qKf",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-091",
+      "key": "Humano_Jinete_Heroico",
+      "vista": "espalda",
+      "original": "1TQ-FsOTVWb4CPJc2afhrvD6Ij_wEEl9k",
+      "catalogo": "1TQ-FsOTVWb4CPJc2afhrvD6Ij_wEEl9k",
+      "html": "1TQ-FsOTVWb4CPJc2afhrvD6Ij_wEEl9k",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-092",
+      "key": "Humano_Guerrero_Poseidon",
+      "vista": "frontal",
+      "original": "13TC_JpJb38vSUW8oHqmSXqBQmcKz80Rj",
+      "catalogo": "13TC_JpJb38vSUW8oHqmSXqBQmcKz80Rj",
+      "html": "13TC_JpJb38vSUW8oHqmSXqBQmcKz80Rj",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-092",
+      "key": "Humano_Guerrero_Poseidon",
+      "vista": "espalda",
+      "original": "15A44rx3ezOHnMi0qZO-zEZgzfNbFvQix",
+      "catalogo": "15A44rx3ezOHnMi0qZO-zEZgzfNbFvQix",
+      "html": "15A44rx3ezOHnMi0qZO-zEZgzfNbFvQix",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-093",
+      "key": "Hechicera_Semidios_Alta",
+      "vista": "frontal",
+      "original": "1FvK7Kr7lSV4hooDXVVdScrLIWEzMDn49",
+      "catalogo": "1FvK7Kr7lSV4hooDXVVdScrLIWEzMDn49",
+      "html": "1FvK7Kr7lSV4hooDXVVdScrLIWEzMDn49",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-093",
+      "key": "Hechicera_Semidios_Alta",
+      "vista": "espalda",
+      "original": "1gFccdnB_Eodlu8A4CUQtDKdHDVRVcjJg",
+      "catalogo": "1gFccdnB_Eodlu8A4CUQtDKdHDVRVcjJg",
+      "html": "1gFccdnB_Eodlu8A4CUQtDKdHDVRVcjJg",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-094",
+      "key": "Hechicera_Alta",
+      "vista": "frontal",
+      "original": "1okpwuNIFr5L8Afkh-PXbbm7ctXclPNfy",
+      "catalogo": "1okpwuNIFr5L8Afkh-PXbbm7ctXclPNfy",
+      "html": "1okpwuNIFr5L8Afkh-PXbbm7ctXclPNfy",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HUM-094",
+      "key": "Hechicera_Alta",
+      "vista": "espalda",
+      "original": "1K5U_tlhPQhHLIpXCjE8kQ_CAkd5c8p29",
+      "catalogo": "1K5U_tlhPQhHLIpXCjE8kQ_CAkd5c8p29",
+      "html": "1K5U_tlhPQhHLIpXCjE8kQ_CAkd5c8p29",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-001",
+      "key": "Amazona_Espada",
+      "vista": "frontal",
+      "original": "14Sx_8DaZlMs6fjmZMTl8hAfzX5Mh3reK",
+      "catalogo": "14Sx_8DaZlMs6fjmZMTl8hAfzX5Mh3reK",
+      "html": "14Sx_8DaZlMs6fjmZMTl8hAfzX5Mh3reK",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-001",
+      "key": "Amazona_Espada",
+      "vista": "espalda",
+      "original": "10OrJCSmoyrwF3fUISMGYalNMO1S0aMc2",
+      "catalogo": "10OrJCSmoyrwF3fUISMGYalNMO1S0aMc2",
+      "html": "10OrJCSmoyrwF3fUISMGYalNMO1S0aMc2",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-002",
+      "key": "AMA-002",
+      "vista": "frontal",
+      "original": "1P6zCYSs9e-AJC1oWl5ANJ26ueSUD8-bY",
+      "catalogo": "1P6zCYSs9e-AJC1oWl5ANJ26ueSUD8-bY",
+      "html": "1P6zCYSs9e-AJC1oWl5ANJ26ueSUD8-bY",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-002",
+      "key": "AMA-002",
+      "vista": "espalda",
+      "original": "1zuOpn6jxeYlrBjNfyyxdb-GvhqGD-1An",
+      "catalogo": "1zuOpn6jxeYlrBjNfyyxdb-GvhqGD-1An",
+      "html": "1zuOpn6jxeYlrBjNfyyxdb-GvhqGD-1An",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-003",
+      "key": "AMA-003",
+      "vista": "frontal",
+      "original": "183DuZLFKwkt0ReucykLB58sjQljNrtd3",
+      "catalogo": "183DuZLFKwkt0ReucykLB58sjQljNrtd3",
+      "html": "183DuZLFKwkt0ReucykLB58sjQljNrtd3",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-003",
+      "key": "AMA-003",
+      "vista": "espalda",
+      "original": "1CZz9ZYziYufNA_Ytu16SKfCKOkXOvKpF",
+      "catalogo": "1CZz9ZYziYufNA_Ytu16SKfCKOkXOvKpF",
+      "html": "1CZz9ZYziYufNA_Ytu16SKfCKOkXOvKpF",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-004",
+      "key": "AMA-004",
+      "vista": "frontal",
+      "original": "1lGJYeXRpKMk4lIGcKJwiZKQYJEQ_1hNk",
+      "catalogo": "1lGJYeXRpKMk4lIGcKJwiZKQYJEQ_1hNk",
+      "html": "1lGJYeXRpKMk4lIGcKJwiZKQYJEQ_1hNk",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-004",
+      "key": "AMA-004",
+      "vista": "espalda",
+      "original": "1Qt19QKkvoL18WDKJtfzTWUld1-blf6es",
+      "catalogo": "1Qt19QKkvoL18WDKJtfzTWUld1-blf6es",
+      "html": "1Qt19QKkvoL18WDKJtfzTWUld1-blf6es",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-005",
+      "key": "AMA-005",
+      "vista": "frontal",
+      "original": "1dS0QamwMmjZfVPXBw-LM5Hc9TZfFG-IX",
+      "catalogo": "1dS0QamwMmjZfVPXBw-LM5Hc9TZfFG-IX",
+      "html": "1dS0QamwMmjZfVPXBw-LM5Hc9TZfFG-IX",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-005",
+      "key": "AMA-005",
+      "vista": "espalda",
+      "original": "1guEH0qjlAiFicEF5dckDBjUC1BHhCP-G",
+      "catalogo": "1guEH0qjlAiFicEF5dckDBjUC1BHhCP-G",
+      "html": "1guEH0qjlAiFicEF5dckDBjUC1BHhCP-G",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-006",
+      "key": "AMA-006",
+      "vista": "frontal",
+      "original": "1OijWWEXh2S3qeRn7IxeABbfqsrOP1Ja5",
+      "catalogo": "1OijWWEXh2S3qeRn7IxeABbfqsrOP1Ja5",
+      "html": "1OijWWEXh2S3qeRn7IxeABbfqsrOP1Ja5",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-006",
+      "key": "AMA-006",
+      "vista": "espalda",
+      "original": "1lTAWLp0bvXWbr-gdJSDVp7z703Oud741",
+      "catalogo": "1lTAWLp0bvXWbr-gdJSDVp7z703Oud741",
+      "html": "1lTAWLp0bvXWbr-gdJSDVp7z703Oud741",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-007",
+      "key": "AMA-007",
+      "vista": "frontal",
+      "original": "1T-8MxlLsPeEF6qKhaeWcF4uZPOqjvHPK",
+      "catalogo": "1T-8MxlLsPeEF6qKhaeWcF4uZPOqjvHPK",
+      "html": "1T-8MxlLsPeEF6qKhaeWcF4uZPOqjvHPK",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-007",
+      "key": "AMA-007",
+      "vista": "espalda",
+      "original": "1HHjjLwWYazudvHiYDjLeGbgwORI0Evy1",
+      "catalogo": "1HHjjLwWYazudvHiYDjLeGbgwORI0Evy1",
+      "html": "1HHjjLwWYazudvHiYDjLeGbgwORI0Evy1",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-008",
+      "key": "AMA-008",
+      "vista": "frontal",
+      "original": "1HQ7IFbfiG2AO3VLzW7hlWWjASH8W_XXY",
+      "catalogo": "1HQ7IFbfiG2AO3VLzW7hlWWjASH8W_XXY",
+      "html": "1HQ7IFbfiG2AO3VLzW7hlWWjASH8W_XXY",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-008",
+      "key": "AMA-008",
+      "vista": "espalda",
+      "original": "1JjuIHd0xlr7KrAIDjNyqWu68VF1VWuWH",
+      "catalogo": "1JjuIHd0xlr7KrAIDjNyqWu68VF1VWuWH",
+      "html": "1JjuIHd0xlr7KrAIDjNyqWu68VF1VWuWH",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-009",
+      "key": "AMA-009",
+      "vista": "frontal",
+      "original": "1F7kY7F_QwXK0yPs44qMXjuHTkJ7OSKV7",
+      "catalogo": "1F7kY7F_QwXK0yPs44qMXjuHTkJ7OSKV7",
+      "html": "1F7kY7F_QwXK0yPs44qMXjuHTkJ7OSKV7",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-009",
+      "key": "AMA-009",
+      "vista": "espalda",
+      "original": "1h0xYS85o9U3SxTrvgwjaVCASqGaTZQvd",
+      "catalogo": "1h0xYS85o9U3SxTrvgwjaVCASqGaTZQvd",
+      "html": "1h0xYS85o9U3SxTrvgwjaVCASqGaTZQvd",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-010",
+      "key": "AMA-010",
+      "vista": "frontal",
+      "original": "14zdlK9sjMfVzE2fAbF8amSq2vxe3CjWf",
+      "catalogo": "14zdlK9sjMfVzE2fAbF8amSq2vxe3CjWf",
+      "html": "14zdlK9sjMfVzE2fAbF8amSq2vxe3CjWf",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-010",
+      "key": "AMA-010",
+      "vista": "espalda",
+      "original": "18oLKwkW6BwuR-9maVtB8Lh0pwriybGUj",
+      "catalogo": "18oLKwkW6BwuR-9maVtB8Lh0pwriybGUj",
+      "html": "18oLKwkW6BwuR-9maVtB8Lh0pwriybGUj",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-011",
+      "key": "AMA-011",
+      "vista": "frontal",
+      "original": "1y8ZF-0AH_qtZZ6P_iDfxJ2LEYxeMaRKi",
+      "catalogo": "1y8ZF-0AH_qtZZ6P_iDfxJ2LEYxeMaRKi",
+      "html": "1y8ZF-0AH_qtZZ6P_iDfxJ2LEYxeMaRKi",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-011",
+      "key": "AMA-011",
+      "vista": "espalda",
+      "original": "1xYmKogvpaMVyPXbhF_s24YchDmOiDEGm",
+      "catalogo": "1xYmKogvpaMVyPXbhF_s24YchDmOiDEGm",
+      "html": "1xYmKogvpaMVyPXbhF_s24YchDmOiDEGm",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-012",
+      "key": "AMA-012",
+      "vista": "frontal",
+      "original": "19nKimcCACdgaa9jCz_s3qsGoQPGGQ85G",
+      "catalogo": "19nKimcCACdgaa9jCz_s3qsGoQPGGQ85G",
+      "html": "19nKimcCACdgaa9jCz_s3qsGoQPGGQ85G",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-012",
+      "key": "AMA-012",
+      "vista": "espalda",
+      "original": "1wa2Blqt-SbIaZhruoB23Nu8toJUseDr3",
+      "catalogo": "1wa2Blqt-SbIaZhruoB23Nu8toJUseDr3",
+      "html": "1wa2Blqt-SbIaZhruoB23Nu8toJUseDr3",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-013",
+      "key": "AMA-013",
+      "vista": "frontal",
+      "original": "1Mnu-NNCCdWfUi-_HQeMCarYKB7N8zs8j",
+      "catalogo": "1Mnu-NNCCdWfUi-_HQeMCarYKB7N8zs8j",
+      "html": "1Mnu-NNCCdWfUi-_HQeMCarYKB7N8zs8j",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "AMA-013",
+      "key": "AMA-013",
+      "vista": "espalda",
+      "original": "1VclIU-eKClv5vYh0H7elfKRR5EcT5kn5",
+      "catalogo": "1VclIU-eKClv5vYh0H7elfKRR5EcT5kn5",
+      "html": "1VclIU-eKClv5vYh0H7elfKRR5EcT5kn5",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-001",
+      "key": "Centauro_Espada",
+      "vista": "frontal",
+      "original": "18SUIPNxyVR0mipsWhd57h-vmrOijhkJV",
+      "catalogo": "18SUIPNxyVR0mipsWhd57h-vmrOijhkJV",
+      "html": "18SUIPNxyVR0mipsWhd57h-vmrOijhkJV",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-001",
+      "key": "Centauro_Espada",
+      "vista": "espalda",
+      "original": "1Ggc5ey601BYKqLbOd9NGFhJn5o2DenHQ",
+      "catalogo": "1Ggc5ey601BYKqLbOd9NGFhJn5o2DenHQ",
+      "html": "1Ggc5ey601BYKqLbOd9NGFhJn5o2DenHQ",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-002",
+      "key": "CEN-002",
+      "vista": "frontal",
+      "original": "1oQxAKDEsSz6Q3_ef5HdYi51SDZFfWQi3",
+      "catalogo": "1oQxAKDEsSz6Q3_ef5HdYi51SDZFfWQi3",
+      "html": "1oQxAKDEsSz6Q3_ef5HdYi51SDZFfWQi3",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-002",
+      "key": "CEN-002",
+      "vista": "espalda",
+      "original": "1kkuFGblomWbCn-3iYpITQN549xRSNuBR",
+      "catalogo": "1kkuFGblomWbCn-3iYpITQN549xRSNuBR",
+      "html": "1kkuFGblomWbCn-3iYpITQN549xRSNuBR",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-003",
+      "key": "CEN-003",
+      "vista": "frontal",
+      "original": "1QHAYHeyiGtqWnHUXFA_jhXw_R-XdzYyV",
+      "catalogo": "1QHAYHeyiGtqWnHUXFA_jhXw_R-XdzYyV",
+      "html": "1QHAYHeyiGtqWnHUXFA_jhXw_R-XdzYyV",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-003",
+      "key": "CEN-003",
+      "vista": "espalda",
+      "original": "1XkQ5bCKu0BLxsWnzEdffm8nK33LNRuVf",
+      "catalogo": "1XkQ5bCKu0BLxsWnzEdffm8nK33LNRuVf",
+      "html": "1XkQ5bCKu0BLxsWnzEdffm8nK33LNRuVf",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-004",
+      "key": "CEN-004",
+      "vista": "frontal",
+      "original": "1Qbf5PTBtNWQNTKkTrNTVhYse-FEvAO03",
+      "catalogo": "1Qbf5PTBtNWQNTKkTrNTVhYse-FEvAO03",
+      "html": "1Qbf5PTBtNWQNTKkTrNTVhYse-FEvAO03",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-004",
+      "key": "CEN-004",
+      "vista": "espalda",
+      "original": "1OpuqHa4J4-tfV5mNLxV9POXiTyl9X5-P",
+      "catalogo": "1OpuqHa4J4-tfV5mNLxV9POXiTyl9X5-P",
+      "html": "1OpuqHa4J4-tfV5mNLxV9POXiTyl9X5-P",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-005",
+      "key": "CEN-005",
+      "vista": "frontal",
+      "original": "11Aq6hKKjzAfPjqjHoeuqJ0pP9M7NGFXP",
+      "catalogo": "11Aq6hKKjzAfPjqjHoeuqJ0pP9M7NGFXP",
+      "html": "11Aq6hKKjzAfPjqjHoeuqJ0pP9M7NGFXP",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-005",
+      "key": "CEN-005",
+      "vista": "espalda",
+      "original": "1jBXlDlGVMwLwnEv9hd5j3on6bYV0gFD0",
+      "catalogo": "1jBXlDlGVMwLwnEv9hd5j3on6bYV0gFD0",
+      "html": "1jBXlDlGVMwLwnEv9hd5j3on6bYV0gFD0",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-006",
+      "key": "CEN-006",
+      "vista": "frontal",
+      "original": "1oKGgGqCcc1eBtfxZc_DfzFVDTW_FhpbD",
+      "catalogo": "1oKGgGqCcc1eBtfxZc_DfzFVDTW_FhpbD",
+      "html": "1oKGgGqCcc1eBtfxZc_DfzFVDTW_FhpbD",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-006",
+      "key": "CEN-006",
+      "vista": "espalda",
+      "original": "1O8H9N2-_pp2jFq5rc-kdZjWbx1M_-VZW",
+      "catalogo": "1O8H9N2-_pp2jFq5rc-kdZjWbx1M_-VZW",
+      "html": "1O8H9N2-_pp2jFq5rc-kdZjWbx1M_-VZW",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-007",
+      "key": "CEN-007",
+      "vista": "frontal",
+      "original": "1V_ycjWG3TJbz2Y1PqT-IIbtf-fusAHKA",
+      "catalogo": "1V_ycjWG3TJbz2Y1PqT-IIbtf-fusAHKA",
+      "html": "1V_ycjWG3TJbz2Y1PqT-IIbtf-fusAHKA",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-007",
+      "key": "CEN-007",
+      "vista": "espalda",
+      "original": "1_j4jwunXK49aQzbFE9Or90GI2Y_dc3rW",
+      "catalogo": "1_j4jwunXK49aQzbFE9Or90GI2Y_dc3rW",
+      "html": "1_j4jwunXK49aQzbFE9Or90GI2Y_dc3rW",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-008",
+      "key": "CEN-008",
+      "vista": "frontal",
+      "original": "1IUc_dcl67dqJBhLFf4HKkXel7xhxev3T",
+      "catalogo": "1IUc_dcl67dqJBhLFf4HKkXel7xhxev3T",
+      "html": "1IUc_dcl67dqJBhLFf4HKkXel7xhxev3T",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-008",
+      "key": "CEN-008",
+      "vista": "espalda",
+      "original": "1Yto_0E0YcfdAEbjEZoMGn1li1Qz-RTHc",
+      "catalogo": "1Yto_0E0YcfdAEbjEZoMGn1li1Qz-RTHc",
+      "html": "1Yto_0E0YcfdAEbjEZoMGn1li1Qz-RTHc",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-009",
+      "key": "CEN-009",
+      "vista": "frontal",
+      "original": "1OGqyEGUmClpBHquf9iZ1ZCKyqeCIHTi8",
+      "catalogo": "1OGqyEGUmClpBHquf9iZ1ZCKyqeCIHTi8",
+      "html": "1OGqyEGUmClpBHquf9iZ1ZCKyqeCIHTi8",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-009",
+      "key": "CEN-009",
+      "vista": "espalda",
+      "original": "1IlMCchxcZtlSu1UHCs922WrQAvhDMkcm",
+      "catalogo": "1IlMCchxcZtlSu1UHCs922WrQAvhDMkcm",
+      "html": "1IlMCchxcZtlSu1UHCs922WrQAvhDMkcm",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-010",
+      "key": "CEN-010",
+      "vista": "frontal",
+      "original": "1tq9R4qKQN1Zs1rkopzrQPN9UEFwPtZo0",
+      "catalogo": "1tq9R4qKQN1Zs1rkopzrQPN9UEFwPtZo0",
+      "html": "1tq9R4qKQN1Zs1rkopzrQPN9UEFwPtZo0",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-010",
+      "key": "CEN-010",
+      "vista": "espalda",
+      "original": "1L_BCw-1Ccpz8-i86Bkj_Jtc3S8kKs-4J",
+      "catalogo": "1L_BCw-1Ccpz8-i86Bkj_Jtc3S8kKs-4J",
+      "html": "1L_BCw-1Ccpz8-i86Bkj_Jtc3S8kKs-4J",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-011",
+      "key": "CEN-011",
+      "vista": "frontal",
+      "original": "1_ouOdxWqKGtlfTOlSnhsbhmz2A9QOQWs",
+      "catalogo": "1_ouOdxWqKGtlfTOlSnhsbhmz2A9QOQWs",
+      "html": "1_ouOdxWqKGtlfTOlSnhsbhmz2A9QOQWs",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CEN-011",
+      "key": "CEN-011",
+      "vista": "espalda",
+      "original": "17u9cKTir-0DWndq_DiGep1oTv_77ew6C",
+      "catalogo": "17u9cKTir-0DWndq_DiGep1oTv_77ew6C",
+      "html": "17u9cKTir-0DWndq_DiGep1oTv_77ew6C",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-001",
+      "key": "Satiro_Flauta",
+      "vista": "frontal",
+      "original": "1_G7k6YMKQzJbtwcrnWZLgUz9bepXagUf",
+      "catalogo": "1_G7k6YMKQzJbtwcrnWZLgUz9bepXagUf",
+      "html": "1_G7k6YMKQzJbtwcrnWZLgUz9bepXagUf",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-001",
+      "key": "Satiro_Flauta",
+      "vista": "espalda",
+      "original": "1Ze89zwfG4fqMzYmXjJ55k-okRO-GzWF4",
+      "catalogo": "1Ze89zwfG4fqMzYmXjJ55k-okRO-GzWF4",
+      "html": "1Ze89zwfG4fqMzYmXjJ55k-okRO-GzWF4",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-002",
+      "key": "SAT-002",
+      "vista": "frontal",
+      "original": "1FSMUBjONAHrTHOR3EIefpWgTVpTe9Hv9",
+      "catalogo": "1FSMUBjONAHrTHOR3EIefpWgTVpTe9Hv9",
+      "html": "1FSMUBjONAHrTHOR3EIefpWgTVpTe9Hv9",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-002",
+      "key": "SAT-002",
+      "vista": "espalda",
+      "original": "1qmR-a3epmAURnmuaJZOEcCcI8aErgPmE",
+      "catalogo": "1qmR-a3epmAURnmuaJZOEcCcI8aErgPmE",
+      "html": "1qmR-a3epmAURnmuaJZOEcCcI8aErgPmE",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-003",
+      "key": "SAT-003",
+      "vista": "frontal",
+      "original": "1eJlQOWRG602tQODCBMjE35w8db69ZQUS",
+      "catalogo": "1eJlQOWRG602tQODCBMjE35w8db69ZQUS",
+      "html": "1eJlQOWRG602tQODCBMjE35w8db69ZQUS",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-003",
+      "key": "SAT-003",
+      "vista": "espalda",
+      "original": "1HB32Doy1dfK982G7TNdvd6bsT2LU47Nn",
+      "catalogo": "1HB32Doy1dfK982G7TNdvd6bsT2LU47Nn",
+      "html": "1HB32Doy1dfK982G7TNdvd6bsT2LU47Nn",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-004",
+      "key": "SAT-004",
+      "vista": "frontal",
+      "original": "1s5aWc_A1zJR-pwgwDnpjh_CbtHkh2ksI",
+      "catalogo": "1s5aWc_A1zJR-pwgwDnpjh_CbtHkh2ksI",
+      "html": "1s5aWc_A1zJR-pwgwDnpjh_CbtHkh2ksI",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-004",
+      "key": "SAT-004",
+      "vista": "espalda",
+      "original": "1ujKg9-pJOiic9klzdIotJ61BfE0skh7n",
+      "catalogo": "1ujKg9-pJOiic9klzdIotJ61BfE0skh7n",
+      "html": "1ujKg9-pJOiic9klzdIotJ61BfE0skh7n",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-005",
+      "key": "SAT-005",
+      "vista": "frontal",
+      "original": "1QD2bJ2-xJR8fiJbJsTc7REhbwTjcb8dp",
+      "catalogo": "1QD2bJ2-xJR8fiJbJsTc7REhbwTjcb8dp",
+      "html": "1QD2bJ2-xJR8fiJbJsTc7REhbwTjcb8dp",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-005",
+      "key": "SAT-005",
+      "vista": "espalda",
+      "original": "1_hSUhHL2vxlOimfeZywsESImnGWQfbRD",
+      "catalogo": "1_hSUhHL2vxlOimfeZywsESImnGWQfbRD",
+      "html": "1_hSUhHL2vxlOimfeZywsESImnGWQfbRD",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-006",
+      "key": "SAT-006",
+      "vista": "frontal",
+      "original": "1ScuDmlwIO62Qizv4cBrC4geWmUS3tBuL",
+      "catalogo": "1ScuDmlwIO62Qizv4cBrC4geWmUS3tBuL",
+      "html": "1ScuDmlwIO62Qizv4cBrC4geWmUS3tBuL",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-006",
+      "key": "SAT-006",
+      "vista": "espalda",
+      "original": "1_JrwvjQHqRGyLnMmJrzIi-16YuuQKlLT",
+      "catalogo": "1_JrwvjQHqRGyLnMmJrzIi-16YuuQKlLT",
+      "html": "1_JrwvjQHqRGyLnMmJrzIi-16YuuQKlLT",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-007",
+      "key": "SAT-007",
+      "vista": "frontal",
+      "original": "1JcSt244EAtha4yXbDoJEvwW8znvXvwzt",
+      "catalogo": "1JcSt244EAtha4yXbDoJEvwW8znvXvwzt",
+      "html": "1JcSt244EAtha4yXbDoJEvwW8znvXvwzt",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-007",
+      "key": "SAT-007",
+      "vista": "espalda",
+      "original": "1RE_i8o4KgTGs3wtIUbEthWkIRuR0c3dW",
+      "catalogo": "1RE_i8o4KgTGs3wtIUbEthWkIRuR0c3dW",
+      "html": "1RE_i8o4KgTGs3wtIUbEthWkIRuR0c3dW",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-008",
+      "key": "SAT-008",
+      "vista": "frontal",
+      "original": "16bQFKerrDA9S4xczTKqjb9HuuGqYTePp",
+      "catalogo": "16bQFKerrDA9S4xczTKqjb9HuuGqYTePp",
+      "html": "16bQFKerrDA9S4xczTKqjb9HuuGqYTePp",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "SAT-008",
+      "key": "SAT-008",
+      "vista": "espalda",
+      "original": "1QlCkrl3wpGiZw9W4cuiZLjd-XDuMwzUE",
+      "catalogo": "1QlCkrl3wpGiZw9W4cuiZLjd-XDuMwzUE",
+      "html": "1QlCkrl3wpGiZw9W4cuiZLjd-XDuMwzUE",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-001",
+      "key": "Ninfa_Driade_Bosque",
+      "vista": "frontal",
+      "original": "1r9YFRbhCRZPHGe78HwpWNc9AAmKCESha",
+      "catalogo": "1r9YFRbhCRZPHGe78HwpWNc9AAmKCESha",
+      "html": "1r9YFRbhCRZPHGe78HwpWNc9AAmKCESha",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-001",
+      "key": "Ninfa_Driade_Bosque",
+      "vista": "espalda",
+      "original": "13wSVwnzRvPS25ET_-FY-To6rDcoQwXkj",
+      "catalogo": "13wSVwnzRvPS25ET_-FY-To6rDcoQwXkj",
+      "html": "13wSVwnzRvPS25ET_-FY-To6rDcoQwXkj",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-002",
+      "key": "Ninfa_Driade_Cazadora",
+      "vista": "frontal",
+      "original": "1Qvugnzz3-jY0bDkolMkPjqeEd6LT0_9b",
+      "catalogo": "1Qvugnzz3-jY0bDkolMkPjqeEd6LT0_9b",
+      "html": "1Qvugnzz3-jY0bDkolMkPjqeEd6LT0_9b",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-002",
+      "key": "Ninfa_Driade_Cazadora",
+      "vista": "espalda",
+      "original": "1skliDuQHULzJf3b7k5hQSRvd9gma6MJt",
+      "catalogo": "1skliDuQHULzJf3b7k5hQSRvd9gma6MJt",
+      "html": "1skliDuQHULzJf3b7k5hQSRvd9gma6MJt",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-003",
+      "key": "Ninfa_Driade_Dioniso",
+      "vista": "frontal",
+      "original": "1IYFHr2TfcoD9V74wqTbfvCUkXm8hP65A",
+      "catalogo": "1IYFHr2TfcoD9V74wqTbfvCUkXm8hP65A",
+      "html": "1IYFHr2TfcoD9V74wqTbfvCUkXm8hP65A",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-003",
+      "key": "Ninfa_Driade_Dioniso",
+      "vista": "espalda",
+      "original": "1jEiKEgn7iTpvk2_NDSWmhkEAu33V_Amg",
+      "catalogo": "1jEiKEgn7iTpvk2_NDSWmhkEAu33V_Amg",
+      "html": "1jEiKEgn7iTpvk2_NDSWmhkEAu33V_Amg",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-004",
+      "key": "Ninfa_Driade_Amazona",
+      "vista": "frontal",
+      "original": "1ZlrEVNIDQtKFs-2i5GX3qNz9q18c6_rR",
+      "catalogo": "1ZlrEVNIDQtKFs-2i5GX3qNz9q18c6_rR",
+      "html": "1ZlrEVNIDQtKFs-2i5GX3qNz9q18c6_rR",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-004",
+      "key": "Ninfa_Driade_Amazona",
+      "vista": "espalda",
+      "original": "1RqIJBr9C8ImsfB2H-4eIwYx5e-gRFid1",
+      "catalogo": "1RqIJBr9C8ImsfB2H-4eIwYx5e-gRFid1",
+      "html": "1RqIJBr9C8ImsfB2H-4eIwYx5e-gRFid1",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-005",
+      "key": "Ninfa_Driade_Sacerdotisa",
+      "vista": "frontal",
+      "original": "1LcVkFGvCa3OdYAvzqi42wVGMJQHxkz_T",
+      "catalogo": "1LcVkFGvCa3OdYAvzqi42wVGMJQHxkz_T",
+      "html": "1LcVkFGvCa3OdYAvzqi42wVGMJQHxkz_T",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-005",
+      "key": "Ninfa_Driade_Sacerdotisa",
+      "vista": "espalda",
+      "original": "17clh2KxV6bBgEOcpuR3s5tgp2tDooAos",
+      "catalogo": "17clh2KxV6bBgEOcpuR3s5tgp2tDooAos",
+      "html": "17clh2KxV6bBgEOcpuR3s5tgp2tDooAos",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-006",
+      "key": "Ninfa_Driade_Hechicera",
+      "vista": "frontal",
+      "original": "1iCSW1NzXoEmOeKGQ3m4vmbRd6o4yMDKm",
+      "catalogo": "1iCSW1NzXoEmOeKGQ3m4vmbRd6o4yMDKm",
+      "html": "1iCSW1NzXoEmOeKGQ3m4vmbRd6o4yMDKm",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-006",
+      "key": "Ninfa_Driade_Hechicera",
+      "vista": "espalda",
+      "original": "1b4nz07HXnsuQo_SPB18V2-hxjILT1nT1",
+      "catalogo": "1b4nz07HXnsuQo_SPB18V2-hxjILT1nT1",
+      "html": "1b4nz07HXnsuQo_SPB18V2-hxjILT1nT1",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-007",
+      "key": "Ninfa_Driade_Centinela",
+      "vista": "frontal",
+      "original": "1Te4quOnE6194wp67coYUXBs2klBFsCIy",
+      "catalogo": "1Te4quOnE6194wp67coYUXBs2klBFsCIy",
+      "html": "1Te4quOnE6194wp67coYUXBs2klBFsCIy",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-007",
+      "key": "Ninfa_Driade_Centinela",
+      "vista": "espalda",
+      "original": "1PMwzTuZve3lyNxNa4ecmWjmTzoEs6J6r",
+      "catalogo": "1PMwzTuZve3lyNxNa4ecmWjmTzoEs6J6r",
+      "html": "1PMwzTuZve3lyNxNa4ecmWjmTzoEs6J6r",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-008",
+      "key": "Ninfa_Driade_Artemisa",
+      "vista": "frontal",
+      "original": "1zuuZbmehpIQiDcus3wz9guRdRPj25BWy",
+      "catalogo": "1zuuZbmehpIQiDcus3wz9guRdRPj25BWy",
+      "html": "1zuuZbmehpIQiDcus3wz9guRdRPj25BWy",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-008",
+      "key": "Ninfa_Driade_Artemisa",
+      "vista": "espalda",
+      "original": "10S2hf1vNZbmn743aum-I_WvNrLaNCm5-",
+      "catalogo": "10S2hf1vNZbmn743aum-I_WvNrLaNCm5-",
+      "html": "10S2hf1vNZbmn743aum-I_WvNrLaNCm5-",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-009",
+      "key": "Ninfa_Driade_Lince",
+      "vista": "frontal",
+      "original": "1xh_IGuFeXHTflHsR266-nfUnUDUYOwIS",
+      "catalogo": "1xh_IGuFeXHTflHsR266-nfUnUDUYOwIS",
+      "html": "1xh_IGuFeXHTflHsR266-nfUnUDUYOwIS",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-009",
+      "key": "Ninfa_Driade_Lince",
+      "vista": "espalda",
+      "original": "1P0RCRV1cNF96EGWDtFBN7PsDXAgni1Fa",
+      "catalogo": "1P0RCRV1cNF96EGWDtFBN7PsDXAgni1Fa",
+      "html": "1P0RCRV1cNF96EGWDtFBN7PsDXAgni1Fa",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-010",
+      "key": "Ninfa_Driade_Ciervo",
+      "vista": "frontal",
+      "original": "1aPi8r4hqrmK0_4TNOQQsnDYttcqUd9Av",
+      "catalogo": "1aPi8r4hqrmK0_4TNOQQsnDYttcqUd9Av",
+      "html": "1aPi8r4hqrmK0_4TNOQQsnDYttcqUd9Av",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-010",
+      "key": "Ninfa_Driade_Ciervo",
+      "vista": "espalda",
+      "original": "1oHATlgkd05TthiBVp0wfIljqyFJqovcs",
+      "catalogo": "1oHATlgkd05TthiBVp0wfIljqyFJqovcs",
+      "html": "1oHATlgkd05TthiBVp0wfIljqyFJqovcs",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-011",
+      "key": "Ninfa_Driade_Princesa",
+      "vista": "frontal",
+      "original": "1mQkVpduuJK7n4X4IwqaQymrGzVO_Ja0c",
+      "catalogo": "1mQkVpduuJK7n4X4IwqaQymrGzVO_Ja0c",
+      "html": "1mQkVpduuJK7n4X4IwqaQymrGzVO_Ja0c",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-011",
+      "key": "Ninfa_Driade_Princesa",
+      "vista": "espalda",
+      "original": "1Pwx9cv9C-2ZUxsK4USPH0O6yOUZJ3mny",
+      "catalogo": "1Pwx9cv9C-2ZUxsK4USPH0O6yOUZJ3mny",
+      "html": "1Pwx9cv9C-2ZUxsK4USPH0O6yOUZJ3mny",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-012",
+      "key": "Ninfa_Nayade_Rio",
+      "vista": "frontal",
+      "original": "1ABIwt1Y5gpKkwnHzRxxmm8QKt3pbcJR-",
+      "catalogo": "1ABIwt1Y5gpKkwnHzRxxmm8QKt3pbcJR-",
+      "html": "1ABIwt1Y5gpKkwnHzRxxmm8QKt3pbcJR-",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-012",
+      "key": "Ninfa_Nayade_Rio",
+      "vista": "espalda",
+      "original": "16X_H1yuPb0YBGqrB0ggZf7z4EFlhmk6G",
+      "catalogo": "16X_H1yuPb0YBGqrB0ggZf7z4EFlhmk6G",
+      "html": "16X_H1yuPb0YBGqrB0ggZf7z4EFlhmk6G",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-013",
+      "key": "Ninfa_Nayade_Marina",
+      "vista": "frontal",
+      "original": "1rxfvqrDzUAoc2X7QJKZM8RPfziPxzO4u",
+      "catalogo": "1rxfvqrDzUAoc2X7QJKZM8RPfziPxzO4u",
+      "html": "1rxfvqrDzUAoc2X7QJKZM8RPfziPxzO4u",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-013",
+      "key": "Ninfa_Nayade_Marina",
+      "vista": "espalda",
+      "original": "1-tZh25dngnq5MBGILmFFfp06ZvqNhuhZ",
+      "catalogo": "1-tZh25dngnq5MBGILmFFfp06ZvqNhuhZ",
+      "html": "1-tZh25dngnq5MBGILmFFfp06ZvqNhuhZ",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-014",
+      "key": "Ninfa_Nayade_Dioniso",
+      "vista": "frontal",
+      "original": "1R4TP2J3XiBCxwvtsrKsAHEFYGwmkDN5f",
+      "catalogo": "1R4TP2J3XiBCxwvtsrKsAHEFYGwmkDN5f",
+      "html": "1R4TP2J3XiBCxwvtsrKsAHEFYGwmkDN5f",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-014",
+      "key": "Ninfa_Nayade_Dioniso",
+      "vista": "espalda",
+      "original": "1Lpu7PmT4HlfQC_D1yAPCaIwOWv59_9Dh",
+      "catalogo": "1Lpu7PmT4HlfQC_D1yAPCaIwOWv59_9Dh",
+      "html": "1Lpu7PmT4HlfQC_D1yAPCaIwOWv59_9Dh",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-015",
+      "key": "Ninfa_Nayade_Cazadora",
+      "vista": "frontal",
+      "original": "1wwfQZZ_remti_XsoVEzd0mxsePqVZCy1",
+      "catalogo": "1wwfQZZ_remti_XsoVEzd0mxsePqVZCy1",
+      "html": "1wwfQZZ_remti_XsoVEzd0mxsePqVZCy1",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-015",
+      "key": "Ninfa_Nayade_Cazadora",
+      "vista": "espalda",
+      "original": "1_bxTHjj8ND1m-kRTeiVmRqExWX96kl7e",
+      "catalogo": "1_bxTHjj8ND1m-kRTeiVmRqExWX96kl7e",
+      "html": "1_bxTHjj8ND1m-kRTeiVmRqExWX96kl7e",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-016",
+      "key": "Ninfa_Nayade_Amazona",
+      "vista": "frontal",
+      "original": "1bG1wRZwV5yn4rkjzTs-Q3SnU_OKY5Afc",
+      "catalogo": "1bG1wRZwV5yn4rkjzTs-Q3SnU_OKY5Afc",
+      "html": "1bG1wRZwV5yn4rkjzTs-Q3SnU_OKY5Afc",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-016",
+      "key": "Ninfa_Nayade_Amazona",
+      "vista": "espalda",
+      "original": "1mNdzQCpOAk-CXaDEK8BoFosnwW3jkqzr",
+      "catalogo": "1mNdzQCpOAk-CXaDEK8BoFosnwW3jkqzr",
+      "html": "1mNdzQCpOAk-CXaDEK8BoFosnwW3jkqzr",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-017",
+      "key": "Ninfa_Nayade_Tortuga",
+      "vista": "frontal",
+      "original": "1TLcgBH4XPxI8KU2HxyPOTaJPagADY6qG",
+      "catalogo": "1TLcgBH4XPxI8KU2HxyPOTaJPagADY6qG",
+      "html": "1TLcgBH4XPxI8KU2HxyPOTaJPagADY6qG",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-017",
+      "key": "Ninfa_Nayade_Tortuga",
+      "vista": "espalda",
+      "original": "1YfE0vvFer2Esqv3kA03x7x0qzdUlPHHL",
+      "catalogo": "1YfE0vvFer2Esqv3kA03x7x0qzdUlPHHL",
+      "html": "1YfE0vvFer2Esqv3kA03x7x0qzdUlPHHL",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-018",
+      "key": "Ninfa_Nayade_Potamoide",
+      "vista": "frontal",
+      "original": "1PaWImAuUD2rdGJSalRKJyf39cD8td4y8",
+      "catalogo": "1PaWImAuUD2rdGJSalRKJyf39cD8td4y8",
+      "html": "1PaWImAuUD2rdGJSalRKJyf39cD8td4y8",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-018",
+      "key": "Ninfa_Nayade_Potamoide",
+      "vista": "espalda",
+      "original": "1eDW69ynyIKz0Uq-Mcd3BBxfdQC4e0jzL",
+      "catalogo": "1eDW69ynyIKz0Uq-Mcd3BBxfdQC4e0jzL",
+      "html": "1eDW69ynyIKz0Uq-Mcd3BBxfdQC4e0jzL",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-019",
+      "key": "Ninfa_Nayade_Sirena",
+      "vista": "frontal",
+      "original": "1G420n8SNl6lE1JiEdCXBMOTUgaL9SWAF",
+      "catalogo": "1G420n8SNl6lE1JiEdCXBMOTUgaL9SWAF",
+      "html": "1G420n8SNl6lE1JiEdCXBMOTUgaL9SWAF",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-019",
+      "key": "Ninfa_Nayade_Sirena",
+      "vista": "espalda",
+      "original": "1stNU6-T3f_9tX7-aYXrQ26XtMX1N_avv",
+      "catalogo": "1stNU6-T3f_9tX7-aYXrQ26XtMX1N_avv",
+      "html": "1stNU6-T3f_9tX7-aYXrQ26XtMX1N_avv",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-020",
+      "key": "Ninfa_Nayade_Hechicera",
+      "vista": "frontal",
+      "original": "1Lfplif-ZPAz57EAMpL39-gcSfUq8Gklf",
+      "catalogo": "1Lfplif-ZPAz57EAMpL39-gcSfUq8Gklf",
+      "html": "1Lfplif-ZPAz57EAMpL39-gcSfUq8Gklf",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-020",
+      "key": "Ninfa_Nayade_Hechicera",
+      "vista": "espalda",
+      "original": "1A4J221SPAnZqS29esg4BRwva1Df45t5v",
+      "catalogo": "1A4J221SPAnZqS29esg4BRwva1Df45t5v",
+      "html": "1A4J221SPAnZqS29esg4BRwva1Df45t5v",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-021",
+      "key": "Ninfa_Oreade_Trompeta",
+      "vista": "frontal",
+      "original": "1Ua47BkT_t1Dr9mjzeK8txfpx9ujUjXVc",
+      "catalogo": "1Ua47BkT_t1Dr9mjzeK8txfpx9ujUjXVc",
+      "html": "1Ua47BkT_t1Dr9mjzeK8txfpx9ujUjXVc",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-021",
+      "key": "Ninfa_Oreade_Trompeta",
+      "vista": "espalda",
+      "original": "1cVwz6QzuCwe3khle8uBGtgnYYtiUWTU_",
+      "catalogo": "1cVwz6QzuCwe3khle8uBGtgnYYtiUWTU_",
+      "html": "1cVwz6QzuCwe3khle8uBGtgnYYtiUWTU_",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-022",
+      "key": "Ninfa_Oreade_Cazadora",
+      "vista": "frontal",
+      "original": "1Oy1W8y5BvJ32mhYj-TzaNq6XDmtM86Dw",
+      "catalogo": "1Oy1W8y5BvJ32mhYj-TzaNq6XDmtM86Dw",
+      "html": "1Oy1W8y5BvJ32mhYj-TzaNq6XDmtM86Dw",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-022",
+      "key": "Ninfa_Oreade_Cazadora",
+      "vista": "espalda",
+      "original": "1MmdpTbD7V6kAiSU2B3qrGDR1zNAloG27",
+      "catalogo": "1MmdpTbD7V6kAiSU2B3qrGDR1zNAloG27",
+      "html": "1MmdpTbD7V6kAiSU2B3qrGDR1zNAloG27",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-023",
+      "key": "Ninfa_Oreade_Lobo",
+      "vista": "frontal",
+      "original": "10Zee6tVuzlumJBf-pfS4be7L8bYeCdqx",
+      "catalogo": "10Zee6tVuzlumJBf-pfS4be7L8bYeCdqx",
+      "html": "10Zee6tVuzlumJBf-pfS4be7L8bYeCdqx",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-023",
+      "key": "Ninfa_Oreade_Lobo",
+      "vista": "espalda",
+      "original": "1yhnRSfVKXmMDRHdWDAchQO_SYE0O6ajO",
+      "catalogo": "1yhnRSfVKXmMDRHdWDAchQO_SYE0O6ajO",
+      "html": "1yhnRSfVKXmMDRHdWDAchQO_SYE0O6ajO",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-024",
+      "key": "Ninfa_Oreade_Jabali",
+      "vista": "frontal",
+      "original": "1honyKaHOL5Zf4J7hwtxiG3t_Xn7FTbTq",
+      "catalogo": "1honyKaHOL5Zf4J7hwtxiG3t_Xn7FTbTq",
+      "html": "1honyKaHOL5Zf4J7hwtxiG3t_Xn7FTbTq",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-024",
+      "key": "Ninfa_Oreade_Jabali",
+      "vista": "espalda",
+      "original": "1SvlbhZul9v1uSwYy_bhitHLWR8qyZwp8",
+      "catalogo": "1SvlbhZul9v1uSwYy_bhitHLWR8qyZwp8",
+      "html": "1SvlbhZul9v1uSwYy_bhitHLWR8qyZwp8",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-025",
+      "key": "Ninfa_Oreade_Monte",
+      "vista": "frontal",
+      "original": "1NqUueAaEnYsOa0KFMsopjbkYc1UELvJC",
+      "catalogo": "1NqUueAaEnYsOa0KFMsopjbkYc1UELvJC",
+      "html": "1NqUueAaEnYsOa0KFMsopjbkYc1UELvJC",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-025",
+      "key": "Ninfa_Oreade_Monte",
+      "vista": "espalda",
+      "original": "1yjr6wgiKS9Pm9VZZGi56kPWJyv2x0Hl5",
+      "catalogo": "1yjr6wgiKS9Pm9VZZGi56kPWJyv2x0Hl5",
+      "html": "1yjr6wgiKS9Pm9VZZGi56kPWJyv2x0Hl5",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-026",
+      "key": "Ninfa_Oreade_Hechicera",
+      "vista": "frontal",
+      "original": "11i8ohRwC_HMTK8-Bc69VHLEKCNPr15Ye",
+      "catalogo": "11i8ohRwC_HMTK8-Bc69VHLEKCNPr15Ye",
+      "html": "11i8ohRwC_HMTK8-Bc69VHLEKCNPr15Ye",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-026",
+      "key": "Ninfa_Oreade_Hechicera",
+      "vista": "espalda",
+      "original": "1mjbMI7MoUO8U-p_lGL7DMV_OIXJCmvu3",
+      "catalogo": "1mjbMI7MoUO8U-p_lGL7DMV_OIXJCmvu3",
+      "html": "1mjbMI7MoUO8U-p_lGL7DMV_OIXJCmvu3",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-027",
+      "key": "Ninfa_Oreade_Oso",
+      "vista": "frontal",
+      "original": "1Wr-Yzb-pSued2MtW9LFjX8Inw8H6RRcG",
+      "catalogo": "1Wr-Yzb-pSued2MtW9LFjX8Inw8H6RRcG",
+      "html": "1Wr-Yzb-pSued2MtW9LFjX8Inw8H6RRcG",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-027",
+      "key": "Ninfa_Oreade_Oso",
+      "vista": "espalda",
+      "original": "1ILhr8-soskXsbGQPyuVkzsTMhvkMTzUJ",
+      "catalogo": "1ILhr8-soskXsbGQPyuVkzsTMhvkMTzUJ",
+      "html": "1ILhr8-soskXsbGQPyuVkzsTMhvkMTzUJ",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-028",
+      "key": "Ninfa_Oreade_Aguila",
+      "vista": "frontal",
+      "original": "1akbXKu_7dhKfn2m7s0f0N74VVfIDq--k",
+      "catalogo": "1akbXKu_7dhKfn2m7s0f0N74VVfIDq--k",
+      "html": "1akbXKu_7dhKfn2m7s0f0N74VVfIDq--k",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-028",
+      "key": "Ninfa_Oreade_Aguila",
+      "vista": "espalda",
+      "original": "1xs25Bcu6xr8yYIeHrvM95UO38levOD0d",
+      "catalogo": "1xs25Bcu6xr8yYIeHrvM95UO38levOD0d",
+      "html": "1xs25Bcu6xr8yYIeHrvM95UO38levOD0d",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-029",
+      "key": "Ninfa_Alseide_Bosque",
+      "vista": "frontal",
+      "original": "1Dppbonm_DznAFLOQZICY2gWDx-YYk-BK",
+      "catalogo": "1Dppbonm_DznAFLOQZICY2gWDx-YYk-BK",
+      "html": "1Dppbonm_DznAFLOQZICY2gWDx-YYk-BK",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-029",
+      "key": "Ninfa_Alseide_Bosque",
+      "vista": "espalda",
+      "original": "1z18N7bqfx2LLu9uGFRp3Dujla7QW9Nlv",
+      "catalogo": "1z18N7bqfx2LLu9uGFRp3Dujla7QW9Nlv",
+      "html": "1z18N7bqfx2LLu9uGFRp3Dujla7QW9Nlv",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-030",
+      "key": "Ninfa_Alseide_Floral",
+      "vista": "frontal",
+      "original": "1LrbEGOziZzXJuO1JAfyalBxlX2cnoSWs",
+      "catalogo": "1LrbEGOziZzXJuO1JAfyalBxlX2cnoSWs",
+      "html": "1LrbEGOziZzXJuO1JAfyalBxlX2cnoSWs",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-030",
+      "key": "Ninfa_Alseide_Floral",
+      "vista": "espalda",
+      "original": "1gounlQpTjqjwnnO2U6E1aYOzF9U2pyve",
+      "catalogo": "1gounlQpTjqjwnnO2U6E1aYOzF9U2pyve",
+      "html": "1gounlQpTjqjwnnO2U6E1aYOzF9U2pyve",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-031",
+      "key": "Ninfa_Alseide_Espinas",
+      "vista": "frontal",
+      "original": "1NvKiaBSTX-_jFE_Ok6Tkc_mRwPc8DfqF",
+      "catalogo": "1NvKiaBSTX-_jFE_Ok6Tkc_mRwPc8DfqF",
+      "html": "1NvKiaBSTX-_jFE_Ok6Tkc_mRwPc8DfqF",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-031",
+      "key": "Ninfa_Alseide_Espinas",
+      "vista": "espalda",
+      "original": "1h2ZK53U78IPANcJPyHqMj9K1iqFtjNQI",
+      "catalogo": "1h2ZK53U78IPANcJPyHqMj9K1iqFtjNQI",
+      "html": "1h2ZK53U78IPANcJPyHqMj9K1iqFtjNQI",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-032",
+      "key": "Ninfa_Epimelide_Pastora",
+      "vista": "frontal",
+      "original": "1N2S_09J8BD7-vMHmC51GVIIt7XRKNPBm",
+      "catalogo": "1N2S_09J8BD7-vMHmC51GVIIt7XRKNPBm",
+      "html": "1N2S_09J8BD7-vMHmC51GVIIt7XRKNPBm",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-032",
+      "key": "Ninfa_Epimelide_Pastora",
+      "vista": "espalda",
+      "original": "1-sy0_7pDz7ufWUhWnky01Clypp344tjI",
+      "catalogo": "1-sy0_7pDz7ufWUhWnky01Clypp344tjI",
+      "html": "1-sy0_7pDz7ufWUhWnky01Clypp344tjI",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-033",
+      "key": "Ninfa_Epimelide_Carnero",
+      "vista": "frontal",
+      "original": "1kjCe4DmRKQfRIITgPIwc3Tp2xGSWCgQh",
+      "catalogo": "1kjCe4DmRKQfRIITgPIwc3Tp2xGSWCgQh",
+      "html": "1kjCe4DmRKQfRIITgPIwc3Tp2xGSWCgQh",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-033",
+      "key": "Ninfa_Epimelide_Carnero",
+      "vista": "espalda",
+      "original": "129Y1-0utArF-CeE_ZOjL0bTlj5mQMnS6",
+      "catalogo": "129Y1-0utArF-CeE_ZOjL0bTlj5mQMnS6",
+      "html": "129Y1-0utArF-CeE_ZOjL0bTlj5mQMnS6",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-034",
+      "key": "Ninfa_Epimelide_Amazona",
+      "vista": "frontal",
+      "original": "1WGLb98DT_ZV6UH8LfewTB59YsuAK6PJW",
+      "catalogo": "1WGLb98DT_ZV6UH8LfewTB59YsuAK6PJW",
+      "html": "1WGLb98DT_ZV6UH8LfewTB59YsuAK6PJW",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-034",
+      "key": "Ninfa_Epimelide_Amazona",
+      "vista": "espalda",
+      "original": "1BEnegE3mvOe-IokveDQ4eGFVTvZeNKLT",
+      "catalogo": "1BEnegE3mvOe-IokveDQ4eGFVTvZeNKLT",
+      "html": "1BEnegE3mvOe-IokveDQ4eGFVTvZeNKLT",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-035",
+      "key": "Ninfa_Pleyade_Estrella",
+      "vista": "frontal",
+      "original": "1-_1r1d_Lrgc-wCQIXOisEAh47w1TX67n",
+      "catalogo": "1-_1r1d_Lrgc-wCQIXOisEAh47w1TX67n",
+      "html": "1-_1r1d_Lrgc-wCQIXOisEAh47w1TX67n",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-035",
+      "key": "Ninfa_Pleyade_Estrella",
+      "vista": "espalda",
+      "original": "1qXEymv0OFJ-ktehztPg-_I3kusCBBClI",
+      "catalogo": "1qXEymv0OFJ-ktehztPg-_I3kusCBBClI",
+      "html": "1qXEymv0OFJ-ktehztPg-_I3kusCBBClI",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-036",
+      "key": "Ninfa_Pleyade_Artemisa",
+      "vista": "frontal",
+      "original": "1-i9lSwi_qG4HWlsvN0XmZGGhL3B-2dhe",
+      "catalogo": "1-i9lSwi_qG4HWlsvN0XmZGGhL3B-2dhe",
+      "html": "1-i9lSwi_qG4HWlsvN0XmZGGhL3B-2dhe",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-036",
+      "key": "Ninfa_Pleyade_Artemisa",
+      "vista": "espalda",
+      "original": "1jQULHDkNRKueDiJLq4JiFbhZM3k1MmOZ",
+      "catalogo": "1jQULHDkNRKueDiJLq4JiFbhZM3k1MmOZ",
+      "html": "1jQULHDkNRKueDiJLq4JiFbhZM3k1MmOZ",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-037",
+      "key": "Ninfa_Meliade",
+      "vista": "frontal",
+      "original": "1pc9JnFdcKVGdq6Mom0UHm7iJBQ1nfo9k",
+      "catalogo": "1pc9JnFdcKVGdq6Mom0UHm7iJBQ1nfo9k",
+      "html": "1pc9JnFdcKVGdq6Mom0UHm7iJBQ1nfo9k",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-037",
+      "key": "Ninfa_Meliade",
+      "vista": "espalda",
+      "original": "13czYN3YH3KULYOkEsblj7Kqjwmfkm-RO",
+      "catalogo": "13czYN3YH3KULYOkEsblj7Kqjwmfkm-RO",
+      "html": "13czYN3YH3KULYOkEsblj7Kqjwmfkm-RO",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-038",
+      "key": "Ninfa_Hiade",
+      "vista": "frontal",
+      "original": "1WPHozMeK1xdfxlXkcYsn6FhSJZl-4Hmi",
+      "catalogo": "1WPHozMeK1xdfxlXkcYsn6FhSJZl-4Hmi",
+      "html": "1WPHozMeK1xdfxlXkcYsn6FhSJZl-4Hmi",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-038",
+      "key": "Ninfa_Hiade",
+      "vista": "espalda",
+      "original": "1LAVbEodrOxC75YOhzAgebI4O8Gl1YTAq",
+      "catalogo": "1LAVbEodrOxC75YOhzAgebI4O8Gl1YTAq",
+      "html": "1LAVbEodrOxC75YOhzAgebI4O8Gl1YTAq",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-039",
+      "key": "Ninfa_Lampade",
+      "vista": "frontal",
+      "original": "1BUnKl0yYfhTbvYh0Ly6D3FRM7Dy7pHSt",
+      "catalogo": "1BUnKl0yYfhTbvYh0Ly6D3FRM7Dy7pHSt",
+      "html": "1BUnKl0yYfhTbvYh0Ly6D3FRM7Dy7pHSt",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-039",
+      "key": "Ninfa_Lampade",
+      "vista": "espalda",
+      "original": "1z-edItZ10FWz4SbUM1jkGEYksGRQ86fn",
+      "catalogo": "1z-edItZ10FWz4SbUM1jkGEYksGRQ86fn",
+      "html": "1z-edItZ10FWz4SbUM1jkGEYksGRQ86fn",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-040",
+      "key": "Ninfa_Hamadriade",
+      "vista": "frontal",
+      "original": "1Ni1b9m07YIHSkHqehUSUvR33OdA-lEMo",
+      "catalogo": "1Ni1b9m07YIHSkHqehUSUvR33OdA-lEMo",
+      "html": "1Ni1b9m07YIHSkHqehUSUvR33OdA-lEMo",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-040",
+      "key": "Ninfa_Hamadriade",
+      "vista": "espalda",
+      "original": "1s5bp9_2BSPdiHdLZuwWI1wOio7uPyym3",
+      "catalogo": "1s5bp9_2BSPdiHdLZuwWI1wOio7uPyym3",
+      "html": "1s5bp9_2BSPdiHdLZuwWI1wOio7uPyym3",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-041",
+      "key": "Ninfa_Heliade",
+      "vista": "frontal",
+      "original": "1uGd-_kXbKKQFU-_AMYDTD8foIuT1RHJj",
+      "catalogo": "1uGd-_kXbKKQFU-_AMYDTD8foIuT1RHJj",
+      "html": "1uGd-_kXbKKQFU-_AMYDTD8foIuT1RHJj",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-041",
+      "key": "Ninfa_Heliade",
+      "vista": "espalda",
+      "original": "1haHo4u9Zyk4edfdFj4f1I2lH8uDsoO-u",
+      "catalogo": "1haHo4u9Zyk4edfdFj4f1I2lH8uDsoO-u",
+      "html": "1haHo4u9Zyk4edfdFj4f1I2lH8uDsoO-u",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-042",
+      "key": "Ninfa_Nefele",
+      "vista": "frontal",
+      "original": "1YMgMiDQNjk5qVBNUu3M6IfvEECelpSUl",
+      "catalogo": "1YMgMiDQNjk5qVBNUu3M6IfvEECelpSUl",
+      "html": "1YMgMiDQNjk5qVBNUu3M6IfvEECelpSUl",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-042",
+      "key": "Ninfa_Nefele",
+      "vista": "espalda",
+      "original": "1HpCBNCz3nUpYQ9ZPy1PMvGJaVOegfacp",
+      "catalogo": "1HpCBNCz3nUpYQ9ZPy1PMvGJaVOegfacp",
+      "html": "1HpCBNCz3nUpYQ9ZPy1PMvGJaVOegfacp",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-043",
+      "key": "Ninfa_Hesperide",
+      "vista": "frontal",
+      "original": "1qzrSrVEB1byHnbEQff3GEkexxf0DV3s5",
+      "catalogo": "1qzrSrVEB1byHnbEQff3GEkexxf0DV3s5",
+      "html": "1qzrSrVEB1byHnbEQff3GEkexxf0DV3s5",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-043",
+      "key": "Ninfa_Hesperide",
+      "vista": "espalda",
+      "original": "16wiulfKO6j1yqI2khG4jgY5bNDnbcJ_J",
+      "catalogo": "16wiulfKO6j1yqI2khG4jgY5bNDnbcJ_J",
+      "html": "16wiulfKO6j1yqI2khG4jgY5bNDnbcJ_J",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-044",
+      "key": "Ninfa_Sendero",
+      "vista": "frontal",
+      "original": "1Z8Lw1TuSLZrutsSE9suNzULzANMsxrCd",
+      "catalogo": "1Z8Lw1TuSLZrutsSE9suNzULzANMsxrCd",
+      "html": "1Z8Lw1TuSLZrutsSE9suNzULzANMsxrCd",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-044",
+      "key": "Ninfa_Sendero",
+      "vista": "espalda",
+      "original": "1OXBKNkqazEpCc-K04DWbud3q9AhKAiqb",
+      "catalogo": "1OXBKNkqazEpCc-K04DWbud3q9AhKAiqb",
+      "html": "1OXBKNkqazEpCc-K04DWbud3q9AhKAiqb",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-045",
+      "key": "Ninfa_Pelionide",
+      "vista": "frontal",
+      "original": "1vcAbpi2XFI2U-kDwicrCHEII76ynl6Qo",
+      "catalogo": "1vcAbpi2XFI2U-kDwicrCHEII76ynl6Qo",
+      "html": "1vcAbpi2XFI2U-kDwicrCHEII76ynl6Qo",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-045",
+      "key": "Ninfa_Pelionide",
+      "vista": "espalda",
+      "original": "1q8YR6vhY2ie33WuGv8Ql5zVg_iw4ojKD",
+      "catalogo": "1q8YR6vhY2ie33WuGv8Ql5zVg_iw4ojKD",
+      "html": "1q8YR6vhY2ie33WuGv8Ql5zVg_iw4ojKD",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-046",
+      "key": "Ninfa_Aura",
+      "vista": "frontal",
+      "original": "1PNaeqUsJlu-_AJXmapy92qzSLi0mWYU1",
+      "catalogo": "1PNaeqUsJlu-_AJXmapy92qzSLi0mWYU1",
+      "html": "1PNaeqUsJlu-_AJXmapy92qzSLi0mWYU1",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-046",
+      "key": "Ninfa_Aura",
+      "vista": "espalda",
+      "original": "1C4KhJjkfjD24DfsJsKYIauwzNPU_Tkro",
+      "catalogo": "1C4KhJjkfjD24DfsJsKYIauwzNPU_Tkro",
+      "html": "1C4KhJjkfjD24DfsJsKYIauwzNPU_Tkro",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-047",
+      "key": "NIN-047",
+      "vista": "frontal",
+      "original": "1_kpi82uqOhjhnglqoyHkQ50mvJb9R4Td",
+      "catalogo": "1_kpi82uqOhjhnglqoyHkQ50mvJb9R4Td",
+      "html": "1_kpi82uqOhjhnglqoyHkQ50mvJb9R4Td",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-047",
+      "key": "NIN-047",
+      "vista": "espalda",
+      "original": "1g2lzQXMKJ0C4xgIsS2ARQ4s9OMFqRtVa",
+      "catalogo": "1g2lzQXMKJ0C4xgIsS2ARQ4s9OMFqRtVa",
+      "html": "1g2lzQXMKJ0C4xgIsS2ARQ4s9OMFqRtVa",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-048",
+      "key": "NIN-048",
+      "vista": "frontal",
+      "original": "1UU9eqx6OIbgjkM-vwFw3DNBQBKjTZu7m",
+      "catalogo": "1UU9eqx6OIbgjkM-vwFw3DNBQBKjTZu7m",
+      "html": "1UU9eqx6OIbgjkM-vwFw3DNBQBKjTZu7m",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-048",
+      "key": "NIN-048",
+      "vista": "espalda",
+      "original": "1gZCGpopooTix7DSe7yNVvHWptywCNczF",
+      "catalogo": "1gZCGpopooTix7DSe7yNVvHWptywCNczF",
+      "html": "1gZCGpopooTix7DSe7yNVvHWptywCNczF",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-049",
+      "key": "NIN-049",
+      "vista": "frontal",
+      "original": "1W5c3nv5Mzour_j3EhnNynmNL7h5ma0P8",
+      "catalogo": "1W5c3nv5Mzour_j3EhnNynmNL7h5ma0P8",
+      "html": "1W5c3nv5Mzour_j3EhnNynmNL7h5ma0P8",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-049",
+      "key": "NIN-049",
+      "vista": "espalda",
+      "original": "1De2LZr1KiGJhIfpQtoXrQkBbOTx1dOua",
+      "catalogo": "1De2LZr1KiGJhIfpQtoXrQkBbOTx1dOua",
+      "html": "1De2LZr1KiGJhIfpQtoXrQkBbOTx1dOua",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-050",
+      "key": "NIN-050",
+      "vista": "frontal",
+      "original": "1wyJMnM63HGQqm8VGqCoqmL4PfzCld4zO",
+      "catalogo": "1wyJMnM63HGQqm8VGqCoqmL4PfzCld4zO",
+      "html": "1wyJMnM63HGQqm8VGqCoqmL4PfzCld4zO",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-050",
+      "key": "NIN-050",
+      "vista": "espalda",
+      "original": "1RGpMJAeAnfvBq9Hj_GddyUviq8C7yr9O",
+      "catalogo": "1RGpMJAeAnfvBq9Hj_GddyUviq8C7yr9O",
+      "html": "1RGpMJAeAnfvBq9Hj_GddyUviq8C7yr9O",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-051",
+      "key": "NIN-051",
+      "vista": "frontal",
+      "original": "1zY_Uq0kvYYdJNmJelRNbYjpb1qsD-WXb",
+      "catalogo": "1zY_Uq0kvYYdJNmJelRNbYjpb1qsD-WXb",
+      "html": "1zY_Uq0kvYYdJNmJelRNbYjpb1qsD-WXb",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-051",
+      "key": "NIN-051",
+      "vista": "espalda",
+      "original": "10UHehFZjXLedboD-f6S3hRhoeOtVjoF-",
+      "catalogo": "10UHehFZjXLedboD-f6S3hRhoeOtVjoF-",
+      "html": "10UHehFZjXLedboD-f6S3hRhoeOtVjoF-",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-052",
+      "key": "NIN-052",
+      "vista": "frontal",
+      "original": "1rJIoqHB6GJUBN-YN-I4jgio6EFlZ_O19",
+      "catalogo": "1rJIoqHB6GJUBN-YN-I4jgio6EFlZ_O19",
+      "html": "1rJIoqHB6GJUBN-YN-I4jgio6EFlZ_O19",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-052",
+      "key": "NIN-052",
+      "vista": "espalda",
+      "original": "1KzZJ3UeokOsBCNJWmBeVzjkLUxuBO93A",
+      "catalogo": "1KzZJ3UeokOsBCNJWmBeVzjkLUxuBO93A",
+      "html": "1KzZJ3UeokOsBCNJWmBeVzjkLUxuBO93A",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-053",
+      "key": "NIN-053",
+      "vista": "frontal",
+      "original": "1JJyl1_7AHj11PmhnWirrv5_8EODRpKMx",
+      "catalogo": "1JJyl1_7AHj11PmhnWirrv5_8EODRpKMx",
+      "html": "1JJyl1_7AHj11PmhnWirrv5_8EODRpKMx",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-053",
+      "key": "NIN-053",
+      "vista": "espalda",
+      "original": "1zA2_JXbHliFs9dwuDTIy_pa21rZUuZiO",
+      "catalogo": "1zA2_JXbHliFs9dwuDTIy_pa21rZUuZiO",
+      "html": "1zA2_JXbHliFs9dwuDTIy_pa21rZUuZiO",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-054",
+      "key": "NIN-054",
+      "vista": "frontal",
+      "original": "1Stb9tYMGpXhDOiBHO87Zknym9TNjU0Yh",
+      "catalogo": "1Stb9tYMGpXhDOiBHO87Zknym9TNjU0Yh",
+      "html": "1Stb9tYMGpXhDOiBHO87Zknym9TNjU0Yh",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-054",
+      "key": "NIN-054",
+      "vista": "espalda",
+      "original": "1U-DUkO2k2wCvTSNhynrauLqL9rox7aA8",
+      "catalogo": "1U-DUkO2k2wCvTSNhynrauLqL9rox7aA8",
+      "html": "1U-DUkO2k2wCvTSNhynrauLqL9rox7aA8",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-055",
+      "key": "Ninfa_Loto",
+      "vista": "frontal",
+      "original": "1VtAmKOzaKYD7NMfibaFHwICx-Aon0Jqy",
+      "catalogo": "1VtAmKOzaKYD7NMfibaFHwICx-Aon0Jqy",
+      "html": "1VtAmKOzaKYD7NMfibaFHwICx-Aon0Jqy",
+      "estado": "fijado",
+      "candidato": "1JNIjSGszBsa430Ojozo99qq4U_hv7KRB",
+      "sha256": "73926b8234ee88d0ce1d0378693ff6a98502e64ddbec5e6b0383deed626a8c70"
+    },
+    {
+      "id": "NIN-055",
+      "key": "Ninfa_Loto",
+      "vista": "espalda",
+      "original": "1Lrimb4xJfUmZhgFgRQsWtAtmSGirl18D",
+      "catalogo": "1Lrimb4xJfUmZhgFgRQsWtAtmSGirl18D",
+      "html": "1Lrimb4xJfUmZhgFgRQsWtAtmSGirl18D",
+      "estado": "fijado",
+      "candidato": "1WmTrZR51DOp9xSn48Z8B5gWiowiCN3iS",
+      "sha256": "06293a5c3346a465644b5a7c46a88779aa508af72f098216a073c4f6aefa620f"
+    },
+    {
+      "id": "NIN-056",
+      "key": "Ninfa_Nayade_SirenaA",
+      "vista": "frontal",
+      "original": "10AAxqn0Ji_OKoM8ak5DCBGO-BsqLkA97",
+      "catalogo": "10AAxqn0Ji_OKoM8ak5DCBGO-BsqLkA97",
+      "html": "10AAxqn0Ji_OKoM8ak5DCBGO-BsqLkA97",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-056",
+      "key": "Ninfa_Nayade_SirenaA",
+      "vista": "espalda",
+      "original": "10JfqcALDdhnpK1bKrz5VdFcDstbx8EhW",
+      "catalogo": "10JfqcALDdhnpK1bKrz5VdFcDstbx8EhW",
+      "html": "10JfqcALDdhnpK1bKrz5VdFcDstbx8EhW",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-057",
+      "key": "Ninfa_Olas",
+      "vista": "frontal",
+      "original": "1a1vw0wHKLe6f-bIH46QhPitf0dSWum-L",
+      "catalogo": "1a1vw0wHKLe6f-bIH46QhPitf0dSWum-L",
+      "html": "1a1vw0wHKLe6f-bIH46QhPitf0dSWum-L",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "NIN-057",
+      "key": "Ninfa_Olas",
+      "vista": "espalda",
+      "original": "1hBiKOhrPrujfVsdKWlnXkKFr45_L-2s6",
+      "catalogo": "1hBiKOhrPrujfVsdKWlnXkKFr45_L-2s6",
+      "html": "1hBiKOhrPrujfVsdKWlnXkKFr45_L-2s6",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "GIG-003",
+      "key": "GIG-003",
+      "vista": "frontal",
+      "original": "1rmKUhYgKsC3vJVn23Pa8iGMMB-5hrXUW",
+      "catalogo": "1rmKUhYgKsC3vJVn23Pa8iGMMB-5hrXUW",
+      "html": "1rmKUhYgKsC3vJVn23Pa8iGMMB-5hrXUW",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "GIG-003",
+      "key": "GIG-003",
+      "vista": "espalda",
+      "original": "1t9GpVuRFfbNdg4b0C0q1_-Sa43fJ0hXr",
+      "catalogo": "1t9GpVuRFfbNdg4b0C0q1_-Sa43fJ0hXr",
+      "html": "1t9GpVuRFfbNdg4b0C0q1_-Sa43fJ0hXr",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "GIG-004",
+      "key": "Semigigante_Salvaje",
+      "vista": "frontal",
+      "original": "1wWUhVu_-iMOOnrXfiRaWc63IB5PbdZVt",
+      "catalogo": "1wWUhVu_-iMOOnrXfiRaWc63IB5PbdZVt",
+      "html": "1wWUhVu_-iMOOnrXfiRaWc63IB5PbdZVt",
+      "estado": "fijado",
+      "candidato": "1SYhGMaFZ4RyV0yHGAfjedvXLg9ccBFnx",
+      "sha256": "920f7f419b26345def02d49b8da7e8b901b861261dbe1205b48cdc6587ce4d66"
+    },
+    {
+      "id": "GIG-004",
+      "key": "Semigigante_Salvaje",
+      "vista": "espalda",
+      "original": "1z268FT-0zn8Nf8X2N0A2IUWDYeFIAd_a",
+      "catalogo": "1z268FT-0zn8Nf8X2N0A2IUWDYeFIAd_a",
+      "html": "1z268FT-0zn8Nf8X2N0A2IUWDYeFIAd_a",
+      "estado": "fijado",
+      "candidato": "1V1lMLvcPyrQMiTkjR3NIl_RNMY-puPrW",
+      "sha256": "43a72bf9516c9fbccc4c7a59eb4e96ba8b98b5671f8bcdc0fae84b0904cb1cf6"
+    },
+    {
+      "id": "GIG-005",
+      "key": "Semigiganta_Salvaje",
+      "vista": "frontal",
+      "original": "1gfYcvaubr25P4FWDalQxZ1GCfzmVNSxE",
+      "catalogo": "1gfYcvaubr25P4FWDalQxZ1GCfzmVNSxE",
+      "html": "1gfYcvaubr25P4FWDalQxZ1GCfzmVNSxE",
+      "estado": "fijado",
+      "candidato": "12RlP6uWCNCrj3CKZ1zqklC1hlPyaIZxz",
+      "sha256": "d074a1875e743cca42b468a1c323f4c9760ade1a8cb8d27d6a4dbe74ae978932"
+    },
+    {
+      "id": "GIG-005",
+      "key": "Semigiganta_Salvaje",
+      "vista": "espalda",
+      "original": "1A2tz9wZCqVl7MxMqkXXeO2Oj98Bg3O21",
+      "catalogo": "1A2tz9wZCqVl7MxMqkXXeO2Oj98Bg3O21",
+      "html": "1A2tz9wZCqVl7MxMqkXXeO2Oj98Bg3O21",
+      "estado": "fijado",
+      "candidato": "1v8JRbiYbegEuSDwngIaKgtqtxeC7pnD6",
+      "sha256": "6e1dc44680f47b504e62cf63cd06f3332fde0ba91700f708336cb67e0a07af21"
+    },
+    {
+      "id": "GIG-006",
+      "key": "Semigigante_Ladron",
+      "vista": "frontal",
+      "original": "1wa9DC8b0qQhEJbkvJd7_E0Cpx72UbBpk",
+      "catalogo": "1wa9DC8b0qQhEJbkvJd7_E0Cpx72UbBpk",
+      "html": "1wa9DC8b0qQhEJbkvJd7_E0Cpx72UbBpk",
+      "estado": "fijado",
+      "candidato": "1ore4avTYwPYqjsqKquds0aQMH0MpMFN_",
+      "sha256": "42f6e33d59a9d2e2d8eba0d301669873dfe3a5c381e065e4f0d7afb365176cd9"
+    },
+    {
+      "id": "GIG-006",
+      "key": "Semigigante_Ladron",
+      "vista": "espalda",
+      "original": "1WP8gfU5PcCQ1qVj68PKWWNnwvpAiTKEs",
+      "catalogo": "1WP8gfU5PcCQ1qVj68PKWWNnwvpAiTKEs",
+      "html": "1WP8gfU5PcCQ1qVj68PKWWNnwvpAiTKEs",
+      "estado": "fijado",
+      "candidato": "1m5WUg5SvQI4KKDpd4wCvke6IGEqD-Hwt",
+      "sha256": "480fb1c07dabe57b27603ee75bf9d884b2f707b7c1063335706790543c29abec"
+    },
+    {
+      "id": "TET-001",
+      "key": "Tetraphalmo_Nomada",
+      "vista": "frontal",
+      "original": "1Yxsn3rtHw-Y81IMlQisdOV7wZ-tm6Apd",
+      "catalogo": "1Yxsn3rtHw-Y81IMlQisdOV7wZ-tm6Apd",
+      "html": "1Yxsn3rtHw-Y81IMlQisdOV7wZ-tm6Apd",
+      "estado": "fijado",
+      "candidato": "1-dx3E84o_R272JGMhCR2-6SgA_bdJ8oo",
+      "sha256": "17499e9ce3ff082150a994b2182e1be234be7194d24f52c9877f144a6c85b22a"
+    },
+    {
+      "id": "TET-001",
+      "key": "Tetraphalmo_Nomada",
+      "vista": "espalda",
+      "original": "1OfUxbz5PHl404vaNCm_vI890o6oFJbKj",
+      "catalogo": "1OfUxbz5PHl404vaNCm_vI890o6oFJbKj",
+      "html": "1OfUxbz5PHl404vaNCm_vI890o6oFJbKj",
+      "estado": "fijado",
+      "candidato": "1dgPTaHY1L1d084kzofgR-PfbOqiTOxBP",
+      "sha256": "121a8ac17a794e2ac5f35841bac853fff9beb9b65ddfdf8b0f53c1725ae4d532"
+    },
+    {
+      "id": "CIN-001",
+      "key": "Cinocefalo_Cazador",
+      "vista": "frontal",
+      "original": "129Psp8rLIXfOLYBLOo5bVNrCLyaLUhje",
+      "catalogo": "129Psp8rLIXfOLYBLOo5bVNrCLyaLUhje",
+      "html": "129Psp8rLIXfOLYBLOo5bVNrCLyaLUhje",
+      "estado": "fijado",
+      "candidato": "11QxrAhoWJqTfYKiedSjM6RS63E3OqbkT",
+      "sha256": "cec3ed967b1628f32d32c51a8888bc887d364f3e5d2f7482f296af29c6504029"
+    },
+    {
+      "id": "CIN-001",
+      "key": "Cinocefalo_Cazador",
+      "vista": "espalda",
+      "original": "1QMEOyWXfLb2ya5cchEzx9LS0WB9s-IAF",
+      "catalogo": "1QMEOyWXfLb2ya5cchEzx9LS0WB9s-IAF",
+      "html": "1QMEOyWXfLb2ya5cchEzx9LS0WB9s-IAF",
+      "estado": "fijado",
+      "candidato": "1AQqGe1CTx0negLMUt3jTQk9ID5iFsG8c",
+      "sha256": "f9b89761c1551c7adaf9e5cd2a6d32e2fb59d746a196eee56e414d3b818972f3"
+    },
+    {
+      "id": "AGR-001",
+      "key": "Agripiano_Cazador",
+      "vista": "frontal",
+      "original": "1dG8s09TFjySL357pESLOdHqDE9h0HA5v",
+      "catalogo": "1dG8s09TFjySL357pESLOdHqDE9h0HA5v",
+      "html": "1dG8s09TFjySL357pESLOdHqDE9h0HA5v",
+      "estado": "fijado",
+      "candidato": "1kdpVMvhjab1xYDaN7cUKAX5Jho2CHOwS",
+      "sha256": "be8330d2b4eadad27b05187be567b1e49a890bf810c4530f07d4287abc252e1e"
+    },
+    {
+      "id": "AGR-001",
+      "key": "Agripiano_Cazador",
+      "vista": "espalda",
+      "original": "1fpz58ewX7oXVo3r0v-458XThpBrY0qYH",
+      "catalogo": "1fpz58ewX7oXVo3r0v-458XThpBrY0qYH",
+      "html": "1fpz58ewX7oXVo3r0v-458XThpBrY0qYH",
+      "estado": "fijado",
+      "candidato": "1N9_jOOZe3B-R2NcxvypSaASSRQgpf7os",
+      "sha256": "cd87a61d38ea0996148fc19cb768bd6b72f3730e4da6985b0a9ed019ec143917"
+    },
+    {
+      "id": "ARI-001",
+      "key": "Arimaspo_Cazador",
+      "vista": "frontal",
+      "original": "12rjEFqMXwVxtFHCF3EKKccpByPf90734",
+      "catalogo": "12rjEFqMXwVxtFHCF3EKKccpByPf90734",
+      "html": "12rjEFqMXwVxtFHCF3EKKccpByPf90734",
+      "estado": "fijado",
+      "candidato": "1x5iYfXNQw-pz-eOW2Nd3qodG3n7JsALG",
+      "sha256": "49d82fdfc2261c8f9c458086e49c43264efbfd63c7c37206224324ed6f77db30"
+    },
+    {
+      "id": "ARI-001",
+      "key": "Arimaspo_Cazador",
+      "vista": "espalda",
+      "original": "1lp1ax2HPcGTS1fEN30FsTPu4UlaeTE49",
+      "catalogo": "1lp1ax2HPcGTS1fEN30FsTPu4UlaeTE49",
+      "html": "1lp1ax2HPcGTS1fEN30FsTPu4UlaeTE49",
+      "estado": "fijado",
+      "candidato": "14ZM-WQt2-QvMKLgj7FAJM7hE_XHLGAAk",
+      "sha256": "8eb54437aac5ee9060dc00b8e32491bf2778a79b1f0b87cfebdb9ba20728114f"
+    },
+    {
+      "id": "HAR-001",
+      "key": "Harpia_Salvaje",
+      "vista": "frontal",
+      "original": "1xLXli8AT_gJd4MKR0gIYm7nn_emWFY5X",
+      "catalogo": "1xLXli8AT_gJd4MKR0gIYm7nn_emWFY5X",
+      "html": "1xLXli8AT_gJd4MKR0gIYm7nn_emWFY5X",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "HAR-001",
+      "key": "Harpia_Salvaje",
+      "vista": "espalda",
+      "original": "1TrmAF0TU1hauSdFOyKNqIAwoj-EoPrHT",
+      "catalogo": "1TrmAF0TU1hauSdFOyKNqIAwoj-EoPrHT",
+      "html": "1TrmAF0TU1hauSdFOyKNqIAwoj-EoPrHT",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CTP-001",
+      "key": "Centipede_Salvaje",
+      "vista": "frontal",
+      "original": "19KI3OKmQ7Xhgv9m3ZycQz_vkkkgIEYQK",
+      "catalogo": "19KI3OKmQ7Xhgv9m3ZycQz_vkkkgIEYQK",
+      "html": "19KI3OKmQ7Xhgv9m3ZycQz_vkkkgIEYQK",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "CTP-001",
+      "key": "Centipede_Salvaje",
+      "vista": "espalda",
+      "original": "1uxpg5pKGxCmi8_t01rFXRjmzu579147Z",
+      "catalogo": "1uxpg5pKGxCmi8_t01rFXRjmzu579147Z",
+      "html": "1uxpg5pKGxCmi8_t01rFXRjmzu579147Z",
+      "estado": "bloqueado",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "BLE-001",
+      "key": "Blemio_Salvaje",
+      "vista": "frontal",
+      "original": "1mUvIyqfXdhu9c_jBNqCw5hqpaVgVh30o",
+      "catalogo": "1mUvIyqfXdhu9c_jBNqCw5hqpaVgVh30o",
+      "html": "1mUvIyqfXdhu9c_jBNqCw5hqpaVgVh30o",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "BLE-001",
+      "key": "Blemio_Salvaje",
+      "vista": "espalda",
+      "original": "18_bufRKAhEFlK1QQKZnozOdeETgPYh38",
+      "catalogo": "18_bufRKAhEFlK1QQKZnozOdeETgPYh38",
+      "html": "18_bufRKAhEFlK1QQKZnozOdeETgPYh38",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-001",
+      "key": "Triton_Carcino",
+      "vista": "frontal",
+      "original": "1jvXgNpI6ruboqyEOY7tBak78s00jcWdW",
+      "catalogo": "1jvXgNpI6ruboqyEOY7tBak78s00jcWdW",
+      "html": "1jvXgNpI6ruboqyEOY7tBak78s00jcWdW",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-001",
+      "key": "Triton_Carcino",
+      "vista": "espalda",
+      "original": "1NC8VKhQ0_SEnbgrRhAkviQnZzf594X_r",
+      "catalogo": "1NC8VKhQ0_SEnbgrRhAkviQnZzf594X_r",
+      "html": "1NC8VKhQ0_SEnbgrRhAkviQnZzf594X_r",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-002",
+      "key": "Tritonide_SerpienteMarina",
+      "vista": "frontal",
+      "original": "1jImHjP7z81CzGpuAQncqHRb7mil4Lq2A",
+      "catalogo": "1jImHjP7z81CzGpuAQncqHRb7mil4Lq2A",
+      "html": "1jImHjP7z81CzGpuAQncqHRb7mil4Lq2A",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-002",
+      "key": "Tritonide_SerpienteMarina",
+      "vista": "espalda",
+      "original": "1LIELx8u58iU5iJMlArd7obqFf4jbnAfU",
+      "catalogo": "1LIELx8u58iU5iJMlArd7obqFf4jbnAfU",
+      "html": "1LIELx8u58iU5iJMlArd7obqFf4jbnAfU",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-003",
+      "key": "Tritonide_Sacerdotisa",
+      "vista": "frontal",
+      "original": "1oKrafW-vRhWbpa_YsTWRx2soL_vP2zMj",
+      "catalogo": "1oKrafW-vRhWbpa_YsTWRx2soL_vP2zMj",
+      "html": "1oKrafW-vRhWbpa_YsTWRx2soL_vP2zMj",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-003",
+      "key": "Tritonide_Sacerdotisa",
+      "vista": "espalda",
+      "original": "1wauX-zRgW65upZClH4Yhp2CfRUU2OJ4r",
+      "catalogo": "1wauX-zRgW65upZClH4Yhp2CfRUU2OJ4r",
+      "html": "1wauX-zRgW65upZClH4Yhp2CfRUU2OJ4r",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-004",
+      "key": "Triton_Heraldo",
+      "vista": "frontal",
+      "original": "1YuTOBcA4RGUEg9CLVU2U1VcE16G8iUu8",
+      "catalogo": "1YuTOBcA4RGUEg9CLVU2U1VcE16G8iUu8",
+      "html": "1YuTOBcA4RGUEg9CLVU2U1VcE16G8iUu8",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-004",
+      "key": "Triton_Heraldo",
+      "vista": "espalda",
+      "original": "1GPRf0NIwWuMBEKeikQ9iVMjPG7JOqkys",
+      "catalogo": "1GPRf0NIwWuMBEKeikQ9iVMjPG7JOqkys",
+      "html": "1GPRf0NIwWuMBEKeikQ9iVMjPG7JOqkys",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-005",
+      "key": "Triton_Heroico",
+      "vista": "frontal",
+      "original": "1HWCkOvT1Yb01vIw6vRMpP3YSzLCfqb2S",
+      "catalogo": "1HWCkOvT1Yb01vIw6vRMpP3YSzLCfqb2S",
+      "html": "1HWCkOvT1Yb01vIw6vRMpP3YSzLCfqb2S",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-005",
+      "key": "Triton_Heroico",
+      "vista": "espalda",
+      "original": "1_kgcVacvfXGeIPQ_eVIvJXH-_eAt1LZ_",
+      "catalogo": "1_kgcVacvfXGeIPQ_eVIvJXH-_eAt1LZ_",
+      "html": "1_kgcVacvfXGeIPQ_eVIvJXH-_eAt1LZ_",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-006",
+      "key": "Tritonide_Octopodo_Hechicera",
+      "vista": "frontal",
+      "original": "1zLhOtF-l5ZF7BluDPYI4OsYdOAfDiu8M",
+      "catalogo": "1zLhOtF-l5ZF7BluDPYI4OsYdOAfDiu8M",
+      "html": "1zLhOtF-l5ZF7BluDPYI4OsYdOAfDiu8M",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-006",
+      "key": "Tritonide_Octopodo_Hechicera",
+      "vista": "espalda",
+      "original": "1oWs4_vXqigqTXH8dV9a4P9gJtCSwFcan",
+      "catalogo": "1oWs4_vXqigqTXH8dV9a4P9gJtCSwFcan",
+      "html": "1oWs4_vXqigqTXH8dV9a4P9gJtCSwFcan",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-007",
+      "key": "Triton_Octopodo",
+      "vista": "frontal",
+      "original": "1LEBCVWOodWDXx5s2KKES3boNCuThiDQH",
+      "catalogo": "1LEBCVWOodWDXx5s2KKES3boNCuThiDQH",
+      "html": "1LEBCVWOodWDXx5s2KKES3boNCuThiDQH",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-007",
+      "key": "Triton_Octopodo",
+      "vista": "espalda",
+      "original": "1jWZfacAj7BPOmhZmH4DEnSHcEKGuluxX",
+      "catalogo": "1jWZfacAj7BPOmhZmH4DEnSHcEKGuluxX",
+      "html": "1jWZfacAj7BPOmhZmH4DEnSHcEKGuluxX",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-008",
+      "key": "Triton_Ictiocentauro",
+      "vista": "frontal",
+      "original": "1riRWjY8G9qmz_F4wFfLNkfm-o9Htt6Ss",
+      "catalogo": "1riRWjY8G9qmz_F4wFfLNkfm-o9Htt6Ss",
+      "html": "1riRWjY8G9qmz_F4wFfLNkfm-o9Htt6Ss",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-008",
+      "key": "Triton_Ictiocentauro",
+      "vista": "espalda",
+      "original": "1N3YTHc0nYyoYao7shKAijiZCHYLoor3v",
+      "catalogo": "1N3YTHc0nYyoYao7shKAijiZCHYLoor3v",
+      "html": "1N3YTHc0nYyoYao7shKAijiZCHYLoor3v",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-009",
+      "key": "Triton_Tridente",
+      "vista": "frontal",
+      "original": "1i59C8TSrhJEdUQl4q7vBSvu4sfSH5GFz",
+      "catalogo": "1i59C8TSrhJEdUQl4q7vBSvu4sfSH5GFz",
+      "html": "1i59C8TSrhJEdUQl4q7vBSvu4sfSH5GFz",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-009",
+      "key": "Triton_Tridente",
+      "vista": "espalda",
+      "original": "1bbT35icaEvLZoZF3ncoNwUBudlbvgyEN",
+      "catalogo": "1bbT35icaEvLZoZF3ncoNwUBudlbvgyEN",
+      "html": "1bbT35icaEvLZoZF3ncoNwUBudlbvgyEN",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-010",
+      "key": "Tritonide_Salvaje",
+      "vista": "frontal",
+      "original": "1bsN6ydjMoNPYFZigOkeEUoTboz-Dqn7E",
+      "catalogo": "1bsN6ydjMoNPYFZigOkeEUoTboz-Dqn7E",
+      "html": "1bsN6ydjMoNPYFZigOkeEUoTboz-Dqn7E",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    },
+    {
+      "id": "TRI-010",
+      "key": "Tritonide_Salvaje",
+      "vista": "espalda",
+      "original": "1q9PtqaKTRwb_NFEEuKbLedfoSqBhul3y",
+      "catalogo": "1q9PtqaKTRwb_NFEEuKbLedfoSqBhul3y",
+      "html": "1q9PtqaKTRwb_NFEEuKbLedfoSqBhul3y",
+      "estado": "pendiente",
+      "candidato": null,
+      "sha256": null
+    }
+  ],
+  "counts": {
+    "actual": 78,
+    "candidato": 83,
+    "adicionalApto": 1,
+    "bloqueoHistorico": 1
+  },
+  "activado": false
+}
