@@ -36,8 +36,27 @@ report.push({name:'recovery-page-errors',passed:errors.length===0,errors});
 }finally{await page.close();}
 }
 
+
+async function combat(browser,report){
+for(const mode of ['mercy','finish','escape','death']){
+const page=await browser.newPage({viewport:{width:390,height:844}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+try{
+await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});
+await page.waitForFunction(()=>!document.querySelector('#roll').disabled);
+await page.evaluate(()=>{localStorage.setItem('mythos.activeAdventure.v1',JSON.stringify({id:'HUM-004',location:'Tierra',alive:true,combatHistory:{victories:7,mercy:2,finish:3,escapes:4,rejected:1}}))});
+await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});
+await page.evaluate(mode=>{const s=shiaState(),i=races.flatMap(r=>r.items).find(i=>i.id==='HUM-001');s.perception.encounter={id:i.id,origin:'forzado',conduct:{phase:'combatPending',initiator:mode==='death'?'npc':'player',temperament:'Normal',emotion:'Normal'},battle:{round:1,enemyVigor:mode==='mercy'||mode==='finish'?.01:i.attributes[2],enemyMax:i.attributes[2],injuries:[],log:''}};if(mode==='death')s.vigorActual=.01;localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));Math.random=()=>0;renderPerception(s)},mode);
+await page.getByRole('button',{name:mode==='escape'?'Huir':mode==='death'?'Defender':'Iniciar intercambio',exact:true}).click();
+if(mode==='mercy'||mode==='finish')await page.getByRole('button',{name:mode==='mercy'?'Dejar ir':'Rematar',exact:true}).click();
+if(mode!=='death')await page.getByRole('button',{name:'Continuar',exact:true}).click();
+const state=await page.evaluate(()=>JSON.parse(localStorage.getItem('mythos.activeAdventure.v1')));
+assert.equal(state.alive,mode!=='death');assert.equal(state.combatHistory.victories,mode==='mercy'||mode==='finish'?8:7);assert.equal(state.combatHistory.mercy,mode==='mercy'?3:2);assert.equal(state.combatHistory.finish,mode==='finish'?4:3);assert.equal(state.combatHistory.escapes,mode==='escape'?5:4);
+await page.reload({waitUntil:'domcontentloaded'});await page.locator(mode==='death'?'#deathScreen':'#adventureScreen').waitFor({state:'visible'});const after=await page.evaluate(()=>JSON.parse(localStorage.getItem('mythos.activeAdventure.v1')));assert.deepEqual(after.combatHistory,state.combatHistory);assert.equal(after.alive,state.alive);assert.deepEqual(errors,[]);await page.screenshot({path:'rm-browser-evidence/combat-'+mode+'.png'});report.push({name:'combat-'+mode,passed:true});
+}catch(e){report.push({name:'combat-'+mode,passed:false,error:String(e),errors});await page.screenshot({path:'rm-browser-evidence/combat-'+mode+'-failure.png'}).catch(()=>{});}finally{await page.close();}
+}}
+
 (async()=>{const browser=await chromium.launch({headless:true});const report=[];try{
 for(const [name,viewport] of [['desktop',{width:1440,height:900}],['mobile',{width:390,height:844}]]){
 const page=await browser.newPage({viewport,isMobile:name==='mobile',hasTouch:name==='mobile'});const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try{await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});await page.locator('#roll').waitFor({state:'visible'});await page.waitForFunction(()=>!document.querySelector('#roll').disabled);await page.locator('#roll').click();await page.waitForFunction(()=>!document.querySelector('#startAdventure').disabled&&!document.querySelector('#startAdventure').hidden);const selected=await page.evaluate(()=>({id:selected.id,eligible:selected.reencarnacionInicial}));assert.equal(selected.eligible,true);assert.ok(catalog.flatMap(r=>r.items).some(i=>i.id===selected.id&&i.reencarnacionInicial));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.screenshot({path:'rm-browser-evidence/'+name+'-roll.png',fullPage:true});assert.deepEqual(errors,[]);report.push({name,selected,passed:true});}catch(e){report.push({name,passed:false,error:String(e),errors});await page.screenshot({path:'rm-browser-evidence/'+name+'-failure.png',fullPage:true}).catch(()=>{});}finally{await page.close();}
-}await recovery(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}if(report.length!==82||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
+}await recovery(browser,report);await combat(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}if(report.length!==86||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
