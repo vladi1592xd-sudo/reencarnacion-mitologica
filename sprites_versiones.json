@@ -11326,9 +11326,10 @@
       "existe": 104,
       "nombre": 104,
       "tamano": 104,
-      "carpeta": 0,
+      "carpeta": null,
       "png": 104,
-      "hashRegistrado": 104
+      "hashRegistrado": 104,
+      "carpetaPorListado": 104
     },
     "archivosCarpeta": 104,
     "extras": [],
@@ -11340,9 +11341,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-050",
@@ -11351,9 +11353,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-051",
@@ -11362,9 +11365,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-051",
@@ -11373,9 +11377,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-052",
@@ -11384,9 +11389,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-052",
@@ -11395,9 +11401,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-053",
@@ -11406,9 +11413,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-053",
@@ -11417,9 +11425,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-054",
@@ -11428,9 +11437,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-054",
@@ -11439,9 +11449,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-055",
@@ -11450,9 +11461,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-055",
@@ -11461,9 +11473,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-056",
@@ -11472,9 +11485,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-056",
@@ -11483,9 +11497,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-057",
@@ -11494,9 +11509,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-057",
@@ -11505,9 +11521,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-058",
@@ -11516,9 +11533,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-058",
@@ -11527,9 +11545,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-059",
@@ -11538,9 +11557,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-059",
@@ -11549,9 +11569,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-060",
@@ -11560,9 +11581,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-060",
@@ -11571,9 +11593,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-061",
@@ -11582,9 +11605,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-061",
@@ -11593,9 +11617,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-062",
@@ -11604,9 +11629,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-062",
@@ -11615,9 +11641,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-063",
@@ -11626,9 +11653,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-063",
@@ -11637,9 +11665,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-064",
@@ -11648,9 +11677,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-064",
@@ -11659,9 +11689,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-065",
@@ -11670,9 +11701,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-065",
@@ -11681,9 +11713,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-066",
@@ -11692,9 +11725,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-066",
@@ -11703,9 +11737,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-067",
@@ -11714,9 +11749,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-067",
@@ -11725,9 +11761,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-068",
@@ -11736,9 +11773,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-068",
@@ -11747,9 +11785,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-069",
@@ -11758,9 +11797,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-069",
@@ -11769,9 +11809,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-070",
@@ -11780,9 +11821,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-070",
@@ -11791,9 +11833,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-071",
@@ -11802,9 +11845,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-071",
@@ -11813,9 +11857,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-072",
@@ -11824,9 +11869,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-072",
@@ -11835,9 +11881,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-073",
@@ -11846,9 +11893,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-073",
@@ -11857,9 +11905,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-074",
@@ -11868,9 +11917,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-074",
@@ -11879,9 +11929,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-075",
@@ -11890,9 +11941,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-075",
@@ -11901,9 +11953,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-076",
@@ -11912,9 +11965,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-076",
@@ -11923,9 +11977,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-077",
@@ -11934,9 +11989,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-077",
@@ -11945,9 +12001,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-078",
@@ -11956,9 +12013,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-078",
@@ -11967,9 +12025,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-079",
@@ -11978,9 +12037,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-079",
@@ -11989,9 +12049,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-080",
@@ -12000,9 +12061,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-080",
@@ -12011,9 +12073,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-081",
@@ -12022,9 +12085,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-081",
@@ -12033,9 +12097,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-082",
@@ -12044,9 +12109,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-082",
@@ -12055,9 +12121,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-083",
@@ -12066,9 +12133,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-083",
@@ -12077,9 +12145,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-084",
@@ -12088,9 +12157,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-084",
@@ -12099,9 +12169,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-085",
@@ -12110,9 +12181,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-085",
@@ -12121,9 +12193,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-086",
@@ -12132,9 +12205,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-086",
@@ -12143,9 +12217,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-087",
@@ -12154,9 +12229,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-087",
@@ -12165,9 +12241,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-088",
@@ -12176,9 +12253,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-088",
@@ -12187,9 +12265,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-089",
@@ -12198,9 +12277,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-089",
@@ -12209,9 +12289,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-090",
@@ -12220,9 +12301,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HUM-090",
@@ -12231,9 +12313,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "NIN-055",
@@ -12242,9 +12325,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "NIN-055",
@@ -12253,9 +12337,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "NIN-056",
@@ -12264,9 +12349,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "NIN-056",
@@ -12275,9 +12361,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "GIG-004",
@@ -12286,9 +12373,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "GIG-004",
@@ -12297,9 +12385,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "GIG-005",
@@ -12308,9 +12397,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "GIG-005",
@@ -12319,9 +12409,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "GIG-006",
@@ -12330,9 +12421,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "GIG-006",
@@ -12341,9 +12433,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "TET-001",
@@ -12352,9 +12445,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "TET-001",
@@ -12363,9 +12457,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "CIN-001",
@@ -12374,9 +12469,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "CIN-001",
@@ -12385,9 +12481,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "AGR-001",
@@ -12396,9 +12493,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "AGR-001",
@@ -12407,9 +12505,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "ARI-001",
@@ -12418,9 +12517,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "ARI-001",
@@ -12429,9 +12529,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HAR-001",
@@ -12440,9 +12541,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "HAR-001",
@@ -12451,9 +12553,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "CTP-001",
@@ -12462,9 +12565,10 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       },
       {
         "id": "CTP-001",
@@ -12473,12 +12577,63 @@
         "existe": true,
         "nombre": true,
         "tamano": true,
-        "carpeta": false,
+        "carpeta": null,
         "png": true,
-        "hashRegistrado": true
+        "hashRegistrado": true,
+        "carpetaPorListado": true
       }
     ],
-    "metodo": "Listado actual completo de carpeta Drive y contraste con hashes históricos registrados; listado no proporciona checksum actual; sin descarga ni recálculo de bytes.",
-    "resultado": "observaciones"
+    "metodo": "Listado actual completo de carpeta Drive y contraste con hashes históricos registrados; listado no proporciona checksum actual; sin descarga ni recálculo de bytes. Campo parent_ids ausente en los 104 elementos del listado; pertenencia por listado directo, no discrepancia. Muestra de ocho metadatos individuales.",
+    "resultado": "conciliado_con_limitacion_checksum_actual",
+    "muestraMetadatos": [
+      {
+        "id": "HUM-050",
+        "vista": "frontal",
+        "hashActual": true,
+        "padre": true
+      },
+      {
+        "id": "HUM-050",
+        "vista": "espalda",
+        "hashActual": true,
+        "padre": true
+      },
+      {
+        "id": "HUM-051",
+        "vista": "frontal",
+        "hashActual": true,
+        "padre": true
+      },
+      {
+        "id": "HUM-051",
+        "vista": "espalda",
+        "hashActual": true,
+        "padre": true
+      },
+      {
+        "id": "HUM-052",
+        "vista": "frontal",
+        "hashActual": true,
+        "padre": true
+      },
+      {
+        "id": "HUM-052",
+        "vista": "espalda",
+        "hashActual": true,
+        "padre": true
+      },
+      {
+        "id": "HUM-053",
+        "vista": "frontal",
+        "hashActual": true,
+        "padre": true
+      },
+      {
+        "id": "HUM-053",
+        "vista": "espalda",
+        "hashActual": true,
+        "padre": true
+      }
+    ]
   }
 }
