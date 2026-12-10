@@ -33,3 +33,5 @@ jobs:
           JS
       - name: Validate conversion registry and sprite mapping
         run: node --test tests/ri08-conversiones.test.mjs
+      - name: Validate reincarnation selection
+        run: node --test tests/ri10-reencarnaciones.test.mjs
