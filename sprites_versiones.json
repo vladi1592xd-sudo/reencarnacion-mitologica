@@ -6496,28 +6496,60 @@
           "revisionId": "0B10raAaVF5NHeElnc01Ec1RGTEZjSUVreStKc3VNRnlwT3prPQ",
           "sha256": "e075e97540c1a07c7f69d4726c35f8ed0fd83bc27fc9527311c46aa0c6d04767",
           "version": null,
-          "estado": "revision_identificada",
+          "estado": "png_verificado_pendiente_fijacion",
           "actualizacionManualDetectada": true,
           "copiaInmutable": null,
           "fechaRevision": "2026-12-09T19:56:12.767Z",
           "bytes": "662439",
           "revisionesDetectadas": 2,
           "origenSha256": "metadatos_google_drive",
-          "sha256VerificadoLocalmente": false
+          "sha256VerificadoLocalmente": true,
+          "verificacion": {
+            "ancho": 890,
+            "alto": 886,
+            "modo": "RGBA",
+            "pixelesTransparentes": 504889,
+            "pixelesOpacos": 2,
+            "bbox": [
+              15,
+              9,
+              885,
+              876
+            ],
+            "cuerpoCompleto": true,
+            "sha256Descargado": "e075e97540c1a07c7f69d4726c35f8ed0fd83bc27fc9527311c46aa0c6d04767",
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha. Identidad y vista verificadas visualmente."
+          }
         },
         "espalda": {
           "driveId": "1uxpg5pKGxCmi8_t01rFXRjmzu579147Z",
           "revisionId": "0B10raAaVF5NHREFoWUhKblN3ZWZwVWIzbHlCSUNrREhpZnkwPQ",
           "sha256": "6bc7d7a744a5f4e55847ae1048410a85a9cabbfff65fe9c067f97727df81f510",
           "version": null,
-          "estado": "revision_identificada",
+          "estado": "png_verificado_pendiente_fijacion",
           "actualizacionManualDetectada": true,
           "copiaInmutable": null,
           "fechaRevision": "2026-12-09T19:55:30.617Z",
           "bytes": "641616",
           "revisionesDetectadas": 2,
           "origenSha256": "metadatos_google_drive",
-          "sha256VerificadoLocalmente": false
+          "sha256VerificadoLocalmente": true,
+          "verificacion": {
+            "ancho": 896,
+            "alto": 886,
+            "modo": "RGBA",
+            "pixelesTransparentes": 517655,
+            "pixelesOpacos": 8,
+            "bbox": [
+              0,
+              8,
+              878,
+              886
+            ],
+            "cuerpoCompleto": true,
+            "sha256Descargado": "6bc7d7a744a5f4e55847ae1048410a85a9cabbfff65fe9c067f97727df81f510",
+            "observacion": "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza bordes izquierdo e inferior. Identidad y vista verificadas visualmente."
+          }
         }
       }
     },
