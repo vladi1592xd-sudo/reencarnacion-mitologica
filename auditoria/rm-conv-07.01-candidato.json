@@ -28,5 +28,38 @@
     "no se ha revalidado publicación ni las 292 rutas individualmente",
     "respaldo anterior al cierre"
   ],
-  "decision": "candidato condicionado; no desplegar; revisar política fallback y autorización"
+  "decision": "candidato condicionado; no desplegar; revisar política fallback y autorización",
+  "auditoriaRMCONV070202": {
+    "fecha": "2026-12-10",
+    "fuenteRMVG": "8350e1972d94a29dec95d4cddc9bca3a9c82fb31",
+    "comparaciones": {
+      "main": [
+        33,
+        0
+      ],
+      "rmvg": [
+        33,
+        101
+      ],
+      "arbol": [
+        23,
+        0
+      ]
+    },
+    "referenciasContrastadas": 84,
+    "fijacionesCoincidentes": 78,
+    "candidatosSinAprobacion": [
+      "HUM-059/frontal",
+      "HUM-062/frontal",
+      "HUM-062/espalda",
+      "HUM-085/frontal",
+      "HUM-085/espalda",
+      "HUM-090/frontal"
+    ],
+    "criterio": "Coincidencia de ID y SHA documental no equivale a aprobación visual. No promover candidatos sin revisión explícita.",
+    "evidenciaVisualNueva": false,
+    "regresionNueva": false,
+    "publicacion": false,
+    "estado": "parcial; no modificar referencias ni publicar"
+  }
 }
