@@ -1,0 +1,38 @@
+{
+  "fase": "08.06",
+  "base": "c479f0088fe9acba5d4ba06e9354990da96ca86c",
+  "estado": "validado con observaciones",
+  "tests": {
+    "restore": {
+      "alive": 225,
+      "dead": 225,
+      "invalid": 4,
+      "empty": 1,
+      "fail": 0,
+      "removedEligibility": 79
+    },
+    "encounters": {
+      "cases": 144,
+      "fail": 0,
+      "characters": 203
+    },
+    "combat": {
+      "pairs": 41209,
+      "fail": 0
+    },
+    "history": {
+      "cases": 4,
+      "fail": 0
+    }
+  },
+  "total": 41812,
+  "limitations": [
+    "restoreAdventure con almacenamiento y UI simulados",
+    "encounterEnv sustituido por ambiente controlado",
+    "battleHit y battleReach aislados, no ciclo completo battleTurn ni supervivencia dinámica",
+    "finishBattle con dependencias simuladas",
+    "persistencia real y navegador pendientes"
+  ],
+  "next": "08.07: incluir ciclo completo y recarga real",
+  "publication": false
+}
