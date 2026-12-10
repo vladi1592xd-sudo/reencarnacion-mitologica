@@ -439,5 +439,27 @@
     ],
     "chromiumAmpliado": false,
     "publicacion": false
+  },
+  "auditoriaRMCONV070209": {
+    "candidatos": 7,
+    "hashMetadatosCoincidente": 7,
+    "lecturaPublica": 7,
+    "aprobacionFuente": false,
+    "formalizacion": "propuesta pendiente de revisión explícita; no promover",
+    "sustitucionHUM055": {
+      "anterior": "1GXAdoaVtB9fukc_FIE91JdrPmZ0dhejp",
+      "propuesta": "1aFjSOSUdZrSB3VrakpTKAD0BBj3wMGFO",
+      "aplicada": false
+    },
+    "hallazgo": "show reintenta descarga directa; loadSprite usa miniatura",
+    "pruebas": "tests/rm-conv-origin.cjs",
+    "runs": [
+      {
+        "id": 48653081057,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "publicacion": false
   }
 }
