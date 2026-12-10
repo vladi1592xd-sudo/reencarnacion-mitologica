@@ -314,5 +314,21 @@
     "observacion": "HUM frontal limitado por ancho en contenedor estrecho; no certifica talla relativa ni estabilidad de escala entre vistas",
     "integracion": false,
     "publicar": false
+  },
+  "objetivoVisual": {
+    "aprobadoPorUsuario": true,
+    "referencia": "fila inferior de comparacion aportada por usuario",
+    "factoresProporcionales": {
+      "HUM-094": [
+        0.821,
+        0.5
+      ],
+      "AMA-004": [
+        0.663,
+        0.724
+      ]
+    },
+    "criterio": "conservar relaciones visuales de referencia; aplicar un multiplicador comun por personaje y contenedor a ambas vistas; pies alineados; no certificar talla real",
+    "estado": "pendiente_integracion_y_regresion"
   }
 }
