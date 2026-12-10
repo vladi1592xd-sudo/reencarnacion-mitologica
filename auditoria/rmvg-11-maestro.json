@@ -161,5 +161,43 @@
     "observacion": "Siluetas completas y pies alineados. Anclajes anatómicos aún provisionales: cabello alto de AMA-004 puede sesgar talla. No certificar talla anatómica ni integrar globalmente sin revisión de originales.",
     "aprobacionVisualEncuadre": true,
     "aprobacionAnatomica": false
+  },
+  "revisionAnatomica": {
+    "estado": "estimaciones_revisadas_no_certificadas",
+    "originalesRecuperados": 4,
+    "sha256Coincidentes": 4,
+    "criterio": "Cráneo estimado sin coleta, apoyo inferior de calzado; postura flexionada impide inferir talla de pie.",
+    "anclajes": [
+      {
+        "id": "HUM-094",
+        "vista": "frontal",
+        "cabezaY": 15,
+        "piesY": 418,
+        "altura": 403
+      },
+      {
+        "id": "HUM-094",
+        "vista": "espalda",
+        "cabezaY": 35,
+        "piesY": 678,
+        "altura": 643
+      },
+      {
+        "id": "AMA-004",
+        "vista": "frontal",
+        "cabezaY": 61,
+        "piesY": 494,
+        "altura": 433
+      },
+      {
+        "id": "AMA-004",
+        "vista": "espalda",
+        "cabezaY": 62,
+        "piesY": 495,
+        "altura": 433
+      }
+    ],
+    "incertidumbre": "Cráneo oculto por cabello; alturas proyectadas no equivalen a talla real. No fijar factores entre personajes sin referencia de talla y postura.",
+    "integracion": false
   }
 }
