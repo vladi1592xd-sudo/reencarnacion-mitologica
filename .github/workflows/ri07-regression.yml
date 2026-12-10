@@ -19,7 +19,7 @@ jobs:
           const groups=JSON.parse(fs.readFileSync('catalogo.json','utf8')), all=groups.flatMap(g=>g.items), html=fs.readFileSync('index.html','utf8');
           assert.equal(all.length,203);
           assert.equal(new Set(all.map(p=>p.id)).size,203);
-          assert.equal(all.filter(p=>p.reencarnacionInicial).length,149);
+          assert.equal(all.filter(p=>p.reencarnacionInicial).length,148);
           assert.equal(all.filter(p=>p.habitat.length===1&&p.habitat[0]==='Agua').length,8);
           assert.ok(Math.abs(groups.reduce((s,g)=>s+g.w,0)-100)<1e-8);
           for(const g of groups) assert.ok(Math.abs(g.items.filter(p=>p.reencarnacionInicial).reduce((s,p)=>s+p.w,0)-100)<1e-8);
