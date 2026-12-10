@@ -72,5 +72,84 @@
       "activar": false
     }
   ],
-  "integradosNuevos": 0
+  "integradosNuevos": 0,
+  "verificacionConsumidor": {
+    "catalogoSha": "83bbf55bd585f023bfb3c046dc1026f2ec815dd2",
+    "htmlSha": "e68d087a6eacba5afb6d0d0278b6aa0da059e4c4",
+    "totalPersonajes": 203,
+    "totalReferencias": 406,
+    "filas": [
+      {
+        "id": "HUM-055",
+        "vista": "frontal",
+        "key": "Humano_Domador:frontal",
+        "estadoActual": "bloqueado",
+        "referenciaActual": "1fQkUg19NnYOx7tV5t6MHOxA6ACewzZvs",
+        "candidato": "1aFjSOSUdZrSB3VrakpTKAD0BBj3wMGFO",
+        "coincide": false,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-059",
+        "vista": "frontal",
+        "key": "Humana_Oraculo_Hecate:frontal",
+        "estadoActual": "fijado",
+        "referenciaActual": "17qaPW2tmj6IC3Z-0Ja0JZIhUZLRXbMVh",
+        "candidato": "17qaPW2tmj6IC3Z-0Ja0JZIhUZLRXbMVh",
+        "coincide": true,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-062",
+        "vista": "frontal",
+        "key": "Humana_Hechicera_Perro:frontal",
+        "estadoActual": "fijado",
+        "referenciaActual": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v",
+        "candidato": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v",
+        "coincide": true,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-062",
+        "vista": "espalda",
+        "key": "Humana_Hechicera_Perro:espalda",
+        "estadoActual": "fijado",
+        "referenciaActual": "1-srPh1oE-tw3KxTwZB2Y8Wt3NVMQphcD",
+        "candidato": "1-srPh1oE-tw3KxTwZB2Y8Wt3NVMQphcD",
+        "coincide": true,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-085",
+        "vista": "frontal",
+        "key": "Humana_Semidios_Hechicera_Perro:frontal",
+        "estadoActual": "fijado",
+        "referenciaActual": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD",
+        "candidato": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD",
+        "coincide": true,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-085",
+        "vista": "espalda",
+        "key": "Humana_Semidios_Hechicera_Perro:espalda",
+        "estadoActual": "fijado",
+        "referenciaActual": "117fPvmFPySMKARcfMGam5RhFbHnda7hj",
+        "candidato": "117fPvmFPySMKARcfMGam5RhFbHnda7hj",
+        "coincide": true,
+        "aprobacion": false
+      },
+      {
+        "id": "HUM-090",
+        "vista": "frontal",
+        "key": "Humana_Semidios:frontal",
+        "estadoActual": "fijado",
+        "referenciaActual": "1emBQgINcWBSE2sHosIVo9sROSyeFGi85",
+        "candidato": "1emBQgINcWBSE2sHosIVo9sROSyeFGi85",
+        "coincide": true,
+        "aprobacion": false
+      }
+    ],
+    "aplicacion": false
+  }
 }
