@@ -2030,21 +2030,27 @@
       "sprites": {
         "frontal": {
           "driveId": "1iFarHcMSioC9mJ-o_F8wQ41ssf0v8FRG",
-          "revisionId": null,
+          "revisionId": "0B10raAaVF5NHQ3M5bUErc2k3MmxtWXlXWHE0NWhWeWhqTytjPQ",
           "sha256": null,
           "version": null,
-          "estado": "pendiente_verificacion",
+          "estado": "revision_identificada",
           "actualizacionManualDetectada": true,
-          "copiaInmutable": null
+          "copiaInmutable": null,
+          "fechaRevision": "2026-12-09T21:47:40.535Z",
+          "bytes": "3518718",
+          "revisionesDetectadas": 2
         },
         "espalda": {
           "driveId": "1u8f9nuyFVT0kk7R5y-3c3WPqR9tBZXQi",
-          "revisionId": null,
+          "revisionId": "0B10raAaVF5NHd21Gb1lRWGYwOS83aTZ5YWU1VkdlRHhUcUR3PQ",
           "sha256": null,
           "version": null,
-          "estado": "pendiente_verificacion",
+          "estado": "revision_identificada",
           "actualizacionManualDetectada": true,
-          "copiaInmutable": null
+          "copiaInmutable": null,
+          "fechaRevision": "2026-12-09T21:47:55.140Z",
+          "bytes": "3519729",
+          "revisionesDetectadas": 2
         }
       }
     },
@@ -2054,21 +2060,27 @@
       "sprites": {
         "frontal": {
           "driveId": "1SttIgIOB51dqvuyhqwPD1NJfSHt__vHE",
-          "revisionId": null,
+          "revisionId": "0B10raAaVF5NHYnVUMk90S3dubU5pQkZMRWFSWEVubzZBbEs0PQ",
           "sha256": null,
           "version": null,
-          "estado": "pendiente_verificacion",
+          "estado": "revision_identificada",
           "actualizacionManualDetectada": true,
-          "copiaInmutable": null
+          "copiaInmutable": null,
+          "fechaRevision": "2026-12-09T21:46:57.070Z",
+          "bytes": "3519497",
+          "revisionesDetectadas": 2
         },
         "espalda": {
           "driveId": "1k4Ias8lCFKD38KlAJNlPBHRqjUuUZBHL",
-          "revisionId": null,
+          "revisionId": "0B10raAaVF5NHZ25MbS9Dc25lN0xGL1BLTTRMeUdzcDBZNnNNPQ",
           "sha256": null,
           "version": null,
-          "estado": "pendiente_verificacion",
+          "estado": "revision_identificada",
           "actualizacionManualDetectada": true,
-          "copiaInmutable": null
+          "copiaInmutable": null,
+          "fechaRevision": "2026-12-09T21:47:17.340Z",
+          "bytes": "3258779",
+          "revisionesDetectadas": 2
         }
       }
     },
@@ -2078,21 +2090,27 @@
       "sprites": {
         "frontal": {
           "driveId": "1Wiyi-mzUEubDtvgcb5WcaM4Nk-HhM6_O",
-          "revisionId": null,
+          "revisionId": "0B10raAaVF5NHWVpLZ3htb3BBS2NibFVmMEdvaFoxL0pFS1dFPQ",
           "sha256": null,
           "version": null,
-          "estado": "pendiente_verificacion",
+          "estado": "revision_identificada",
           "actualizacionManualDetectada": true,
-          "copiaInmutable": null
+          "copiaInmutable": null,
+          "fechaRevision": "2026-12-09T23:22:32.394Z",
+          "bytes": "1095944",
+          "revisionesDetectadas": 2
         },
         "espalda": {
           "driveId": "1goLpDKfvGzEZUbNBJW-M57whpSbrOTFt",
-          "revisionId": null,
+          "revisionId": "0B10raAaVF5NHUm4wQ3MrSVdkUC84UzZMcW05aHZYK1J0cG9vPQ",
           "sha256": null,
           "version": null,
-          "estado": "pendiente_verificacion",
+          "estado": "revision_identificada",
           "actualizacionManualDetectada": true,
-          "copiaInmutable": null
+          "copiaInmutable": null,
+          "fechaRevision": "2026-12-09T23:22:46.101Z",
+          "bytes": "1076344",
+          "revisionesDetectadas": 2
         }
       }
     },
@@ -2102,21 +2120,27 @@
       "sprites": {
         "frontal": {
           "driveId": "1yMdHcGlwKpAPk9wgBQhMvY3FgXcXczSp",
-          "revisionId": null,
+          "revisionId": "0B10raAaVF5NHWXhGNVNGVm5DR290Zmh6VVZTa2I2UUhsMGZVPQ",
           "sha256": null,
           "version": null,
-          "estado": "pendiente_verificacion",
+          "estado": "revision_identificada",
           "actualizacionManualDetectada": true,
-          "copiaInmutable": null
+          "copiaInmutable": null,
+          "fechaRevision": "2026-12-09T20:15:45.056Z",
+          "bytes": "5323749",
+          "revisionesDetectadas": 2
         },
         "espalda": {
           "driveId": "127XnYs9x7X_i2yy9HaJ_7tekVE4xqdHH",
-          "revisionId": null,
+          "revisionId": "0B10raAaVF5NHNTFqNHY1UW95WFFvQTZSd1g1QXdPR2hxSVRVPQ",
           "sha256": null,
           "version": null,
-          "estado": "pendiente_verificacion",
+          "estado": "revision_identificada",
           "actualizacionManualDetectada": true,
-          "copiaInmutable": null
+          "copiaInmutable": null,
+          "fechaRevision": "2026-12-09T20:15:29.005Z",
+          "bytes": "3685817",
+          "revisionesDetectadas": 2
         }
       }
     },
