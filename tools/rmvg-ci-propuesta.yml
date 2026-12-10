@@ -12,3 +12,4 @@ jobs:
         with:
           node-version: '22'
       - run: node tools/pruebas-rmvg.cjs
+      - run: node tools/pruebas-consumidor-rmvg.cjs
