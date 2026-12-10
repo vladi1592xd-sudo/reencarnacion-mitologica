@@ -99,8 +99,45 @@ for(const [cls,name] of [['.combatEnemy img','sprite-combat-front'],['.combatPla
 }finally{await page.close()}
 }
 
+
+async function naturalAdventures(browser,report){
+for(let run=0;run<12;run++){
+ const name='natural-'+String(run+1).padStart(2,'0'),page=await browser.newPage({viewport:run%2?{width:390,height:844}:{width:1440,height:900}}),errors=[],trace=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ try{
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>!document.querySelector('#roll').disabled);
+ await page.locator('#roll').click();await page.locator('#startAdventure').click();
+ await page.locator('#adventureScreen').waitFor({state:'visible'});
+ const read=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('mythos.activeAdventure.v1')));
+ const initial=await read(),item=catalog.flatMap(r=>r.items).find(i=>i.id===initial.id);
+ assert.equal(item.reencarnacionInicial,true);
+ let moves=0,rests=0,transitions=0,encounters=0,stop='budget';
+ for(let step=0;step<80;step++){
+ const before=await read();if(!before.alive){stop='death';break;}
+ if(before.perception?.encounter){encounters++;stop='encounter';break;}
+ const rest=page.locator('[data-action="Descansar"]');
+ if(before.vigorActual<before.vigorMax*.55&&await rest.isVisible()&&await rest.isEnabled()){await rest.click();rests++;}
+ else{
+ const explore=page.locator('[data-action="Explorar"]');if(await explore.isVisible())await explore.click();
+ const dirs=page.locator('#compactDirections [data-dir]:enabled');
+ const n=await dirs.count();if(!n){stop='no-enabled-direction';break;}
+ await dirs.nth((run+Math.floor(step/12))%n).click();moves++;
+ }
+ const after=await read();assert.ok(item.habitat.includes(after.location));assert.ok(after.vigorActual>=0&&after.vigorActual<=after.vigorMax);assert.ok(after.world.minutes>=before.world.minutes);assert.ok(after.nav.distanciaTotal>=before.nav.distanciaTotal);
+ if(after.location!==before.location)transitions++;
+ trace.push({step,location:after.location,position:after.nav.posicion,km:after.nav.distanciaTotal,vigor:after.vigorActual,minute:after.world.minutes,alive:after.alive});
+ if(step%20===19&&after.alive&&!after.perception?.encounter){await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});const restored=await read();for(const k of ['id','location','alive','nav','vigorActual','world'])assert.deepEqual(restored[k],after[k]);}
+ }
+ assert.ok(moves>0,'No movement achieved');assert.deepEqual(errors,[]);
+ const final=await read();await page.screenshot({path:'rm-browser-evidence/'+name+'.png',fullPage:true});
+ report.push({name,passed:true,id:initial.id,moves,rests,transitions,encounters,stop,initial,final,trace});
+ }catch(e){report.push({name,passed:false,error:String(e),errors,trace});await page.screenshot({path:'rm-browser-evidence/'+name+'-failure.png'}).catch(()=>{});}finally{await page.close();}
+}
+}
+
 (async()=>{const browser=await chromium.launch({headless:true});const report=[];try{
 for(const [name,viewport] of [['desktop',{width:1440,height:900}],['mobile',{width:390,height:844}]]){
 const page=await browser.newPage({viewport,isMobile:name==='mobile',hasTouch:name==='mobile'});const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try{await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});await page.locator('#roll').waitFor({state:'visible'});await page.waitForFunction(()=>!document.querySelector('#roll').disabled);await page.locator('#roll').click();await page.waitForFunction(()=>!document.querySelector('#startAdventure').disabled&&!document.querySelector('#startAdventure').hidden);const selected=await page.evaluate(()=>({id:selected.id,eligible:selected.reencarnacionInicial}));assert.equal(selected.eligible,true);assert.ok(catalog.flatMap(r=>r.items).some(i=>i.id===selected.id&&i.reencarnacionInicial));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.screenshot({path:'rm-browser-evidence/'+name+'-roll.png',fullPage:true});assert.deepEqual(errors,[]);report.push({name,selected,passed:true});}catch(e){report.push({name,passed:false,error:String(e),errors});await page.screenshot({path:'rm-browser-evidence/'+name+'-failure.png',fullPage:true}).catch(()=>{});}finally{await page.close();}
-}await recovery(browser,report);await combat(browser,report);await expanded(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}if(report.length!==126||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
+}await recovery(browser,report);await combat(browser,report);await expanded(browser,report);await naturalAdventures(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}if(report.length!==138||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
