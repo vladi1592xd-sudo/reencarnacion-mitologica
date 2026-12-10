@@ -11330,8 +11330,8 @@
       "png": 104,
       "hashRegistrado": 104,
       "carpetaPorListado": 104,
-      "checksumActual": 88,
-      "padreActual": 88
+      "checksumActual": 96,
+      "padreActual": 96
     },
     "archivosCarpeta": 104,
     "extras": [],
@@ -13433,6 +13433,86 @@
         "vista": "espalda",
         "driveId": "1V1lMLvcPyrQMiTkjR3NIl_RNMY-puPrW",
         "sha256Actual": "43a72bf9516c9fbccc4c7a59eb4e96ba8b98b5671f8bcdc0fae84b0904cb1cf6",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "GIG-005",
+        "vista": "frontal",
+        "driveId": "12RlP6uWCNCrj3CKZ1zqklC1hlPyaIZxz",
+        "sha256Actual": "d074a1875e743cca42b468a1c323f4c9760ade1a8cb8d27d6a4dbe74ae978932",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "GIG-005",
+        "vista": "espalda",
+        "driveId": "1v8JRbiYbegEuSDwngIaKgtqtxeC7pnD6",
+        "sha256Actual": "6e1dc44680f47b504e62cf63cd06f3332fde0ba91700f708336cb67e0a07af21",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "GIG-006",
+        "vista": "frontal",
+        "driveId": "1ore4avTYwPYqjsqKquds0aQMH0MpMFN_",
+        "sha256Actual": "42f6e33d59a9d2e2d8eba0d301669873dfe3a5c381e065e4f0d7afb365176cd9",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "GIG-006",
+        "vista": "espalda",
+        "driveId": "1m5WUg5SvQI4KKDpd4wCvke6IGEqD-Hwt",
+        "sha256Actual": "480fb1c07dabe57b27603ee75bf9d884b2f707b7c1063335706790543c29abec",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "TET-001",
+        "vista": "frontal",
+        "driveId": "1-dx3E84o_R272JGMhCR2-6SgA_bdJ8oo",
+        "sha256Actual": "17499e9ce3ff082150a994b2182e1be234be7194d24f52c9877f144a6c85b22a",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "TET-001",
+        "vista": "espalda",
+        "driveId": "1dgPTaHY1L1d084kzofgR-PfbOqiTOxBP",
+        "sha256Actual": "121a8ac17a794e2ac5f35841bac853fff9beb9b65ddfdf8b0f53c1725ae4d532",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "CIN-001",
+        "vista": "frontal",
+        "driveId": "11QxrAhoWJqTfYKiedSjM6RS63E3OqbkT",
+        "sha256Actual": "cec3ed967b1628f32d32c51a8888bc887d364f3e5d2f7482f296af29c6504029",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "CIN-001",
+        "vista": "espalda",
+        "driveId": "1AQqGe1CTx0negLMUt3jTQk9ID5iFsG8c",
+        "sha256Actual": "f9b89761c1551c7adaf9e5cd2a6d32e2fb59d746a196eee56e414d3b818972f3",
         "hashActual": true,
         "padre": true,
         "nombre": true,
