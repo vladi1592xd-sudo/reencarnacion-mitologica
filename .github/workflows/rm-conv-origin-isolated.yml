@@ -1,0 +1,34 @@
+name: RM-CONV origen grafico aislado
+on:
+  push:
+    branches: [rm-convergencia]
+    paths:
+      - '.github/workflows/rm-conv-origin-isolated.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  origin:
+    if: github.ref == 'refs/heads/rm-convergencia'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: mkdir -p rm-browser-evidence
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 > rm-browser-evidence/server.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8765/catalogo.json >/dev/null && break; sleep 1; done
+          curl -fsS http://127.0.0.1:8765/sprites/Humano_Domador_frontal.png -o /tmp/domador.png
+          echo '0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405  /tmp/domador.png' | sha256sum -c | tee rm-browser-evidence/local-sha.txt
+          node tests/rm-conv-origin.cjs
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rm-conv-origin-isolated-evidence
+          path: rm-browser-evidence/
