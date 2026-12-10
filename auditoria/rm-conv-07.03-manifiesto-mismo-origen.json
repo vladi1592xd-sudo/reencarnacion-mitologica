@@ -1,6 +1,6 @@
 {
   "fase": "RM-CONV-07.03.09.02",
-  "estado": "pendiente_auditoria_binaria",
+  "estado": "validado_binariamente_no_activado",
   "activar": false,
   "publicar": false,
   "fuente": "auditoria/rm-conv-07.03-plan-integracion.json",
@@ -19,7 +19,8 @@
       "bytes": 665445,
       "gitBlob": "19f36c572afc43785a14115b7120c40b55ae1df0",
       "gitBytes": 665445,
-      "match": true
+      "match": true,
+      "verificadoBinariamente": true
     },
     {
       "id": "HUM-059",
@@ -35,7 +36,8 @@
       "bytes": 3840688,
       "gitBlob": "5d34fd6701d2a69fefd0179b72e40f720e669cfa",
       "gitBytes": 3840688,
-      "match": true
+      "match": true,
+      "verificadoBinariamente": true
     },
     {
       "id": "HUM-062",
@@ -51,7 +53,8 @@
       "bytes": 962650,
       "gitBlob": "cb0cfe6c47f19730f73e93b48da971423447f429",
       "gitBytes": 962650,
-      "match": true
+      "match": true,
+      "verificadoBinariamente": true
     },
     {
       "id": "HUM-062",
@@ -67,7 +70,8 @@
       "bytes": 805457,
       "gitBlob": "483a3099f25ba0344a728877eea578de619e0cd1",
       "gitBytes": 805457,
-      "match": true
+      "match": true,
+      "verificadoBinariamente": true
     },
     {
       "id": "HUM-085",
@@ -83,7 +87,8 @@
       "bytes": 1113945,
       "gitBlob": "f2d34c13d035da23e66ad1d6f7c39014261e4859",
       "gitBytes": 1113945,
-      "match": true
+      "match": true,
+      "verificadoBinariamente": true
     },
     {
       "id": "HUM-085",
@@ -99,7 +104,8 @@
       "bytes": 982629,
       "gitBlob": "f5aac1e053c68720ac41ef03744d6d1596d44476",
       "gitBytes": 982629,
-      "match": true
+      "match": true,
+      "verificadoBinariamente": true
     },
     {
       "id": "HUM-090",
@@ -115,7 +121,23 @@
       "bytes": 2865005,
       "gitBlob": "85c0b3834af0b66219830cdce745db33f6e40dda",
       "gitBytes": 2865005,
-      "match": true
+      "match": true,
+      "verificadoBinariamente": true
     }
-  ]
+  ],
+  "auditoria": {
+    "run": 48664713515,
+    "job": 149574610601,
+    "commitAuditado": "8f9c469e69b7b4b7fb228450b618cea29ba0b7fd",
+    "verificados": 7,
+    "discrepancias": 0,
+    "igualdadBinaria": true,
+    "sha256": true,
+    "firmaPNG": true
+  },
+  "cierre": {
+    "RM-CONV-07.03.09.01": "completado",
+    "RM-CONV-07.03.09.02": "completado",
+    "RM-CONV-07.03.09.02.01": "completado"
+  }
 }
