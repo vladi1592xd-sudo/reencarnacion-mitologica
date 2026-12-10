@@ -1,0 +1,35 @@
+{
+  "fase": "08.07.03",
+  "base": "1afaf7769f507c996cc9a0ddc015dd63979e1664",
+  "run": 48554416985,
+  "artifact": 16410595180,
+  "estado": "validado con observaciones",
+  "tests": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "id": "AMA-004",
+      "passed": true,
+      "visual": "sprite cargando"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "id": "HUM-074",
+      "passed": true,
+      "visual": "imagen no disponible"
+    }
+  ],
+  "pending": [
+    "carga efectiva de sprites",
+    "recuperación real",
+    "combate",
+    "supervivencia",
+    "persistencia"
+  ],
+  "publication": false
+}
