@@ -359,5 +359,26 @@
     ],
     "aprobacionesFuenteNuevas": 0,
     "regresionNueva": false
+  },
+  "auditoriaRMCONV070206": {
+    "fuente": "8350e1972d94a29dec95d4cddc9bca3a9c82fb31",
+    "fijaciones": 78,
+    "candidatosDictamenFavorable": 6,
+    "aprobacionFuentePendiente": 6,
+    "bloqueados": 20,
+    "bloqueadosSinSustitucionEnMaestro": 19,
+    "pendientes": 302,
+    "referenciasUnicas": 406,
+    "fallback": "Drive uc -> thumbnail -> local; onerror no distingue origen exitoso ni verifica hash",
+    "planRegresion": [
+      "222 casos existentes",
+      "comprobar origen real de carga y fallos forzados",
+      "84 referencias con identidad y hash",
+      "20 bloqueadas sin sustitución",
+      "72 elegibles, 131 variantes, 292 conversiones desactivadas, persistencia"
+    ],
+    "regresionNueva": false,
+    "publicacion": false,
+    "decision": "No promover seis candidatos sin aprobación normativa; conservar fallback histórico y distinguir éxito remoto de local en pruebas."
   }
 }
