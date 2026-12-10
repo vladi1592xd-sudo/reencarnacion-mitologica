@@ -1116,5 +1116,31 @@
         "12": 8
       }
     }
+  },
+  {
+    "origen": "GIG-004",
+    "destino": "GIG-006",
+    "reversible": true,
+    "requisitos": {
+      "victorias": 5,
+      "atributos": {
+        "4": 6,
+        "6": 6,
+        "9": 6
+      }
+    }
+  },
+  {
+    "origen": "GIG-005",
+    "destino": "GIG-003",
+    "reversible": true,
+    "requisitos": {
+      "victorias": 10,
+      "atributos": {
+        "6": 8,
+        "7": 9,
+        "9": 9
+      }
+    }
   }
 ]
