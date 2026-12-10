@@ -1,0 +1,17 @@
+{
+  "fase": "RM-CONV-04.01",
+  "maestro": "2901950ca97dfd291b22cd3d61dade79b410101f",
+  "catalogo": "0f08574e2877b20230f5cecd9a9216d23ce7bb80",
+  "html": "25c366b44de05b1c0318c4aac10a5cf94f8162fc",
+  "checks": {
+    "catalogoNoGrafico": true,
+    "motorNoGrafico": true,
+    "personajes": 203,
+    "errors": [],
+    "counts": {
+      "fijadas": 78,
+      "preservadas": 328
+    }
+  },
+  "pendiente": "Chromium, acceso real a imágenes y resolución de siete conflictos"
+}
