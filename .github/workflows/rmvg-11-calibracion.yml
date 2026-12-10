@@ -1,0 +1,39 @@
+name: RMVG-11 calibracion PNG
+on:
+  push:
+    branches: [rmvg-11-normalizacion-corporal]
+    paths: ['.github/workflows/rmvg-11-calibracion.yml']
+permissions:
+  contents: read
+jobs:
+  calibracion:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install pillow
+      - run: |
+          mkdir -p evidencia
+          while read -r name id hash; do
+            curl -fLsS --retry 3 "https://drive.google.com/uc?export=download&id=$id" -o "evidencia/$name.png"
+            echo "$hash  evidencia/$name.png" | sha256sum -c -
+          done <<'EOF'
+          HUM-094_frontal 1okpwuNIFr5L8Afkh-PXbbm7ctXclPNfy bd672cbba8523b82b63620b4256b3d2e70b33220ae6fb4fd429d796dfc36d1d6
+          HUM-094_espalda 1K5U_tlhPQhHLIpXCjE8kQ_CAkd5c8p29 ad708f047f871a82da64c9ae61ce7f9fe0ef8c0d5c13829afa147735df34c4e6
+          AMA-004_frontal 1lGJYeXRpKMk4lIGcKJwiZKQYJEQ_1hNk 555df804bdcf11357d457c463277cc57cc0745ad309801d18d5775e9a6a69804
+          AMA-004_espalda 1Qt19QKkvoL18WDKJtfzTWUld1-blf6es 7296c2bf6f98b00bd581e2109552cb3e3654d273d47f8e5208313b765c755a08
+          EOF
+          python - <<'PY'
+          from PIL import Image
+          import glob,json
+          results=[]
+          for p in glob.glob('evidencia/*.png'):
+              im=Image.open(p)
+              im.load()
+              results.append(dict(file=p,size=im.size,mode=im.mode,alpha_bbox=im.convert('RGBA').getchannel('A').getbbox()))
+          print(json.dumps(results))
+          open('evidencia/medidas.json','w').write(json.dumps(results,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rmvg-11-calibracion
+          path: evidencia/
