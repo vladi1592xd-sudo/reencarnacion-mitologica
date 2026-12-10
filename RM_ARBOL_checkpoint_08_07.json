@@ -1,0 +1,33 @@
+{
+  "fase": "08.07",
+  "estado": "VALIDADO_CON_OBSERVACIONES",
+  "base": "37228a91d0b5a3cd06b996b10b610a306eff70ae",
+  "run": 48555335754,
+  "artifact": 16410381705,
+  "sha256": "3be97586dca0f7bcb8847006d8ee726fb6b29e053a9e7363b03ed7634bf69e94",
+  "zipFiles": 11,
+  "tests": {
+    "total": 86,
+    "passed": 86,
+    "failed": 0,
+    "reincarnation": 2,
+    "recovery": 79,
+    "errors": 1,
+    "combat": 4
+  },
+  "visual": {
+    "escape": "mensaje confirmado",
+    "finish": "victoria definitiva y botín",
+    "death": "pantalla de muerte",
+    "mercy": "victoria por clemencia y botín",
+    "observation": "sprites ausentes en cuatro capturas; pendiente RMVG"
+  },
+  "limitations": [
+    "partidas sintéticas",
+    "combate con vigor y aleatoriedad controlados",
+    "sin validación gráfica integral",
+    "factores pendientes de aprobación normativa"
+  ],
+  "publication": false,
+  "next": "08.08 respaldo acumulativo"
+}
