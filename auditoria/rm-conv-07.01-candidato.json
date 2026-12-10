@@ -301,5 +301,63 @@
       ]
     ],
     "aprobacionesNuevas": 0
+  },
+  "auditoriaRMCONV07020502": {
+    "dictamenTecnicoConvergencia": "favorable",
+    "referencias": [
+      "HUM-059/frontal",
+      "HUM-062/frontal",
+      "HUM-062/espalda",
+      "HUM-085/frontal",
+      "HUM-085/espalda",
+      "HUM-090/frontal"
+    ],
+    "hum062Espalda": {
+      "borde": [
+        0,
+        267
+      ],
+      "alpha": 1
+    },
+    "hum085Frontal": {
+      "pixeles": [
+        [
+          215,
+          114
+        ],
+        [
+          167,
+          219
+        ],
+        [
+          184,
+          223
+        ],
+        [
+          189,
+          392
+        ]
+      ],
+      "alpha": 17,
+      "interpretacion": "compatible con suavizado de contorno"
+    },
+    "decision": "formalizar seis dictámenes técnicos favorables en convergencia; conservar archivos; aprobación RMVG no modificada; no publicar",
+    "registroRMVG": "8350e1972d94a29dec95d4cddc9bca3a9c82fb31",
+    "comparaciones": [
+      [
+        37,
+        0
+      ],
+      [
+        37,
+        101
+      ],
+      [
+        27,
+        0
+      ]
+    ],
+    "aprobacionesFuenteNuevas": 0,
+    "regresionNueva": false
   }
 }
