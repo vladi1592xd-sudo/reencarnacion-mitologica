@@ -1,0 +1,25 @@
+name: RM ARBOL 08 backup
+on:
+  push:
+    branches: [rm-arbol-v1]
+    paths: ['.github/workflows/rm-arbol-08-backup.yml']
+permissions:
+  contents: read
+jobs:
+  backup:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '27f493f5f6c616170de51041df646d13b45dcd5f'
+      - name: Archive verified snapshot
+        run: |
+          git archive --format=zip --output=/tmp/RM_ARBOL_08_fuentes.zip HEAD
+          unzip -t /tmp/RM_ARBOL_08_fuentes.zip
+          sha256sum /tmp/RM_ARBOL_08_fuentes.zip
+          git rev-parse HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RM_ARBOL_08_fuentes
+          path: /tmp/RM_ARBOL_08_fuentes.zip
+          retention-days: 90
