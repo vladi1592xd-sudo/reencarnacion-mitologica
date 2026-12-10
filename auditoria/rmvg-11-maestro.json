@@ -211,5 +211,46 @@
       "AMA-004"
     ],
     "publicar": false
+  },
+  "pilotoCraneal": {
+    "estado": "estimacion_visual_preliminar",
+    "sha256Coincidentes": 4,
+    "medidas": [
+      {
+        "id": "HUM-094",
+        "vista": "frontal",
+        "ySuperior": 15,
+        "yInferior": 82,
+        "altura": 67,
+        "factor": 1
+      },
+      {
+        "id": "HUM-094",
+        "vista": "espalda",
+        "ySuperior": 35,
+        "yInferior": 145,
+        "altura": 110,
+        "factor": 0.6090909090909091
+      },
+      {
+        "id": "AMA-004",
+        "vista": "frontal",
+        "ySuperior": 62,
+        "yInferior": 145,
+        "altura": 83,
+        "factor": 1
+      },
+      {
+        "id": "AMA-004",
+        "vista": "espalda",
+        "ySuperior": 62,
+        "yInferior": 138,
+        "altura": 76,
+        "factor": 1.0921052631578947
+      }
+    ],
+    "incertidumbre": "Mentón posterior inferido; perspectiva y cabello pueden sesgar. Factores intrapersonaje exclusivamente, no certificados.",
+    "chromium": false,
+    "integracion": false
   }
 }
