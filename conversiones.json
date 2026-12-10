@@ -1017,41 +1017,104 @@
   {
     "origen": "HUM-086",
     "destino": "HUM-093",
-    "reversible": false
+    "reversible": false,
+    "requisitos": {
+      "victorias": 20,
+      "atributos": {
+        "5": 11,
+        "7": 10,
+        "10": 13
+      }
+    }
   },
   {
     "origen": "HUM-061",
     "destino": "HUM-094",
-    "reversible": false
+    "reversible": false,
+    "requisitos": {
+      "victorias": 15,
+      "atributos": {
+        "5": 11,
+        "7": 10,
+        "10": 13
+      }
+    }
   },
   {
     "origen": "TRI-010",
     "destino": "TRI-002",
-    "reversible": true
+    "reversible": true,
+    "requisitos": {
+      "victorias": 5,
+      "atributos": {
+        "7": 6,
+        "10": 3
+      }
+    }
   },
   {
     "origen": "TRI-010",
     "destino": "TRI-003",
-    "reversible": false
+    "reversible": false,
+    "requisitos": {
+      "victorias": 10,
+      "atributos": {
+        "5": 5,
+        "7": 6,
+        "10": 3
+      }
+    }
   },
   {
     "origen": "TRI-002",
     "destino": "TRI-003",
-    "reversible": false
+    "reversible": false,
+    "requisitos": {
+      "victorias": 10,
+      "atributos": {
+        "5": 8,
+        "7": 9,
+        "10": 8
+      }
+    }
   },
   {
     "origen": "TRI-009",
     "destino": "TRI-004",
-    "reversible": true
+    "reversible": true,
+    "requisitos": {
+      "victorias": 10,
+      "atributos": {
+        "0": 7,
+        "7": 7,
+        "9": 8
+      }
+    }
   },
   {
     "origen": "TRI-009",
     "destino": "TRI-005",
-    "reversible": false
+    "reversible": false,
+    "requisitos": {
+      "victorias": 25,
+      "atributos": {
+        "0": 7,
+        "9": 8,
+        "12": 8
+      }
+    }
   },
   {
     "origen": "TRI-004",
     "destino": "TRI-005",
-    "reversible": false
+    "reversible": false,
+    "requisitos": {
+      "victorias": 15,
+      "atributos": {
+        "0": 7,
+        "9": 7,
+        "12": 8
+      }
+    }
   }
 ]
