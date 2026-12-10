@@ -1,0 +1,19 @@
+{
+  "fase": "09.04",
+  "estado": "APROBADO",
+  "fecha": "2026-12-10",
+  "aprobacion": "Apruebo definitivamente los factores de rareza 100/40/15/4. Registra la aprobación normativa y continúa con RM-ÁRBOL-09.05.",
+  "factores": {
+    "Común": 100,
+    "Poco común": 40,
+    "Raro": 15,
+    "Épico": 4
+  },
+  "alcance": "reencarnación inicial dentro de cada raza",
+  "base": "da851613dc701279044748e45978ffe4602247a1",
+  "personajes": 203,
+  "elegibles": 72,
+  "variantes": 131,
+  "conversionesActivas": false,
+  "publicar": false
+}
