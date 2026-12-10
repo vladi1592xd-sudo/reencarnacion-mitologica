@@ -91,5 +91,136 @@
       ]
     },
     "publicacion": false
+  },
+  "auditoriaRMCONV070204": {
+    "fecha": "2026-12-10",
+    "registro": "8350e1972d94a29dec95d4cddc9bca3a9c82fb31",
+    "descargados": 6,
+    "sha256Coincidentes": 6,
+    "inspeccionVisual": true,
+    "criterioComponentes": "4-conectividad alpha>16",
+    "campos": [
+      "id/vista",
+      "dimensiones",
+      "alpha0",
+      "alpha255",
+      "alphaParcial",
+      "margenes izquierda arriba derecha abajo",
+      "componentes",
+      "decision"
+    ],
+    "resultados": [
+      [
+        "HUM-059/frontal",
+        [
+          2208,
+          2859
+        ],
+        2945583,
+        3196431,
+        170658,
+        [
+          101,
+          214,
+          101,
+          211
+        ],
+        2,
+        "favorable; componente secundario compatible con efecto mágico; aprobación fuente pendiente"
+      ],
+      [
+        "HUM-062/espalda",
+        [
+          926,
+          886
+        ],
+        429499,
+        258,
+        390679,
+        [
+          0,
+          20,
+          40,
+          29
+        ],
+        2,
+        "bloqueo opacidad y borde izquierdo"
+      ],
+      [
+        "HUM-062/frontal",
+        [
+          914,
+          886
+        ],
+        345013,
+        316,
+        464475,
+        [
+          25,
+          19,
+          58,
+          16
+        ],
+        2,
+        "bloqueo opacidad"
+      ],
+      [
+        "HUM-085/espalda",
+        [
+          906,
+          886
+        ],
+        348872,
+        213,
+        453631,
+        [
+          20,
+          17,
+          10,
+          32
+        ],
+        3,
+        "bloqueo opacidad"
+      ],
+      [
+        "HUM-085/frontal",
+        [
+          905,
+          886
+        ],
+        303865,
+        198,
+        497767,
+        [
+          65,
+          31,
+          8,
+          32
+        ],
+        7,
+        "bloqueo opacidad y cuatro componentes de un pixel"
+      ],
+      [
+        "HUM-090/frontal",
+        [
+          2388,
+          3181
+        ],
+        5046608,
+        2378299,
+        171321,
+        [
+          388,
+          145,
+          384,
+          145
+        ],
+        1,
+        "favorable; aprobación fuente pendiente"
+      ]
+    ],
+    "aprobacionesNuevas": 0,
+    "publicacion": false,
+    "siguiente": "RM-CONV-07.02.05: comparar alpha con originales, verificar componentes y resolver discrepancia normativa sin modificar fuentes"
   }
 }
