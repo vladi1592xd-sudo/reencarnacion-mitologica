@@ -247,5 +247,52 @@
     "causa": "descarga HTTP correcta; causa de fallo de render no determinada",
     "aprobacionesNuevas": 0,
     "publicacion": false
+  },
+  "auditoriaRMCONV070308": {
+    "run": 48661984236,
+    "artifact": 16462947059,
+    "sha256": "00664078feb3c40368dddb84adf9ef541b969b9f2402426315a513b8229a5a04",
+    "crc": true,
+    "archivos": 9,
+    "hashesCorrectos": 7,
+    "decode": 7,
+    "directImg": 0,
+    "thumbnailImg": 1,
+    "error": "net::ERR_BLOCKED_BY_ORB",
+    "capturasInspeccionadas": 7,
+    "dimensiones": [
+      [
+        931,
+        886
+      ],
+      [
+        2208,
+        2859
+      ],
+      [
+        914,
+        886
+      ],
+      [
+        926,
+        886
+      ],
+      [
+        905,
+        886
+      ],
+      [
+        906,
+        886
+      ],
+      [
+        2388,
+        3181
+      ]
+    ],
+    "limitacion": "Playwright APIRequestContext no acredita fetch CORS desde navegador público",
+    "propuesta": "respaldo versionado mismo origen, Drive maestro; evaluar CORS antes de implementar Blob",
+    "aprobacionesNuevas": 0,
+    "publicacion": false
   }
 }
