@@ -1,0 +1,12 @@
+{
+  "fase": "RM-CONV-06.03",
+  "respaldo": "97aea09be5e701f67b748ccd02e86a64cbb74884",
+  "evidencias": {
+    "total": 84,
+    "pngValidos": 84,
+    "hashesCapturaUnicos": 84,
+    "coincidenciaIndice": true,
+    "metodo": "FNV1a32 sobre pares ordenados caso e ID, verificación PNG local; no SHA256 de originales"
+  },
+  "pendiente": "transferencia binaria de respaldo fuente a Drive; conector GitHub fetch_file devuelve texto sin file_uri"
+}
