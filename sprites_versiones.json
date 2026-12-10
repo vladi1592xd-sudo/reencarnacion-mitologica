@@ -7755,5 +7755,678 @@
         }
       }
     }
+  },
+  "conciliacionRMVG0715": {
+    "alcance": 104,
+    "referenciasTotales": 406,
+    "shaRegistroBase": "a8c0ccd0859b83d06748eb05967dbd056c73feea",
+    "metodo": "Conciliación de IDs, nombres y tamaños de carpeta Drive con registro; hashes de copias según verificaciones previas de metadatos; sin nueva descarga.",
+    "copiasConciliadas": 104,
+    "criterio": "No fijar observados ni registros sin evidencia explícita de hash local coincidente; no modificar versiones en esta fase.",
+    "candidatos": [
+      {
+        "id": "HUM-063",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-063",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-064",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-064",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-066",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-066",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-067",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-067",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-068",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-068",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-069",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-069",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-070",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-070",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-071",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-071",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-072",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-072",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-075",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-076",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-076",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-077",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-077",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-079",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-079",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-080",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-080",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-082",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-082",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-084",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-084",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-086",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-086",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-087",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-087",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-088",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-088",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-089",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "HUM-089",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "HUM-090",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "NIN-055",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "NIN-055",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "GIG-004",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "GIG-004",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "GIG-005",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "GIG-005",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "GIG-006",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "GIG-006",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "TET-001",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "TET-001",
+        "vista": "espalda",
+        "motivos": []
+      },
+      {
+        "id": "CIN-001",
+        "vista": "frontal",
+        "motivos": []
+      },
+      {
+        "id": "CIN-001",
+        "vista": "espalda",
+        "motivos": []
+      }
+    ],
+    "observados": [
+      {
+        "id": "HUM-054",
+        "vista": "frontal",
+        "motivos": [
+          "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-054",
+        "vista": "espalda",
+        "motivos": [
+          "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-055",
+        "vista": "frontal",
+        "motivos": [
+          "Muy pocos pixeles completamente opacos; revisar alpha y residuos antes de aprobar.",
+          "Discrepancia de revisión histórica"
+        ]
+      },
+      {
+        "id": "HUM-055",
+        "vista": "espalda",
+        "motivos": [
+          "Muy pocos pixeles completamente opacos; revisar alpha y residuos antes de aprobar.",
+          "Indicador de hash local ausente"
+        ]
+      },
+      {
+        "id": "HUM-057",
+        "vista": "frontal",
+        "motivos": [
+          "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-057",
+        "vista": "espalda",
+        "motivos": [
+          "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-058",
+        "vista": "frontal",
+        "motivos": [
+          "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-058",
+        "vista": "espalda",
+        "motivos": [
+          "Escasos pixeles alfa 255; revisar opacidad antes de fijar.",
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-062",
+        "vista": "frontal",
+        "motivos": [
+          "Escasos pixeles alfa 255; revisar opacidad",
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-062",
+        "vista": "espalda",
+        "motivos": [
+          "Escasos pixeles alfa 255; revisar opacidad y residuos laterales",
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-065",
+        "vista": "frontal",
+        "motivos": [
+          "Alpha alcanza borde del lienzo; revisar margenes antes de fijar."
+        ]
+      },
+      {
+        "id": "HUM-065",
+        "vista": "espalda",
+        "motivos": [
+          "Alpha alcanza borde del lienzo; revisar margenes antes de fijar."
+        ]
+      },
+      {
+        "id": "HUM-073",
+        "vista": "frontal",
+        "motivos": [
+          "Muy pocos pixeles completamente opacos; revisar alpha."
+        ]
+      },
+      {
+        "id": "HUM-073",
+        "vista": "espalda",
+        "motivos": [
+          "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral."
+        ]
+      },
+      {
+        "id": "HUM-074",
+        "vista": "frontal",
+        "motivos": [
+          "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral."
+        ]
+      },
+      {
+        "id": "HUM-074",
+        "vista": "espalda",
+        "motivos": [
+          "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza borde lateral."
+        ]
+      },
+      {
+        "id": "HUM-075",
+        "vista": "espalda",
+        "motivos": [
+          "Margen superior de un pixel; revisar antes de fijar."
+        ]
+      },
+      {
+        "id": "HUM-078",
+        "vista": "frontal",
+        "motivos": [
+          "Muy pocos pixeles completamente opacos; revisar alpha."
+        ]
+      },
+      {
+        "id": "HUM-078",
+        "vista": "espalda",
+        "motivos": [
+          "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza bordes superior e izquierdo."
+        ]
+      },
+      {
+        "id": "HUM-081",
+        "vista": "frontal",
+        "motivos": [
+          "Muy pocos píxeles completamente opacos; alpha alcanza bordes izquierdo, derecho e inferior."
+        ]
+      },
+      {
+        "id": "HUM-081",
+        "vista": "espalda",
+        "motivos": [
+          "Muy pocos píxeles completamente opacos; alpha alcanza borde izquierdo."
+        ]
+      },
+      {
+        "id": "HUM-083",
+        "vista": "frontal",
+        "motivos": [
+          "Muy pocos píxeles completamente opacos; alpha alcanza bordes lateral e inferior."
+        ]
+      },
+      {
+        "id": "HUM-083",
+        "vista": "espalda",
+        "motivos": [
+          "Muy pocos píxeles completamente opacos; alpha alcanza bordes lateral e inferior."
+        ]
+      },
+      {
+        "id": "HUM-085",
+        "vista": "frontal",
+        "motivos": [
+          "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar."
+        ]
+      },
+      {
+        "id": "HUM-085",
+        "vista": "espalda",
+        "motivos": [
+          "Proporción muy baja de píxeles completamente opacos; revisar alpha antes de fijar."
+        ]
+      },
+      {
+        "id": "HUM-090",
+        "vista": "frontal",
+        "motivos": [
+          "Contenido alpha alcanza bordes superior e inferior; cuerpo visible completo, revisar margen antes de fijar."
+        ]
+      },
+      {
+        "id": "NIN-056",
+        "vista": "frontal",
+        "motivos": [
+          "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde derecho."
+        ]
+      },
+      {
+        "id": "NIN-056",
+        "vista": "espalda",
+        "motivos": [
+          "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde izquierdo; fragmento aislado visible a la izquierda."
+        ]
+      },
+      {
+        "id": "HAR-001",
+        "vista": "frontal",
+        "motivos": [
+          "Muy pocos píxeles completamente opacos; margen derecho de dos píxeles."
+        ]
+      },
+      {
+        "id": "HAR-001",
+        "vista": "espalda",
+        "motivos": [
+          "Muy pocos píxeles completamente opacos; contenido alfa alcanza borde izquierdo."
+        ]
+      },
+      {
+        "id": "CTP-001",
+        "vista": "frontal",
+        "motivos": [
+          "Muy pocos pixeles completamente opacos; revisar alpha. Identidad y vista verificadas visualmente."
+        ]
+      },
+      {
+        "id": "CTP-001",
+        "vista": "espalda",
+        "motivos": [
+          "Muy pocos pixeles completamente opacos; revisar alpha; contenido alpha alcanza bordes izquierdo e inferior. Identidad y vista verificadas visualmente."
+        ]
+      }
+    ],
+    "evidenciaPendiente": [
+      {
+        "id": "HUM-050",
+        "vista": "frontal",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-050",
+        "vista": "espalda",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-051",
+        "vista": "frontal",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-051",
+        "vista": "espalda",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-052",
+        "vista": "frontal",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-052",
+        "vista": "espalda",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-053",
+        "vista": "frontal",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-053",
+        "vista": "espalda",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-056",
+        "vista": "frontal",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-056",
+        "vista": "espalda",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-059",
+        "vista": "frontal",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-059",
+        "vista": "espalda",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-060",
+        "vista": "frontal",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-060",
+        "vista": "espalda",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-061",
+        "vista": "frontal",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "HUM-061",
+        "vista": "espalda",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "AGR-001",
+        "vista": "frontal",
+        "motivos": [
+          "Indicador de hash local ausente",
+          "Hash descargado coincidente no documentado"
+        ]
+      },
+      {
+        "id": "AGR-001",
+        "vista": "espalda",
+        "motivos": [
+          "Indicador de hash local ausente"
+        ]
+      },
+      {
+        "id": "ARI-001",
+        "vista": "frontal",
+        "motivos": [
+          "Indicador de hash local ausente"
+        ]
+      },
+      {
+        "id": "ARI-001",
+        "vista": "espalda",
+        "motivos": [
+          "Indicador de hash local ausente"
+        ]
+      }
+    ]
   }
 }
