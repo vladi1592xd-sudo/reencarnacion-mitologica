@@ -199,5 +199,17 @@
     ],
     "incertidumbre": "Cráneo oculto por cabello; alturas proyectadas no equivalen a talla real. No fijar factores entre personajes sin referencia de talla y postura.",
     "integracion": false
+  },
+  "metodoHibrido": {
+    "estado": "aprobado_por_usuario_pendiente_validacion",
+    "referenciaPrincipal": "altura craneo-menton sin cabello elevado, adornos ni cuernos",
+    "control": "proporciones corporales y postura; no igualar altura proyectada",
+    "anclaje": "apoyo de pies o equivalente anatomico",
+    "escala": "isotropica; referencia individual entre vistas; diferencias raciales e individuales sin inventar factores",
+    "piloto": [
+      "HUM-094",
+      "AMA-004"
+    ],
+    "publicar": false
   }
 }
