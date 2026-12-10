@@ -483,5 +483,117 @@
     "validacionChromium": false,
     "aprobacionCandidato": false,
     "publicacion": false
+  },
+  "auditoriaRMCONV070212": {
+    "estado": "preformalizacion_documental",
+    "fuente": "8350e1972d94a29dec95d4cddc9bca3a9c82fb31",
+    "candidatos": [
+      {
+        "id": "HUM-055",
+        "vista": "frontal",
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1aFjSOSUdZrSB3VrakpTKAD0BBj3wMGFO",
+        "sha256": "0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12",
+        "originalSha256": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": true,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      },
+      {
+        "id": "HUM-059",
+        "vista": "frontal",
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "17qaPW2tmj6IC3Z-0Ja0JZIhUZLRXbMVh",
+        "sha256": "8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1",
+        "originalSha256": "81a06c4534878a37add513df18cb634c28fa7aafa8478855f49cbacd58e01c48",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      },
+      {
+        "id": "HUM-062",
+        "vista": "frontal",
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v",
+        "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "originalSha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
+        "modificado": false,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Conservar alpha original; mediana 253/255 según análisis previo"
+      },
+      {
+        "id": "HUM-062",
+        "vista": "espalda",
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1-srPh1oE-tw3KxTwZB2Y8Wt3NVMQphcD",
+        "sha256": "d2c5733b761772c3513f23dd30bd0ba2630853ace228f286290f4aa6fcd06a37",
+        "originalSha256": "f80cfc7ce2146b57011ba8e37add2c8d4ab9672a5ea05d8b3023506a61f79da5",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      },
+      {
+        "id": "HUM-085",
+        "vista": "frontal",
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD",
+        "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "originalSha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+        "modificado": false,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Conservar alpha original; mediana 253/255 según análisis previo"
+      },
+      {
+        "id": "HUM-085",
+        "vista": "espalda",
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "117fPvmFPySMKARcfMGam5RhFbHnda7hj",
+        "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "originalSha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+        "modificado": false,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Conservar alpha original; mediana 253/255 según análisis previo"
+      },
+      {
+        "id": "HUM-090",
+        "vista": "frontal",
+        "fase": "RM-ÁRBOL-09.07.07.03",
+        "driveId": "1emBQgINcWBSE2sHosIVo9sROSyeFGi85",
+        "sha256": "5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b",
+        "originalSha256": "fae8de06cd410493b818f9bad6577865541b1ae50c0a23d085cd0e90096bbe79",
+        "modificado": true,
+        "estado": "candidato_no_activado",
+        "bloqueoHistorico": false,
+        "verificacionRemota": "SHA-256 metadatos coincidente",
+        "aprobacion": false,
+        "observacion": "Corrección selectiva respaldada; pendiente validación final"
+      }
+    ],
+    "aprobaciones": 0,
+    "integracion": false,
+    "dependencia": {
+      "fase": "RM-CONV-07.02.11.03",
+      "run": 48659586305,
+      "estado": "in_progress"
+    },
+    "publicacion": false
   }
 }
