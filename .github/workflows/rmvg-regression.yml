@@ -1,0 +1,17 @@
+name: RMVG regression
+on:
+  workflow_dispatch:
+  push:
+    branches: [rmvg-control-grafico]
+jobs:
+  regression:
+    if: github.ref == 'refs/heads/rmvg-control-grafico'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/pruebas-rmvg.cjs
+      - run: node tools/pruebas-consumidor-rmvg.cjs
+      - run: node tools/pruebas-compatibilidad-rmvg.cjs
