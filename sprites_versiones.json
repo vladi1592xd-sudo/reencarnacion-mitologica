@@ -4898,21 +4898,27 @@
       "sprites": {
         "frontal": {
           "driveId": "19KI3OKmQ7Xhgv9m3ZycQz_vkkkgIEYQK",
-          "revisionId": null,
+          "revisionId": "0B10raAaVF5NHeElnc01Ec1RGTEZjSUVreStKc3VNRnlwT3prPQ",
           "sha256": null,
           "version": null,
-          "estado": "pendiente_verificacion",
+          "estado": "revision_identificada",
           "actualizacionManualDetectada": true,
-          "copiaInmutable": null
+          "copiaInmutable": null,
+          "fechaRevision": "2026-12-09T19:56:12.767Z",
+          "bytes": "662439",
+          "revisionesDetectadas": 2
         },
         "espalda": {
           "driveId": "1uxpg5pKGxCmi8_t01rFXRjmzu579147Z",
-          "revisionId": null,
+          "revisionId": "0B10raAaVF5NHREFoWUhKblN3ZWZwVWIzbHlCSUNrREhpZnkwPQ",
           "sha256": null,
           "version": null,
-          "estado": "pendiente_verificacion",
+          "estado": "revision_identificada",
           "actualizacionManualDetectada": true,
-          "copiaInmutable": null
+          "copiaInmutable": null,
+          "fechaRevision": "2026-12-09T19:55:30.617Z",
+          "bytes": "641616",
+          "revisionesDetectadas": 2
         }
       }
     },
