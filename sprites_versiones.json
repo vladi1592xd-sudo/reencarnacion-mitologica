@@ -11329,7 +11329,9 @@
       "carpeta": null,
       "png": 104,
       "hashRegistrado": 104,
-      "carpetaPorListado": 104
+      "carpetaPorListado": 104,
+      "checksumActual": 16,
+      "padreActual": 16
     },
     "archivosCarpeta": 104,
     "extras": [],
@@ -12633,6 +12635,88 @@
         "vista": "espalda",
         "hashActual": true,
         "padre": true
+      }
+    ],
+    "verificacionesIndividuales": [
+      {
+        "id": "HUM-054",
+        "vista": "frontal",
+        "driveId": "1UZ9qfOdUYh8oPbkhTp7yqme5uvmoTOkK",
+        "sha256Actual": "580d92cfd655fe5e6a2f88a6bbad4904b17acf1073970d6ff093ecf2339336a2",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "HUM-054",
+        "vista": "espalda",
+        "driveId": "1-pF-pkdlFSZVkkVGLebfW08XIPgtgrYL",
+        "sha256Actual": "485314cff6b442c28224f0d7a5017b49c7a7f9b38551dff6b4972bffc02b84c6",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "HUM-055",
+        "vista": "frontal",
+        "driveId": "14t09T-yzs_-LQPEZ10NAwdYFpdjx65Ft",
+        "sha256Actual": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "HUM-055",
+        "vista": "espalda",
+        "driveId": "1iIZhdO9ng6tStA1Mi9GpUY3g0COjJjYP",
+        "sha256Actual": "eedaeda80b4777830f49f1a8b9ca0f3c429f538a2b6cf885c7b6f75750dcaf5c",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "HUM-056",
+        "vista": "frontal",
+        "driveId": "1eOB6fpt9yr3DSIThfUU0j5jKapyxGK2H",
+        "sha256Actual": "45d3cb302f619b81d84bf57613601557f87bfc4a4e74b6d4772ddf7d3711ec0a",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "HUM-056",
+        "vista": "espalda",
+        "driveId": "1UPiQZ3u5uY5-yqPP4IaYu8Bzu-MPXNlm",
+        "sha256Actual": "7fb2d07d801aa93d8bccc3f1b12571ea803121be0aa52eec6774a5fa1d6aadf9",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "HUM-057",
+        "vista": "frontal",
+        "driveId": "1w6kaUU32Og1XTsMMjompjTW_A6inLZvl",
+        "sha256Actual": "98101e782f5f69a4d036e68c54730a3ceae21ebcfdcd2a0f3341c7f41529472f",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
+      },
+      {
+        "id": "HUM-057",
+        "vista": "espalda",
+        "driveId": "1mWa1PuUBuno3NaXfqDnfSyF4-UE2OUDc",
+        "sha256Actual": "885eb737e2d656f1d86a99e8c9d3ea62f5beb770cbb77f8ccbed5a3fed88fc66",
+        "hashActual": true,
+        "padre": true,
+        "nombre": true,
+        "tamano": true
       }
     ]
   }
