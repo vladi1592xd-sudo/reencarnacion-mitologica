@@ -1,0 +1,31 @@
+{
+  "fase": "RM-CONV-06.05",
+  "previo": "eb6f80cc75a72d6bd95d41090ad447ff92582228",
+  "estado": "cerrado_con_observaciones",
+  "snapshot": "a75dd5e4382ffd6620a561ac1ca22487285f938c",
+  "run": 48611787304,
+  "artifact": 16436747177,
+  "sha256": "54eb0256a7e6cec933512902503b71bd0ba19b78501c2ef200c8ce3140cf2e45",
+  "bytes": 29656679,
+  "inner": {
+    "sha256": "3c891b30e95065aa31a769142dd4a0f27f57fa69f001054245c307082cfc1744",
+    "bytes": 29663532,
+    "entries": 136
+  },
+  "driveId": "1Z000tB1Nql3Q40qmtwv7QgkayJvgn5B-",
+  "regresion": {
+    "passed": 222,
+    "total": 222
+  },
+  "referencias": {
+    "fijadas": 84,
+    "pendientes": 302,
+    "bloqueadas": 20
+  },
+  "observaciones": [
+    "snapshot anterior al cierre; no incluye historial Git ni PNG externos",
+    "HUM-055 frontal bloqueado",
+    "Drive hereda lectura por enlace"
+  ],
+  "siguiente": "RM-CONV-07.01: auditoría de preparación de publicación sin desplegar"
+}
