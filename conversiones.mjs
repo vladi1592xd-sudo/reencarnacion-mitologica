@@ -16,13 +16,7 @@ export function crearRegistro(rutas, personajes) {
    if(!ruta) return {permitido:false,motivo:'RUTA_NO_REGISTRADA'};
    const p=personajes.find(p=>p.id===destino);
    if(!p.habitat?.includes(estado.location)) return {permitido:false,motivo:'HABITAT_INCOMPATIBLE'};
-   if(!ruta.requisitos) return {permitido:false,motivo:'DESBLOQUEO_NO_CONFIGURADO',ruta};
-   if(estado.perception?.encounter) return {permitido:false,motivo:'ENCUENTRO_ACTIVO',ruta};
-   const victorias=estado.combatHistory?.victories??0;
-   if(!Number.isSafeInteger(victorias)||victorias<ruta.requisitos.victorias) return {permitido:false,motivo:'VICTORIAS_INSUFICIENTES',ruta};
-   const atributos=estado.training?.actual??personajes.find(p=>p.id===estado.id).attributes;
-   if(Object.entries(ruta.requisitos.atributos).some(([i,min])=>!Number.isFinite(atributos[i])||atributos[i]<min)) return {permitido:false,motivo:'ATRIBUTOS_INSUFICIENTES',ruta};
-   return {permitido:true,motivo:'REQUISITOS_CUMPLIDOS',ruta};
+   return {permitido:false,motivo:'DESBLOQUEO_NO_CONFIGURADO',ruta};
   }
  });
 }
