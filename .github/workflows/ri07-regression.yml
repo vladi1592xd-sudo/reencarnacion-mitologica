@@ -31,3 +31,5 @@ jobs:
           for(const p of all){const options=ctx.spawnOptions(p);assert.ok(options.length,p.id);for(const o of options)assert.ok(p.habitat.includes(o.habitat),p.id);if(p.habitat.length===1&&p.habitat[0]==='Agua')assert.ok(options.every(o=>o.p.tipo==='Mar'),p.id);}
           console.log('203 catalog and spawn checks passed; coordinate geometry and browser not covered');
           JS
+      - name: Validate conversion registry and sprite mapping
+        run: node --test tests/ri08-conversiones.test.mjs
