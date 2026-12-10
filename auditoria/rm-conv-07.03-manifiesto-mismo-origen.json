@@ -1,6 +1,6 @@
 {
   "fase": "RM-CONV-07.03.09.02",
-  "estado": "validado_binariamente_no_activado",
+  "estado": "integrado_y_validado_en_rm_convergencia_no_publicado",
   "activar": false,
   "publicar": false,
   "fuente": "auditoria/rm-conv-07.03-plan-integracion.json",
@@ -11,7 +11,7 @@
       "driveId": "1aFjSOSUdZrSB3VrakpTKAD0BBj3wMGFO",
       "sha256": "0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12",
       "originalSha256": "0a3dd2f2c3303af3d95e713d0307fcbd91a5b0af6df3a3b452e0978145beb405",
-      "aprobacion": false,
+      "aprobacion": true,
       "activar": false,
       "path": "sprites/versionados/HUM-055_frontal_0f98cc42a5fa8fd21e21ed13e79a32fcf95b34778837b10e8e04fadaea4bea12.png",
       "key": "Humano_Domador:frontal",
@@ -20,7 +20,10 @@
       "gitBlob": "19f36c572afc43785a14115b7120c40b55ae1df0",
       "gitBytes": 665445,
       "match": true,
-      "verificadoBinariamente": true
+      "verificadoBinariamente": true,
+      "validadoChromium": true,
+      "inspeccionVisual": true,
+      "activarEnRamaPruebas": true
     },
     {
       "id": "HUM-059",
@@ -28,7 +31,7 @@
       "driveId": "17qaPW2tmj6IC3Z-0Ja0JZIhUZLRXbMVh",
       "sha256": "8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1",
       "originalSha256": "81a06c4534878a37add513df18cb634c28fa7aafa8478855f49cbacd58e01c48",
-      "aprobacion": false,
+      "aprobacion": true,
       "activar": false,
       "path": "sprites/versionados/HUM-059_frontal_8eb132165a91d75fea2825c6eba6cae32ebfef180668ebf187109c1624e547a1.png",
       "key": "Humana_Oraculo_Hecate:frontal",
@@ -37,7 +40,10 @@
       "gitBlob": "5d34fd6701d2a69fefd0179b72e40f720e669cfa",
       "gitBytes": 3840688,
       "match": true,
-      "verificadoBinariamente": true
+      "verificadoBinariamente": true,
+      "validadoChromium": true,
+      "inspeccionVisual": true,
+      "activarEnRamaPruebas": true
     },
     {
       "id": "HUM-062",
@@ -45,7 +51,7 @@
       "driveId": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v",
       "sha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
       "originalSha256": "f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498",
-      "aprobacion": false,
+      "aprobacion": true,
       "activar": false,
       "path": "sprites/versionados/HUM-062_frontal_f025a8a7c06615b957b82a409592f5b1575be0a990ec915d2a588adefad4b498.png",
       "key": "Humana_Hechicera_Perro:frontal",
@@ -54,7 +60,10 @@
       "gitBlob": "cb0cfe6c47f19730f73e93b48da971423447f429",
       "gitBytes": 962650,
       "match": true,
-      "verificadoBinariamente": true
+      "verificadoBinariamente": true,
+      "validadoChromium": true,
+      "inspeccionVisual": true,
+      "activarEnRamaPruebas": true
     },
     {
       "id": "HUM-062",
@@ -62,7 +71,7 @@
       "driveId": "1-srPh1oE-tw3KxTwZB2Y8Wt3NVMQphcD",
       "sha256": "d2c5733b761772c3513f23dd30bd0ba2630853ace228f286290f4aa6fcd06a37",
       "originalSha256": "f80cfc7ce2146b57011ba8e37add2c8d4ab9672a5ea05d8b3023506a61f79da5",
-      "aprobacion": false,
+      "aprobacion": true,
       "activar": false,
       "path": "sprites/versionados/HUM-062_espalda_d2c5733b761772c3513f23dd30bd0ba2630853ace228f286290f4aa6fcd06a37.png",
       "key": "Humana_Hechicera_Perro:espalda",
@@ -71,7 +80,10 @@
       "gitBlob": "483a3099f25ba0344a728877eea578de619e0cd1",
       "gitBytes": 805457,
       "match": true,
-      "verificadoBinariamente": true
+      "verificadoBinariamente": true,
+      "validadoChromium": true,
+      "inspeccionVisual": true,
+      "activarEnRamaPruebas": true
     },
     {
       "id": "HUM-085",
@@ -79,7 +91,7 @@
       "driveId": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD",
       "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
       "originalSha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
-      "aprobacion": false,
+      "aprobacion": true,
       "activar": false,
       "path": "sprites/versionados/HUM-085_frontal_ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e.png",
       "key": "Humana_Semidios_Hechicera_Perro:frontal",
@@ -88,7 +100,10 @@
       "gitBlob": "f2d34c13d035da23e66ad1d6f7c39014261e4859",
       "gitBytes": 1113945,
       "match": true,
-      "verificadoBinariamente": true
+      "verificadoBinariamente": true,
+      "validadoChromium": true,
+      "inspeccionVisual": true,
+      "activarEnRamaPruebas": true
     },
     {
       "id": "HUM-085",
@@ -96,7 +111,7 @@
       "driveId": "117fPvmFPySMKARcfMGam5RhFbHnda7hj",
       "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
       "originalSha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
-      "aprobacion": false,
+      "aprobacion": true,
       "activar": false,
       "path": "sprites/versionados/HUM-085_espalda_cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f.png",
       "key": "Humana_Semidios_Hechicera_Perro:espalda",
@@ -105,7 +120,10 @@
       "gitBlob": "f5aac1e053c68720ac41ef03744d6d1596d44476",
       "gitBytes": 982629,
       "match": true,
-      "verificadoBinariamente": true
+      "verificadoBinariamente": true,
+      "validadoChromium": true,
+      "inspeccionVisual": true,
+      "activarEnRamaPruebas": true
     },
     {
       "id": "HUM-090",
@@ -113,7 +131,7 @@
       "driveId": "1emBQgINcWBSE2sHosIVo9sROSyeFGi85",
       "sha256": "5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b",
       "originalSha256": "fae8de06cd410493b818f9bad6577865541b1ae50c0a23d085cd0e90096bbe79",
-      "aprobacion": false,
+      "aprobacion": true,
       "activar": false,
       "path": "sprites/versionados/HUM-090_frontal_5d003935c71dc65f517ed493ea6ecd09d8c929442e02c8fc3d0626243774455b.png",
       "key": "Humana_Semidios:frontal",
@@ -122,7 +140,10 @@
       "gitBlob": "85c0b3834af0b66219830cdce745db33f6e40dda",
       "gitBytes": 2865005,
       "match": true,
-      "verificadoBinariamente": true
+      "verificadoBinariamente": true,
+      "validadoChromium": true,
+      "inspeccionVisual": true,
+      "activarEnRamaPruebas": true
     }
   ],
   "auditoria": {
@@ -138,6 +159,29 @@
   "cierre": {
     "RM-CONV-07.03.09.01": "completado",
     "RM-CONV-07.03.09.02": "completado",
-    "RM-CONV-07.03.09.02.01": "completado"
+    "RM-CONV-07.03.09.02.01": "completado",
+    "RM-CONV-07.03.09.03": "completado",
+    "RM-CONV-07.03.09.04": "completado",
+    "RM-CONV-07.03.09": "completado"
+  },
+  "integracion": {
+    "rama": "rm-convergencia",
+    "commitMotor": "24548154ec1a9d46d686d45ed341ae93860683e3",
+    "commitPruebas": "c17fda09839f8f92213eb35251884b498f483a21",
+    "run": 48665027114,
+    "artifact": 16465305906,
+    "sha256Zip": "6c39607d86b6e6fb554038d4704acaeed52b8f60e120f725543d4f1fc33fb749",
+    "crcCorrecto": true,
+    "archivos": 123,
+    "regresion": {
+      "total": 222,
+      "aprobadas": 222
+    },
+    "origen": {
+      "total": 7,
+      "aprobadas": 7
+    },
+    "capturasInspeccionadas": 7,
+    "publicado": false
   }
 }
