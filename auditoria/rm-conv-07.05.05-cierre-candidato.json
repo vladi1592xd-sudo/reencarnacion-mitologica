@@ -1,0 +1,25 @@
+{
+  "fase": "RM-CONV-07.05.05",
+  "estado": "respaldo_verificado_candidato_pendiente_autorizacion",
+  "snapshot": "cb86d4bbc5f8df8b12e1d6961507487f35198904",
+  "run": 48685661193,
+  "artifact": 16474036553,
+  "bytes": 41547288,
+  "sha256": "5e68ab867040678a9108b359942ca9355bc25f8342a90e88f6d261146b685687",
+  "inner": {
+    "bytes": 41553366,
+    "sha256": "a2bebd0a90aac4ae35a5b4d0550d8fc14560f9a444a9a8f3d91bb4969e9ff1f7",
+    "entries": 163
+  },
+  "crc": "ok ambos",
+  "driveId": "1tM9Hxcmbzw_KDW2B4Pfz51Ju7DMW5-5t",
+  "driveShaCoincide": true,
+  "testAlta": false,
+  "versionedPng": 7,
+  "publicacion": false,
+  "observaciones": [
+    "ZIP no incluye historial Git ni archivos externos",
+    "regresion previa no repetida",
+    "main conserva prueba provisional; lanzamiento debe excluirla expresamente"
+  ]
+}
