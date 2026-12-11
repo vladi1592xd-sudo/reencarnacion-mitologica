@@ -1,8 +1,10 @@
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {writeFileSync,mkdirSync} from 'node:fs';
-import {calibration} from '../auditoria/rmvg-11-prototipo.mjs';
+import {writeFileSync,mkdirSync,readFileSync} from 'node:fs';
+import {calibration as pilot} from '../auditoria/rmvg-11-prototipo.mjs';
+const ids=['HUM-094','AMA-004','HUM-001','HUM-002','HUM-003','HUM-004'];
+const calibration=[...pilot,...JSON.parse(readFileSync('auditoria/rmvg-11-manifiesto.json')).personajes.filter(p=>ids.includes(p.id)&&!['HUM-094','AMA-004'].includes(p.id)).flatMap(p=>p.vistas.map(v=>({id:p.id,vista:v.vista,driveId:v.driveId,sha:v.sha256})))];
 mkdirSync('evidencia',{recursive:true});
 const browser=await chromium.launch();
 const results=[];
@@ -34,22 +36,24 @@ for(const width of [393,1280]){
  }
  await page.locator('#characterLog').evaluate(el=>{el.open=true;renderCharacterLog();el.querySelectorAll('details').forEach(d=>d.open=true)});
  await page.waitForFunction(()=>document.querySelectorAll('#characterLog .logCard').length===203);
- for(const id of ['HUM-094','AMA-004']){
+ for(const id of ids){
  const name=await page.evaluate(id=>races.flatMap(r=>r.items).find(i=>i.id===id).name,id);
  await capture('#characterLog img[alt='+JSON.stringify(name)+']','bitacora-'+id);
  }
  await page.locator('#characterLog').evaluate(el=>el.open=false);
- for(const id of ['HUM-094','AMA-004']){
+ for(const id of ids){
  await page.evaluate(id=>{const race=races.find(r=>r.items.some(i=>i.id===id));renderReincarnation(race,race.items.find(i=>i.id===id),true)},id);
  for(const view of [0,1,2]){await page.evaluate(v=>show(v),view);await capture('#art','reencarnacion-'+id+'-'+view)}
  }
- await page.evaluate(()=>{localStorage.setItem('mythos.activeAdventure.v1',JSON.stringify({id:'HUM-094',location:races.flatMap(r=>r.items).find(i=>i.id==='HUM-094').habitat[0],alive:true}))});
+ for(const id of ids){
+ await page.evaluate(id=>{localStorage.setItem('mythos.activeAdventure.v1',JSON.stringify({id,location:races.flatMap(r=>r.items).find(i=>i.id===id).habitat[0],alive:true}))},id);
  await page.reload({waitUntil:'domcontentloaded'});
  await page.locator('#adventureScreen').waitFor({state:'visible'});
- await capture('#adventureArt','exploracion');
- await page.evaluate(()=>{const root=document.getElementById('encounterPanel');root.hidden=false;root.replaceChildren();renderCombatField(root,races.flatMap(r=>r.items).find(i=>i.id==='AMA-004'))});
- await capture('.combatEnemy img','combate-enemigo');
- await capture('.combatPlayer img','combate-jugador');
+ await capture('#adventureArt','exploracion-'+id);
+ await page.evaluate(id=>{const root=document.getElementById('encounterPanel');root.hidden=false;root.replaceChildren();renderCombatField(root,races.flatMap(r=>r.items).find(i=>i.id===id))},id);
+ await capture('.combatEnemy img','combate-enemigo-'+id);
+ await capture('.combatPlayer img','combate-jugador-'+id);
+ }
  await page.close();
 }
 }finally{writeFileSync('evidencia/interfaces.json',JSON.stringify(results,null,2));await browser.close()}
