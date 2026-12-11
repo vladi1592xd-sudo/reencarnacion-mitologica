@@ -1,0 +1,63 @@
+name: RM-CONV sprite error regression
+on:
+  push:
+    branches: [rm-convergencia]
+    paths: ['.github/workflows/rm-conv-sprite-errors.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - name: Run isolated consumer cases
+        run: |
+          mkdir -p sprite-error-evidence
+          cat > sprite-error-test.cjs <<'JS'
+          const {chromium}=require('playwright');
+          const fs=require('fs');
+          const html=fs.readFileSync('index.html','utf8');
+          const code=html.match(/function spriteSources\(remote,local\)[\s\S]*?(?=function pick)/)[0];
+          (async()=>{
+            const browser=await chromium.launch();
+            const results=[];
+            try {
+              for(const context of ['bitacora','reencarnacion','exploracion','combate']){
+                for(const scenario of ['principal','alternativa','agotamiento','recuperacion']){
+                  const page=await browser.newPage();
+                  try {
+                    await page.route('https://sprite.test/**',route=>route.fulfill({status:200,contentType:'text/html',body:'<img id="sprite" width="240" height="160" alt="Personaje">'}));
+                    await page.goto('https://sprite.test/');
+                    await page.evaluate(code=>{window.RM_CONV_ORIGIN={};window.spriteSources=()=>[];eval(code+';window.testLoad=loadSprite;window.testSources=spriteSources;');},code);
+                    const valid='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"><rect width="10" height="10" fill="green"/></svg>');
+                    const local='https://sprite.test/local.png';
+                    await page.unroute('https://sprite.test/**');
+                    await page.route('https://sprite.test/local.png',route=>scenario==='alternativa'||scenario==='principal'?route.fulfill({status:200,contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"><rect width="10" height="10"/></svg>'}):route.abort());
+                    await page.route('https://drive.google.com/**',route=>route.abort());
+                    await page.evaluate(({scenario,local,valid})=>{const img=document.querySelector('img');window.testLoad(img,scenario==='principal'?null:'invalid-test-id',local);},{scenario,local,valid});
+                    const expected=['agotamiento','recuperacion'].includes(scenario)?'unavailable':'loaded';
+                    await page.waitForFunction(e=>document.querySelector('img').dataset.spriteState===e&&document.querySelector('img').complete&&document.querySelector('img').naturalWidth>0,expected);
+                    if(scenario==='recuperacion'){
+                      await page.evaluate(valid=>window.testLoad(document.querySelector('img'),null,valid),valid);
+                      await page.waitForFunction(()=>document.querySelector('img').dataset.spriteState==='loaded'&&document.querySelector('img').naturalWidth>0);
+                    }
+                    await page.screenshot({path:'sprite-error-evidence/'+context+'-'+scenario+'.png'});
+                    results.push({context,scenario,pass:true});
+                  }catch(e){results.push({context,scenario,pass:false,error:String(e)});}finally{await page.close();}
+                }
+              }
+            }finally{await browser.close();fs.writeFileSync('sprite-error-evidence/results.json',JSON.stringify(results,null,2));}
+            console.log(JSON.stringify(results));if(results.length!==16||results.some(x=>!x.pass))process.exitCode=1;
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+          node sprite-error-test.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rm-conv-sprite-errors
+          path: sprite-error-evidence/
