@@ -2,7 +2,7 @@ name: RMVG11 integrated regression
 on:
   push:
     branches: [rmvg-11-normalizacion-corporal]
-    paths: ['.github/workflows/rmvg-11-integrado.yml','index.html']
+    paths: ['.github/workflows/rmvg-11-integrado.yml','index.html','tests/rmvg11-interfaces.mjs']
 permissions:
   contents: read
 jobs:
