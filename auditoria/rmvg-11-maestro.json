@@ -421,5 +421,28 @@
     "certificacion": true,
     "alcance": "4 sprites piloto, escenarios probados con PNG interceptados y combate simulado; no certifica red real ni otros personajes",
     "observaciones": "otras fichas no piloto presentan imagen ausente; fuera de certificacion"
+  },
+  "generalizacion": {
+    "estado": "manifiesto_creado_lote01_ci",
+    "personajes": 203,
+    "sprites": 406,
+    "pilotoAprobado": 4,
+    "manifiesto": "auditoria/rmvg-11-manifiesto.json",
+    "commits": [
+      "1784541c679c71dc37310ec2cc2b5b967fd6c8dc",
+      "571de025b276c89ff1b954e6c5f867e7899fe762",
+      "13b604386f693d5665a676df09b3f3acf3ca2883",
+      "3504f7501db288b1599e20bcc3d683a270b7ff6e"
+    ],
+    "lote01": {
+      "ids": [
+        "HUM-001",
+        "HUM-002",
+        "HUM-003",
+        "HUM-004"
+      ],
+      "sprites": 8,
+      "medicionesVerificadas": 0
+    }
   }
 }
