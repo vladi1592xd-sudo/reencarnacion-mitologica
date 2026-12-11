@@ -1,0 +1,22 @@
+{
+  "fase": "RM-CONV-07.06.04.09.03",
+  "base": "7328c7adc5fc1d530097457e4addc1d718a341d0",
+  "run": 48783986653,
+  "job": 149979417927,
+  "artifact": 16522382418,
+  "sha256": "6e2332451ce9b7236404c2653a4611de2c265967911792bddbbdbbea04ed2ab8",
+  "shaLocalCoincide": true,
+  "crc": "ok",
+  "capturas": 16,
+  "aprobados": 16,
+  "fallos": 0,
+  "alcance": "consumidor aislado; contextos nominales, no interfaces reales",
+  "drive": "INVALID_ARGUMENT: file_uri must be a connector file reference object",
+  "pendientes": [
+    "inspeccion visual",
+    "interfaces reales",
+    "bloqueo conversiones",
+    "respaldo remoto"
+  ],
+  "publicado": false
+}
