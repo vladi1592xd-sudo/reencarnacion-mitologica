@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {writeFileSync,mkdirSync,readFileSync} from 'node:fs';
 import {calibration as pilot} from '../auditoria/rmvg-11-prototipo.mjs';
-const ids=['HUM-094','AMA-004','HUM-001','HUM-002','HUM-003','HUM-004'];
+const ids=['HUM-094','AMA-004','HUM-001','HUM-002','HUM-003','HUM-004',"HUM-005","HUM-006","HUM-007","HUM-008","HUM-009","HUM-010","HUM-012"];
 const calibration=[...pilot,...JSON.parse(readFileSync('auditoria/rmvg-11-manifiesto.json')).personajes.filter(p=>ids.includes(p.id)&&!['HUM-094','AMA-004'].includes(p.id)).flatMap(p=>p.vistas.map(v=>({id:p.id,vista:v.vista,driveId:v.driveId,sha:v.sha256})))];
 mkdirSync('evidencia',{recursive:true});
 const browser=await chromium.launch();
