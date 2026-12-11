@@ -911,23 +911,51 @@
       "nombre": "Agricultor",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "lote_01_pendiente_medicion",
+      "estado": "candidato_estimado_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1JrGT3RBJZDImD0VXekiaRbA58gWupe5g",
-          "sha256": null,
+          "sha256": "6190c890929856c8f3d257ae8ced4beb333249145472411aef86683dc87a7b44",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null
+          "craneo": [
+            48,
+            220
+          ],
+          "anclajeInferior": 778,
+          "geometriaCandidata": [
+            800,
+            800,
+            778,
+            1,
+            71,
+            20,
+            729,
+            780
+          ],
+          "confianza": "estimacion visual; menton posterior inferido"
         },
         {
           "vista": "espalda",
           "driveId": "1Wk6yhQRPd_tqDoTxDnoiQpZHiOTrSiAC",
-          "sha256": null,
+          "sha256": "1af6d60743b7a5065e958cbcf0b95d18804a1407ef9ce2945c2f5c5b21bd0672",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null
+          "craneo": [
+            48,
+            202
+          ],
+          "anclajeInferior": 769,
+          "geometriaCandidata": [
+            800,
+            800,
+            769,
+            1.1168831168831168,
+            106,
+            28,
+            694,
+            771
+          ],
+          "confianza": "estimacion visual; menton posterior inferido"
         }
       ]
     },
@@ -937,23 +965,51 @@
       "nombre": "Pastor",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "lote_01_pendiente_medicion",
+      "estado": "candidato_estimado_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1SBgnXOcnmB6IRDenqguO9-Fb8g-3CrRm",
-          "sha256": null,
+          "sha256": "4e25a7da1c66035c3ed10643063d116925079e3c9e612d07f27d11f678832d0b",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null
+          "craneo": [
+            48,
+            216
+          ],
+          "anclajeInferior": 778,
+          "geometriaCandidata": [
+            800,
+            800,
+            778,
+            1,
+            101,
+            20,
+            699,
+            780
+          ],
+          "confianza": "estimacion visual; menton posterior inferido"
         },
         {
           "vista": "espalda",
           "driveId": "1oi9qNS93IJ_dV7RL1V4qwc2IF4THXZuO",
-          "sha256": null,
+          "sha256": "e46d473cfeeea044784da332bcdcac39d52e1952a2234eafa38cc84860b46ec1",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null
+          "craneo": [
+            45,
+            200
+          ],
+          "anclajeInferior": 778,
+          "geometriaCandidata": [
+            800,
+            800,
+            778,
+            1.0838709677419356,
+            108,
+            20,
+            692,
+            780
+          ],
+          "confianza": "estimacion visual; menton posterior inferido"
         }
       ]
     },
@@ -963,23 +1019,51 @@
       "nombre": "Pescador",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "lote_01_pendiente_medicion",
+      "estado": "candidato_estimado_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1HzCrRBFAk_Lej5q93fWh6VbHKNBgYksj",
-          "sha256": null,
+          "sha256": "daa05b5eb3663051ea75d872a206a842e3bfabc332bbd689bcbf618722c78f4c",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null
+          "craneo": [
+            65,
+            220
+          ],
+          "anclajeInferior": 777,
+          "geometriaCandidata": [
+            800,
+            800,
+            777,
+            1,
+            60,
+            21,
+            739,
+            779
+          ],
+          "confianza": "estimacion visual; menton posterior inferido"
         },
         {
           "vista": "espalda",
           "driveId": "15Oofez9wLU1Q9HUCrKAEweQjzAzaV9gw",
-          "sha256": null,
+          "sha256": "fd80e3ead7bc949614fbc12e56e2b4d52d46f2d869fcb7a18a035beb4fb7a4f6",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null
+          "craneo": [
+            65,
+            207
+          ],
+          "anclajeInferior": 766,
+          "geometriaCandidata": [
+            800,
+            800,
+            766,
+            1.091549295774648,
+            79,
+            31,
+            720,
+            768
+          ],
+          "confianza": "estimacion visual; menton posterior inferido"
         }
       ]
     },
@@ -989,23 +1073,51 @@
       "nombre": "Viajero",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "lote_01_pendiente_medicion",
+      "estado": "candidato_estimado_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "16WveTVmURvN1wPfYWp_DHxouMkdOrJMF",
-          "sha256": null,
+          "sha256": "b64e5a4d7a10099c69638db501003d85533dbcdd033d04bdc323e75215d83f3f",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null
+          "craneo": [
+            65,
+            216
+          ],
+          "anclajeInferior": 778,
+          "geometriaCandidata": [
+            800,
+            800,
+            778,
+            1,
+            182,
+            20,
+            618,
+            780
+          ],
+          "confianza": "estimacion visual; menton posterior inferido"
         },
         {
           "vista": "espalda",
           "driveId": "1RbxHYON4Jtp527r4MQ-4Pc99KXfS5msn",
-          "sha256": null,
+          "sha256": "68a7ce26bfc22365bac7ba9a09d8205d3c77f80983e46677c4ee9921ad343039",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null
+          "craneo": [
+            55,
+            198
+          ],
+          "anclajeInferior": 776,
+          "geometriaCandidata": [
+            800,
+            800,
+            776,
+            1.055944055944056,
+            132,
+            22,
+            667,
+            778
+          ],
+          "confianza": "estimacion visual; menton posterior inferido"
         }
       ]
     },
