@@ -1,0 +1,5321 @@
+{
+  "version": 1,
+  "catalogoBlob": "83bbf55bd585f023bfb3c046dc1026f2ec815dd2",
+  "metodo": "craneo principal, cuerpo control, anclaje inferior anatomico; sin altura universal",
+  "personajes": [
+    {
+      "id": "AGR-001",
+      "key": "Agripiano_Cazador",
+      "nombre": "Agripiano Cazador",
+      "raza": "Agripiano",
+      "subraza": "Agripiano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1kdpVMvhjab1xYDaN7cUKAX5Jho2CHOwS",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1N9_jOOZe3B-R2NcxvypSaASSRQgpf7os",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-001",
+      "key": "Amazona_Espada",
+      "nombre": "Guerrera Amazona",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "14Sx_8DaZlMs6fjmZMTl8hAfzX5Mh3reK",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "10OrJCSmoyrwF3fUISMGYalNMO1S0aMc2",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-002",
+      "key": "AMA-002",
+      "nombre": "Amazona Arquera",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1P6zCYSs9e-AJC1oWl5ANJ26ueSUD8-bY",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1zuOpn6jxeYlrBjNfyyxdb-GvhqGD-1An",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-003",
+      "key": "AMA-003",
+      "nombre": "Amazona Jinete",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "183DuZLFKwkt0ReucykLB58sjQljNrtd3",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1CZz9ZYziYufNA_Ytu16SKfCKOkXOvKpF",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-004",
+      "key": "AMA-004",
+      "nombre": "Amazona Luchadora",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "estado": "piloto_aprobado",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1lGJYeXRpKMk4lIGcKJwiZKQYJEQ_1hNk",
+          "sha256": "555df804bdcf11357d457c463277cc57cc0745ad309801d18d5775e9a6a69804",
+          "geometria": [
+            512,
+            512,
+            494,
+            0.663,
+            85,
+            16,
+            427,
+            496
+          ],
+          "craneo": null,
+          "anclajeInferior": 494
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1Qt19QKkvoL18WDKJtfzTWUld1-blf6es",
+          "sha256": "7296c2bf6f98b00bd581e2109552cb3e3654d273d47f8e5208313b765c755a08",
+          "geometria": [
+            512,
+            512,
+            495,
+            0.724,
+            80,
+            16,
+            431,
+            496
+          ],
+          "craneo": null,
+          "anclajeInferior": 495
+        }
+      ]
+    },
+    {
+      "id": "AMA-005",
+      "key": "AMA-005",
+      "nombre": "Amazona Herrera",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1dS0QamwMmjZfVPXBw-LM5Hc9TZfFG-IX",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1guEH0qjlAiFicEF5dckDBjUC1BHhCP-G",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-006",
+      "key": "AMA-006",
+      "nombre": "Amazona Sacerdotisa",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1OijWWEXh2S3qeRn7IxeABbfqsrOP1Ja5",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1lTAWLp0bvXWbr-gdJSDVp7z703Oud741",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-007",
+      "key": "AMA-007",
+      "nombre": "Amazona Chamán",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1T-8MxlLsPeEF6qKhaeWcF4uZPOqjvHPK",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1HHjjLwWYazudvHiYDjLeGbgwORI0Evy1",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-008",
+      "key": "AMA-008",
+      "nombre": "Amazona Hechicera",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1HQ7IFbfiG2AO3VLzW7hlWWjASH8W_XXY",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1JjuIHd0xlr7KrAIDjNyqWu68VF1VWuWH",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-009",
+      "key": "AMA-009",
+      "nombre": "Amazona Oráculo",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1F7kY7F_QwXK0yPs44qMXjuHTkJ7OSKV7",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1h0xYS85o9U3SxTrvgwjaVCASqGaTZQvd",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-010",
+      "key": "AMA-010",
+      "nombre": "Amazona Comandante",
+      "raza": "Amazona",
+      "subraza": "Amazona",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "14zdlK9sjMfVzE2fAbF8amSq2vxe3CjWf",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "18oLKwkW6BwuR-9maVtB8Lh0pwriybGUj",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-011",
+      "key": "AMA-011",
+      "nombre": "Amazona Princesa",
+      "raza": "Amazona",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1y8ZF-0AH_qtZZ6P_iDfxJ2LEYxeMaRKi",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1xYmKogvpaMVyPXbhF_s24YchDmOiDEGm",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-012",
+      "key": "AMA-012",
+      "nombre": "Amazona Reina",
+      "raza": "Amazona",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "19nKimcCACdgaa9jCz_s3qsGoQPGGQ85G",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1wa2Blqt-SbIaZhruoB23Nu8toJUseDr3",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "AMA-013",
+      "key": "AMA-013",
+      "nombre": "Amazona Heroína",
+      "raza": "Amazona",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Mnu-NNCCdWfUi-_HQeMCarYKB7N8zs8j",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1VclIU-eKClv5vYh0H7elfKRR5EcT5kn5",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "ARI-001",
+      "key": "Arimaspo_Cazador",
+      "nombre": "Arimaspo Cazador",
+      "raza": "Arimaspo",
+      "subraza": "Arimaspo",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1x5iYfXNQw-pz-eOW2Nd3qodG3n7JsALG",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "14ZM-WQt2-QvMKLgj7FAJM7hE_XHLGAAk",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "BLE-001",
+      "key": "Blemio_Salvaje",
+      "nombre": "Blemio Salvaje",
+      "raza": "Blemio",
+      "subraza": "Blemio",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1mUvIyqfXdhu9c_jBNqCw5hqpaVgVh30o",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "18_bufRKAhEFlK1QQKZnozOdeETgPYh38",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CEN-001",
+      "key": "Centauro_Espada",
+      "nombre": "Centauro Guerrero",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "18SUIPNxyVR0mipsWhd57h-vmrOijhkJV",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1Ggc5ey601BYKqLbOd9NGFhJn5o2DenHQ",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CEN-002",
+      "key": "CEN-002",
+      "nombre": "Centauro Arquero",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1oQxAKDEsSz6Q3_ef5HdYi51SDZFfWQi3",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1kkuFGblomWbCn-3iYpITQN549xRSNuBR",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CEN-003",
+      "key": "CEN-003",
+      "nombre": "Centauro Cazador",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1QHAYHeyiGtqWnHUXFA_jhXw_R-XdzYyV",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1XkQ5bCKu0BLxsWnzEdffm8nK33LNRuVf",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CEN-004",
+      "key": "CEN-004",
+      "nombre": "Centauro Campeón",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Qbf5PTBtNWQNTKkTrNTVhYse-FEvAO03",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1OpuqHa4J4-tfV5mNLxV9POXiTyl9X5-P",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CEN-005",
+      "key": "CEN-005",
+      "nombre": "Centauro Salvaje",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "11Aq6hKKjzAfPjqjHoeuqJ0pP9M7NGFXP",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1jBXlDlGVMwLwnEv9hd5j3on6bYV0gFD0",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CEN-006",
+      "key": "CEN-006",
+      "nombre": "Centauro Salvaje del Mazo",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1oKGgGqCcc1eBtfxZc_DfzFVDTW_FhpbD",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1O8H9N2-_pp2jFq5rc-kdZjWbx1M_-VZW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CEN-007",
+      "key": "CEN-007",
+      "nombre": "Centauro de Ares",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1V_ycjWG3TJbz2Y1PqT-IIbtf-fusAHKA",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1_j4jwunXK49aQzbFE9Or90GI2Y_dc3rW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CEN-008",
+      "key": "CEN-008",
+      "nombre": "Centauro de Dioniso",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1IUc_dcl67dqJBhLFf4HKkXel7xhxev3T",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1Yto_0E0YcfdAEbjEZoMGn1li1Qz-RTHc",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CEN-009",
+      "key": "CEN-009",
+      "nombre": "Centauro Chipriota de Dioniso",
+      "raza": "Centauro",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1OGqyEGUmClpBHquf9iZ1ZCKyqeCIHTi8",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1IlMCchxcZtlSu1UHCs922WrQAvhDMkcm",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CEN-010",
+      "key": "CEN-010",
+      "nombre": "Centáuride Arquera",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1tq9R4qKQN1Zs1rkopzrQPN9UEFwPtZo0",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1L_BCw-1Ccpz8-i86Bkj_Jtc3S8kKs-4J",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CEN-011",
+      "key": "CEN-011",
+      "nombre": "Centáuride Amazona",
+      "raza": "Centauro",
+      "subraza": "Centauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1_ouOdxWqKGtlfTOlSnhsbhmz2A9QOQWs",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "17u9cKTir-0DWndq_DiGep1oTv_77ew6C",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CIN-001",
+      "key": "Cinocefalo_Cazador",
+      "nombre": "Cinocéfalo Cazador",
+      "raza": "Cinocéfalo",
+      "subraza": "Cinocéfalo",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "11QxrAhoWJqTfYKiedSjM6RS63E3OqbkT",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1AQqGe1CTx0negLMUt3jTQk9ID5iFsG8c",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "CTP-001",
+      "key": "Centipede_Salvaje",
+      "nombre": "Centípede Salvaje",
+      "raza": "Centípede",
+      "subraza": "Centípede",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "19KI3OKmQ7Xhgv9m3ZycQz_vkkkgIEYQK",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1uxpg5pKGxCmi8_t01rFXRjmzu579147Z",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "GIG-003",
+      "key": "GIG-003",
+      "nombre": "Semigiganta Amazona",
+      "raza": "Gigante",
+      "subraza": "Semigigante",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1rmKUhYgKsC3vJVn23Pa8iGMMB-5hrXUW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1t9GpVuRFfbNdg4b0C0q1_-Sa43fJ0hXr",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "GIG-004",
+      "key": "Semigigante_Salvaje",
+      "nombre": "Semigigante Salvaje",
+      "raza": "Gigante",
+      "subraza": "Semigigante",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1SYhGMaFZ4RyV0yHGAfjedvXLg9ccBFnx",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1V1lMLvcPyrQMiTkjR3NIl_RNMY-puPrW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "GIG-005",
+      "key": "Semigiganta_Salvaje",
+      "nombre": "Semigiganta Salvaje",
+      "raza": "Gigante",
+      "subraza": "Semigigante",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "12RlP6uWCNCrj3CKZ1zqklC1hlPyaIZxz",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1v8JRbiYbegEuSDwngIaKgtqtxeC7pnD6",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "GIG-006",
+      "key": "Semigigante_Ladron",
+      "nombre": "Semigigante Ladrón",
+      "raza": "Gigante",
+      "subraza": "Semigigante",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1ore4avTYwPYqjsqKquds0aQMH0MpMFN_",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1m5WUg5SvQI4KKDpd4wCvke6IGEqD-Hwt",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HAR-001",
+      "key": "Harpia_Salvaje",
+      "nombre": "Harpía Salvaje",
+      "raza": "Harpía",
+      "subraza": "Harpía",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1xLXli8AT_gJd4MKR0gIYm7nn_emWFY5X",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1TrmAF0TU1hauSdFOyKNqIAwoj-EoPrHT",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-001",
+      "key": "Humano_Cosecha",
+      "nombre": "Agricultor",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "lote_01_pendiente_medicion",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1JrGT3RBJZDImD0VXekiaRbA58gWupe5g",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1Wk6yhQRPd_tqDoTxDnoiQpZHiOTrSiAC",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-002",
+      "key": "Humano_Pastor",
+      "nombre": "Pastor",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "lote_01_pendiente_medicion",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1SBgnXOcnmB6IRDenqguO9-Fb8g-3CrRm",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1oi9qNS93IJ_dV7RL1V4qwc2IF4THXZuO",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-003",
+      "key": "Humano_Pescador",
+      "nombre": "Pescador",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "lote_01_pendiente_medicion",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1HzCrRBFAk_Lej5q93fWh6VbHKNBgYksj",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "15Oofez9wLU1Q9HUCrKAEweQjzAzaV9gw",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-004",
+      "key": "Humano_Viajero",
+      "nombre": "Viajero",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "lote_01_pendiente_medicion",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "16WveTVmURvN1wPfYWp_DHxouMkdOrJMF",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1RbxHYON4Jtp527r4MQ-4Pc99KXfS5msn",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-005",
+      "key": "Humano_Mensajero",
+      "nombre": "Mensajero",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Rw2wEc8M2_rnI6-u3kzjFD24qMhfczJX",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1ALZMTiKEi3SpQ0mtg6zuW-b_w1ml48XH",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-006",
+      "key": "Humano_Espada",
+      "nombre": "Guerrero",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Ejzb1sa4n0g7jdm_Lukl-Yw3AOoHH6mA",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "105OZjOgtdAZRwocPVbtyvZ56qnbbf6NV",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-007",
+      "key": "Humano_Lanza",
+      "nombre": "Cazador de la Lanza",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Px1zUguMLtfTNW5c5gtSdggno36IrL08",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1gI-EpeGxa_uYbLS5Z6fwKmyYzHMxMZrV",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-008",
+      "key": "Humano_Arco",
+      "nombre": "Cazador del Arco",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1yD5LEHdUPJwiHuTcbsQiTgD0ydQtKebS",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1yxRs3yhYwjDy-jfDXsSdvJwY_Y9zSKFp",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-009",
+      "key": "Humano_Comerciante",
+      "nombre": "Comerciante",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1GlIL_xn5SjjecTwmtEeMJeRIG6J9BdTu",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "13_tGtPU1K4VZf0EeRYGazehvz8Cul8E-",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-010",
+      "key": "Humano_Musico",
+      "nombre": "Músico",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1upQJ4rU84Gw4MOpX6omHiiBp-UfHC8fT",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1xN9M3irxNGa5Wh_KHQN3rUzOVIOl3icX",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-011",
+      "key": "Humano_Herrero",
+      "nombre": "Herrero",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1goijbPgK6Yw-hbD4VDno_en_QdDoEeEI",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1cR8p36tAEjrCWDjY04q4lc2RPg-4f5vq",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-012",
+      "key": "Humano_Luchador",
+      "nombre": "Luchador",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1a74JgHDNDreJoCDsQQTDUnLzzok9wzoh",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1DNO8MXFhFrVsPkoXRXjBYzUgqC86lTNW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-013",
+      "key": "Humano_Ladron",
+      "nombre": "Ladrón",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1L2Qawz_vty6s-llm490JYFoP7Ns-wYbG",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1PN-10p_bJTcHgIR42X_KJKLTCNwZbP1J",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-014",
+      "key": "Humano_Atleta",
+      "nombre": "Atleta",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Y2Ixxc370OfmKlqm7OSEotYd8Es8qupE",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1SJ1j2p0zcFfYnM4nzGSPSmrU6p2151Zp",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-015",
+      "key": "Humano_Pirata",
+      "nombre": "Pirata",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1QhQzeWVoO8ffirIi1bMDYP3Ivoi4GSg_",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1pg93qs-cnB1L9Y_siQ61zeg5OjBQX9mI",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-016",
+      "key": "Humano_Sacerdote",
+      "nombre": "Sacerdote",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "16JYN5tRaWK-aAdr6r6VgB-tb9L1NIm9Y",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1Ss_CCfLWzxslBACtI_NzWNQ-ELaabdFX",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-017",
+      "key": "Humano_Hoplita",
+      "nombre": "Hoplita",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "129MJk4ze1gEw1DTLqx4rKSj1ozYFlO4S",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "147BRFnFgRQ4NKEYjNeEF0jq4MuFLpuxP",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-018",
+      "key": "Humano_Tridente",
+      "nombre": "Guerrero del Tridente",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1I74w8Ny5wp0mLMUHTUzVOibPg7Ot7Y5G",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "19v7-fMxJTnZLLQckZVfU5Yq_qfdehtnI",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-019",
+      "key": "Humano_Jinete_Caballo",
+      "nombre": "Jinete",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "19yDqz-xcioTW0WNJEy5TZ6i-ohTRXRq3",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1LGFwvOE_35KV5EDy4OtOOMIaBlZcD7WB",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-020",
+      "key": "Humano_Medico",
+      "nombre": "Médico",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Whf4ulSid4E6Jwxv-aKqU76MaIOf0vLt",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1aCkCtjbJpMSUcqUPu7gSQ31BWgQwOadd",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-021",
+      "key": "Humano_Asesino",
+      "nombre": "Asesino",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1ZmhW-fduVOypXNsuRj68snxA6qsEltm1",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1YG_Aljn8JVWuN82k9HwnXbl7bGbnXThD",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-022",
+      "key": "Humano_Oniromante",
+      "nombre": "Oniromante",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1BzRVCHdHd7kdKBG6A94l5NnZyXh96vB5",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1VF400-2teoJB4sedSs54o6Mp1J9kNAve",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-023",
+      "key": "Humano_Jinete_Toro",
+      "nombre": "Jinete del toro",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "17G7ZnlKAyVDvfZb1jmD6VyueeNMNSmh0",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "17JRnQBvyWLaR9H3ceDpZp8ap6WcvE-Eq",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-024",
+      "key": "Humano_Heraclida",
+      "nombre": "Heráclida",
+      "raza": "Humano",
+      "subraza": "Heráclida",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1rsEtUKJm9T25dvrNE74TmAARFFa5omFf",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1DyQTcjMTjxNC68he2d38YYoQsLJqvo7c",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-025",
+      "key": "Humano_Heroe",
+      "nombre": "Héroe",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1twe6XtqQmIJiL3joC0C4mn-0pq_y8CiH",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1M2PTZhbC97KrxkhWh6yDVfnzvAVZXT-g",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-026",
+      "key": "Humano_Boreada",
+      "nombre": "Boréada",
+      "raza": "Humano",
+      "subraza": "Boréada",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1vdJRvx3tr901Od1FJbdgtZRWKX4tAdfC",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1WPQBG3VRGcaI8vgcZc7Yi3QeWxKVBSs4",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-027",
+      "key": "HUM-027",
+      "nombre": "Aristócrata Griego",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1n9Eg4Aw9-j7HoTGuTSUgxJ3iUs0hpjPU",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1ldVDw2clgBv5-Q4khs3bOAhHoHz8zEm6",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-028",
+      "key": "HUM-028",
+      "nombre": "Comandante Militar",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1FBdTEaW24iYNPEfzgKFv8Blie-5kiVWb",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1A07a1cfW22_xeUMh_k_iYIdXzNgW1aVW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-029",
+      "key": "HUM-029",
+      "nombre": "General Griego",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Uexpd5j29uu-EIUFqlO_P6OtG2GPaie-",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1mGVT0UcNupbStyJvEVfI8ZDceKKBpP3w",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-030",
+      "key": "HUM-030",
+      "nombre": "Rey Sabio",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1K1j5rVcQG-eUqc2Rb_U7bEegginZ22zb",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1pfwuy2T7dOhTM_4RnOQeFtRkZ_Yw2dco",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-031",
+      "key": "HUM-031",
+      "nombre": "Aedo Griego",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1rC4lqxwF1mQ_Rv89ikfKkTndfWS-61u3",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "10d3PG-6Y36NR0UNKPWDe4cHpKLY72PpY",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-032",
+      "key": "HUM-032",
+      "nombre": "Profeta Iluminado",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1NAio3BExaOpbw6XXK1wnFnZb3XkjJNWs",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1SdaNrYUUr4No_UFuBENLe0eXutY2gUrZ",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-033",
+      "key": "HUM-033",
+      "nombre": "Guerrero del Hacha",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1vdtcbFYIUY78F_4yvafLZ8yrKO88jHLH",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1_g1Is-6as4LPwY1xpCiROeQvScWtaqBH",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-034",
+      "key": "HUM-034",
+      "nombre": "Guerrero Bestial",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1IeoAZiIfYmTh7fx6UtBkCk0u3p9Lftm3",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1H6hdCG_3RSn9hCUhovejo4eAPSQR6-Bw",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-035",
+      "key": "HUM-035",
+      "nombre": "Terrano de Gea",
+      "raza": "Humano",
+      "subraza": "Terrano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Y6NbLz9DJ28B0v-EZuzlkdnrazogSOXN",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "130KLEm5cW9rG93Nnv1_i7t_u8vJMhQnP",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-036",
+      "key": "HUM-036",
+      "nombre": "Mirmidón",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1dRsCFwfKiqj_wOvhAL8AaYBSqnIjJfBe",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1wUcjbnquCOys3xVlZm5djnaFyB3EgQRW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-037",
+      "key": "HUM-037",
+      "nombre": "Lápita",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1l92wl9J1eqjuUQa8HEb7JrBwwRP4t37W",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1ljeT0AUw-L5NeNVQXOg_r6R9jLQ2126j",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-038",
+      "key": "HUM-038",
+      "nombre": "Héroe Mortal",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1ClRes8b_dpf1v1i9lbI8HOjWaZoY17E_",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1GauxvmhAL8BBHSnB3YNZ4rBwgRqNV5j9",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-039",
+      "key": "HUM-039",
+      "nombre": "Héroe del Río",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1ZVjBoHIha2HPFde7kyCvhuyzGUOjZQYR",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1phYRxaHiI0_6ggnroIx9FsmklM716cXC",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-040",
+      "key": "HUM-040",
+      "nombre": "Héroe de Dioniso",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1hdeJdSg90kXk5zRjgMexUaXL-UPudjsE",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1e4AXOckU5gunDQKc9soQDXRxfrAlW8xQ",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-041",
+      "key": "HUM-041",
+      "nombre": "Sacerdote Semidiós de Dioniso",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1jTkZXijugaOIAWJT-viNpVfNmRZfirQq",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1ysojmfavJK6R9FS1QBQFy7ziiCvcrLd6",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-042",
+      "key": "HUM-042",
+      "nombre": "Músico Semidiós",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1KqZk08ZZKMqUVadxM_lC8oEH32ZsC_U1",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1tbouE1Iunm-rkO4dA-Pf0L93XhqHlvhL",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-043",
+      "key": "HUM-043",
+      "nombre": "Princesa Boréada",
+      "raza": "Humano",
+      "subraza": "Boréada",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1PqFSpiujh8jYJY4N6cZjpFxGmPZuRsTI",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1koyv3XbuZcDOjDwtnOv_2KeiaTECv0mU",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-044",
+      "key": "HUM-044",
+      "nombre": "Princesa Hechicera",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1V2tMNJ-Jspnu4w1IsuFRXpb0fYnI4QtY",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1AFcliIObIU0Frbpx8E1MYJG7wcoGqjMN",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-045",
+      "key": "HUM-045",
+      "nombre": "Ménade",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1BlYb3l9ASfYzAy-OyKdGwFarqve1IqJ5",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1f5m22Auqp3u36ilMDGybxvVkdydFyl0c",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-046",
+      "key": "HUM-046",
+      "nombre": "Ménade del Leopardo",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1ozqUUpLXWtEaQHGQBJ0DUhFIXeGK8vj9",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1hlEgvtgi0XbuvrlTsbfvEqZ564N6EZ3T",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-047",
+      "key": "HUM-047",
+      "nombre": "Ménade Mutada",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1tJUZkgjtREQDCgTyneWzMh6VfjV4_3XN",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1j826LqMdGYLZgkAblTdBrKxM8qLsilbu",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-049",
+      "key": "HUM-049",
+      "nombre": "Bruja Tesálica",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1ablt1nYYNzGOorGCf2YIqaKaRFGk3S-S",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1H_JDVXXGVINPZv2bYcuRZ-GxK6-_CfqA",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-050",
+      "key": "Humano_Canibal",
+      "nombre": "Caníbal",
+      "raza": "Humano",
+      "subraza": "Caníbal",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1BdUREYRGAVKwUF2Qyr7sYFPItKrX0GKz",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "13CsquDc8T5EQVAgMDRLGN0ArFgqJqZyv",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-051",
+      "key": "Humano_Minotauro",
+      "nombre": "Minotauro",
+      "raza": "Humano",
+      "subraza": "Minotauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1052DOd0F5r4X68KGQLGxA9WvvaLq1CPq",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1LQZAoCxGWMro7jAvoxF-eOYIMhbyzksK",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-052",
+      "key": "Humano_Minotauro_Hacha",
+      "nombre": "Minotauro con Hacha",
+      "raza": "Humano",
+      "subraza": "Minotauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1E1xXK70R3o1a2uYiONc0P9Svta32XeUz",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1uqg_oE1NEPDAnZE6Z_D5UCl86w6trX5K",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-053",
+      "key": "Humano_Campeon_Bronce",
+      "nombre": "Campeón de Bronce",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "17O0DpdVqiKgdnZquuMwxU3qOroFCcWDv",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1f1s1GF35FzSD4USnX_l9Fxe8n72cREe9",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-054",
+      "key": "Humano_Auriga",
+      "nombre": "Auriga",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "12sH5O3gRRPPG9d8jLWFuzVQeGMVGa0Ys",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1-pF-pkdlFSZVkkVGLebfW08XIPgtgrYL",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-055",
+      "key": "Humano_Domador",
+      "nombre": "Domador",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1fQkUg19NnYOx7tV5t6MHOxA6ACewzZvs",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1iIZhdO9ng6tStA1Mi9GpUY3g0COjJjYP",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-056",
+      "key": "Humano_Sacerdote_Eleusino",
+      "nombre": "Sacerdote Eleusino",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1eOB6fpt9yr3DSIThfUU0j5jKapyxGK2H",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1UPiQZ3u5uY5-yqPP4IaYu8Bzu-MPXNlm",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-057",
+      "key": "Humano_Rey_Eleusino",
+      "nombre": "Rey Eleusino",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1w6kaUU32Og1XTsMMjompjTW_A6inLZvl",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1mWa1PuUBuno3NaXfqDnfSyF4-UE2OUDc",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-058",
+      "key": "Humano_Daduco",
+      "nombre": "Daduco",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "16P6dPrbViMl4KcaA6GQ_oE7gdnvyQwMh",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1jeIPPcbUCBokiSb55kf4G4v8f1UkAZoK",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-059",
+      "key": "Humana_Oraculo_Hecate",
+      "nombre": "Oráculo de Hécate",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "17qaPW2tmj6IC3Z-0Ja0JZIhUZLRXbMVh",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "14ZH_W5nNvrZxPxT4cKOu-gYMPCUerJEN",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-060",
+      "key": "Humana_Nigromante",
+      "nombre": "Nigromante",
+      "raza": "Humano",
+      "subraza": "Hechicera",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1T5una4nONvXw4bkcQtXGQ5O-eRzxEqYy",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1PFpNFuGonAP9Ze9_6UnGUeg-6f07Odz2",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-061",
+      "key": "Humana_Hechicera",
+      "nombre": "Hechicera",
+      "raza": "Humano",
+      "subraza": "Hechicera",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1scf-GXqMEjCL_SB57KqFsofn6sMQotCR",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-062",
+      "key": "Humana_Hechicera_Perro",
+      "nombre": "Hechicera con Perro",
+      "raza": "Humano",
+      "subraza": "Hechicera",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1-srPh1oE-tw3KxTwZB2Y8Wt3NVMQphcD",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-063",
+      "key": "Humana_Bailarina_Hecate",
+      "nombre": "Bailarina de Hécate",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "126qdWhODXO_LhlR_ekOGESDOysyfU02e",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-064",
+      "key": "Humana_Princesa_Guerrera",
+      "nombre": "Princesa Guerrera",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-065",
+      "key": "Humana_Vendedora",
+      "nombre": "Vendedora",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "12uPqSEi6XsMH8ER8Utyn1eQtW11VUv54",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "19YA45NzMgiEqtNR5ZLxcJw-LWBSee3gg",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-066",
+      "key": "Humana_Oraculo",
+      "nombre": "Oráculo",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-067",
+      "key": "Humana_AmaCasa",
+      "nombre": "Ama de casa",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-068",
+      "key": "Humana_Tabernera",
+      "nombre": "Tabernera",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-069",
+      "key": "Humana_Sacerdotisa",
+      "nombre": "Sacerdotisa",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-070",
+      "key": "Humana_Hetaira",
+      "nombre": "Hetaira",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1zeWH69manRtGoTbGF4J0RCJJROzrUS5c",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-071",
+      "key": "Humana_Bailarina",
+      "nombre": "Bailarina",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1G-py7BWxUL2H0lMq20xwACbozUhcovu8",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-072",
+      "key": "Humana_Cazadora",
+      "nombre": "Cazadora",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1o9wWMsUmJ1P8xFvZA5SA7ALt_Tfc9oFk",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-073",
+      "key": "Humana_Sanadora",
+      "nombre": "Sanadora",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1XTiN1ogoFNSQeOHPL_sKrwpHYJQBrloy",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1i10vnz516kKJEkABFyPYoaPQttjxHhZ-",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-074",
+      "key": "Humana_Tejedora",
+      "nombre": "Tejedora",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1y8jR4G0bwMPmIbp_0dMEseGB_JZis7My",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1WiF8kWige5siUCSGLiu9_ePibYovcjR4",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-075",
+      "key": "Humana_Recolectora",
+      "nombre": "Recolectora",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1HIlnELoWeCwmsDkworrP5U09MXt26njO",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1z7_tfVADjgnlqoda8qakhx2T1vb6GBLD",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-076",
+      "key": "Humana_Aristocrata",
+      "nombre": "Aristócrata Griega",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1_U8ODB8h-LrCdDt5IrysRMhyTbF3J698",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "19Tp5ENokgHd9zpivn8-oaxCLeNRYqS2s",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-077",
+      "key": "Humana_Princesa",
+      "nombre": "Princesa",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1OoWs3kKdRP8caQMIISk8-nSOg2-Jrt7c",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1xnVoBrxWJpJ5oqnfJOA-hbU0OEac4WUu",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-078",
+      "key": "Humano_Semidios_Hermes_Heroe",
+      "nombre": "Héroe semidiós de Hermes",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "16jemcseNU-7jId9tcIXxqDBMi1CfXJJ_",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1n6JsLt9s12Nq6RK7PDV6TMbekVijMr7s",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-079",
+      "key": "Humano_Semidios_Hermes_Luchadora",
+      "nombre": "Luchadora semidiosa de Hermes",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1A3WAIBiLX6dhAxDTQS52C9Winm7YKIHN",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1vIhDYM0v4uzvbmpNQK6UXzktB4ZEMyg7",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-080",
+      "key": "Humano_Semidios_Hermes_Mensajero",
+      "nombre": "Mensajero semidiós de Hermes",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1ugqD5d9UmTU8aXvdsvUWALELPGqthljw",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1AWCzX234WxCo0Jy-zU2CLLp-V_ZxMfz_",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-081",
+      "key": "Humano_Semidios_Poseidon_Jinete",
+      "nombre": "Jinete semidiós de Poseidón",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Wiyi-mzUEubDtvgcb5WcaM4Nk-HhM6_O",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1goLpDKfvGzEZUbNBJW-M57whpSbrOTFt",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-082",
+      "key": "Humano_Semidios_Heroe_Poseidon",
+      "nombre": "Héroe semidiós de Poseidón",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1qLu2pFOUUlZ69PqmkBDwDmFVhvlrqg78",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1ZwkYo4chb0GJyD-1di7JAkbNVx5bB5bE",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-083",
+      "key": "Humano_Maldecida_Aracne",
+      "nombre": "Maldecida de Aracne",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "19Y0h9aPAv6ZOW4iP0xajGV2pnIFz0z4n",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1Og4TBsNwwksK__7RNEB55xN9puaSbLmo",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-084",
+      "key": "Humano_Loto",
+      "nombre": "Lotófago",
+      "raza": "Humano",
+      "subraza": "Lotófago",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1BnJJ0ccXNTcPZY0rH6QX7gpQ97Xv5-U7",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1Z3dHbpV1_JPttwYGIXrNOiA5VCLIIKl4",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-085",
+      "key": "Humana_Semidios_Hechicera_Perro",
+      "nombre": "Semidiosa Hechicera de Hécate con Perro",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "117fPvmFPySMKARcfMGam5RhFbHnda7hj",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-086",
+      "key": "Humana_Semidios_Hechicera",
+      "nombre": "Semidiosa Hechicera de Hécate",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1bBX7yiMsIG6kVjgtBHEIR6_EPIYQyhgG",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "13tusg0cxdXCCelRGGSjiBfh4rgfsGCAq",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-087",
+      "key": "Humana_Semidios_Belleza",
+      "nombre": "Semidiosa de la Belleza",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1K9EBkja5wFcTotqhiwEzZt06Pu20tddJ",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1p92YXMBCuGukkjN4IhsKR0GfFeSCIOGG",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-088",
+      "key": "Humana_Semidios_Cazadora",
+      "nombre": "Semidiosa Cazadora",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1KSmvEgKyb2mufASSs3cfUMjCe8kO5W7k",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1qaBEvnRGT1dOzRH6RmnVOPDzTPJWGQg7",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-089",
+      "key": "Humana_Semidios_Guerrera",
+      "nombre": "Semidiosa Guerrera",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1ocm156ut175u7E5S5rW2_eQLwkf-ICPQ",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1wJN4vkf58E3E93_o9E4OXZ300e9V9a-q",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-090",
+      "key": "Humana_Semidios",
+      "nombre": "Semidiosa",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1emBQgINcWBSE2sHosIVo9sROSyeFGi85",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1WHecXKA2kyFjk7AQfWkuETwvHT57hkzp",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-091",
+      "key": "Humano_Jinete_Heroico",
+      "nombre": "Jinete Heroico Poseidónida",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "18UrEFaFsrguDRf8GxY6j8l5LPPid2qKf",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1TQ-FsOTVWb4CPJc2afhrvD6Ij_wEEl9k",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-092",
+      "key": "Humano_Guerrero_Poseidon",
+      "nombre": "Guerrero Consagrado de Poseidón",
+      "raza": "Humano",
+      "subraza": "Humano",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "13TC_JpJb38vSUW8oHqmSXqBQmcKz80Rj",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "15A44rx3ezOHnMi0qZO-zEZgzfNbFvQix",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-093",
+      "key": "Hechicera_Semidios_Alta",
+      "nombre": "Alta Hechicera Semidiosa",
+      "raza": "Humano",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1FvK7Kr7lSV4hooDXVVdScrLIWEzMDn49",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1gFccdnB_Eodlu8A4CUQtDKdHDVRVcjJg",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "HUM-094",
+      "key": "Hechicera_Alta",
+      "nombre": "Alta Hechicera",
+      "raza": "Humano",
+      "subraza": "Hechicera",
+      "estado": "piloto_aprobado",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1okpwuNIFr5L8Afkh-PXbbm7ctXclPNfy",
+          "sha256": "bd672cbba8523b82b63620b4256b3d2e70b33220ae6fb4fd429d796dfc36d1d6",
+          "geometria": [
+            800,
+            427,
+            418,
+            0.821,
+            191,
+            6,
+            572,
+            421
+          ],
+          "craneo": null,
+          "anclajeInferior": 418
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1K5U_tlhPQhHLIpXCjE8kQ_CAkd5c8p29",
+          "sha256": "ad708f047f871a82da64c9ae61ce7f9fe0ef8c0d5c13829afa147735df34c4e6",
+          "geometria": [
+            566,
+            692,
+            678,
+            0.5,
+            12,
+            12,
+            554,
+            680
+          ],
+          "craneo": null,
+          "anclajeInferior": 678
+        }
+      ]
+    },
+    {
+      "id": "NIN-001",
+      "key": "Ninfa_Driade_Bosque",
+      "nombre": "Dríade del Bosque",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1r9YFRbhCRZPHGe78HwpWNc9AAmKCESha",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "13wSVwnzRvPS25ET_-FY-To6rDcoQwXkj",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-002",
+      "key": "Ninfa_Driade_Cazadora",
+      "nombre": "Dríade Cazadora",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Qvugnzz3-jY0bDkolMkPjqeEd6LT0_9b",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1skliDuQHULzJf3b7k5hQSRvd9gma6MJt",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-003",
+      "key": "Ninfa_Driade_Dioniso",
+      "nombre": "Dríade de Dioniso",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1IYFHr2TfcoD9V74wqTbfvCUkXm8hP65A",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1jEiKEgn7iTpvk2_NDSWmhkEAu33V_Amg",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-004",
+      "key": "Ninfa_Driade_Amazona",
+      "nombre": "Dríade Amazona",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1ZlrEVNIDQtKFs-2i5GX3qNz9q18c6_rR",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1RqIJBr9C8ImsfB2H-4eIwYx5e-gRFid1",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-005",
+      "key": "Ninfa_Driade_Sacerdotisa",
+      "nombre": "Dríade Sacerdotisa",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1LcVkFGvCa3OdYAvzqi42wVGMJQHxkz_T",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "17clh2KxV6bBgEOcpuR3s5tgp2tDooAos",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-006",
+      "key": "Ninfa_Driade_Hechicera",
+      "nombre": "Dríade Hechicera",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1iCSW1NzXoEmOeKGQ3m4vmbRd6o4yMDKm",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1b4nz07HXnsuQo_SPB18V2-hxjILT1nT1",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-007",
+      "key": "Ninfa_Driade_Centinela",
+      "nombre": "Dríade Centinela",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Te4quOnE6194wp67coYUXBs2klBFsCIy",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1PMwzTuZve3lyNxNa4ecmWjmTzoEs6J6r",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-008",
+      "key": "Ninfa_Driade_Artemisa",
+      "nombre": "Dríade de Artemisa",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1zuuZbmehpIQiDcus3wz9guRdRPj25BWy",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "10S2hf1vNZbmn743aum-I_WvNrLaNCm5-",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-009",
+      "key": "Ninfa_Driade_Lince",
+      "nombre": "Dríade del Lince",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1xh_IGuFeXHTflHsR266-nfUnUDUYOwIS",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1P0RCRV1cNF96EGWDtFBN7PsDXAgni1Fa",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-010",
+      "key": "Ninfa_Driade_Ciervo",
+      "nombre": "Dríade del Ciervo",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1aPi8r4hqrmK0_4TNOQQsnDYttcqUd9Av",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1oHATlgkd05TthiBVp0wfIljqyFJqovcs",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-011",
+      "key": "Ninfa_Driade_Princesa",
+      "nombre": "Dríade Princesa",
+      "raza": "Ninfa",
+      "subraza": "Dríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1mQkVpduuJK7n4X4IwqaQymrGzVO_Ja0c",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1Pwx9cv9C-2ZUxsK4USPH0O6yOUZJ3mny",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-012",
+      "key": "Ninfa_Nayade_Rio",
+      "nombre": "Náyade del Río",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1ABIwt1Y5gpKkwnHzRxxmm8QKt3pbcJR-",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "16X_H1yuPb0YBGqrB0ggZf7z4EFlhmk6G",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-013",
+      "key": "Ninfa_Nayade_Marina",
+      "nombre": "Náyade Marina",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1rxfvqrDzUAoc2X7QJKZM8RPfziPxzO4u",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1-tZh25dngnq5MBGILmFFfp06ZvqNhuhZ",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-014",
+      "key": "Ninfa_Nayade_Dioniso",
+      "nombre": "Náyade de Dioniso",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1R4TP2J3XiBCxwvtsrKsAHEFYGwmkDN5f",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1Lpu7PmT4HlfQC_D1yAPCaIwOWv59_9Dh",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-015",
+      "key": "Ninfa_Nayade_Cazadora",
+      "nombre": "Náyade Cazadora",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1wwfQZZ_remti_XsoVEzd0mxsePqVZCy1",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1_bxTHjj8ND1m-kRTeiVmRqExWX96kl7e",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-016",
+      "key": "Ninfa_Nayade_Amazona",
+      "nombre": "Náyade Amazona",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1bG1wRZwV5yn4rkjzTs-Q3SnU_OKY5Afc",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1mNdzQCpOAk-CXaDEK8BoFosnwW3jkqzr",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-017",
+      "key": "Ninfa_Nayade_Tortuga",
+      "nombre": "Náyade de la Tortuga",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1TLcgBH4XPxI8KU2HxyPOTaJPagADY6qG",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1YfE0vvFer2Esqv3kA03x7x0qzdUlPHHL",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-018",
+      "key": "Ninfa_Nayade_Potamoide",
+      "nombre": "Náyade Potamoide",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1PaWImAuUD2rdGJSalRKJyf39cD8td4y8",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1eDW69ynyIKz0Uq-Mcd3BBxfdQC4e0jzL",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-019",
+      "key": "Ninfa_Nayade_Sirena",
+      "nombre": "Náyade Sirena",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1G420n8SNl6lE1JiEdCXBMOTUgaL9SWAF",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1stNU6-T3f_9tX7-aYXrQ26XtMX1N_avv",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-020",
+      "key": "Ninfa_Nayade_Hechicera",
+      "nombre": "Náyade Hechicera",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Lfplif-ZPAz57EAMpL39-gcSfUq8Gklf",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1A4J221SPAnZqS29esg4BRwva1Df45t5v",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-021",
+      "key": "Ninfa_Oreade_Trompeta",
+      "nombre": "Oréade Heralda",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Ua47BkT_t1Dr9mjzeK8txfpx9ujUjXVc",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1cVwz6QzuCwe3khle8uBGtgnYYtiUWTU_",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-022",
+      "key": "Ninfa_Oreade_Cazadora",
+      "nombre": "Oréade Cazadora",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Oy1W8y5BvJ32mhYj-TzaNq6XDmtM86Dw",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1MmdpTbD7V6kAiSU2B3qrGDR1zNAloG27",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-023",
+      "key": "Ninfa_Oreade_Lobo",
+      "nombre": "Oréade del Lobo",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "10Zee6tVuzlumJBf-pfS4be7L8bYeCdqx",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1yhnRSfVKXmMDRHdWDAchQO_SYE0O6ajO",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-024",
+      "key": "Ninfa_Oreade_Jabali",
+      "nombre": "Oréade del Jabalí",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1honyKaHOL5Zf4J7hwtxiG3t_Xn7FTbTq",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1SvlbhZul9v1uSwYy_bhitHLWR8qyZwp8",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-025",
+      "key": "Ninfa_Oreade_Monte",
+      "nombre": "Oréade del Monte",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1NqUueAaEnYsOa0KFMsopjbkYc1UELvJC",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1yjr6wgiKS9Pm9VZZGi56kPWJyv2x0Hl5",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-026",
+      "key": "Ninfa_Oreade_Hechicera",
+      "nombre": "Oréade Hechicera",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "11i8ohRwC_HMTK8-Bc69VHLEKCNPr15Ye",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1mjbMI7MoUO8U-p_lGL7DMV_OIXJCmvu3",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-027",
+      "key": "Ninfa_Oreade_Oso",
+      "nombre": "Oréade del Oso",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Wr-Yzb-pSued2MtW9LFjX8Inw8H6RRcG",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1ILhr8-soskXsbGQPyuVkzsTMhvkMTzUJ",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-028",
+      "key": "Ninfa_Oreade_Aguila",
+      "nombre": "Oréade del Águila",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1akbXKu_7dhKfn2m7s0f0N74VVfIDq--k",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1xs25Bcu6xr8yYIeHrvM95UO38levOD0d",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-029",
+      "key": "Ninfa_Alseide_Bosque",
+      "nombre": "Alseide del Bosque",
+      "raza": "Ninfa",
+      "subraza": "Alseide",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Dppbonm_DznAFLOQZICY2gWDx-YYk-BK",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1z18N7bqfx2LLu9uGFRp3Dujla7QW9Nlv",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-030",
+      "key": "Ninfa_Alseide_Floral",
+      "nombre": "Alseide Floral",
+      "raza": "Ninfa",
+      "subraza": "Alseide",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1LrbEGOziZzXJuO1JAfyalBxlX2cnoSWs",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1gounlQpTjqjwnnO2U6E1aYOzF9U2pyve",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-031",
+      "key": "Ninfa_Alseide_Espinas",
+      "nombre": "Alseide de Espinas",
+      "raza": "Ninfa",
+      "subraza": "Alseide",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1NvKiaBSTX-_jFE_Ok6Tkc_mRwPc8DfqF",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1h2ZK53U78IPANcJPyHqMj9K1iqFtjNQI",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-032",
+      "key": "Ninfa_Epimelide_Pastora",
+      "nombre": "Epimélide de los Rebaños",
+      "raza": "Ninfa",
+      "subraza": "Epimélide",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1N2S_09J8BD7-vMHmC51GVIIt7XRKNPBm",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1-sy0_7pDz7ufWUhWnky01Clypp344tjI",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-033",
+      "key": "Ninfa_Epimelide_Carnero",
+      "nombre": "Epimélide del Carnero",
+      "raza": "Ninfa",
+      "subraza": "Epimélide",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1kjCe4DmRKQfRIITgPIwc3Tp2xGSWCgQh",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "129Y1-0utArF-CeE_ZOjL0bTlj5mQMnS6",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-034",
+      "key": "Ninfa_Epimelide_Amazona",
+      "nombre": "Epimélide Amazona",
+      "raza": "Ninfa",
+      "subraza": "Epimélide",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1WGLb98DT_ZV6UH8LfewTB59YsuAK6PJW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1BEnegE3mvOe-IokveDQ4eGFVTvZeNKLT",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-035",
+      "key": "Ninfa_Pleyade_Estrella",
+      "nombre": "Pléyade",
+      "raza": "Ninfa",
+      "subraza": "Pléyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1-_1r1d_Lrgc-wCQIXOisEAh47w1TX67n",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1qXEymv0OFJ-ktehztPg-_I3kusCBBClI",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-036",
+      "key": "Ninfa_Pleyade_Artemisa",
+      "nombre": "Pléyade de Artemisa",
+      "raza": "Ninfa",
+      "subraza": "Pléyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1-i9lSwi_qG4HWlsvN0XmZGGhL3B-2dhe",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1jQULHDkNRKueDiJLq4JiFbhZM3k1MmOZ",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-037",
+      "key": "Ninfa_Meliade",
+      "nombre": "Mélíade de los Fresnos",
+      "raza": "Ninfa",
+      "subraza": "Mélíade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1pc9JnFdcKVGdq6Mom0UHm7iJBQ1nfo9k",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "13czYN3YH3KULYOkEsblj7Kqjwmfkm-RO",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-038",
+      "key": "Ninfa_Hiade",
+      "nombre": "Híade de la Lluvia",
+      "raza": "Ninfa",
+      "subraza": "Híade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1WPHozMeK1xdfxlXkcYsn6FhSJZl-4Hmi",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1LAVbEodrOxC75YOhzAgebI4O8Gl1YTAq",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-039",
+      "key": "Ninfa_Lampade",
+      "nombre": "Lámpade del Inframundo",
+      "raza": "Ninfa",
+      "subraza": "Lámpade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1BUnKl0yYfhTbvYh0Ly6D3FRM7Dy7pHSt",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1z-edItZ10FWz4SbUM1jkGEYksGRQ86fn",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-040",
+      "key": "Ninfa_Hamadriade",
+      "nombre": "Hamadríade",
+      "raza": "Ninfa",
+      "subraza": "Hamadríade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Ni1b9m07YIHSkHqehUSUvR33OdA-lEMo",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1s5bp9_2BSPdiHdLZuwWI1wOio7uPyym3",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-041",
+      "key": "Ninfa_Heliade",
+      "nombre": "Helíade",
+      "raza": "Ninfa",
+      "subraza": "Helíade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1uGd-_kXbKKQFU-_AMYDTD8foIuT1RHJj",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1haHo4u9Zyk4edfdFj4f1I2lH8uDsoO-u",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-042",
+      "key": "Ninfa_Nefele",
+      "nombre": "Néfele de las Nubes",
+      "raza": "Ninfa",
+      "subraza": "Néfele",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1YMgMiDQNjk5qVBNUu3M6IfvEECelpSUl",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1HpCBNCz3nUpYQ9ZPy1PMvGJaVOegfacp",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-043",
+      "key": "Ninfa_Hesperide",
+      "nombre": "Hespéride del Atardecer",
+      "raza": "Ninfa",
+      "subraza": "Hespéride",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1qzrSrVEB1byHnbEQff3GEkexxf0DV3s5",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "16wiulfKO6j1yqI2khG4jgY5bNDnbcJ_J",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-044",
+      "key": "Ninfa_Sendero",
+      "nombre": "Ninfa del Sendero",
+      "raza": "Ninfa",
+      "subraza": "Sendero",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Z8Lw1TuSLZrutsSE9suNzULzANMsxrCd",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1OXBKNkqazEpCc-K04DWbud3q9AhKAiqb",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-045",
+      "key": "Ninfa_Pelionide",
+      "nombre": "Peliónide",
+      "raza": "Ninfa",
+      "subraza": "Peliónide",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1vcAbpi2XFI2U-kDwicrCHEII76ynl6Qo",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1q8YR6vhY2ie33WuGv8Ql5zVg_iw4ojKD",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-046",
+      "key": "Ninfa_Aura",
+      "nombre": "Aura",
+      "raza": "Ninfa",
+      "subraza": "Aura",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1PNaeqUsJlu-_AJXmapy92qzSLi0mWYU1",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1C4KhJjkfjD24DfsJsKYIauwzNPU_Tkro",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-047",
+      "key": "NIN-047",
+      "nombre": "Ninfa Dionisíaca",
+      "raza": "Ninfa",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1_kpi82uqOhjhnglqoyHkQ50mvJb9R4Td",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1g2lzQXMKJ0C4xgIsS2ARQ4s9OMFqRtVa",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-048",
+      "key": "NIN-048",
+      "nombre": "Náyade Princesa",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1UU9eqx6OIbgjkM-vwFw3DNBQBKjTZu7m",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1gZCGpopooTix7DSe7yNVvHWptywCNczF",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-049",
+      "key": "NIN-049",
+      "nombre": "Oréade Princesa",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1W5c3nv5Mzour_j3EhnNynmNL7h5ma0P8",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1De2LZr1KiGJhIfpQtoXrQkBbOTx1dOua",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-050",
+      "key": "NIN-050",
+      "nombre": "Oréade Sacerdotisa",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1wyJMnM63HGQqm8VGqCoqmL4PfzCld4zO",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1RGpMJAeAnfvBq9Hj_GddyUviq8C7yr9O",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-051",
+      "key": "NIN-051",
+      "nombre": "Náyade Sacerdotisa",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1zY_Uq0kvYYdJNmJelRNbYjpb1qsD-WXb",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "10UHehFZjXLedboD-f6S3hRhoeOtVjoF-",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-052",
+      "key": "NIN-052",
+      "nombre": "Náyade Maldecida en Sirena",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1rJIoqHB6GJUBN-YN-I4jgio6EFlZ_O19",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1KzZJ3UeokOsBCNJWmBeVzjkLUxuBO93A",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-053",
+      "key": "NIN-053",
+      "nombre": "Oréade del León",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1JJyl1_7AHj11PmhnWirrv5_8EODRpKMx",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1zA2_JXbHliFs9dwuDTIy_pa21rZUuZiO",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-054",
+      "key": "NIN-054",
+      "nombre": "Oréade Mutada en Oso",
+      "raza": "Ninfa",
+      "subraza": "Oréade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1Stb9tYMGpXhDOiBHO87Zknym9TNjU0Yh",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1U-DUkO2k2wCvTSNhynrauLqL9rox7aA8",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-055",
+      "key": "Ninfa_Loto",
+      "nombre": "Ninfa Lotófaga",
+      "raza": "Ninfa",
+      "subraza": "Lotófaga",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1JNIjSGszBsa430Ojozo99qq4U_hv7KRB",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1WmTrZR51DOp9xSn48Z8B5gWiowiCN3iS",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-056",
+      "key": "Ninfa_Nayade_SirenaA",
+      "nombre": "Náyade Sirena Alada",
+      "raza": "Ninfa",
+      "subraza": "Náyade",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "10AAxqn0Ji_OKoM8ak5DCBGO-BsqLkA97",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "10JfqcALDdhnpK1bKrz5VdFcDstbx8EhW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "NIN-057",
+      "key": "Ninfa_Olas",
+      "nombre": "Ninfa de las Olas",
+      "raza": "Ninfa",
+      "subraza": "Olas",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1a1vw0wHKLe6f-bIH46QhPitf0dSWum-L",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1hBiKOhrPrujfVsdKWlnXkKFr45_L-2s6",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "SAT-001",
+      "key": "Satiro_Flauta",
+      "nombre": "Sátiro de la Flauta",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1_G7k6YMKQzJbtwcrnWZLgUz9bepXagUf",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1Ze89zwfG4fqMzYmXjJ55k-okRO-GzWF4",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "SAT-002",
+      "key": "SAT-002",
+      "nombre": "Sátiro Pastor",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1FSMUBjONAHrTHOR3EIefpWgTVpTe9Hv9",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1qmR-a3epmAURnmuaJZOEcCcI8aErgPmE",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "SAT-003",
+      "key": "SAT-003",
+      "nombre": "Sátiro Cazador",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1eJlQOWRG602tQODCBMjE35w8db69ZQUS",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1HB32Doy1dfK982G7TNdvd6bsT2LU47Nn",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "SAT-004",
+      "key": "SAT-004",
+      "nombre": "Sátiro del Desfogue",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1s5aWc_A1zJR-pwgwDnpjh_CbtHkh2ksI",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1ujKg9-pJOiic9klzdIotJ61BfE0skh7n",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "SAT-005",
+      "key": "SAT-005",
+      "nombre": "Sátiro Dionisíaco",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1QD2bJ2-xJR8fiJbJsTc7REhbwTjcb8dp",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1_hSUhHL2vxlOimfeZywsESImnGWQfbRD",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "SAT-006",
+      "key": "SAT-006",
+      "nombre": "Sátiro de Dioniso",
+      "raza": "Sátiro",
+      "subraza": "Sátiro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1ScuDmlwIO62Qizv4cBrC4geWmUS3tBuL",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1_JrwvjQHqRGyLnMmJrzIi-16YuuQKlLT",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "SAT-007",
+      "key": "SAT-007",
+      "nombre": "Sileno",
+      "raza": "Sátiro",
+      "subraza": "Sileno",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1JcSt244EAtha4yXbDoJEvwW8znvXvwzt",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1RE_i8o4KgTGs3wtIUbEthWkIRuR0c3dW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "SAT-008",
+      "key": "SAT-008",
+      "nombre": "Sátiro Arcaico",
+      "raza": "Sátiro",
+      "subraza": "Sátiro Arcaico",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "16bQFKerrDA9S4xczTKqjb9HuuGqYTePp",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1QlCkrl3wpGiZw9W4cuiZLjd-XDuMwzUE",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "TET-001",
+      "key": "Tetraphalmo_Nomada",
+      "nombre": "Tetraphalmo",
+      "raza": "Tetraphalmo",
+      "subraza": "Tetraphalmo",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1-dx3E84o_R272JGMhCR2-6SgA_bdJ8oo",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1dgPTaHY1L1d084kzofgR-PfbOqiTOxBP",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "TRI-001",
+      "key": "Triton_Carcino",
+      "nombre": "Tritón Carcino",
+      "raza": "Tritón",
+      "subraza": "Carcinos",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1jvXgNpI6ruboqyEOY7tBak78s00jcWdW",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1NC8VKhQ0_SEnbgrRhAkviQnZzf594X_r",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "TRI-002",
+      "key": "Tritonide_SerpienteMarina",
+      "nombre": "Tritónide con Serpiente Marina",
+      "raza": "Tritón",
+      "subraza": "Tritón",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1jImHjP7z81CzGpuAQncqHRb7mil4Lq2A",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1LIELx8u58iU5iJMlArd7obqFf4jbnAfU",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "TRI-003",
+      "key": "Tritonide_Sacerdotisa",
+      "nombre": "Tritónide Sacerdotisa",
+      "raza": "Tritón",
+      "subraza": "Tritón",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1oKrafW-vRhWbpa_YsTWRx2soL_vP2zMj",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1wauX-zRgW65upZClH4Yhp2CfRUU2OJ4r",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "TRI-004",
+      "key": "Triton_Heraldo",
+      "nombre": "Tritón Heraldo",
+      "raza": "Tritón",
+      "subraza": "Tritón",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1YuTOBcA4RGUEg9CLVU2U1VcE16G8iUu8",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1GPRf0NIwWuMBEKeikQ9iVMjPG7JOqkys",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "TRI-005",
+      "key": "Triton_Heroico",
+      "nombre": "Tritón Heroico",
+      "raza": "Tritón",
+      "subraza": "Semidiós",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1HWCkOvT1Yb01vIw6vRMpP3YSzLCfqb2S",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1_kgcVacvfXGeIPQ_eVIvJXH-_eAt1LZ_",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "TRI-006",
+      "key": "Tritonide_Octopodo_Hechicera",
+      "nombre": "Tritónide Hechicera",
+      "raza": "Tritón",
+      "subraza": "Octotritón",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1zLhOtF-l5ZF7BluDPYI4OsYdOAfDiu8M",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1oWs4_vXqigqTXH8dV9a4P9gJtCSwFcan",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "TRI-007",
+      "key": "Triton_Octopodo",
+      "nombre": "Octotritón del Tridente",
+      "raza": "Tritón",
+      "subraza": "Octotritón",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1LEBCVWOodWDXx5s2KKES3boNCuThiDQH",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1jWZfacAj7BPOmhZmH4DEnSHcEKGuluxX",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "TRI-008",
+      "key": "Triton_Ictiocentauro",
+      "nombre": "Ictiocentauro",
+      "raza": "Tritón",
+      "subraza": "Ictiocentauro",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1riRWjY8G9qmz_F4wFfLNkfm-o9Htt6Ss",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1N3YTHc0nYyoYao7shKAijiZCHYLoor3v",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "TRI-009",
+      "key": "Triton_Tridente",
+      "nombre": "Tritón del Tridente",
+      "raza": "Tritón",
+      "subraza": "Tritón",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1i59C8TSrhJEdUQl4q7vBSvu4sfSH5GFz",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1bbT35icaEvLZoZF3ncoNwUBudlbvgyEN",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    },
+    {
+      "id": "TRI-010",
+      "key": "Tritonide_Salvaje",
+      "nombre": "Tritónide del Mar",
+      "raza": "Tritón",
+      "subraza": "Tritón",
+      "estado": "pendiente",
+      "vistas": [
+        {
+          "vista": "frontal",
+          "driveId": "1bsN6ydjMoNPYFZigOkeEUoTboz-Dqn7E",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        },
+        {
+          "vista": "espalda",
+          "driveId": "1q9PtqaKTRwb_NFEEuKbLedfoSqBhul3y",
+          "sha256": null,
+          "geometria": null,
+          "craneo": null,
+          "anclajeInferior": null
+        }
+      ]
+    }
+  ]
+}
