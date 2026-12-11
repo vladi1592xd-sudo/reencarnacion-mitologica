@@ -12,7 +12,7 @@ for(const p of calibration){
  const response=await fetch('https://drive.google.com/uc?export=download&id='+p.driveId);
  const bytes=Buffer.from(await response.arrayBuffer());
  assert.equal(createHash('sha256').update(bytes).digest('hex'),p.sha,p.id+' '+p.vista+' original');
- pngs.set(p.driveId,bytes);
+ pngs.set(p.driveId,bytes);console.log('PASS SHA256 '+p.id+' '+p.vista);
 }
 for(const width of [393,1280]){
  const page=await browser.newPage({viewport:{width,height:852}});
@@ -28,7 +28,8 @@ for(const width of [393,1280]){
  await page.screenshot({path:'evidencia/'+width+'-'+name+'.png'});
  results.push({width,name,...data});
  }
- await page.locator('#characterLog').evaluate(el=>{el.open=true;el.querySelectorAll('details').forEach(d=>d.open=true)});
+ await page.locator('#characterLog').evaluate(el=>{el.open=true;renderCharacterLog();el.querySelectorAll('details').forEach(d=>d.open=true)});
+ await page.waitForFunction(()=>document.querySelectorAll('#characterLog .logCard').length===203);
  for(const id of ['HUM-094','AMA-004']){
  const name=await page.evaluate(id=>races.flatMap(r=>r.items).find(i=>i.id===id).name,id);
  await capture('#characterLog img[alt='+JSON.stringify(name)+']','bitacora-'+id);
@@ -38,7 +39,7 @@ for(const width of [393,1280]){
  await page.evaluate(id=>{const race=races.find(r=>r.items.some(i=>i.id===id));renderReincarnation(race,race.items.find(i=>i.id===id),true)},id);
  for(const view of [0,1,2]){await page.evaluate(v=>show(v),view);await capture('#art','reencarnacion-'+id+'-'+view)}
  }
- await page.evaluate(()=>{localStorage.setItem('mythos.activeAdventure.v1',JSON.stringify({id:'HUM-094',location:'Tierra',alive:true}))});
+ await page.evaluate(()=>{localStorage.setItem('mythos.activeAdventure.v1',JSON.stringify({id:'HUM-094',location:races.flatMap(r=>r.items).find(i=>i.id==='HUM-094').habitat[0],alive:true}))});
  await page.reload({waitUntil:'domcontentloaded'});
  await page.locator('#adventureScreen').waitFor({state:'visible'});
  await capture('#adventureArt','exploracion');
