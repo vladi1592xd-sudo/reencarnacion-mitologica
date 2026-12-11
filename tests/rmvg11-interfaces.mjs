@@ -22,10 +22,14 @@ for(const width of [393,1280]){
  async function capture(selector,name){
  const img=page.locator(selector).first();await img.scrollIntoViewIfNeeded();
  await img.evaluate(el=>el.loading='eager');
+ await img.evaluate(el=>el.decode());
+ await img.evaluate(el=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
  await page.waitForFunction(el=>el.complete&&el.naturalWidth>0&&el.style.transform.startsWith('matrix'),await img.elementHandle(),{timeout:20000});
  const data=await img.evaluate(el=>{const m=new DOMMatrix(getComputedStyle(el).transform);return {w:el.naturalWidth,h:el.naturalHeight,scaleX:m.a*el.clientWidth/el.naturalWidth,scaleY:m.d*el.clientHeight/el.naturalHeight}});
  assert(Math.abs(data.scaleX-data.scaleY)<1e-5);
+ await img.scrollIntoViewIfNeeded();
  await page.screenshot({path:'evidencia/'+width+'-'+name+'.png'});
+ if(name.startsWith('bitacora'))await img.locator('..').screenshot({path:'evidencia/'+width+'-'+name+'-detalle.png'});
  results.push({width,name,...data});
  }
  await page.locator('#characterLog').evaluate(el=>{el.open=true;renderCharacterLog();el.querySelectorAll('details').forEach(d=>d.open=true)});
