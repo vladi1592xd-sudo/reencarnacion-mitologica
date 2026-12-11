@@ -1219,13 +1219,22 @@
       "nombre": "Mensajero",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "candidato_hibrido_no_activo",
+      "estado": "aprobado_visual_aislado_pendiente_interfaces",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1Rw2wEc8M2_rnI6-u3kzjFD24qMhfczJX",
           "sha256": "bdc6b8ac84021a40f458a29c16d6293843274176ef42cb9245a2ecef9edbd229",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            778,
+            1,
+            172,
+            20,
+            627,
+            780
+          ],
           "craneo": [
             55,
             222
@@ -1247,7 +1256,16 @@
           "vista": "espalda",
           "driveId": "1ALZMTiKEi3SpQ0mtg6zuW-b_w1ml48XH",
           "sha256": "151ac7b893737938915893d2e2fe63ae42695c811fc93607c04005fb2be9e3f7",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            772,
+            1.0617753749163292,
+            157,
+            25,
+            642,
+            774
+          ],
           "craneo": [
             58,
             208
@@ -1265,7 +1283,12 @@
           ],
           "confianza": "estimacion visual; menton posterior inferido; apoyo provisional alpha inferior menos 2 px"
         }
-      ]
+      ],
+      "evidencia": {
+        "run": 48775389662,
+        "artifact": 16519525504,
+        "alcance": "comparativas aisladas"
+      }
     },
     {
       "id": "HUM-006",
@@ -1273,13 +1296,22 @@
       "nombre": "Guerrero",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "candidato_hibrido_no_activo",
+      "estado": "aprobado_visual_aislado_pendiente_interfaces",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1Ejzb1sa4n0g7jdm_Lukl-Yw3AOoHH6mA",
           "sha256": "342d3cbb0a4e5caf781fbaa91ad5004b393a850ea1354aacb237079a37cf8df6",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            761,
+            1,
+            136,
+            37,
+            664,
+            763
+          ],
           "craneo": [
             65,
             258
@@ -1301,7 +1333,16 @@
           "vista": "espalda",
           "driveId": "105OZjOgtdAZRwocPVbtyvZ56qnbbf6NV",
           "sha256": "af66da070c14fe74c5d27c80fa881859a18290a32657e8ba8335ec2bb51baf2d",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            752,
+            1.0608319525197571,
+            103,
+            46,
+            696,
+            754
+          ],
           "craneo": [
             66,
             240
@@ -1319,7 +1360,12 @@
           ],
           "confianza": "estimacion visual; menton posterior inferido; apoyo provisional alpha inferior menos 2 px"
         }
-      ]
+      ],
+      "evidencia": {
+        "run": 48775389662,
+        "artifact": 16519525504,
+        "alcance": "comparativas aisladas"
+      }
     },
     {
       "id": "HUM-007",
@@ -1327,13 +1373,22 @@
       "nombre": "Cazador de la Lanza",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "candidato_hibrido_no_activo",
+      "estado": "aprobado_visual_aislado_pendiente_interfaces",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1Px1zUguMLtfTNW5c5gtSdggno36IrL08",
           "sha256": "c636401b85034d31d6dd7e6021734e917abc888f79e109d115390ba3e609c2b9",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            778,
+            1,
+            117,
+            20,
+            682,
+            780
+          ],
           "craneo": [
             65,
             250
@@ -1355,7 +1410,16 @@
           "vista": "espalda",
           "driveId": "1gI-EpeGxa_uYbLS5Z6fwKmyYzHMxMZrV",
           "sha256": "a9b8cd3953b1d57d556b90b923c2c5009c8df934f4707beac040f457483913eb",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            753,
+            1.0635344416980836,
+            103,
+            45,
+            696,
+            755
+          ],
           "craneo": [
             75,
             247
@@ -1373,7 +1437,12 @@
           ],
           "confianza": "estimacion visual; menton posterior inferido; apoyo provisional alpha inferior menos 2 px"
         }
-      ]
+      ],
+      "evidencia": {
+        "run": 48775389662,
+        "artifact": 16519525504,
+        "alcance": "comparativas aisladas"
+      }
     },
     {
       "id": "HUM-008",
@@ -1381,13 +1450,22 @@
       "nombre": "Cazador del Arco",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "candidato_hibrido_no_activo",
+      "estado": "aprobado_visual_aislado_pendiente_interfaces",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1yD5LEHdUPJwiHuTcbsQiTgD0ydQtKebS",
           "sha256": "c75ef22a1f38142f4a7f52bd42343153f88e880c1a1ec1b250d6f0af6103262a",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            778,
+            1,
+            77,
+            20,
+            723,
+            780
+          ],
           "craneo": [
             98,
             250
@@ -1409,7 +1487,16 @@
           "vista": "espalda",
           "driveId": "1yxRs3yhYwjDy-jfDXsSdvJwY_Y9zSKFp",
           "sha256": "9fb92e3c847a6f2501248de1dafeb40de305f93e24bc306c44e7ddc0f7e28cda",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            757,
+            0.9636967059881942,
+            136,
+            40,
+            663,
+            759
+          ],
           "craneo": [
             70,
             232
@@ -1427,7 +1514,12 @@
           ],
           "confianza": "estimacion visual; menton posterior inferido; apoyo provisional alpha inferior menos 2 px"
         }
-      ]
+      ],
+      "evidencia": {
+        "run": 48775389662,
+        "artifact": 16519525504,
+        "alcance": "comparativas aisladas"
+      }
     },
     {
       "id": "HUM-009",
@@ -1435,13 +1527,22 @@
       "nombre": "Comerciante",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "candidato_hibrido_no_activo",
+      "estado": "aprobado_visual_aislado_pendiente_interfaces",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1GlIL_xn5SjjecTwmtEeMJeRIG6J9BdTu",
           "sha256": "660c3c245bc278ad88093ea7cbc35ac55e38f9cf4631f332c637c9ab01e2b6ee",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            778,
+            1,
+            126,
+            20,
+            673,
+            780
+          ],
           "craneo": [
             48,
             200
@@ -1463,7 +1564,16 @@
           "vista": "espalda",
           "driveId": "13_tGtPU1K4VZf0EeRYGazehvz8Cul8E-",
           "sha256": "2df56126272f3ea321a17cc3c51e704972415ea8df20abad27333705c983622a",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            774,
+            1.017614023454704,
+            135,
+            24,
+            665,
+            776
+          ],
           "craneo": [
             50,
             198
@@ -1481,7 +1591,12 @@
           ],
           "confianza": "estimacion visual; menton posterior inferido; apoyo provisional alpha inferior menos 2 px"
         }
-      ]
+      ],
+      "evidencia": {
+        "run": 48775389662,
+        "artifact": 16519525504,
+        "alcance": "comparativas aisladas"
+      }
     },
     {
       "id": "HUM-010",
@@ -1489,13 +1604,22 @@
       "nombre": "Músico",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "candidato_hibrido_no_activo",
+      "estado": "aprobado_visual_aislado_pendiente_interfaces",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1upQJ4rU84Gw4MOpX6omHiiBp-UfHC8fT",
           "sha256": "c1b18f81511d43f31958d1bba7dc43ec28b61c0dc08cd0f703463f400976c8ad",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            778,
+            1,
+            144,
+            20,
+            656,
+            780
+          ],
           "craneo": [
             58,
             205
@@ -1517,7 +1641,16 @@
           "vista": "espalda",
           "driveId": "1xN9M3irxNGa5Wh_KHQN3rUzOVIOl3icX",
           "sha256": "d9f037c0dcb595c85a99efdfde3cde5808cbe97e92d039ccdfb1999952880914",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            775,
+            1.00208986643834,
+            150,
+            23,
+            649,
+            777
+          ],
           "craneo": [
             58,
             205
@@ -1535,7 +1668,12 @@
           ],
           "confianza": "estimacion visual; menton posterior inferido; apoyo provisional alpha inferior menos 2 px"
         }
-      ]
+      ],
+      "evidencia": {
+        "run": 48775389662,
+        "artifact": 16519525504,
+        "alcance": "comparativas aisladas"
+      }
     },
     {
       "id": "HUM-011",
@@ -1543,7 +1681,7 @@
       "nombre": "Herrero",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "candidato_hibrido_no_activo",
+      "estado": "revision_anatomica_pendiente",
       "vistas": [
         {
           "vista": "frontal",
@@ -1597,13 +1735,22 @@
       "nombre": "Luchador",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "candidato_hibrido_no_activo",
+      "estado": "aprobado_visual_aislado_pendiente_interfaces",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1a74JgHDNDreJoCDsQQTDUnLzzok9wzoh",
           "sha256": "eafa4a32f0d492b9df3e2ec6ea05bf296f291cb0e654e3a8a12cd42fc2074baf",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            778,
+            1,
+            119,
+            20,
+            681,
+            780
+          ],
           "craneo": [
             65,
             242
@@ -1625,7 +1772,16 @@
           "vista": "espalda",
           "driveId": "1DNO8MXFhFrVsPkoXRXjBYzUgqC86lTNW",
           "sha256": "091c5dbaaa5249ca46852d31e65f8250f7e5ebb1a3248a780da7e802f27a47d8",
-          "geometria": null,
+          "geometria": [
+            800,
+            800,
+            765,
+            1.0298119270245498,
+            94,
+            32,
+            706,
+            767
+          ],
           "craneo": [
             65,
             235
@@ -1643,7 +1799,12 @@
           ],
           "confianza": "estimacion visual; menton posterior inferido; apoyo provisional alpha inferior menos 2 px"
         }
-      ]
+      ],
+      "evidencia": {
+        "run": 48775389662,
+        "artifact": 16519525504,
+        "alcance": "comparativas aisladas"
+      }
     },
     {
       "id": "HUM-013",
