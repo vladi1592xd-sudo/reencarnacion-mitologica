@@ -1,0 +1,19 @@
+{
+  "fase": "RM-CONV-07.05.04",
+  "estado": "respaldo_pendiente",
+  "candidato": "55f23c0e1b554aabad64ccac105df0cde514112b",
+  "main": "d230f56ce352be407da78e728dffd46ea3a436e0",
+  "rmvg": "a1aed8cc444a12f03a736f7d55caccdb6c320d84",
+  "arbol": "9f5febb2ae58d956b355e90ec26d0f1b057916ec",
+  "hum094": {
+    "testAlta": false,
+    "blob": "c6a005e992977226d6121225722b62498a5b46b8",
+    "decision": "excluir prueba provisional; conservar main y personaje"
+  },
+  "respaldoHistorico": {
+    "driveId": "1Z000tB1Nql3Q40qmtwv7QgkayJvgn5B-",
+    "sha256": "54eb0256a7e6cec933512902503b71bd0ba19b78501c2ef200c8ce3140cf2e45",
+    "verificacion": "metadatos Drive en fase anterior"
+  },
+  "publicacion": false
+}
