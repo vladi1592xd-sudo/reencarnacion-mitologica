@@ -1,0 +1,26 @@
+name: RM-CONV RI08 final
+on:
+  push:
+    branches: [rm-convergencia]
+    paths: ['.github/workflows/rm-conv-ri08-final.yml', 'tests/ri08-conversiones.test.mjs']
+permissions:
+  contents: read
+jobs:
+  ri08:
+    if: github.ref == 'refs/heads/rm-convergencia'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run RI08
+        run: |
+          mkdir -p evidence
+          set -o pipefail
+          node --test tests/ri08-conversiones.test.mjs | tee evidence/ri08.tap
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rm-conv-ri08-final
+          path: evidence/
