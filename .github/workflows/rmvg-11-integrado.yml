@@ -40,6 +40,7 @@ jobs:
       - run: node tests/rmvg11-interfaces.mjs
       - run: node tests/rmvg11-lote01.mjs
       - run: node tests/rmvg11-lote01-refinado.mjs
+      - run: node tests/rmvg11-lote02.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
