@@ -423,7 +423,7 @@
     "observaciones": "otras fichas no piloto presentan imagen ausente; fuera de certificacion"
   },
   "generalizacion": {
-    "estado": "manifiesto_creado_lote01_ci",
+    "estado": "regresion_ampliada_en_curso",
     "personajes": 203,
     "sprites": 406,
     "pilotoAprobado": 4,
@@ -442,7 +442,32 @@
         "HUM-004"
       ],
       "sprites": 8,
+      "medicionesVerificadas": 8,
+      "regresionAislada": 48772012871,
+      "artifact": 16516648363,
+      "estado": "integrado_pendiente_interfaces",
+      "commit": "5768bd290b357b952309beacf05ea9f9f1466864"
+    },
+    "lote02": {
+      "ids": [
+        "HUM-005",
+        "HUM-006",
+        "HUM-007",
+        "HUM-008",
+        "HUM-009",
+        "HUM-010",
+        "HUM-011",
+        "HUM-012"
+      ],
+      "sprites": 16,
       "medicionesVerificadas": 0
+    },
+    "regresionAmpliada": {
+      "run": 48772970631,
+      "job": 149941557471,
+      "casosPrevistos": 84,
+      "estado": "in_progress",
+      "commit": "96e2e1733043d3fed0f34cd23533941afd693163"
     }
   }
 }
