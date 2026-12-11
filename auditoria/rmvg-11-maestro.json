@@ -330,5 +330,52 @@
     },
     "criterio": "conservar relaciones visuales de referencia; aplicar un multiplicador comun por personaje y contenedor a ambas vistas; pies alineados; no certificar talla real",
     "estado": "pendiente_integracion_y_regresion"
+  },
+  "integracionLimitesVisibles": {
+    "estado": "implementado_pendiente_regresion",
+    "commit": "50e894a9f09d6d06f5bd175c1d7e25afce5613ed",
+    "workflowCommit": "24a792e4882a61e74287bc79b19e355751b1ab43",
+    "bounds": [
+      [
+        191,
+        6,
+        572,
+        421
+      ],
+      [
+        12,
+        12,
+        554,
+        680
+      ],
+      [
+        85,
+        16,
+        427,
+        496
+      ],
+      [
+        80,
+        16,
+        431,
+        496
+      ]
+    ],
+    "fuente": "auditoria/rmvg-11-prototipo.mjs",
+    "pies": [
+      418,
+      678,
+      494,
+      495
+    ],
+    "factores": [
+      0.821,
+      0.5,
+      0.663,
+      0.724
+    ],
+    "metodo": "transformacion CSS con escala isotropica efectiva; limites visibles solo para encuadre",
+    "pendiente": "verificar resultados CI, dimensiones reales y capturas de cuatro interfaces; hashes historicos no recalculados en esta ejecucion",
+    "publicar": false
   }
 }
