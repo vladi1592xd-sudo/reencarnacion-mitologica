@@ -37,6 +37,7 @@ jobs:
             writeFileSync('evidencia/geometria.json',JSON.stringify(results,null,2));
           }finally{await browser.close()}
           JS
+      - run: node tests/rmvg11-interfaces.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
