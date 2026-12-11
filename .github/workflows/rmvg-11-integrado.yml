@@ -28,7 +28,7 @@ jobs:
             for(const [w,h] of [[160,220],[240,320],[360,480],[480,320]]){
               const data=await page.evaluate(({w,h})=>Object.entries(RMVG11_PILOT).map(([id,pair])=>({id,views:pair.map((p,i)=>{const g=rmvg11Geometry(pair,i,w,h);return {g,scale:g.scale,foot:g.top+p[2]*g.scale}})})),{w,h});
               for(const {id,views} of data){
-                const expected=({'AMA-004':.724/.663,Hechicera_Alta:.500/.821,...{"Humano_Cosecha":1.0634024602218717,"Humano_Pastor":1.0389585813532454,"Humano_Pescador":1.0529376734013418,"Humano_Viajero":1.055944055944056}})[id];
+                const expected=({'AMA-004':.724/.663,Hechicera_Alta:.500/.821,...{"Humano_Cosecha":1.0634024602218717,"Humano_Pastor":1.0389585813532454,"Humano_Pescador":1.0529376734013418,"Humano_Viajero":1.055944055944056},...{"Humano_Mensajero":1.0617753749163292,"Humano_Espada":1.0608319525197571,"Humano_Lanza":1.0635344416980836,"Humano_Arco":0.9636967059881942,"Humano_Comerciante":1.017614023454704,"Humano_Musico":1.00208986643834,"Humano_Luchador":1.0298119270245498}})[id];
                 assert(Math.abs(views[1].scale/views[0].scale-expected)<1e-8);
                 for(const v of views){assert(v.g.visible.left>=-1e-8 && v.g.visible.top>=-1e-8 && v.g.visible.right<=w+1e-8 && v.g.visible.bottom<=h+1e-8);assert(Math.abs(v.foot-h*.88)<1e-8);}
               }
