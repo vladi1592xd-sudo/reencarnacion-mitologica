@@ -1,0 +1,19 @@
+name: RMVG11 third batch original measurements
+on:
+  push:
+    branches: [rmvg-11-normalizacion-corporal]
+    paths: ['.github/workflows/rmvg-11-lote03.yml','tests/rmvg11-lote03.mjs']
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - run: node tests/rmvg11-lote03.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rmvg11-lote03-originales
+          path: evidencia/lote03/
