@@ -332,7 +332,7 @@
     "estado": "pendiente_integracion_y_regresion"
   },
   "integracionLimitesVisibles": {
-    "estado": "implementado_pendiente_regresion",
+    "estado": "regresion_geometrica_aprobada_pendiente_visual",
     "commit": "50e894a9f09d6d06f5bd175c1d7e25afce5613ed",
     "workflowCommit": "24a792e4882a61e74287bc79b19e355751b1ab43",
     "bounds": [
@@ -376,6 +376,16 @@
     ],
     "metodo": "transformacion CSS con escala isotropica efectiva; limites visibles solo para encuadre",
     "pendiente": "verificar resultados CI, dimensiones reales y capturas de cuatro interfaces; hashes historicos no recalculados en esta ejecucion",
-    "publicar": false
+    "publicar": false,
+    "regresion": {
+      "run": 48768808102,
+      "job": 149927353055,
+      "artifact": 16515890062,
+      "digestPublicado": "734ffa85b3273747398c72b12f47220e14004c65fda613a336852269051f071b",
+      "estado": "success",
+      "casosGeometricos": 16,
+      "alcance": "regresion funcional existente y geometria; no certifica capturas reales de interfaces",
+      "zipVerificadoIndependientemente": false
+    }
   }
 }
