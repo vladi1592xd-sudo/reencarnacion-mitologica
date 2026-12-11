@@ -1,0 +1,36 @@
+{
+  "fase": "RM-CONV-07.06.04.02",
+  "catalogo": {
+    "personajes": 203,
+    "idsUnicos": 203,
+    "atributos": 3045,
+    "totalesIncorrectos": 0,
+    "razas": 14,
+    "pesoGlobal": 100,
+    "elegibles": 72,
+    "variantesPesoCero": 131,
+    "inconsistenciasElegibilidad": 0,
+    "blob": "83bbf55bd585f023bfb3c046dc1026f2ec815dd2",
+    "igualMain": true
+  },
+  "conversiones": {
+    "rutas": 211,
+    "paresUnicos": 211,
+    "blob": "36c788625c9d67d416c59b86a6ee27bc37a471fc",
+    "igualMain": true,
+    "referenciaLiteralEnIndex": false,
+    "pruebaDinamicaPendiente": true
+  },
+  "visual": {
+    "revisadasEnMosaicoEnEstaFase": 67,
+    "observacion": "personajes visibles en las 67; espacios vacíos anteriores pendientes de diagnóstico"
+  },
+  "drive": {
+    "estado": "pendiente",
+    "errores": [
+      "BLOCKED_FILE_REFERENCE",
+      "INVALID_ARGUMENT"
+    ]
+  },
+  "publicacion": false
+}
