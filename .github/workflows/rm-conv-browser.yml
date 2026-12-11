@@ -1,4 +1,4 @@
-name: RM-CONV Chromium regresion
+name: RM-CONV Chromium regresion final 07.06.01
 on:
   push:
     branches: [rm-convergencia]
