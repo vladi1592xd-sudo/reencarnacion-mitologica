@@ -1199,7 +1199,7 @@
       "nombre": "Mensajero",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "pendiente",
+      "estado": "lote_02_pendiente_medicion",
       "vistas": [
         {
           "vista": "frontal",
@@ -1225,7 +1225,7 @@
       "nombre": "Guerrero",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "pendiente",
+      "estado": "lote_02_pendiente_medicion",
       "vistas": [
         {
           "vista": "frontal",
@@ -1251,7 +1251,7 @@
       "nombre": "Cazador de la Lanza",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "pendiente",
+      "estado": "lote_02_pendiente_medicion",
       "vistas": [
         {
           "vista": "frontal",
@@ -1277,7 +1277,7 @@
       "nombre": "Cazador del Arco",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "pendiente",
+      "estado": "lote_02_pendiente_medicion",
       "vistas": [
         {
           "vista": "frontal",
@@ -1303,7 +1303,7 @@
       "nombre": "Comerciante",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "pendiente",
+      "estado": "lote_02_pendiente_medicion",
       "vistas": [
         {
           "vista": "frontal",
@@ -1329,7 +1329,7 @@
       "nombre": "Músico",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "pendiente",
+      "estado": "lote_02_pendiente_medicion",
       "vistas": [
         {
           "vista": "frontal",
@@ -1355,7 +1355,7 @@
       "nombre": "Herrero",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "pendiente",
+      "estado": "lote_02_pendiente_medicion",
       "vistas": [
         {
           "vista": "frontal",
@@ -1381,7 +1381,7 @@
       "nombre": "Luchador",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "pendiente",
+      "estado": "lote_02_pendiente_medicion",
       "vistas": [
         {
           "vista": "frontal",
