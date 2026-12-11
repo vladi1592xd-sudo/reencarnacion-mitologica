@@ -389,17 +389,27 @@
     }
   },
   "regresionInterfaces": {
-    "estado": "en_ejecucion",
-    "run": 48769553646,
-    "job": 149929880978,
-    "commitPruebas": "a6a9a0ba699fab19b92a4a57b539c75cf3dd93d6",
-    "commitWorkflow": "de934551669aa178a39d3d8adb3f4df2e26e0142",
+    "estado": "segunda_regresion_en_ejecucion",
+    "run": 48769929921,
+    "job": 149931135744,
+    "commitPruebas": "cc2e94b535774b5e8cb002710b1024716b494bf4",
+    "commitWorkflow": "7d1a15b1f17b26e1122e2f52fcce748dcc107564",
     "capturasPrevistas": 22,
     "capturasVerificadas": 0,
     "anchos": [
       393,
       1280
     ],
-    "pendiente": "recuperar resultado y artefacto, inspeccionar capturas y corregir fallos; no certificar piloto antes de evidencia"
+    "pendiente": "recuperar resultado y artefacto, inspeccionar capturas y corregir fallos; no certificar piloto antes de evidencia",
+    "anterior": {
+      "run": 48769553646,
+      "job": 149929880978,
+      "estado": "failure",
+      "causa": "Timeout de bitacora por generacion diferida de variantes",
+      "shaOriginales": 4,
+      "funcional": 16,
+      "geometria": 16,
+      "artifact": 16515760993
+    }
   }
 }
