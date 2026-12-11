@@ -1812,15 +1812,18 @@
       "nombre": "Ladrón",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "original_verificado_pendiente_anatomia",
+      "estado": "candidato_anatomico_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1L2Qawz_vty6s-llm490JYFoP7Ns-wYbG",
           "sha256": "8fd548a251d0eb7faac839428316fdfd048a46edbb1a071fd4c56c982c489779",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            65,
+            245
+          ],
+          "anclajeInferior": 778,
           "limitesAlpha1": [
             51,
             20,
@@ -1836,15 +1839,30 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            778,
+            1,
+            51,
+            20,
+            748,
+            780
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         },
         {
           "vista": "espalda",
           "driveId": "1PN-10p_bJTcHgIR42X_KJKLTCNwZbP1J",
           "sha256": "bebc2b1c319a4a747eb3ed0b4a73285eb2d23a953b858faa76ac7996687d1ea4",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            75,
+            220
+          ],
+          "anclajeInferior": 768,
           "limitesAlpha1": [
             90,
             29,
@@ -1860,7 +1878,19 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            768,
+            1.1301351923852394,
+            90,
+            29,
+            710,
+            770
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         }
       ]
     },
@@ -1870,15 +1900,18 @@
       "nombre": "Atleta",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "original_verificado_pendiente_anatomia",
+      "estado": "candidato_anatomico_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1Y2Ixxc370OfmKlqm7OSEotYd8Es8qupE",
           "sha256": "ad96064dbd2986abb82df6614f8adf4ac61f5c3d95b022eb652c3068139a9b27",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            55,
+            220
+          ],
+          "anclajeInferior": 778,
           "limitesAlpha1": [
             146,
             20,
@@ -1894,15 +1927,30 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            778,
+            1,
+            146,
+            20,
+            654,
+            780
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         },
         {
           "vista": "espalda",
           "driveId": "1SJ1j2p0zcFfYnM4nzGSPSmrU6p2151Zp",
           "sha256": "72fb9284e9d59430b5e41dcf3a3569ed12f42ba0bc77e62a73fba6a8ce1bab98",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            55,
+            200
+          ],
+          "anclajeInferior": 776,
           "limitesAlpha1": [
             137,
             22,
@@ -1918,7 +1966,19 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            776,
+            1.0682170050818123,
+            137,
+            22,
+            663,
+            778
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         }
       ]
     },
@@ -1928,15 +1988,18 @@
       "nombre": "Pirata",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "original_verificado_pendiente_anatomia",
+      "estado": "candidato_anatomico_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1QhQzeWVoO8ffirIi1bMDYP3Ivoi4GSg_",
           "sha256": "29d2ed6b65f8f473bf3fe0444acb55dbac7b2786135ae51a6f2d4d73d2204e44",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            60,
+            205
+          ],
+          "anclajeInferior": 776,
           "limitesAlpha1": [
             110,
             21,
@@ -1952,15 +2015,30 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            776,
+            1,
+            110,
+            21,
+            689,
+            778
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         },
         {
           "vista": "espalda",
           "driveId": "1pg93qs-cnB1L9Y_siQ61zeg5OjBQX9mI",
           "sha256": "a3d5dea7f72c672ed5b5c721c4b831813ee7ca07709c0dbabc27db5027f39a27",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            75,
+            200
+          ],
+          "anclajeInferior": 768,
           "limitesAlpha1": [
             109,
             29,
@@ -1976,7 +2054,19 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            768,
+            1.0947599182009171,
+            109,
+            29,
+            690,
+            770
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         }
       ]
     },
@@ -1986,15 +2076,18 @@
       "nombre": "Sacerdote",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "original_verificado_pendiente_anatomia",
+      "estado": "candidato_anatomico_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "16JYN5tRaWK-aAdr6r6VgB-tb9L1NIm9Y",
           "sha256": "68f4543aaf785a5d8300331f19535efffdceb31d0d722c1bbe9c9860d2c665d3",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            95,
+            235
+          ],
+          "anclajeInferior": 778,
           "limitesAlpha1": [
             113,
             20,
@@ -2010,15 +2103,30 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            778,
+            1,
+            113,
+            20,
+            687,
+            780
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         },
         {
           "vista": "espalda",
           "driveId": "1Ss_CCfLWzxslBACtI_NzWNQ-ELaabdFX",
           "sha256": "9d2850e99c9d7900b500342b56d4cc1ba7809d1e20fcb351297d72b070d078ef",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            95,
+            220
+          ],
+          "anclajeInferior": 770,
           "limitesAlpha1": [
             128,
             27,
@@ -2034,7 +2142,19 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            770,
+            1.0645534622902102,
+            128,
+            27,
+            672,
+            772
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         }
       ]
     },
@@ -2044,15 +2164,18 @@
       "nombre": "Hoplita",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "original_verificado_pendiente_anatomia",
+      "estado": "candidato_anatomico_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "129MJk4ze1gEw1DTLqx4rKSj1ozYFlO4S",
           "sha256": "f75d0eee356b74e0ae87e41c1f9f655e9e37efc3846059b1835f97468a99239e",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            90,
+            225
+          ],
+          "anclajeInferior": 778,
           "limitesAlpha1": [
             113,
             20,
@@ -2068,15 +2191,30 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            778,
+            1,
+            113,
+            20,
+            686,
+            780
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         },
         {
           "vista": "espalda",
           "driveId": "147BRFnFgRQ4NKEYjNeEF0jq4MuFLpuxP",
           "sha256": "05c1c25b470d092f2a33eaeafa24be4a792fcc40ff45fd1daf243bb394d59f1e",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            85,
+            175
+          ],
+          "anclajeInferior": 777,
           "limitesAlpha1": [
             80,
             21,
@@ -2092,9 +2230,22 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            777,
+            1.221200016282667,
+            80,
+            21,
+            720,
+            779
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         }
-      ]
+      ],
+      "observacion": "Casco oculta anatomía; no activar sin refinamiento"
     },
     {
       "id": "HUM-018",
@@ -2102,15 +2253,18 @@
       "nombre": "Guerrero del Tridente",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "original_verificado_pendiente_anatomia",
+      "estado": "candidato_anatomico_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1I74w8Ny5wp0mLMUHTUzVOibPg7Ot7Y5G",
           "sha256": "78e037e9107efe71fb5200d1f1096ceb0fc65e6b809d32045dcaa320689ca026",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            150,
+            265
+          ],
+          "anclajeInferior": 669,
           "limitesAlpha1": [
             121,
             128,
@@ -2126,15 +2280,30 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            669,
+            1,
+            121,
+            128,
+            679,
+            671
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         },
         {
           "vista": "espalda",
           "driveId": "19v7-fMxJTnZLLQckZVfU5Yq_qfdehtnI",
           "sha256": "4a533c43e0b679a86e706e8e83b8b7b7fec1eed2b435d3a9726ae55c73408252",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            145,
+            240
+          ],
+          "anclajeInferior": 679,
           "limitesAlpha1": [
             120,
             119,
@@ -2150,7 +2319,19 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            679,
+            1.0846763423220496,
+            120,
+            119,
+            679,
+            681
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         }
       ]
     },
@@ -2160,15 +2341,18 @@
       "nombre": "Jinete",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "original_verificado_pendiente_anatomia",
+      "estado": "candidato_anatomico_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "19yDqz-xcioTW0WNJEy5TZ6i-ohTRXRq3",
           "sha256": "8048273776ffb36120d788e51209ed74b59cdb63b42e2545fff345e39e5cae71",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            80,
+            180
+          ],
+          "anclajeInferior": 763,
           "limitesAlpha1": [
             76,
             34,
@@ -2184,15 +2368,30 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            763,
+            1,
+            76,
+            34,
+            723,
+            765
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "craneo jinete; apoyo montura separado"
         },
         {
           "vista": "espalda",
           "driveId": "1LGFwvOE_35KV5EDy4OtOOMIaBlZcD7WB",
           "sha256": "4712ac346384a863411332896be4170e9da941894c067f1eef5cf40759e7f608",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            75,
+            165
+          ],
+          "anclajeInferior": 778,
           "limitesAlpha1": [
             90,
             20,
@@ -2208,9 +2407,22 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            778,
+            1.1111111111111112,
+            90,
+            20,
+            709,
+            780
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "craneo jinete; apoyo montura separado"
         }
-      ]
+      ],
+      "observacion": "Montura: no equiparar altura a humano a pie"
     },
     {
       "id": "HUM-020",
@@ -2218,15 +2430,18 @@
       "nombre": "Médico",
       "raza": "Humano",
       "subraza": "Humano",
-      "estado": "original_verificado_pendiente_anatomia",
+      "estado": "candidato_anatomico_no_activo",
       "vistas": [
         {
           "vista": "frontal",
           "driveId": "1Whf4ulSid4E6Jwxv-aKqU76MaIOf0vLt",
           "sha256": "5c8844bea9052ee7767dbcffc02fbf8d75e7df334f7361a0f0aae382cecaab32",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            75,
+            230
+          ],
+          "anclajeInferior": 778,
           "limitesAlpha1": [
             165,
             20,
@@ -2242,15 +2457,30 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            778,
+            1,
+            165,
+            20,
+            634,
+            780
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         },
         {
           "vista": "espalda",
           "driveId": "1aCkCtjbJpMSUcqUPu7gSQ31BWgQwOadd",
           "sha256": "6bab9bc5e5e10856bc94a25d0bf6141904f76be3e71bd290129c58607f884305",
           "geometria": null,
-          "craneo": null,
-          "anclajeInferior": null,
+          "craneo": [
+            80,
+            210
+          ],
+          "anclajeInferior": 773,
           "limitesAlpha1": [
             157,
             24,
@@ -2266,7 +2496,19 @@
               128,
               250
             ]
-          }
+          },
+          "geometriaCandidata": [
+            800,
+            800,
+            773,
+            1.0997784820193155,
+            157,
+            24,
+            642,
+            775
+          ],
+          "confianza": "estimacion visual provisional; apoyo alpha inferior menos 2 no certificado",
+          "metodo": "hibrido craneo y altura provisional"
         }
       ]
     },
