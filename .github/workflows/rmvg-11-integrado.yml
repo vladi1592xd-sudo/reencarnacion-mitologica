@@ -2,7 +2,7 @@ name: RMVG11 integrated regression
 on:
   push:
     branches: [rmvg-11-normalizacion-corporal]
-    paths: ['.github/workflows/rmvg-11-integrado.yml','index.html','tests/rmvg11-interfaces.mjs']
+    paths: ['.github/workflows/rmvg-11-integrado.yml','index.html','tests/rmvg11-interfaces.mjs','tests/rmvg11-lote01.mjs','auditoria/rmvg-11-manifiesto.json']
 permissions:
   contents: read
 jobs:
@@ -38,6 +38,7 @@ jobs:
           }finally{await browser.close()}
           JS
       - run: node tests/rmvg11-interfaces.mjs
+      - run: node tests/rmvg11-lote01.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
