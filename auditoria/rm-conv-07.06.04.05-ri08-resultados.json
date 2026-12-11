@@ -1,0 +1,19 @@
+{
+  "fase": "RM-CONV-07.06.04.05",
+  "commit": "3b0e4b41211cf00385e60bc870754339d537cff7",
+  "run": 48742260873,
+  "job": 149837112486,
+  "tests": 417,
+  "pass": 417,
+  "fail": 0,
+  "artifact": 16499641204,
+  "sha256": "ff4d40563a96be553ed0027b76dae9792758dae1373d1e1c3f2d598d9a3985e2",
+  "crc": "ok",
+  "drive": "BLOCKED_FILE_REFERENCE",
+  "pendientes": [
+    "prueba dinámica de bloqueo desde interfaz",
+    "diagnóstico visual",
+    "respaldo remoto"
+  ],
+  "publicado": false
+}
