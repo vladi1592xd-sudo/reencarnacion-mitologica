@@ -1,0 +1,26 @@
+{
+  "fase": "RM-CONV-07.06.03",
+  "snapshot": "77ae9f087d6c21cfe4f7f167577b6f5aae9a2f18",
+  "run": 48687534576,
+  "job": 149684290058,
+  "artifact": 16479595906,
+  "sha256": "4e97a2923d3be84fe8b202ffe41549f6b36003ca70ea2f30057a5f0d8e257cb4",
+  "bytes": 18354475,
+  "entries": 123,
+  "crc": "ok",
+  "chromium": {
+    "passed": 222,
+    "total": 222
+  },
+  "origin": {
+    "passed": 7,
+    "total": 7
+  },
+  "drive": "BLOCKED_FILE_REFERENCE",
+  "pendientes": [
+    "respaldo remoto de evidencias",
+    "inspección visual",
+    "verificación específica de conversiones y probabilidades"
+  ],
+  "publicacion": false
+}
