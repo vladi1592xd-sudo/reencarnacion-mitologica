@@ -1,0 +1,29 @@
+{
+  "fase": "RM-CONV-07.06.04.08",
+  "base": "255a6a405860af32759e4517484cce0a609e94b2",
+  "fuente": "a1aed8cc444a12f03a736f7d55caccdb6c320d84",
+  "archivosRecuperados": 13,
+  "ultimos": {
+    "tools/rmvg-historicos.json": "cebdebd489ebdf4ecd37ec5bde42b290d370383d",
+    "tools/rmvg-plan-navegador.json": "8c06e3aa38fa321590e6d537555d17c4ac22a014",
+    "tools/validador-rmvg.cjs": "e2e0dd1535302adacb61d2832327b4b3284654f7"
+  },
+  "maestro": "a4a1fa24fabab751ecc4a0a06655fc375f07a71e",
+  "historicos": {
+    "comparados": 302,
+    "coincidencias": 302,
+    "discrepancias": 0,
+    "noCertificados": 302
+  },
+  "motor": {
+    "blob": "c6a005e992977226d6121225722b62498a5b46b8",
+    "inspeccion": "estatica",
+    "hallazgo": "loadSprite agota fuentes sin indicador explicito de imagen no disponible; causalidad no comprobada"
+  },
+  "pendientes": [
+    "regresion dinamica de bloqueo",
+    "diagnostico visual",
+    "respaldo remoto"
+  ],
+  "publicado": false
+}
