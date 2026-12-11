@@ -468,6 +468,31 @@
       "casosPrevistos": 84,
       "estado": "in_progress",
       "commit": "96e2e1733043d3fed0f34cd23533941afd693163"
+    },
+    "lote03": {
+      "ids": [
+        "HUM-013",
+        "HUM-014",
+        "HUM-015",
+        "HUM-016",
+        "HUM-017",
+        "HUM-018",
+        "HUM-019",
+        "HUM-020"
+      ],
+      "run": 48794276016,
+      "artifact": 16526108662,
+      "sha256": "72f671a54dd52ab8ca654d8913da922ec0e1cf99db2af03e25b6362c1932dd8b",
+      "pngVerificados": 16,
+      "limitesAlphaVerificados": 64,
+      "estado": "originales_verificados_inspeccion_preliminar",
+      "observaciones": {
+        "HUM-017": "Excluir penacho del casco; craneo oculto",
+        "HUM-019": "Montado: separar referencia craneal jinete y apoyo de montura",
+        "HUM-016": "Excluir humo y baston",
+        "HUM-018": "Excluir tridente; postura flexionada"
+      },
+      "factoresAprobados": 0
     }
   }
 }
