@@ -389,9 +389,9 @@
     }
   },
   "regresionInterfaces": {
-    "estado": "tecnica_aprobada_visual_con_discrepancia",
-    "run": 48769929921,
-    "job": 149931135744,
+    "estado": "piloto_visual_aprobado_en_escenarios_probados",
+    "run": 48770789241,
+    "job": 149934080174,
     "commitPruebas": "cc2e94b535774b5e8cb002710b1024716b494bf4",
     "commitWorkflow": "7d1a15b1f17b26e1122e2f52fcce748dcc107564",
     "capturasPrevistas": 22,
@@ -411,13 +411,15 @@
       "geometria": 16,
       "artifact": 16515760993
     },
-    "artifact": 16515856209,
-    "sha256": "38d30ca7b807fe3cbf20926b9308ab653ad7fc11b2354178c271e5613a2fcfca",
+    "artifact": 16517306037,
+    "sha256": "d33f83195a8d5246c36734dc860ca0f759f19954c092e4ad4cace79ee536ae4f",
     "zipVerificadoIndependientemente": true,
-    "capturasGeneradas": 22,
-    "capturasInspeccionadasEnMosaico": 22,
-    "discrepancia": "AMA-004 ausente visualmente en ambas capturas de bitacora; causa no confirmada",
+    "capturasGeneradas": 26,
+    "capturasInspeccionadasEnMosaico": 26,
+    "discrepancia": "AMA-004 visible en ambas bitacoras y detalles; resuelta en evidencia",
     "commitDiagnostico": "93574e6cb502feb1fdaa58a6005b1afbad5e66bd",
-    "certificacion": false
+    "certificacion": true,
+    "alcance": "4 sprites piloto, escenarios probados con PNG interceptados y combate simulado; no certifica red real ni otros personajes",
+    "observaciones": "otras fichas no piloto presentan imagen ausente; fuera de certificacion"
   }
 }
