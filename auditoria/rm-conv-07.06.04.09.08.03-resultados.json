@@ -1,0 +1,23 @@
+{
+  "fase": "RM-CONV-07.06.04.09.08.03",
+  "base": "0339a2813bb6140caa8c0bb3c96f7e338b09353c",
+  "runIntegral": 48844248850,
+  "artifact": 16555201292,
+  "sha256": "1809e66ce083f25095773c15e92f1164f547ceeb0374f3314b85a2a8f3666660",
+  "crc": "ok",
+  "archivos": 115,
+  "png": 108,
+  "casos": 222,
+  "aprobados": 178,
+  "fallos": 44,
+  "diagnostico": "44 casos rmvg recibieron SVG de imagen no disponible; causa HTTP individual pendiente",
+  "runFallback": 48876292579,
+  "conclusionFallback": "success",
+  "pendientes": [
+    "diagnostico HTTP por referencia",
+    "inspeccion visual",
+    "regresion integral corregida",
+    "respaldo remoto"
+  ],
+  "publicado": false
+}
