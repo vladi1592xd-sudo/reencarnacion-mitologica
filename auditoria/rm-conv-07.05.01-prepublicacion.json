@@ -1,0 +1,563 @@
+{
+  "fase": "RM-CONV-07.05.01",
+  "estado": "candidato_condicionado",
+  "heads": {
+    "main": "d230f56ce352be407da78e728dffd46ea3a436e0",
+    "rmvg": "a1aed8cc444a12f03a736f7d55caccdb6c320d84",
+    "arbol": "9f5febb2ae58d956b355e90ec26d0f1b057916ec",
+    "convergencia": "ca4f8134c44f21267ba791a17de833d2a12a74e9"
+  },
+  "evidencia": {
+    "run": 48665027114,
+    "artifact": 16465305906,
+    "sha256": "6c39607d86b6e6fb554038d4704acaeed52b8f60e120f725543d4f1fc33fb749",
+    "crc": true,
+    "archivos": 123,
+    "report": 222,
+    "origin": 7
+  },
+  "diferenciasCatalogo": [
+    {
+      "path": "0/items/48/sprites/frontal",
+      "id": "HUM-050",
+      "view": "frontal",
+      "arbol": "1414MOU6ipSG1Cfb55d8VoaMxc6c0ufpR",
+      "conv": "1BdUREYRGAVKwUF2Qyr7sYFPItKrX0GKz",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/48/sprites/espalda",
+      "id": "HUM-050",
+      "view": "espalda",
+      "arbol": "1ywgyN0-limSkvF8Buqb3Y4sKjWd0WFqg",
+      "conv": "13CsquDc8T5EQVAgMDRLGN0ArFgqJqZyv",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/51/sprites/frontal",
+      "id": "HUM-053",
+      "view": "frontal",
+      "arbol": "1ilPFKYJYm6KVq1xFJJOzElQoFCbD3Den",
+      "conv": "17O0DpdVqiKgdnZquuMwxU3qOroFCcWDv",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/51/sprites/espalda",
+      "id": "HUM-053",
+      "view": "espalda",
+      "arbol": "16BapaD7B2aX5Sc5UEumYohUSRtxeekgl",
+      "conv": "1f1s1GF35FzSD4USnX_l9Fxe8n72cREe9",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/52/sprites/frontal",
+      "id": "HUM-054",
+      "view": "frontal",
+      "arbol": "1jOxMYJ5xG3sqTN5IzyT7jdFwG3-JZZ5N",
+      "conv": "12sH5O3gRRPPG9d8jLWFuzVQeGMVGa0Ys",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/52/sprites/espalda",
+      "id": "HUM-054",
+      "view": "espalda",
+      "arbol": "1PBbEA9Tmh1sUBOy19GbT1YGQPzeWtHbe",
+      "conv": "1-pF-pkdlFSZVkkVGLebfW08XIPgtgrYL",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/53/sprites/espalda",
+      "id": "HUM-055",
+      "view": "espalda",
+      "arbol": "1Jk0kQUgepJlDfbarzJyVKrQgf7vlPq2D",
+      "conv": "1iIZhdO9ng6tStA1Mi9GpUY3g0COjJjYP",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/54/sprites/frontal",
+      "id": "HUM-056",
+      "view": "frontal",
+      "arbol": "1J-yF6cjphUW3G2FJ-ABiZYA60q14-h6P",
+      "conv": "1eOB6fpt9yr3DSIThfUU0j5jKapyxGK2H",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/54/sprites/espalda",
+      "id": "HUM-056",
+      "view": "espalda",
+      "arbol": "1y4-NY_oXfE_5Km82LJhKgOexZy2FJb-R",
+      "conv": "1UPiQZ3u5uY5-yqPP4IaYu8Bzu-MPXNlm",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/55/sprites/frontal",
+      "id": "HUM-057",
+      "view": "frontal",
+      "arbol": "12MmZeqz4s4VyV3S9vhYmVYlrqk4WmrsZ",
+      "conv": "1w6kaUU32Og1XTsMMjompjTW_A6inLZvl",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/55/sprites/espalda",
+      "id": "HUM-057",
+      "view": "espalda",
+      "arbol": "1cGxbbED6yLI311BPulaj091lO6pZky83",
+      "conv": "1mWa1PuUBuno3NaXfqDnfSyF4-UE2OUDc",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/56/sprites/frontal",
+      "id": "HUM-058",
+      "view": "frontal",
+      "arbol": "1KJVD4ucFnEK-erdOrcGRZpt0naQ9KaGn",
+      "conv": "16P6dPrbViMl4KcaA6GQ_oE7gdnvyQwMh",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/56/sprites/espalda",
+      "id": "HUM-058",
+      "view": "espalda",
+      "arbol": "1Dyyd6G3MX3x_serbuSigYoY8UsiYWf9S",
+      "conv": "1jeIPPcbUCBokiSb55kf4G4v8f1UkAZoK",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/57/sprites/frontal",
+      "id": "HUM-059",
+      "view": "frontal",
+      "arbol": "1ACj8Y0HjsnVA7FLHoAfBcHNqGuwX9wFx",
+      "conv": "17qaPW2tmj6IC3Z-0Ja0JZIhUZLRXbMVh",
+      "estado": "validado_mismo_origen",
+      "coincide": true
+    },
+    {
+      "path": "0/items/58/sprites/frontal",
+      "id": "HUM-060",
+      "view": "frontal",
+      "arbol": "14AP_noPz7w5edbPZBWh9ZOEj1sgjBBOQ",
+      "conv": "1T5una4nONvXw4bkcQtXGQ5O-eRzxEqYy",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/58/sprites/espalda",
+      "id": "HUM-060",
+      "view": "espalda",
+      "arbol": "19MrxPu5JMb-O1VfhaELN5OxEsSzVGSzT",
+      "conv": "1PFpNFuGonAP9Ze9_6UnGUeg-6f07Odz2",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/60/sprites/frontal",
+      "id": "HUM-062",
+      "view": "frontal",
+      "arbol": "1W0693eY4GdS-lGA4SaWEKZUUST9TEHbE",
+      "conv": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v",
+      "estado": "validado_mismo_origen",
+      "coincide": true
+    },
+    {
+      "path": "0/items/60/sprites/espalda",
+      "id": "HUM-062",
+      "view": "espalda",
+      "arbol": "1P-h5-12pY6m1ZjB9hYYOYM-CMOaZn6KZ",
+      "conv": "1-srPh1oE-tw3KxTwZB2Y8Wt3NVMQphcD",
+      "estado": "validado_mismo_origen",
+      "coincide": true
+    },
+    {
+      "path": "0/items/65/sprites/frontal",
+      "id": "HUM-067",
+      "view": "frontal",
+      "arbol": "1mKm7QXWvdwXPZoGhJfmAgbb1_KGUtxeA",
+      "conv": "1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/65/sprites/espalda",
+      "id": "HUM-067",
+      "view": "espalda",
+      "arbol": "1ur1_AGQEScSxQUnvxXzs_E3rLXlLJaXl",
+      "conv": "1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/66/sprites/frontal",
+      "id": "HUM-068",
+      "view": "frontal",
+      "arbol": "1Cp9v7C6bS54C-VaX4W0-8aZ4LS5bBMgD",
+      "conv": "1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/66/sprites/espalda",
+      "id": "HUM-068",
+      "view": "espalda",
+      "arbol": "1k61zTRGWxyKOCtTmSlHuUyGzWi9ZDz-t",
+      "conv": "1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/67/sprites/frontal",
+      "id": "HUM-069",
+      "view": "frontal",
+      "arbol": "1cKgiST2WjqYOq7-jAEW6cgYg7zrK4fhu",
+      "conv": "1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/67/sprites/espalda",
+      "id": "HUM-069",
+      "view": "espalda",
+      "arbol": "1dNxkgKWjxbM9DIMcuPf4KohmYOmE_Id0",
+      "conv": "19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/68/sprites/frontal",
+      "id": "HUM-070",
+      "view": "frontal",
+      "arbol": "1XIRpMmkOXMWS_uLrYc7RQnuSzCOuW7lu",
+      "conv": "1zeWH69manRtGoTbGF4J0RCJJROzrUS5c",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/68/sprites/espalda",
+      "id": "HUM-070",
+      "view": "espalda",
+      "arbol": "1Sjtrl7vBYAeXJ_SDWkPmUNW3MqPcrDLd",
+      "conv": "1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/70/sprites/frontal",
+      "id": "HUM-072",
+      "view": "frontal",
+      "arbol": "1W3E-bL1oHQXkht9FPQ9kJ5zCeHctNC5s",
+      "conv": "1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/70/sprites/espalda",
+      "id": "HUM-072",
+      "view": "espalda",
+      "arbol": "14IZgg8Xb8wsGeSzTAoNL6wFX9Yd0Unvl",
+      "conv": "1o9wWMsUmJ1P8xFvZA5SA7ALt_Tfc9oFk",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/73/sprites/frontal",
+      "id": "HUM-075",
+      "view": "frontal",
+      "arbol": "1zPrV0FdVM90ZLvcStN4zBlGuZoyEVZmH",
+      "conv": "1HIlnELoWeCwmsDkworrP5U09MXt26njO",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/74/sprites/frontal",
+      "id": "HUM-076",
+      "view": "frontal",
+      "arbol": "1T85Xekhx17OyB4B7FxOHZFjI_4ZoAJ5e",
+      "conv": "1_U8ODB8h-LrCdDt5IrysRMhyTbF3J698",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/74/sprites/espalda",
+      "id": "HUM-076",
+      "view": "espalda",
+      "arbol": "1qbGc3o5FVxArxAknYibR975GUpmhhjpM",
+      "conv": "19Tp5ENokgHd9zpivn8-oaxCLeNRYqS2s",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/77/sprites/frontal",
+      "id": "HUM-079",
+      "view": "frontal",
+      "arbol": "1iFarHcMSioC9mJ-o_F8wQ41ssf0v8FRG",
+      "conv": "1A3WAIBiLX6dhAxDTQS52C9Winm7YKIHN",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/77/sprites/espalda",
+      "id": "HUM-079",
+      "view": "espalda",
+      "arbol": "1u8f9nuyFVT0kk7R5y-3c3WPqR9tBZXQi",
+      "conv": "1vIhDYM0v4uzvbmpNQK6UXzktB4ZEMyg7",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/78/sprites/frontal",
+      "id": "HUM-080",
+      "view": "frontal",
+      "arbol": "1SttIgIOB51dqvuyhqwPD1NJfSHt__vHE",
+      "conv": "1ugqD5d9UmTU8aXvdsvUWALELPGqthljw",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/78/sprites/espalda",
+      "id": "HUM-080",
+      "view": "espalda",
+      "arbol": "1k4Ias8lCFKD38KlAJNlPBHRqjUuUZBHL",
+      "conv": "1AWCzX234WxCo0Jy-zU2CLLp-V_ZxMfz_",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/80/sprites/frontal",
+      "id": "HUM-082",
+      "view": "frontal",
+      "arbol": "1yMdHcGlwKpAPk9wgBQhMvY3FgXcXczSp",
+      "conv": "1qLu2pFOUUlZ69PqmkBDwDmFVhvlrqg78",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/80/sprites/espalda",
+      "id": "HUM-082",
+      "view": "espalda",
+      "arbol": "127XnYs9x7X_i2yy9HaJ_7tekVE4xqdHH",
+      "conv": "1ZwkYo4chb0GJyD-1di7JAkbNVx5bB5bE",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/82/sprites/frontal",
+      "id": "HUM-084",
+      "view": "frontal",
+      "arbol": "1ljOpLrqDtUCWYNsVglAWr3SJ9NBm2En7",
+      "conv": "1BnJJ0ccXNTcPZY0rH6QX7gpQ97Xv5-U7",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/82/sprites/espalda",
+      "id": "HUM-084",
+      "view": "espalda",
+      "arbol": "1ncgrR4yxSXyUlm1GUKiRgCiB8qASppit",
+      "conv": "1Z3dHbpV1_JPttwYGIXrNOiA5VCLIIKl4",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/83/sprites/frontal",
+      "id": "HUM-085",
+      "view": "frontal",
+      "arbol": "1OPc_HaVX0mRwmF1J5JXGiB2pEJMyn7tj",
+      "conv": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD",
+      "estado": "validado_mismo_origen",
+      "coincide": true
+    },
+    {
+      "path": "0/items/83/sprites/espalda",
+      "id": "HUM-085",
+      "view": "espalda",
+      "arbol": "1TlZKhkOYgaLXmnRWMUruPHUz4_uAC3f3",
+      "conv": "117fPvmFPySMKARcfMGam5RhFbHnda7hj",
+      "estado": "validado_mismo_origen",
+      "coincide": true
+    },
+    {
+      "path": "0/items/84/sprites/frontal",
+      "id": "HUM-086",
+      "view": "frontal",
+      "arbol": "1ET6dvZPzedsRpenNSU9Dg5Kruk6ul4bz",
+      "conv": "1bBX7yiMsIG6kVjgtBHEIR6_EPIYQyhgG",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/84/sprites/espalda",
+      "id": "HUM-086",
+      "view": "espalda",
+      "arbol": "1b3jn3x7cVFBmcmKnNv0c5BS5SKpNl6Gx",
+      "conv": "13tusg0cxdXCCelRGGSjiBfh4rgfsGCAq",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "0/items/88/sprites/frontal",
+      "id": "HUM-090",
+      "view": "frontal",
+      "arbol": "1PIsBmzrQQIHPdT6Efw9PkezOeLsJu-H5",
+      "conv": "1emBQgINcWBSE2sHosIVo9sROSyeFGi85",
+      "estado": "validado_mismo_origen",
+      "coincide": true
+    },
+    {
+      "path": "4/items/54/sprites/frontal",
+      "id": "NIN-055",
+      "view": "frontal",
+      "arbol": "1VtAmKOzaKYD7NMfibaFHwICx-Aon0Jqy",
+      "conv": "1JNIjSGszBsa430Ojozo99qq4U_hv7KRB",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "4/items/54/sprites/espalda",
+      "id": "NIN-055",
+      "view": "espalda",
+      "arbol": "1Lrimb4xJfUmZhgFgRQsWtAtmSGirl18D",
+      "conv": "1WmTrZR51DOp9xSn48Z8B5gWiowiCN3iS",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "5/items/1/sprites/frontal",
+      "id": "GIG-004",
+      "view": "frontal",
+      "arbol": "1wWUhVu_-iMOOnrXfiRaWc63IB5PbdZVt",
+      "conv": "1SYhGMaFZ4RyV0yHGAfjedvXLg9ccBFnx",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "5/items/1/sprites/espalda",
+      "id": "GIG-004",
+      "view": "espalda",
+      "arbol": "1z268FT-0zn8Nf8X2N0A2IUWDYeFIAd_a",
+      "conv": "1V1lMLvcPyrQMiTkjR3NIl_RNMY-puPrW",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "5/items/2/sprites/frontal",
+      "id": "GIG-005",
+      "view": "frontal",
+      "arbol": "1gfYcvaubr25P4FWDalQxZ1GCfzmVNSxE",
+      "conv": "12RlP6uWCNCrj3CKZ1zqklC1hlPyaIZxz",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "5/items/2/sprites/espalda",
+      "id": "GIG-005",
+      "view": "espalda",
+      "arbol": "1A2tz9wZCqVl7MxMqkXXeO2Oj98Bg3O21",
+      "conv": "1v8JRbiYbegEuSDwngIaKgtqtxeC7pnD6",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "5/items/3/sprites/frontal",
+      "id": "GIG-006",
+      "view": "frontal",
+      "arbol": "1wa9DC8b0qQhEJbkvJd7_E0Cpx72UbBpk",
+      "conv": "1ore4avTYwPYqjsqKquds0aQMH0MpMFN_",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "5/items/3/sprites/espalda",
+      "id": "GIG-006",
+      "view": "espalda",
+      "arbol": "1WP8gfU5PcCQ1qVj68PKWWNnwvpAiTKEs",
+      "conv": "1m5WUg5SvQI4KKDpd4wCvke6IGEqD-Hwt",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "6/items/0/sprites/frontal",
+      "id": "TET-001",
+      "view": "frontal",
+      "arbol": "1Yxsn3rtHw-Y81IMlQisdOV7wZ-tm6Apd",
+      "conv": "1-dx3E84o_R272JGMhCR2-6SgA_bdJ8oo",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "6/items/0/sprites/espalda",
+      "id": "TET-001",
+      "view": "espalda",
+      "arbol": "1OfUxbz5PHl404vaNCm_vI890o6oFJbKj",
+      "conv": "1dgPTaHY1L1d084kzofgR-PfbOqiTOxBP",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "7/items/0/sprites/frontal",
+      "id": "CIN-001",
+      "view": "frontal",
+      "arbol": "129Psp8rLIXfOLYBLOo5bVNrCLyaLUhje",
+      "conv": "11QxrAhoWJqTfYKiedSjM6RS63E3OqbkT",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "7/items/0/sprites/espalda",
+      "id": "CIN-001",
+      "view": "espalda",
+      "arbol": "1QMEOyWXfLb2ya5cchEzx9LS0WB9s-IAF",
+      "conv": "1AQqGe1CTx0negLMUt3jTQk9ID5iFsG8c",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "8/items/0/sprites/frontal",
+      "id": "AGR-001",
+      "view": "frontal",
+      "arbol": "1dG8s09TFjySL357pESLOdHqDE9h0HA5v",
+      "conv": "1kdpVMvhjab1xYDaN7cUKAX5Jho2CHOwS",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "8/items/0/sprites/espalda",
+      "id": "AGR-001",
+      "view": "espalda",
+      "arbol": "1fpz58ewX7oXVo3r0v-458XThpBrY0qYH",
+      "conv": "1N9_jOOZe3B-R2NcxvypSaASSRQgpf7os",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "9/items/0/sprites/frontal",
+      "id": "ARI-001",
+      "view": "frontal",
+      "arbol": "12rjEFqMXwVxtFHCF3EKKccpByPf90734",
+      "conv": "1x5iYfXNQw-pz-eOW2Nd3qodG3n7JsALG",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    },
+    {
+      "path": "9/items/0/sprites/espalda",
+      "id": "ARI-001",
+      "view": "espalda",
+      "arbol": "1lp1ax2HPcGTS1fEN30FsTPu4UlaeTE49",
+      "conv": "14ZM-WQt2-QvMKLgj7FAJM7hE_XHLGAAk",
+      "estado": "fijado_consumidor",
+      "coincide": true
+    }
+  ],
+  "main": "contiene prueba provisional HUM-094 ausente en candidato; preservar hasta decisión explícita",
+  "publicar": false
+}
