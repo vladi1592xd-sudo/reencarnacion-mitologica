@@ -387,5 +387,19 @@
       "alcance": "regresion funcional existente y geometria; no certifica capturas reales de interfaces",
       "zipVerificadoIndependientemente": false
     }
+  },
+  "regresionInterfaces": {
+    "estado": "en_ejecucion",
+    "run": 48769553646,
+    "job": 149929880978,
+    "commitPruebas": "a6a9a0ba699fab19b92a4a57b539c75cf3dd93d6",
+    "commitWorkflow": "de934551669aa178a39d3d8adb3f4df2e26e0142",
+    "capturasPrevistas": 22,
+    "capturasVerificadas": 0,
+    "anchos": [
+      393,
+      1280
+    ],
+    "pendiente": "recuperar resultado y artefacto, inspeccionar capturas y corregir fallos; no certificar piloto antes de evidencia"
   }
 }
