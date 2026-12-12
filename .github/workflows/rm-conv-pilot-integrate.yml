@@ -1,0 +1,40 @@
+name: RM-CONV pilot integration
+on:
+  push:
+    branches: [rm-convergencia]
+    paths: [.github/workflows/rm-conv-pilot-integrate.yml]
+permissions:
+  contents: write
+concurrency:
+  group: rm-conv-pilot-integration
+  cancel-in-progress: false
+jobs:
+  integrate:
+    if: github.ref == 'refs/heads/rm-convergencia'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - name: Verify and integrate pilot
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/rm-convergencia | cut -f1)" = "$GITHUB_SHA"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = d230f56ce352be407da78e728dffd46ea3a436e0
+          test "$(git ls-remote origin refs/heads/rmvg-control-grafico | cut -f1)" = a1aed8cc444a12f03a736f7d55caccdb6c320d84
+          test "$(git ls-remote origin refs/heads/rm-arbol-09-regresion | cut -f1)" = 9f5febb2ae58d956b355e90ec26d0f1b057916ec
+          mkdir -p sprites/versionados
+          p=sprites/versionados/HUM-051_frontal_cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a.png
+          test ! -e "$p"
+          curl --fail --location --retry 2 --max-time 120 'https://drive.google.com/uc?export=download&id=1052DOd0F5r4X68KGQLGxA9WvvaLq1CPq' -o "$p"
+          echo "cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a  $p" | sha256sum -c
+          python -c "from pathlib import Path; assert Path('$p').read_bytes().startswith(bytes.fromhex('89504e470d0a1a0a'))"
+          git add -- "$p"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'RM-CONV: incorporate verified HUM-051 frontal backup'
+          test "$(git ls-remote origin refs/heads/rm-convergencia | cut -f1)" = "$GITHUB_SHA"
+          git push origin HEAD:refs/heads/rm-convergencia
+          git fetch origin rm-convergencia
+          git show FETCH_HEAD:"$p" | sha256sum | grep '^cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a '
