@@ -1,0 +1,25 @@
+name: RM-CONV pilot verified transfer
+on:
+  push:
+    branches: [rm-convergencia]
+    paths: [.github/workflows/rm-conv-pilot-transfer.yml]
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify accredited PNG
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          curl --fail --location --retry 2 --max-time 120 'https://drive.google.com/uc?export=download&id=1052DOd0F5r4X68KGQLGxA9WvvaLq1CPq' -o evidence/HUM-051_frontal.png
+          echo 'cb241c57849e7e3572aeeaa903598081bbce9a5a20e043cde7b1bf202e73294a  evidence/HUM-051_frontal.png' | sha256sum -c
+          python -c "from pathlib import Path; assert Path('evidence/HUM-051_frontal.png').read_bytes().startswith(bytes.fromhex('89504e470d0a1a0a'))"
+          sha256sum evidence/HUM-051_frontal.png > evidence/SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rm-conv-pilot-verified
+          path: evidence/
