@@ -1,0 +1,29 @@
+{
+  "id": "HUM-008",
+  "artefacto": 16645431478,
+  "run": 49041282631,
+  "estado": "revision_visual_no_certificada",
+  "frontal": {
+    "maestro": [
+      98,
+      778
+    ],
+    "candidato": [
+      69,
+      780
+    ]
+  },
+  "espalda": {
+    "maestro": [
+      70,
+      757
+    ],
+    "candidato": [
+      40,
+      759
+    ]
+  },
+  "observacion": "Inspección visual de PNG originales con líneas superpuestas: 69 y 40 corresponden al extremo superior del cabello; 98 y 70 atraviesan la masa capilar. El arco frontal sobresale por encima del cabello. No se equipara extensión capilar a cráneo anatómico. Se conservan factores vigentes hasta contrastar la métrica craneal original.",
+  "prototipoBlob": "c643c284d4af384f758dbb6d009c759833829bd5",
+  "manifiestoBlob": "69bc04c5438df5e9901c16d15d0d062064a01f1d"
+}
