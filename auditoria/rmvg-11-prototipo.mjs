@@ -73,7 +73,8 @@ export function layout(items,width,height,targetRatio=.72){
  for(const p of items){const [l,t,r,b]=p.bounds;if(!(0<=l&&l<r&&r<=p.w&&0<=t&&t<b&&b<=p.h&&t<=p.head&&p.head<p.feet&&p.feet<=b&&p.factor>0))throw Error('invalid anchors or factor');}
  const above=Math.max(...items.map(p=>(p.feet-p.bounds[1])*p.factor));
  const below=Math.max(...items.map(p=>(p.bounds[3]-p.feet)*p.factor));
- const common=Math.min(height*targetRatio/above,height/(above+below),...items.map(p=>width/((p.bounds[2]-p.bounds[0])*p.factor)));
+ const anatomical=Math.max(...items.map(p=>(p.feet-p.head)*p.factor));
+ const common=Math.min(height*targetRatio/anatomical,height/(above+below),...items.map(p=>width/((p.bounds[2]-p.bounds[0])*p.factor)));
  const baseline=height-below*common;
  return items.map(p=>{const scale=common*p.factor,[l,t,r,b]=p.bounds;const left=(width-(r-l)*scale)/2-l*scale,top=baseline-p.feet*scale;return {...p,scale,width:p.w*scale,height:p.h*scale,left,top,baseline,bodyHeight:(p.feet-p.head)*scale,visible:{left:left+l*scale,top:top+t*scale,right:left+r*scale,bottom:top+b*scale}}});
 }
