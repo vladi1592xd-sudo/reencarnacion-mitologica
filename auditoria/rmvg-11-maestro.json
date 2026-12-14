@@ -466,8 +466,15 @@
       "run": 48772970631,
       "job": 149941557471,
       "casosPrevistos": 84,
-      "estado": "in_progress",
-      "commit": "96e2e1733043d3fed0f34cd23533941afd693163"
+      "estado": "evidencia_recuperada_validacion_visual_pendiente",
+      "commit": "96e2e1733043d3fed0f34cd23533941afd693163",
+      "artifact": 16515834103,
+      "sha256Zip": "03076f9eb95212b208275c91fa5f2bd3d0c4bcfd10bcb3e20abee95a537ef96a",
+      "casosUnicos": 84,
+      "maxDiferenciaEscalaXY": 0.0000017306791568749702,
+      "originalesLote02HashCoincidente": 16,
+      "originalesLote02AlphaCoincidente": 16,
+      "certificacionAnatomica": false
     },
     "lote03": {
       "ids": [
