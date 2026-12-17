@@ -1,0 +1,45 @@
+{
+  "fase": "D.11.09.04.08.09",
+  "fecha": "2026-12-17",
+  "heads": {
+    "main": "d230f56ce352be407da78e728dffd46ea3a436e0",
+    "rmvg-control-grafico": "a1aed8cc444a12f03a736f7d55caccdb6c320d84",
+    "rm-arbol-09-regresion": "9f5febb2ae58d956b355e90ec26d0f1b057916ec",
+    "rm-convergencia": "95156991b18551d40ccb9d3d28587dd4502426f9"
+  },
+  "manifestBlob": "bdc9dbed41dfe5df1f1feff94334441a9dda32dd",
+  "metodo": "GitHub fetch_file base64, decodificacion y SHA-256 independiente JS; vector abc correcto",
+  "resultados": [
+    {
+      "id": "HUM-085",
+      "vista": "frontal",
+      "bytes": 1113945,
+      "sha256": "ffa6233223583412ab8d1c8d9df528b81d7eb283dbeb7ef6684d8e7ddca7750e",
+      "dimensiones": [
+        905,
+        886
+      ],
+      "coincide": true
+    },
+    {
+      "id": "HUM-085",
+      "vista": "espalda",
+      "bytes": 982629,
+      "sha256": "cd043985a08f30e07cf3abb846389832588c3d6e9bf78bb128ca48b7fa07d80f",
+      "dimensiones": [
+        906,
+        886
+      ],
+      "coincide": true
+    }
+  ],
+  "png": "firma correcta, RGBA 8 bits; no decodificacion de pixeles",
+  "pendiente": [
+    "descarga independiente Drive",
+    "inspeccion alpha y visual",
+    "Chromium"
+  ],
+  "bloqueos": 7,
+  "activacion": false,
+  "publicado": false
+}
