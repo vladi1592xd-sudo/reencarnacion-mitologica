@@ -93,6 +93,16 @@
             "esperar": 3,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Cosecha",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -184,6 +194,16 @@
             "esperar": 3,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Pastoreo",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -276,6 +296,16 @@
             "esperar": 4.4,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Pesca",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -458,6 +488,16 @@
             "esperar": 3.7,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Mensaje",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -6016,6 +6056,16 @@
             "esperar": 3,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Comercio",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -6188,6 +6238,16 @@
             "esperar": 3,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Despensa",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -6273,6 +6333,16 @@
             "esperar": 3.6,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Taberna",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -6871,6 +6941,16 @@
             "esperar": 3,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Recolección",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -13076,6 +13156,24 @@
             "esperar": 3.6,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Protección fluvial",
+              "habilitada": false
+            },
+            {
+              "nombre": "Corriente atrapante",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -13190,6 +13288,24 @@
             "esperar": 3,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Oleaje marino",
+              "habilitada": false
+            },
+            {
+              "nombre": "Llamado marino",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -13304,6 +13420,28 @@
             "esperar": 1.6,
             "perseguir": 4.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Corriente atrapante",
+              "habilitada": false
+            },
+            {
+              "nombre": "Libación dionisíaca",
+              "habilitada": false
+            },
+            {
+              "nombre": "Llamado al Séquito",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -13417,6 +13555,24 @@
             "esperar": 3.3,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": "Flechazo",
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Protección fluvial",
+              "habilitada": false
+            },
+            {
+              "nombre": "Flecha de ribera",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -13641,6 +13797,28 @@
             "esperar": 3,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": "Cabezazo de tortuga",
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Corriente atrapante",
+              "habilitada": false
+            },
+            {
+              "nombre": "Bocado demoledor",
+              "habilitada": false
+            },
+            {
+              "nombre": "Intimidación de tortuga",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -13751,6 +13929,32 @@
             "esperar": 3.3,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "ataqueBase": "Pisotón de agua",
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Protección fluvial",
+              "habilitada": false
+            },
+            {
+              "nombre": "Torrente fluvial",
+              "habilitada": false
+            },
+            {
+              "nombre": "Estampida potámide",
+              "habilitada": false
+            },
+            {
+              "nombre": "Ofrenda a los Potamoi",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
