@@ -87,3 +87,15 @@ assert.equal(pescaDET(inventario,{...pescaFixture,habitat:'Mar'},[pezFixture]),n
 assert.equal(pescaDET(inventario,{...pescaFixture,herramienta:'Nasa'},[pezFixture]),null);
 assert.equal(pescaDET(inventario,pescaFixture,[]),null);
 console.log('9 assertions pastoreo y pesca passed');
+
+import {ejecutarEconomiaDET} from '../datos/det-habilidades-motor.mjs';
+const despensaFixture={...recetaFixture,id:'pan-fixture',habilidad:'Despensa'};
+const economiaFixture={habilidad:'Despensa',personaje:'HUM-067',operacion:'pan-fixture',transaccion:'t1',partida:'p1',vivo:true,enEquipo:true,entreEncuentros:true,habilitada:true};
+const elaborado=ejecutarEconomiaDET(cosechado,economiaFixture,[despensaFixture]);
+assert.equal(elaborado.recursos.Pan,1);
+assert.equal(ejecutarEconomiaDET(elaborado,economiaFixture,[despensaFixture]),elaborado);
+assert.equal(ejecutarEconomiaDET(cosechado,{...economiaFixture,personaje:'HUM-068'},[despensaFixture]),null);
+assert.equal(ejecutarEconomiaDET(cosechado,{...economiaFixture,entreEncuentros:false},[despensaFixture]),null);
+assert.equal(ejecutarEconomiaDET(cosechado,economiaFixture,[{...despensaFixture,aprobada:false}]),null);
+assert.equal(ejecutarEconomiaDET(inventario,economiaFixture,[despensaFixture]),null);
+console.log('6 assertions economia passed');
