@@ -100,7 +100,11 @@
           "habilidades": [
             {
               "nombre": "Cosecha",
-              "habilitada": false
+              "habilitada": false,
+              "categoria": "Producción",
+              "condicion": "Cierre de fase válida; vivo en equipo; territorio compatible",
+              "efecto": "Una unidad de cereal (trigo o cebada)",
+              "fuente": "DET Continuidad V1.04.10 LEEME; auditoría V1.04.11"
             }
           ]
         }
@@ -201,7 +205,11 @@
           "habilidades": [
             {
               "nombre": "Pastoreo",
-              "habilitada": false
+              "habilitada": false,
+              "categoria": "Producción",
+              "condicion": "Cierre de fase válida; territorio compatible",
+              "efecto": "Un animal vivo compatible",
+              "fuente": "DET Continuidad V1.04.10 LEEME; auditoría V1.04.11"
             }
           ]
         }
@@ -303,7 +311,11 @@
           "habilidades": [
             {
               "nombre": "Pesca",
-              "habilitada": false
+              "habilitada": false,
+              "categoria": "Producción",
+              "condicion": "Una vez por fase válida; medio acuático compatible",
+              "efecto": "Una unidad de recurso pesquero",
+              "fuente": "DET Continuidad V1.04.10 LEEME; auditoría V1.04.11"
             }
           ]
         }
@@ -495,7 +507,11 @@
           "habilidades": [
             {
               "nombre": "Mensaje",
-              "habilitada": false
+              "habilitada": false,
+              "categoria": "Reclutamiento",
+              "condicion": "Integrante del equipo; ausencia al inicio del enfrentamiento",
+              "efecto": "Regresa al cierre con aliado relacionado con un integrante y de rango similar; casos límite pendientes",
+              "fuente": "DET Continuidad V1.04.10 LEEME; auditoría V1.04.11"
             }
           ]
         }
@@ -6063,7 +6079,11 @@
           "habilidades": [
             {
               "nombre": "Comercio",
-              "habilitada": false
+              "habilitada": false,
+              "categoria": "Comercio",
+              "condicion": "Manual entre encuentros",
+              "efecto": "Compra y venta",
+              "fuente": "DET Continuidad V1.04.10 LEEME; auditoría V1.04.11"
             }
           ]
         }
@@ -6245,7 +6265,11 @@
           "habilidades": [
             {
               "nombre": "Despensa",
-              "habilitada": false
+              "habilitada": false,
+              "categoria": "Transformación",
+              "condicion": "Recetas y cantidades pendientes",
+              "efecto": "Pan, comida, preparado de frutos y torta",
+              "fuente": "DET Continuidad V1.04.10 LEEME; auditoría V1.04.11"
             }
           ]
         }
@@ -6340,7 +6364,11 @@
           "habilidades": [
             {
               "nombre": "Taberna",
-              "habilitada": false
+              "habilitada": false,
+              "categoria": "Transformación",
+              "condicion": "Recetas y cantidades pendientes",
+              "efecto": "Vino, bebidas y banquete",
+              "fuente": "DET Continuidad V1.04.10 LEEME; auditoría V1.04.11"
             }
           ]
         }
@@ -6948,7 +6976,11 @@
           "habilidades": [
             {
               "nombre": "Recolección",
-              "habilitada": false
+              "habilitada": false,
+              "categoria": "Producción",
+              "condicion": "Una vez por fase compatible",
+              "efecto": "Una unidad de recurso vegetal",
+              "fuente": "DET Continuidad V1.04.10 LEEME; auditoría V1.04.11"
             }
           ]
         }
