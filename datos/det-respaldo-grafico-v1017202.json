@@ -1,0 +1,1375 @@
+{
+  "etapa": "RM-DET-HABILIDADES V1.01.72.02",
+  "base": "e34870b682d06924ce0217887b191d5adebcbc33",
+  "run81": 50365702018,
+  "resultado": {
+    "complete": false,
+    "total": 270,
+    "passed": 250,
+    "scopes": [
+      {
+        "scope": "functional",
+        "attempt": 1,
+        "expected": 186,
+        "completed": 186,
+        "passed": 185,
+        "final": true,
+        "consistent": true
+      },
+      {
+        "scope": "graphics-1",
+        "attempt": 1,
+        "expected": 21,
+        "completed": 21,
+        "passed": 21,
+        "final": true,
+        "consistent": true
+      },
+      {
+        "scope": "graphics-2",
+        "attempt": 1,
+        "expected": 21,
+        "completed": 21,
+        "passed": 2,
+        "final": true,
+        "consistent": true
+      },
+      {
+        "scope": "graphics-3",
+        "attempt": 1,
+        "expected": 21,
+        "completed": 21,
+        "passed": 21,
+        "final": true,
+        "consistent": true
+      },
+      {
+        "scope": "graphics-4",
+        "attempt": 1,
+        "expected": 21,
+        "completed": 21,
+        "passed": 21,
+        "final": true,
+        "consistent": true
+      }
+    ]
+  },
+  "artefactos": [
+    {
+      "id": 17258610675,
+      "name": "rm-det-sync-evidence-graphics-4-attempt-1",
+      "digest": "sha256:ad88d55a64196d57064ba017f2ca4df2525337713b0a3ca9e7dfbb2147901577",
+      "head": "e34870b682d06924ce0217887b191d5adebcbc33"
+    },
+    {
+      "id": 17258550659,
+      "name": "rm-det-sync-evidence-functional-attempt-1",
+      "digest": "sha256:e1300cf2873130a231d223d191575dd1e4334d710d8a838d7b41d4dc8ab74e31",
+      "head": "e34870b682d06924ce0217887b191d5adebcbc33"
+    },
+    {
+      "id": 17258547035,
+      "name": "rm-det-sync-aggregate-attempt-1",
+      "digest": "sha256:c49185d9498e3280a953d0330a5bb329acf5d48809bb92ed317f675d6076df94",
+      "head": "e34870b682d06924ce0217887b191d5adebcbc33"
+    },
+    {
+      "id": 17257966876,
+      "name": "rm-det-sync-evidence-graphics-2-attempt-1",
+      "digest": "sha256:61542b87b44b58b9bea7580370e8a4a18e51b64d641435196a3f332a5b3d987c",
+      "head": "e34870b682d06924ce0217887b191d5adebcbc33"
+    },
+    {
+      "id": 17257945889,
+      "name": "rm-det-sync-evidence-graphics-1-attempt-1",
+      "digest": "sha256:285f4e6dfa17669d056a6ca14673fd3b50ea7cff76ddd0c63518cd9eaab63b11",
+      "head": "e34870b682d06924ce0217887b191d5adebcbc33"
+    },
+    {
+      "id": 17257162168,
+      "name": "rm-det-sync-evidence-graphics-3-attempt-1",
+      "digest": "sha256:d5d3fb024c44600bf7fe8962e138201c851d3aaae8f4f27df6e07bef71802941",
+      "head": "e34870b682d06924ce0217887b191d5adebcbc33"
+    }
+  ],
+  "diagnostico": "Grupo 4 21/21, los 20 respaldos sirvieron con HTTP 200 y dimensiones exactas. Grupo 2: 19 fuentes remotas agotadas (ERR_BLOCKED_BY_ORB, miniatura 302, respaldo legado 404); dos respaldos existentes pasaron. Control Seducción de interfaz falla por NIN-052 espalda ausente, etiqueta Seducido visible. Los 20 originales recuperados coinciden con Drive y sus IDs; 19 con hash fijado RMVG, NIN-052 con hash de Drive y referencia del catálogo sin fijar. No se aprueba conversión RMVG ni se modifica catálogo.",
+  "sprites": [
+    {
+      "id": "HUM-063",
+      "key": "Humana_Bailarina_Hecate",
+      "view": "espalda",
+      "driveId": "126qdWhODXO_LhlR_ekOGESDOysyfU02e",
+      "sha256": "e02c4a59640d4c2476fe7b4e9edc2fa60bec0b72cc15cf013825851cf6c4fd20",
+      "bytes": 3285776,
+      "dimensions": [
+        1988,
+        2869
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-063_espalda_e02c4a59640d4c2476fe7b4e9edc2fa60bec0b72cc15cf013825851cf6c4fd20.png",
+      "run81": {
+        "name": "rmvg-HUM-063-espalda",
+        "passed": false,
+        "id": "HUM-063",
+        "key": "Humana_Bailarina_Hecate",
+        "view": "espalda",
+        "index": 1,
+        "candidate": "126qdWhODXO_LhlR_ekOGESDOysyfU02e",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=126qdWhODXO_LhlR_ekOGESDOysyfU02e&v=5992067",
+          "https://drive.google.com/thumbnail?id=126qdWhODXO_LhlR_ekOGESDOysyfU02e&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_Bailarina_Hecate_espalda.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=126qdWhODXO_LhlR_ekOGESDOysyfU02e&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=126qdWhODXO_LhlR_ekOGESDOysyfU02e&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=126qdWhODXO_LhlR_ekOGESDOysyfU02e&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=126qdWhODXO_LhlR_ekOGESDOysyfU02e&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Bailarina_Hecate_espalda.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Bailarina_Hecate_espalda.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Bailarina_Hecate_espalda.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-063",
+      "key": "Humana_Bailarina_Hecate",
+      "view": "frontal",
+      "driveId": "1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L",
+      "sha256": "591f70c593d3bdd3f6d578262d50e3dfb216791a93d8eaa9cc8217319a671291",
+      "bytes": 3433613,
+      "dimensions": [
+        1988,
+        2869
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-063_frontal_591f70c593d3bdd3f6d578262d50e3dfb216791a93d8eaa9cc8217319a671291.png",
+      "run81": {
+        "name": "rmvg-HUM-063-frontal",
+        "passed": false,
+        "id": "HUM-063",
+        "key": "Humana_Bailarina_Hecate",
+        "view": "frontal",
+        "index": 0,
+        "candidate": "1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L&v=5992067",
+          "https://drive.google.com/thumbnail?id=1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_Bailarina_Hecate_frontal.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Bailarina_Hecate_frontal.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Bailarina_Hecate_frontal.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Bailarina_Hecate_frontal.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-061",
+      "key": "Humana_Hechicera",
+      "view": "espalda",
+      "driveId": "1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V",
+      "sha256": "7a1553e3caa95f0c21d763eba52e1a59d757a4f8e8a3decd8fb1f91db6f111a6",
+      "bytes": 3085400,
+      "dimensions": [
+        1988,
+        2869
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-061_espalda_7a1553e3caa95f0c21d763eba52e1a59d757a4f8e8a3decd8fb1f91db6f111a6.png",
+      "run81": {
+        "name": "rmvg-HUM-061-espalda",
+        "passed": false,
+        "id": "HUM-061",
+        "key": "Humana_Hechicera",
+        "view": "espalda",
+        "index": 1,
+        "candidate": "1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V&v=5992067",
+          "https://drive.google.com/thumbnail?id=1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_Hechicera_espalda.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Hechicera_espalda.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Hechicera_espalda.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Hechicera_espalda.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-061",
+      "key": "Humana_Hechicera",
+      "view": "frontal",
+      "driveId": "1scf-GXqMEjCL_SB57KqFsofn6sMQotCR",
+      "sha256": "e8d321ebcd0719cf9d0744bf3fb3c8d574db77d858ab107647f3c16d241b0064",
+      "bytes": 3729495,
+      "dimensions": [
+        1988,
+        2869
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-061_frontal_e8d321ebcd0719cf9d0744bf3fb3c8d574db77d858ab107647f3c16d241b0064.png",
+      "run81": {
+        "name": "rmvg-HUM-061-frontal",
+        "passed": false,
+        "id": "HUM-061",
+        "key": "Humana_Hechicera",
+        "view": "frontal",
+        "index": 0,
+        "candidate": "1scf-GXqMEjCL_SB57KqFsofn6sMQotCR",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1scf-GXqMEjCL_SB57KqFsofn6sMQotCR&v=5992067",
+          "https://drive.google.com/thumbnail?id=1scf-GXqMEjCL_SB57KqFsofn6sMQotCR&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_Hechicera_frontal.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1scf-GXqMEjCL_SB57KqFsofn6sMQotCR&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1scf-GXqMEjCL_SB57KqFsofn6sMQotCR&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1scf-GXqMEjCL_SB57KqFsofn6sMQotCR&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1scf-GXqMEjCL_SB57KqFsofn6sMQotCR&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Hechicera_frontal.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Hechicera_frontal.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Hechicera_frontal.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-064",
+      "key": "Humana_Princesa_Guerrera",
+      "view": "frontal",
+      "driveId": "18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT",
+      "sha256": "2594c6fbf301add4d3b8fcdd072a1911aa1864a60b0ed51b24d4d3e1be9f82b5",
+      "bytes": 4101236,
+      "dimensions": [
+        2572,
+        2897
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-064_frontal_2594c6fbf301add4d3b8fcdd072a1911aa1864a60b0ed51b24d4d3e1be9f82b5.png",
+      "run81": {
+        "name": "rmvg-HUM-064-frontal",
+        "passed": false,
+        "id": "HUM-064",
+        "key": "Humana_Princesa_Guerrera",
+        "view": "frontal",
+        "index": 0,
+        "candidate": "18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT&v=5992067",
+          "https://drive.google.com/thumbnail?id=18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_Princesa_Guerrera_frontal.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Princesa_Guerrera_frontal.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Princesa_Guerrera_frontal.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Princesa_Guerrera_frontal.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-067",
+      "key": "Humana_AmaCasa",
+      "view": "espalda",
+      "driveId": "1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK",
+      "sha256": "1696ed491afb89bb8f3783fe80f535fa158fed30b6489b1632bcca39357424a0",
+      "bytes": 2680997,
+      "dimensions": [
+        1988,
+        2869
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-067_espalda_1696ed491afb89bb8f3783fe80f535fa158fed30b6489b1632bcca39357424a0.png",
+      "run81": {
+        "name": "rmvg-HUM-067-espalda",
+        "passed": false,
+        "id": "HUM-067",
+        "key": "Humana_AmaCasa",
+        "view": "espalda",
+        "index": 1,
+        "candidate": "1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK&v=5992067",
+          "https://drive.google.com/thumbnail?id=1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_AmaCasa_espalda.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_AmaCasa_espalda.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_AmaCasa_espalda.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_AmaCasa_espalda.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-064",
+      "key": "Humana_Princesa_Guerrera",
+      "view": "espalda",
+      "driveId": "1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW",
+      "sha256": "2c8cfcc8919ea6ba69d00e970cc6ac49d55c9ea362c4405f3f6f12c80dd7fd32",
+      "bytes": 3484979,
+      "dimensions": [
+        2572,
+        2897
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-064_espalda_2c8cfcc8919ea6ba69d00e970cc6ac49d55c9ea362c4405f3f6f12c80dd7fd32.png",
+      "run81": {
+        "name": "rmvg-HUM-064-espalda",
+        "passed": false,
+        "id": "HUM-064",
+        "key": "Humana_Princesa_Guerrera",
+        "view": "espalda",
+        "index": 1,
+        "candidate": "1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW&v=5992067",
+          "https://drive.google.com/thumbnail?id=1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_Princesa_Guerrera_espalda.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Princesa_Guerrera_espalda.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Princesa_Guerrera_espalda.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Princesa_Guerrera_espalda.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-067",
+      "key": "Humana_AmaCasa",
+      "view": "frontal",
+      "driveId": "1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz",
+      "sha256": "4e41f6a9016fe9166b029fbafb8a3996e32061b0e5f18f10f729995e57c0e0f1",
+      "bytes": 2806507,
+      "dimensions": [
+        1988,
+        2869
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-067_frontal_4e41f6a9016fe9166b029fbafb8a3996e32061b0e5f18f10f729995e57c0e0f1.png",
+      "run81": {
+        "name": "rmvg-HUM-067-frontal",
+        "passed": false,
+        "id": "HUM-067",
+        "key": "Humana_AmaCasa",
+        "view": "frontal",
+        "index": 0,
+        "candidate": "1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz&v=5992067",
+          "https://drive.google.com/thumbnail?id=1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_AmaCasa_frontal.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_AmaCasa_frontal.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_AmaCasa_frontal.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_AmaCasa_frontal.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-066",
+      "key": "Humana_Oraculo",
+      "view": "espalda",
+      "driveId": "1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj",
+      "sha256": "4ef1a763c9a05e3e9d70bd5717335737da7080bd2f00e12d891a4a3c1e1e9b93",
+      "bytes": 4124511,
+      "dimensions": [
+        2572,
+        2897
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-066_espalda_4ef1a763c9a05e3e9d70bd5717335737da7080bd2f00e12d891a4a3c1e1e9b93.png",
+      "run81": {
+        "name": "rmvg-HUM-066-espalda",
+        "passed": false,
+        "id": "HUM-066",
+        "key": "Humana_Oraculo",
+        "view": "espalda",
+        "index": 1,
+        "candidate": "1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj&v=5992067",
+          "https://drive.google.com/thumbnail?id=1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_Oraculo_espalda.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Oraculo_espalda.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Oraculo_espalda.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Oraculo_espalda.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-066",
+      "key": "Humana_Oraculo",
+      "view": "frontal",
+      "driveId": "1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F",
+      "sha256": "1c95361d99ee7e8a268b07a216dc6c20b54028655eedd06a82a3b62e7dfd7fcb",
+      "bytes": 4540327,
+      "dimensions": [
+        2572,
+        2897
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-066_frontal_1c95361d99ee7e8a268b07a216dc6c20b54028655eedd06a82a3b62e7dfd7fcb.png",
+      "run81": {
+        "name": "rmvg-HUM-066-frontal",
+        "passed": false,
+        "id": "HUM-066",
+        "key": "Humana_Oraculo",
+        "view": "frontal",
+        "index": 0,
+        "candidate": "1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F&v=5992067",
+          "https://drive.google.com/thumbnail?id=1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_Oraculo_frontal.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Oraculo_frontal.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Oraculo_frontal.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Oraculo_frontal.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-070",
+      "key": "Humana_Hetaira",
+      "view": "frontal",
+      "driveId": "1zeWH69manRtGoTbGF4J0RCJJROzrUS5c",
+      "sha256": "deacd2292d8de42ae84e0294ac2d7dda445cf537e2538f829ed73f194c2e39c7",
+      "bytes": 3047973,
+      "dimensions": [
+        1988,
+        2869
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-070_frontal_deacd2292d8de42ae84e0294ac2d7dda445cf537e2538f829ed73f194c2e39c7.png",
+      "run81": {
+        "name": "rmvg-HUM-070-frontal",
+        "passed": false,
+        "id": "HUM-070",
+        "key": "Humana_Hetaira",
+        "view": "frontal",
+        "index": 0,
+        "candidate": "1zeWH69manRtGoTbGF4J0RCJJROzrUS5c",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1zeWH69manRtGoTbGF4J0RCJJROzrUS5c&v=5992068",
+          "https://drive.google.com/thumbnail?id=1zeWH69manRtGoTbGF4J0RCJJROzrUS5c&sz=w800&v=5992068",
+          "http://127.0.0.1:8765/sprites/Humana_Hetaira_frontal.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1zeWH69manRtGoTbGF4J0RCJJROzrUS5c&v=5992068"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1zeWH69manRtGoTbGF4J0RCJJROzrUS5c&v=5992068",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1zeWH69manRtGoTbGF4J0RCJJROzrUS5c&sz=w800&v=5992068"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1zeWH69manRtGoTbGF4J0RCJJROzrUS5c&sz=w800&v=5992068",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Hetaira_frontal.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Hetaira_frontal.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Hetaira_frontal.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-069",
+      "key": "Humana_Sacerdotisa",
+      "view": "espalda",
+      "driveId": "19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp",
+      "sha256": "cca25c831946bc14b0da648ef9c599dc5866faa75fa3bc6f90e773722e56a144",
+      "bytes": 3847599,
+      "dimensions": [
+        2572,
+        2897
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-069_espalda_cca25c831946bc14b0da648ef9c599dc5866faa75fa3bc6f90e773722e56a144.png",
+      "run81": {
+        "name": "rmvg-HUM-069-espalda",
+        "passed": false,
+        "id": "HUM-069",
+        "key": "Humana_Sacerdotisa",
+        "view": "espalda",
+        "index": 1,
+        "candidate": "19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp&v=5992068",
+          "https://drive.google.com/thumbnail?id=19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp&sz=w800&v=5992068",
+          "http://127.0.0.1:8765/sprites/Humana_Sacerdotisa_espalda.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp&v=5992068"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp&v=5992068",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp&sz=w800&v=5992068"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp&sz=w800&v=5992068",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Sacerdotisa_espalda.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Sacerdotisa_espalda.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Sacerdotisa_espalda.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-068",
+      "key": "Humana_Tabernera",
+      "view": "espalda",
+      "driveId": "1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu",
+      "sha256": "a425e6b0a67ee63049f3e8fa43ff92f6fa1ebed27f905d46ae25ceb14dd2fd44",
+      "bytes": 3603066,
+      "dimensions": [
+        2388,
+        2891
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-068_espalda_a425e6b0a67ee63049f3e8fa43ff92f6fa1ebed27f905d46ae25ceb14dd2fd44.png",
+      "run81": {
+        "name": "rmvg-HUM-068-espalda",
+        "passed": false,
+        "id": "HUM-068",
+        "key": "Humana_Tabernera",
+        "view": "espalda",
+        "index": 1,
+        "candidate": "1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu&v=5992067",
+          "https://drive.google.com/thumbnail?id=1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_Tabernera_espalda.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Tabernera_espalda.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Tabernera_espalda.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Tabernera_espalda.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-069",
+      "key": "Humana_Sacerdotisa",
+      "view": "frontal",
+      "driveId": "1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u",
+      "sha256": "2948b88deb59afb89fb9e5c1381dd4cd893784e3f4cddcb7ad9a47acc3f4de14",
+      "bytes": 4630777,
+      "dimensions": [
+        2572,
+        2897
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-069_frontal_2948b88deb59afb89fb9e5c1381dd4cd893784e3f4cddcb7ad9a47acc3f4de14.png",
+      "run81": {
+        "name": "rmvg-HUM-069-frontal",
+        "passed": false,
+        "id": "HUM-069",
+        "key": "Humana_Sacerdotisa",
+        "view": "frontal",
+        "index": 0,
+        "candidate": "1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u&v=5992068",
+          "https://drive.google.com/thumbnail?id=1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u&sz=w800&v=5992068",
+          "http://127.0.0.1:8765/sprites/Humana_Sacerdotisa_frontal.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u&v=5992068"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u&v=5992068",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u&sz=w800&v=5992068"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u&sz=w800&v=5992068",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Sacerdotisa_frontal.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Sacerdotisa_frontal.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Sacerdotisa_frontal.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-068",
+      "key": "Humana_Tabernera",
+      "view": "frontal",
+      "driveId": "1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y",
+      "sha256": "733addc6579a8084935178a839a849d7d2eac61c76921b0a51dc684f87e61005",
+      "bytes": 4027854,
+      "dimensions": [
+        2388,
+        2891
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-068_frontal_733addc6579a8084935178a839a849d7d2eac61c76921b0a51dc684f87e61005.png",
+      "run81": {
+        "name": "rmvg-HUM-068-frontal",
+        "passed": false,
+        "id": "HUM-068",
+        "key": "Humana_Tabernera",
+        "view": "frontal",
+        "index": 0,
+        "candidate": "1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y&v=5992067",
+          "https://drive.google.com/thumbnail?id=1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y&sz=w800&v=5992067",
+          "http://127.0.0.1:8765/sprites/Humana_Tabernera_frontal.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y&v=5992067"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y&v=5992067",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y&sz=w800&v=5992067"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y&sz=w800&v=5992067",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Tabernera_frontal.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Tabernera_frontal.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Tabernera_frontal.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-070",
+      "key": "Humana_Hetaira",
+      "view": "espalda",
+      "driveId": "1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5",
+      "sha256": "04ee0aa95ce6a1ef405842982fbb445a82619322c67507149bd88a1fa001ef2a",
+      "bytes": 2960336,
+      "dimensions": [
+        1988,
+        2869
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-070_espalda_04ee0aa95ce6a1ef405842982fbb445a82619322c67507149bd88a1fa001ef2a.png",
+      "run81": {
+        "name": "rmvg-HUM-070-espalda",
+        "passed": false,
+        "id": "HUM-070",
+        "key": "Humana_Hetaira",
+        "view": "espalda",
+        "index": 1,
+        "candidate": "1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5&v=5992068",
+          "https://drive.google.com/thumbnail?id=1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5&sz=w800&v=5992068",
+          "http://127.0.0.1:8765/sprites/Humana_Hetaira_espalda.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5&v=5992068"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5&v=5992068",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5&sz=w800&v=5992068"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5&sz=w800&v=5992068",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Hetaira_espalda.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Hetaira_espalda.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Hetaira_espalda.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-071",
+      "key": "Humana_Bailarina",
+      "view": "frontal",
+      "driveId": "1G-py7BWxUL2H0lMq20xwACbozUhcovu8",
+      "sha256": "02b29a86655b15dae1c7a5e6b8e889413992801af929d004be83adbb409b8e1b",
+      "bytes": 3304704,
+      "dimensions": [
+        1988,
+        2869
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-071_frontal_02b29a86655b15dae1c7a5e6b8e889413992801af929d004be83adbb409b8e1b.png",
+      "run81": {
+        "name": "rmvg-HUM-071-frontal",
+        "passed": false,
+        "id": "HUM-071",
+        "key": "Humana_Bailarina",
+        "view": "frontal",
+        "index": 0,
+        "candidate": "1G-py7BWxUL2H0lMq20xwACbozUhcovu8",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1G-py7BWxUL2H0lMq20xwACbozUhcovu8&v=5992068",
+          "https://drive.google.com/thumbnail?id=1G-py7BWxUL2H0lMq20xwACbozUhcovu8&sz=w800&v=5992068",
+          "http://127.0.0.1:8765/sprites/Humana_Bailarina_frontal.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1G-py7BWxUL2H0lMq20xwACbozUhcovu8&v=5992068"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1G-py7BWxUL2H0lMq20xwACbozUhcovu8&v=5992068",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1G-py7BWxUL2H0lMq20xwACbozUhcovu8&sz=w800&v=5992068"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1G-py7BWxUL2H0lMq20xwACbozUhcovu8&sz=w800&v=5992068",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Bailarina_frontal.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Bailarina_frontal.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Bailarina_frontal.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-071",
+      "key": "Humana_Bailarina",
+      "view": "espalda",
+      "driveId": "1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_",
+      "sha256": "d73a876a76207d6db4ea395e6ff7f991533eb225622ffaa3edfb9e133226a85a",
+      "bytes": 2942058,
+      "dimensions": [
+        1988,
+        2869
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-071_espalda_d73a876a76207d6db4ea395e6ff7f991533eb225622ffaa3edfb9e133226a85a.png",
+      "run81": {
+        "name": "rmvg-HUM-071-espalda",
+        "passed": false,
+        "id": "HUM-071",
+        "key": "Humana_Bailarina",
+        "view": "espalda",
+        "index": 1,
+        "candidate": "1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_&v=5992068",
+          "https://drive.google.com/thumbnail?id=1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_&sz=w800&v=5992068",
+          "http://127.0.0.1:8765/sprites/Humana_Bailarina_espalda.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_&v=5992068"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_&v=5992068",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_&sz=w800&v=5992068"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_&sz=w800&v=5992068",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Bailarina_espalda.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Bailarina_espalda.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Bailarina_espalda.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-072",
+      "key": "Humana_Cazadora",
+      "view": "frontal",
+      "driveId": "1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex",
+      "sha256": "8b187dda6e3c33e8387ffe60fa4ebc21228c22ff9c4fd57c81cb08fc239c40f0",
+      "bytes": 3324056,
+      "dimensions": [
+        1988,
+        2869
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-072_frontal_8b187dda6e3c33e8387ffe60fa4ebc21228c22ff9c4fd57c81cb08fc239c40f0.png",
+      "run81": {
+        "name": "rmvg-HUM-072-frontal",
+        "passed": false,
+        "id": "HUM-072",
+        "key": "Humana_Cazadora",
+        "view": "frontal",
+        "index": 0,
+        "candidate": "1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex",
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+        "sources": [
+          "https://drive.google.com/uc?export=download&id=1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex&v=5992068",
+          "https://drive.google.com/thumbnail?id=1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex&sz=w800&v=5992068",
+          "http://127.0.0.1:8765/sprites/Humana_Cazadora_frontal.png"
+        ],
+        "diagnostics": [
+          {
+            "event": "request",
+            "url": "https://drive.google.com/uc?export=download&id=1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex&v=5992068"
+          },
+          {
+            "event": "requestfailed",
+            "url": "https://drive.google.com/uc?export=download&id=1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex&v=5992068",
+            "error": "net::ERR_BLOCKED_BY_ORB"
+          },
+          {
+            "event": "request",
+            "url": "https://drive.google.com/thumbnail?id=1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex&sz=w800&v=5992068"
+          },
+          {
+            "event": "response",
+            "url": "https://drive.google.com/thumbnail?id=1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex&sz=w800&v=5992068",
+            "status": 302
+          },
+          {
+            "event": "request",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Cazadora_frontal.png"
+          },
+          {
+            "event": "response",
+            "url": "http://127.0.0.1:8765/sprites/Humana_Cazadora_frontal.png",
+            "status": 404
+          }
+        ],
+        "image": {
+          "src": "http://127.0.0.1:8765/sprites/Humana_Cazadora_frontal.png",
+          "complete": true,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "origen": "fijado_RMVG",
+      "originalVerificado": true
+    },
+    {
+      "id": "NIN-052",
+      "key": "NIN-052",
+      "view": "espalda",
+      "driveId": "1KzZJ3UeokOsBCNJWmBeVzjkLUxuBO93A",
+      "sha256": "363dafecd18bccfe89e14225ad786661fd7ae732894d87d15ef298fb83b31621",
+      "bytes": 229586,
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/NIN-052_espalda_363dafecd18bccfe89e14225ad786661fd7ae732894d87d15ef298fb83b31621.png",
+      "origen": "catalogo_no_fijado",
+      "originalVerificado": true,
+      "run81": {
+        "name": "det-seduccion-piloto-real-interfaz-y-estado-visible",
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 45000ms exceeded.",
+        "serverLog": "GET /sprites/NIN-052_espalda.png HTTP/1.1 404",
+        "captura": "det-seduccion-piloto-real-interfaz-y-estado-visible-failure.png"
+      }
+    }
+  ]
+}
