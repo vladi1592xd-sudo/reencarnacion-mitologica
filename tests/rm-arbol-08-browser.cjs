@@ -138,7 +138,7 @@ for(let run=0;run<12;run++){
  trace.push({step,location:after.location,position:after.nav.posicion,km:after.nav.distanciaTotal,vigor:after.vigorActual,minute:after.world.minutes,alive:after.alive});
  if(step%20===19&&after.alive&&!after.perception?.encounter){await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});const restored=await read();for(const k of ['id','location','alive','nav','vigorActual','world'])assert.deepEqual(restored[k],after[k]);}
  }
- assert.ok(moves>0,'No movement achieved');assert.deepEqual(errors,[]);
+ const diagnostic=await read();assert.ok(moves>0,'No movement achieved: '+JSON.stringify({id:initial.id,location:diagnostic.location,stop,alive:diagnostic.alive,encounter:diagnostic.perception?.encounter?.id??null,initialEncounter:initial.perception?.encounter?.id??null,position:diagnostic.nav?.posicion}));assert.deepEqual(errors,[]);
  const final=await read();await page.screenshot({path:'rm-browser-evidence/'+name+'.png',fullPage:true});
  report.push({name,passed:true,id:initial.id,moves,rests,transitions,encounters,stop,initial,final,trace});
  }catch(e){report.push({name,passed:false,error:String(e),errors,trace});await page.screenshot({path:'rm-browser-evidence/'+name+'-failure.png'}).catch(()=>{});}finally{await page.close();}
