@@ -1,0 +1,3307 @@
+{
+  "fuente": "catalogo.json",
+  "shaCatalogo": "da4d27bcff1bc20d60085c197a0851d404f346d2",
+  "estado": "Auditoría nominal; no implica aprobación ni ejecución",
+  "summary": {
+    "personajes": 203,
+    "exigidas": 787,
+    "registradas": 241,
+    "completos": 13,
+    "excesos": [],
+    "categorias": {
+      "Producción": 12,
+      "Sin clasificación documental": 160,
+      "Reclutamiento": 1,
+      "Comercio": 1,
+      "Transformación": 4,
+      "Ofensiva": 14,
+      "Apoyo": 5,
+      "Supervivencia": 2,
+      "Ceremonia": 8,
+      "Defensiva": 12,
+      "Control": 2,
+      "Recuperación": 2,
+      "Exploración": 12,
+      "Invocación": 1,
+      "Curación": 2,
+      "Transformación y curación": 1,
+      "Transformación ritual": 1,
+      "Obtención": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "HUM-001",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Cosecha",
+          "categoria": "Producción",
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-002",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Pastoreo",
+          "categoria": "Producción",
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-003",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Pesca",
+          "categoria": "Producción",
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-004",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Tesoro",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-005",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Mensaje",
+          "categoria": "Reclutamiento",
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-006",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Espadazo",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-007",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Lanzamiento",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-008",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Flechazo",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-009",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Negociación",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-010",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Melodía inspiradora",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-011",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Forja",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-012",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Llave de combate",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-013",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Hurto",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-014",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Preparación física",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-015",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Saqueo",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-016",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Ceremonia",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-017",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Formación defensiva",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-018",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Tridentazo",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-019",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Carga ecuestre",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-020",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Tratamiento",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-021",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Daga envenenada",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-022",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Sueño profético",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-023",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Arremetida",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-024",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Fortaleza heráclida",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-025",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Hazaña heroica",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-026",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Viento del norte",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-027",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Influencia",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-028",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Instrucción militar",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-029",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Estrategia militar",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-030",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Consejo real",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-031",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Canto heroico",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-032",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Presagio divino",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-033",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Hachazo",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-034",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Furia bestial",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-035",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Fuerza de la tierra",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-036",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Disciplina mirmidona",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-037",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Cazador de centauros",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-038",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Gloria mortal",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-039",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Corriente fluvial",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-040",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Fervor dionisíaco",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-041",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Misterios de Dioniso",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-042",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Melodía divina",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-043",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Aliento glacial",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-044",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Maldición real",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-045",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Frenesí dionisíaco",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-046",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Embestida felina",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-047",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Instinto salvaje",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-049",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Hechicería tesálica",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-050",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Devoración",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-051",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Cornada",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-052",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Golpe devastador",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-053",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Bastión de bronce",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-054",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Retirada veloz",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-055",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Domesticación",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-056",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Misterios de Eleusis",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-057",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Hospitalidad sagrada",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-058",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Antorcha sagrada",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-059",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Encrucijada de Hécate",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-060",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Consulta a los muertos",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-061",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Encantamiento",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-062",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Guardián fiel",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-063",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Danza ritual",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-064",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Defensa real",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-065",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Comercio",
+          "categoria": "Comercio",
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-066",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Revelación",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-067",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Despensa",
+          "categoria": "Transformación",
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-068",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Taberna",
+          "categoria": "Transformación",
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-069",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Consagración",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-070",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Relaciones sociales",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-071",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Danza",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-072",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Cacería especializada",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-073",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Preparación medicinal",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-074",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Tejido",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-075",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Recolección",
+          "categoria": "Producción",
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-076",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Patronazgo",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-077",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Alianza real",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-078",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Rapidez divina",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-079",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Contraataque veloz",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-080",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Mensaje divino",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-081",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Embestida marina",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-082",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Dominio del tridente",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-083",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Telaraña",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-084",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Loto del olvido",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-085",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Guardián de la encrucijada",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-086",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Ritual de Hécate",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-087",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Encanto divino",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-088",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Cacería extraordinaria",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-089",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Réplica heroica",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-090",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Herencia divina",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-091",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Carga poseidónida",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-092",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Consagración marina",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-093",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Ruptura sobrenatural",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HUM-094",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Alquimia arcana",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-001",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Guardia amazónica",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-002",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Disparo preciso",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-003",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Maniobra ecuestre",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-004",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Derribo",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-005",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Armería amazónica",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-006",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Ofrenda amazónica",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-007",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Sabiduría de la naturaleza",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-008",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Espada maldita",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-009",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Augurio guerrero",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-010",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Formación amazónica",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-011",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Alianza tribal",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-012",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Convocatoria real",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AMA-013",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Última resistencia",
+          "categoria": null,
+          "estado": "Propuesta histórica; conciliar aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CEN-001",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Carga de espada",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CEN-002",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Tiro en marcha",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CEN-003",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Caza del monte",
+          "categoria": "Producción",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CEN-004",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Disciplina del campeón",
+          "categoria": "Apoyo",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CEN-005",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Huida del paraje",
+          "categoria": "Supervivencia",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CEN-006",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Golpe de mazo",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CEN-007",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Voto de Ares",
+          "categoria": "Ceremonia",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CEN-008",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Libación del centauro",
+          "categoria": "Ceremonia",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CEN-009",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Fuerza consagrada",
+          "categoria": "Apoyo",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CEN-010",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Flecha de cobertura",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CEN-011",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Doble guardia",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "SAT-001",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Melodía cautivadora",
+          "categoria": "Control",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "SAT-002",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Pastoreo silvestre",
+          "categoria": "Producción",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "SAT-003",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Rastro agudo",
+          "categoria": "Producción",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "SAT-004",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Desfogue festivo",
+          "categoria": "Recuperación",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "SAT-005",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Misterio dionisíaco",
+          "categoria": "Ceremonia",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "SAT-006",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Comitiva festiva",
+          "categoria": "Apoyo",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "SAT-007",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Consejo del sileno",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "SAT-008",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Vigilancia arcaica",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-001",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Refugio del bosque",
+          "categoria": null,
+          "estado": "Propuesta V1.04.10",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-002",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Caza del bosque",
+          "categoria": null,
+          "estado": "Propuesta V1.04.10",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-003",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Ofrenda de la vid",
+          "categoria": null,
+          "estado": "Propuesta V1.04.10",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-004",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Emboscada vegetal",
+          "categoria": null,
+          "estado": "Propuesta V1.04.10",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-005",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Bendición del bosque",
+          "categoria": null,
+          "estado": "Propuesta V1.04.10",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-006",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Lianas encantadas",
+          "categoria": null,
+          "estado": "Propuesta V1.04.10",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-007",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Vigilancia forestal",
+          "categoria": null,
+          "estado": "Propuesta V1.04.10",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-008",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Ofrenda de Artemisa",
+          "categoria": null,
+          "estado": "Propuesta V1.04.10",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-009",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Acecho del lince",
+          "categoria": null,
+          "estado": "Propuesta V1.04.10",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-010",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Sendero del ciervo",
+          "categoria": null,
+          "estado": "Propuesta V1.04.10",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-011",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Pacto del bosque",
+          "categoria": null,
+          "estado": "Propuesta V1.04.10",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-012",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 3,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Protección fluvial",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Corriente atrapante",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-013",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 3,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Oleaje marino",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Llamado marino",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-014",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 4,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Corriente atrapante",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Libación dionisíaca",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Llamado al Séquito",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-015",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 3,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Protección fluvial",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Flecha de ribera",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-016",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 4,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Protección fluvial",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Táctica de combate",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Guardia amazónica",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-017",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 4,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Corriente atrapante",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Bocado demoledor",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Intimidación de tortuga",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-018",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 5,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Protección fluvial",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Torrente fluvial",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Estampida potámide",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        },
+        {
+          "nombre": "Ofrenda a los Potamoi",
+          "categoria": null,
+          "estado": "Diseño recuperado; ejecución pendiente",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-019",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 5,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Canto hipnótico",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Corriente atrapante",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Protección fluvial",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Canto Tormenta",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-020",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 4,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Torrente misterioso",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Torrente fluvial",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Hechizo de Maldición",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-021",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Llamado del monte",
+          "categoria": "Invocación",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-022",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Flecha veloz",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-023",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Rastreo del lobo",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-024",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Embestida del jabalí",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-025",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Piedra del monte",
+          "categoria": "Producción",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-026",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Remedio de montaña",
+          "categoria": "Curación",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-027",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Guardia del oso",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-028",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Vista del águila",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-029",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Frutos del bosque",
+          "categoria": "Producción",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-030",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Ungüento floral",
+          "categoria": "Transformación y curación",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-031",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Espinas defensivas",
+          "categoria": "Control",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-032",
+      "rareza": "Común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Custodia del rebaño",
+          "categoria": "Producción",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-033",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Arremetida del carnero",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-034",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Guardia del rebaño",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-035",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Presagio estelar",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-036",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Ofrenda de la cazadora",
+          "categoria": "Ceremonia",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-037",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Lanza del fresno",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-038",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Lluvia fértil",
+          "categoria": "Apoyo",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-039",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Rito de Hécate",
+          "categoria": "Ceremonia",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-040",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Custodia del árbol",
+          "categoria": "Apoyo",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-041",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Luz del día",
+          "categoria": "Recuperación",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-042",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Velo de nubes",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-043",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Fruto del ocaso",
+          "categoria": "Curación",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-044",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Sendero seguro",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-045",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Remedio del Pelión",
+          "categoria": "Transformación",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-046",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Ráfaga evasiva",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-047",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Éxtasis ritual",
+          "categoria": "Ceremonia",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-048",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 5,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Llamado del héroe",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Venganza del Potamoi",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Llamado de Hermandad",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Amparo de las aguas",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-049",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Amparo del monte",
+          "categoria": "Ceremonia",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-050",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Consagración del monte",
+          "categoria": "Transformación ritual",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-051",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 3,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Recolección ceremonial",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Consagración de las aguas",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-052",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 4,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Canto hipnótico",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Protección fluvial",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Azote de las aguas",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-053",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Acecho del león",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-054",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Zarpazo de la mutada",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-055",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Búsqueda de loto",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-056",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 4,
+      "pendientes": 0,
+      "habilidades": [
+        {
+          "nombre": "Seducción",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Canto hipnótico",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Evasión aérea",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        },
+        {
+          "nombre": "Canto Tormenta",
+          "categoria": null,
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "NIN-057",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Ruta de las olas",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "GIG-003",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Tajo imponente",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "GIG-004",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Mazazo salvaje",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "GIG-005",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Resistencia del paraje",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "GIG-006",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Hurto oportunista",
+          "categoria": "Obtención",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "TET-001",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Vigilancia terrestre",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CIN-001",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Caza con lanza",
+          "categoria": "Producción",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "AGR-001",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Rastreo de presa",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "ARI-001",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Lanza de acecho",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "HAR-001",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Vigilancia del cielo",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "CTP-001",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Retirada terrestre",
+          "categoria": "Supervivencia",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "BLE-001",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Guardia salvaje",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "TRI-001",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Guardia litoral",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "TRI-002",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Custodia marina",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "TRI-003",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Rito marino",
+          "categoria": "Ceremonia",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "TRI-004",
+      "rareza": "Raro",
+      "exigidas": 4,
+      "registradas": 1,
+      "pendientes": 3,
+      "habilidades": [
+        {
+          "nombre": "Aviso del heraldo",
+          "categoria": "Exploración",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "TRI-005",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Tridente heroico",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "TRI-006",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Preparado marino",
+          "categoria": "Transformación",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "TRI-007",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Guardia del tridente",
+          "categoria": "Defensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "TRI-008",
+      "rareza": "Épico",
+      "exigidas": 5,
+      "registradas": 1,
+      "pendientes": 4,
+      "habilidades": [
+        {
+          "nombre": "Lanza de corriente",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "TRI-009",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Punta marina",
+          "categoria": "Ofensiva",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    },
+    {
+      "id": "TRI-010",
+      "rareza": "Poco común",
+      "exigidas": 3,
+      "registradas": 1,
+      "pendientes": 2,
+      "habilidades": [
+        {
+          "nombre": "Recolección marina",
+          "categoria": "Producción",
+          "estado": "Propuesta nueva pendiente de aprobación",
+          "habilitada": false
+        }
+      ]
+    }
+  ]
+}
