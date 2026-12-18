@@ -53,3 +53,23 @@ export function resolverProteccionFluvial({poseeHabilidad,contexto,tipo,impacto,
   if(p===null||typeof rng!=='function')return resultado;
   return rng()*100<p?{bloqueado:true,danio:0}:resultado;
 }
+
+// Corriente y Oleaje: validar fuente y objetivo antes de coste o RNG.
+// La probabilidad y el efecto concreto deben proceder de la tabla aprobada.
+export function prepararControlAcuatico({habilidad,contexto,energia,objetivoCompatible,probabilidad,efecto}) {
+  if(!['Corriente atrapante','Oleaje marino'].includes(habilidad)||objetivoCompatible!==true)return null;
+  if(contexto?.fuente!==(habilidad==='Corriente atrapante'?'Rio':'Mar')||contexto.alcanzable!==true||contexto.barrera!==false||contexto.compatible!==true)return null;
+  if(!Number.isFinite(probabilidad)||probabilidad<0||probabilidad>100||!['inmovilizacion','derribo'].includes(efecto))return null;
+  const reserva=accionEnergia(energia,'consumir',2);
+  return reserva?{reserva,probabilidad,efecto,danio:0}:null;
+}
+export function aplicarInmovilizacion(estado) {
+  if(estado?.activa||estado?.inmunidad)return estado;
+  return {activa:true,inmunidad:false};
+}
+export function finalizarInmovilizacion(estado) {
+  return estado?.activa?{activa:false,inmunidad:true}:estado;
+}
+export function completarAccionPosterior(estado) {
+  return estado?.inmunidad&&!estado.activa?{activa:false,inmunidad:false}:estado;
+}
