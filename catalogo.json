@@ -95,15 +95,15 @@
           }
         },
         "habilidadesDET": {
-          "estado": "Diseño recuperado; ejecución pendiente",
+          "estado": "Piloto funcional web; repertorio incompleto",
           "ataqueBase": null,
           "habilidades": [
             {
               "nombre": "Cosecha",
-              "habilitada": false,
+              "habilitada": true,
               "categoria": "Producción",
               "condicion": "Cierre de fase válida; vivo en equipo; territorio compatible",
-              "efecto": "Una unidad de cereal (trigo o cebada)",
+              "efecto": "Una unidad de Saco de Cereal",
               "fuente": "DET Continuidad V1.04.10 LEEME; auditoría V1.04.11",
               "fichaHistorica": {
                 "fuente": "DET_Fichas_V1_05_10.csv",
@@ -125,7 +125,8 @@
                 "aprobacion": "LEEME V1.04.10; núcleo histórico aprobado, parámetros pendientes",
                 "resultado": "Trigo o cebada",
                 "estado": "Efecto documentado; revisión pendiente"
-              }
+              },
+              "estado": "Piloto web: cierre de enfrentamiento victorioso compatible"
             }
           ]
         }
