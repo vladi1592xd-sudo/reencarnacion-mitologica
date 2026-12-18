@@ -40,3 +40,17 @@ assert.deepEqual(resolverProteccionFluvial(golpe,()=>.19),{bloqueado:true,danio:
 assert.deepEqual(resolverProteccionFluvial(golpe,()=>.20),{bloqueado:false,danio:5});
 for(const cambio of [{tipo:'Electricidad'},{impacto:false},{poseeHabilidad:false},{contexto:{...rio,barrera:true}}])assert.deepEqual(resolverProteccionFluvial({...golpe,...cambio},()=>{throw Error('RNG incompatible')}),{bloqueado:false,danio:5});
 console.log('6 assertions Proteccion fluvial passed');
+
+import {parametrosAcuaticos,aplicarDerribo,consumirDerribo,cooldownTorrente} from '../datos/det-habilidades-motor.mjs';
+assert.deepEqual(parametrosAcuaticos('Corriente atrapante','Acuático'),{probabilidad:10,efecto:'agilidad-2'});
+assert.deepEqual(parametrosAcuaticos('Oleaje marino','Anfibio'),{probabilidad:25,efecto:'precision-5'});
+assert.equal(parametrosAcuaticos('Torrente fluvial','Volador en vuelo').probabilidad,0);
+assert.equal(parametrosAcuaticos('Torrente fluvial','desconocido'),null);
+const derribo=aplicarDerribo(null);
+assert.equal(aplicarDerribo(derribo),derribo);
+assert.deepEqual(consumirDerribo(derribo),{estado:{acciones:0},bloqueada:true});
+assert.equal(cooldownTorrente(0,'lanzamiento'),2);
+assert.equal(cooldownTorrente(2,'lanzamiento'),null);
+assert.equal(cooldownTorrente(2,'turnoRival'),2);
+assert.equal(cooldownTorrente(cooldownTorrente(2,'turnoPropioPosteriorCompleto'),'turnoPropioPosteriorCompleto'),0);
+console.log('10 assertions matriz y controles passed');
