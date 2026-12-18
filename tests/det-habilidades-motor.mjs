@@ -33,3 +33,10 @@ assert.equal(resolverSeduccion(sed,'accionPropiaObjetivo').bloqueada,true);
 assert.equal(resolverSeduccion(sed,'ataqueValidoEmisor').estado.acciones,0);
 assert.equal(resolverSeduccion(sed,'render').estado.acciones,1);
 console.log('7 assertions Seduccion passed');
+
+import {resolverProteccionFluvial} from '../datos/det-habilidades-motor.mjs';
+const golpe={poseeHabilidad:true,contexto:rio,tipo:'Fisico',impacto:true,danio:5};
+assert.deepEqual(resolverProteccionFluvial(golpe,()=>.19),{bloqueado:true,danio:0});
+assert.deepEqual(resolverProteccionFluvial(golpe,()=>.20),{bloqueado:false,danio:5});
+for(const cambio of [{tipo:'Electricidad'},{impacto:false},{poseeHabilidad:false},{contexto:{...rio,barrera:true}}])assert.deepEqual(resolverProteccionFluvial({...golpe,...cambio},()=>{throw Error('RNG incompatible')}),{bloqueado:false,danio:5});
+console.log('6 assertions Proteccion fluvial passed');
