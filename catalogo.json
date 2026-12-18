@@ -17977,7 +17977,8 @@
             },
             {
               "nombre": "Protección fluvial",
-              "habilitada": false
+              "habilitada": true,
+              "estado": "Piloto jugador dentro del río; rival pendiente"
             },
             {
               "nombre": "Corriente atrapante",
@@ -18401,7 +18402,8 @@
             },
             {
               "nombre": "Protección fluvial",
-              "habilitada": false
+              "habilitada": true,
+              "estado": "Piloto jugador dentro del río; rival pendiente"
             },
             {
               "nombre": "Flecha de ribera",
@@ -18556,7 +18558,8 @@
             },
             {
               "nombre": "Protección fluvial",
-              "habilitada": false
+              "habilitada": true,
+              "estado": "Piloto jugador dentro del río; rival pendiente"
             },
             {
               "nombre": "Táctica de combate",
@@ -18822,7 +18825,8 @@
             },
             {
               "nombre": "Protección fluvial",
-              "habilitada": false
+              "habilitada": true,
+              "estado": "Piloto jugador dentro del río; rival pendiente"
             },
             {
               "nombre": "Torrente fluvial",
@@ -18999,7 +19003,8 @@
             },
             {
               "nombre": "Protección fluvial",
-              "habilitada": false
+              "habilitada": true,
+              "estado": "Piloto jugador dentro del río; rival pendiente"
             },
             {
               "nombre": "Canto Tormenta",
@@ -23756,7 +23761,8 @@
             },
             {
               "nombre": "Protección fluvial",
-              "habilitada": false
+              "habilitada": true,
+              "estado": "Piloto jugador dentro del río; rival pendiente"
             },
             {
               "nombre": "Azote de las aguas",
