@@ -251,6 +251,31 @@ async function pilotReal(browser,report){
   assert.equal(await page.evaluate(()=>{const hit=battleHit,ret=rivalRetreatChance,rand=Math.random;try{battleHit=()=>0;rivalRetreatChance=()=>0;Math.random=()=>.99;battleTurn('wait');const s=shiaState(),b=s.perception.encounter.battle;return b.detSeduccion.jugador.acciones===0&&s.detEnergia.actual===3&&b.log.includes('pierde su acción')}finally{battleHit=hit;rivalRetreatChance=ret;Math.random=rand}}),true);
   await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});assert.equal(await page.evaluate(()=>shiaState().perception.encounter.battle.detSeduccion.jugador.acciones),0);
  });
+
+ await check('det-seduccion-piloto-real-interfaz-y-estado-visible',async page=>{
+  for(const url of [base,pilot]){
+   await loaded(page,url);
+   await page.evaluate(()=>localStorage.setItem(ADVENTURE_KEY,JSON.stringify({id:'NIN-052',location:'Agua',alive:true})));
+   await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});
+   assert.equal(await page.evaluate(()=>{const s=shiaState(),r=races.flatMap(x=>x.items).find(i=>i.id==='HUM-001'),rand=Math.random;const e={id:r.id,stock:{},detTerritorio:{fuente:null,alcanzable:false,barrera:false,compatible:false},conduct:{phase:'combatPending',initiator:'rival',temperament:'Neutral',emotion:'Normal'},initialVigor:5};s.perception.encounter=e;s.detEnergia={max:2*selected.estadisticasV23.VG,actual:3};try{Math.random=()=>0;const b=battleInit(s,e,r);return b.detSeduccion.rival.acciones===(DET_SEDUCCION_PILOTO_ACTIVO?1:0)&&selected.id==='NIN-052'}finally{Math.random=rand}}),true);
+   await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});
+   const panel=page.locator('#encounterPanel'),skills=panel.locator('details').filter({hasText:'Habilidades especiales'});
+   await skills.locator('summary').click();
+   await skills.getByText(url===pilot?'Seducción · Automática en piloto; al iniciar el combate':'Seducción · No disponible',{exact:true}).waitFor({state:'visible'});
+   await skills.getByText('Canto hipnótico · No disponible',{exact:true}).waitFor({state:'visible'});
+   assert.equal(await skills.getByRole('button',{name:/Usar Seducción/}).count(),0);
+   const status=panel.getByText(/ · Seducido$/);
+   if(url===base){assert.equal(await status.count(),0);continue;}
+   await status.waitFor({state:'visible'});
+   await page.screenshot({path:'rm-browser-evidence/det-seduccion-piloto-estado-inicial.png',fullPage:true});
+   await page.evaluate(()=>{window.__detUiRand=Math.random;window.__detUiHit=battleHit;window.__detUiRet=rivalRetreatChance;Math.random=()=>.99;battleHit=()=>0;rivalRetreatChance=()=>0;});
+   try{await panel.getByRole('button',{name:'Esperar (Vigor +1)',exact:true}).click();}finally{await page.evaluate(()=>{Math.random=window.__detUiRand;battleHit=window.__detUiHit;rivalRetreatChance=window.__detUiRet;});}
+   await panel.getByText(/pierde su acción/).waitFor({state:'visible'});
+   assert.equal(await status.count(),0);assert.equal(await page.evaluate(()=>shiaState().perception.encounter.battle.detSeduccion.rival.acciones),0);
+   await page.screenshot({path:'rm-browser-evidence/det-seduccion-piloto-estado-consumido.png',fullPage:true});
+  }
+ });
+
 }
 
 async function versionedSprites(browser,report){
@@ -277,4 +302,4 @@ report.push({name,passed:true,...row,...info});
 for(const [name,viewport] of [['desktop',{width:1440,height:900}],['mobile',{width:390,height:844}]]){
 const page=await browser.newPage({viewport,isMobile:name==='mobile',hasTouch:name==='mobile'});const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try{await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});await page.locator('#roll').waitFor({state:'visible'});await page.waitForFunction(()=>!document.querySelector('#roll').disabled);await page.locator('#roll').click();await page.waitForFunction(()=>!document.querySelector('#startAdventure').disabled&&!document.querySelector('#startAdventure').hidden);const selected=await page.evaluate(()=>({id:selected.id,eligible:selected.reencarnacionInicial}));assert.equal(selected.eligible,true);assert.ok(catalog.flatMap(r=>r.items).some(i=>i.id===selected.id&&i.reencarnacionInicial));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.screenshot({path:'rm-browser-evidence/'+name+'-roll.png',fullPage:true});assert.deepEqual(errors,[]);report.push({name,selected,passed:true});}catch(e){report.push({name,passed:false,error:String(e),errors});await page.screenshot({path:'rm-browser-evidence/'+name+'-failure.png',fullPage:true}).catch(()=>{});}finally{await page.close();}
-}await recovery(browser,report);await combat(browser,report);await expanded(browser,report);await pilotReal(browser,report);await naturalAdventures(browser,report);await versionedSprites(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}console.log(JSON.stringify({total:report.length,passed:report.filter(x=>x.passed).length,failures:report.filter(x=>!x.passed)},null,2));if(report.length!==268||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
+}await recovery(browser,report);await combat(browser,report);await expanded(browser,report);await pilotReal(browser,report);await naturalAdventures(browser,report);await versionedSprites(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}console.log(JSON.stringify({total:report.length,passed:report.filter(x=>x.passed).length,failures:report.filter(x=>!x.passed)},null,2));if(report.length!==269||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
