@@ -15,7 +15,11 @@ jobs:
         with:
           node-version: '22'
       - run: node tests/det-habilidades-motor.mjs
-      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npm install --no-save --no-package-lock playwright@1.51.1 world-atlas@2.0.2
+      - run: |
+          mkdir -p datos
+          cp node_modules/world-atlas/land-10m.json datos/land-10m.json
+          node -e "const t=require('./datos/land-10m.json');if(t.type!=='Topology'||!t.objects.land||!t.arcs.length)process.exit(1)"
       - run: npx playwright install --with-deps chromium
       - run: |
           mkdir -p rm-browser-evidence
