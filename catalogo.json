@@ -67,6 +67,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 9,
+          "VG": 10,
+          "VE": 6,
+          "AG": 6,
+          "PE": 7,
+          "IT": 5,
+          "VO": 8,
+          "TC": 3,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Prudente",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.3,
+            "huir": 4,
+            "esperar": 3,
+            "perseguir": 1.7
+          }
         }
       },
       {
@@ -132,6 +158,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 10,
+          "VE": 7,
+          "AG": 8,
+          "PE": 10,
+          "IT": 6,
+          "VO": 8,
+          "TC": 4,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2.6,
+            "esperar": 3,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -198,6 +250,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 8,
+          "VG": 10,
+          "VE": 7,
+          "AG": 8,
+          "PE": 9,
+          "IT": 6,
+          "VO": 8,
+          "TC": 4,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.6,
+            "esperar": 4.4,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -263,6 +341,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 10,
+          "VE": 8,
+          "AG": 8,
+          "PE": 9,
+          "IT": 7,
+          "VO": 9,
+          "TC": 5,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Prudente",
+          "secundario": "Oportunista",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.4,
+            "esquivar": 3.7,
+            "dialogar": 4,
+            "huir": 4,
+            "esperar": 3,
+            "perseguir": 2.3
+          }
         }
       },
       {
@@ -328,6 +432,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 7,
+          "VG": 11,
+          "VE": 12,
+          "AG": 10,
+          "PE": 8,
+          "IT": 6,
+          "VO": 8,
+          "TC": 3,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 3.3,
+            "huir": 2.6,
+            "esperar": 3.7,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -396,6 +526,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 10,
+          "VG": 11,
+          "VE": 8,
+          "AG": 9,
+          "PE": 9,
+          "IT": 9,
+          "VO": 10,
+          "TC": 12,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3.3,
+            "esquivar": 3,
+            "dialogar": 2.3,
+            "huir": 1.3,
+            "esperar": 2.6,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -463,6 +619,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 9,
+          "VG": 11,
+          "VE": 8,
+          "AG": 9,
+          "PE": 11,
+          "IT": 9,
+          "VO": 9,
+          "TC": 11,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 3.6,
+            "defender": 3.7,
+            "esquivar": 3.7,
+            "dialogar": 3.4,
+            "huir": 2.4,
+            "esperar": 3.4,
+            "perseguir": 3.3
+          }
         }
       },
       {
@@ -532,6 +714,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 7,
+          "VG": 10,
+          "VE": 8,
+          "AG": 11,
+          "PE": 12,
+          "IT": 10,
+          "VO": 9,
+          "TC": 12,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -597,6 +805,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 6,
+          "VG": 8,
+          "VE": 6,
+          "AG": 6,
+          "PE": 9,
+          "IT": 7,
+          "VO": 8,
+          "TC": 2,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Oportunista",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 2.6,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 4,
+            "esperar": 3,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -662,6 +896,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 7,
+          "VE": 6,
+          "AG": 8,
+          "PE": 9,
+          "IT": 5,
+          "VO": 8,
+          "TC": 2,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Pacífico",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 1.6,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.7,
+            "huir": 3.4,
+            "esperar": 3.6,
+            "perseguir": 1.3
+          }
         }
       },
       {
@@ -728,6 +988,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 10,
+          "VG": 10,
+          "VE": 5,
+          "AG": 6,
+          "PE": 8,
+          "IT": 5,
+          "VO": 9,
+          "TC": 5,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 3.3,
+            "huir": 2,
+            "esperar": 4.3,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -794,6 +1080,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 11,
+          "VG": 11,
+          "VE": 8,
+          "AG": 10,
+          "PE": 9,
+          "IT": 9,
+          "VO": 10,
+          "TC": 13,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3,
+            "esquivar": 3,
+            "dialogar": 1.7,
+            "huir": 1,
+            "esperar": 2,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -862,6 +1174,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 6,
+          "VG": 8,
+          "VE": 11,
+          "AG": 12,
+          "PE": 11,
+          "IT": 10,
+          "VO": 7,
+          "TC": 7,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Oportunista",
+          "predisposicion": {
+            "atacar": 4,
+            "defender": 2.7,
+            "esquivar": 3.7,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 3
+          }
         }
       },
       {
@@ -928,6 +1266,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 10,
+          "VG": 13,
+          "VE": 12,
+          "AG": 12,
+          "PE": 8,
+          "IT": 6,
+          "VO": 11,
+          "TC": 6,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 4,
+            "defender": 3.7,
+            "esquivar": 3,
+            "dialogar": 2.4,
+            "huir": 1.7,
+            "esperar": 3.4,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -996,6 +1360,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 9,
+          "VG": 11,
+          "VE": 8,
+          "AG": 9,
+          "PE": 10,
+          "IT": 10,
+          "VO": 9,
+          "TC": 10,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Oportunista",
+          "secundario": "Agresivo",
+          "predisposicion": {
+            "atacar": 4.3,
+            "defender": 2,
+            "esquivar": 2.7,
+            "dialogar": 3.1,
+            "huir": 3.1,
+            "esperar": 2.4,
+            "perseguir": 3.6
+          }
         }
       },
       {
@@ -1061,6 +1451,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 5,
+          "VG": 7,
+          "VE": 5,
+          "AG": 6,
+          "PE": 9,
+          "IT": 6,
+          "VO": 12,
+          "TC": 2,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.3,
+            "huir": 2.6,
+            "esperar": 4.4,
+            "perseguir": 1.7
+          }
         }
       },
       {
@@ -1129,6 +1545,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 11,
+          "VG": 12,
+          "VE": 8,
+          "AG": 9,
+          "PE": 9,
+          "IT": 12,
+          "VO": 12,
+          "TC": 14,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 4.3,
+            "defender": 3.7,
+            "esquivar": 3,
+            "dialogar": 2.7,
+            "huir": 1.7,
+            "esperar": 3.4,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -1197,6 +1639,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 10,
+          "VG": 11,
+          "VE": 8,
+          "AG": 10,
+          "PE": 10,
+          "IT": 10,
+          "VO": 10,
+          "TC": 13,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Agresivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 2.7,
+            "esquivar": 2.7,
+            "dialogar": 1.7,
+            "huir": 1,
+            "esperar": 1.7,
+            "perseguir": 4.3
+          }
         }
       },
       {
@@ -1263,6 +1731,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 9,
+          "VG": 11,
+          "VE": 8,
+          "AG": 10,
+          "PE": 10,
+          "IT": 10,
+          "VO": 10,
+          "TC": 12,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3.3,
+            "esquivar": 3,
+            "dialogar": 2.3,
+            "huir": 1.3,
+            "esperar": 2.6,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -1328,6 +1822,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 8,
+          "VE": 6,
+          "AG": 8,
+          "PE": 12,
+          "IT": 7,
+          "VO": 10,
+          "TC": 3,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Compasivo",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 2.3,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 4.7,
+            "huir": 2.7,
+            "esperar": 3.6,
+            "perseguir": 1.3
+          }
         }
       },
       {
@@ -1397,6 +1917,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 7,
+          "VG": 10,
+          "VE": 11,
+          "AG": 13,
+          "PE": 13,
+          "IT": 12,
+          "VO": 10,
+          "TC": 14,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3,
+            "esperar": 4,
+            "perseguir": 3
+          }
         }
       },
       {
@@ -1467,6 +2013,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 7,
+          "VE": 5,
+          "AG": 6,
+          "PE": 12,
+          "IT": 8,
+          "VO": 13,
+          "TC": 2,
+          "PM": 10,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.3,
+            "esperar": 4.7,
+            "perseguir": 2.3
+          }
         }
       },
       {
@@ -1534,6 +2106,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 11,
+          "VG": 12,
+          "VE": 9,
+          "AG": 10,
+          "PE": 10,
+          "IT": 10,
+          "VO": 12,
+          "TC": 13,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Agresivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 2.7,
+            "esquivar": 2.7,
+            "dialogar": 1.7,
+            "huir": 1,
+            "esperar": 1.7,
+            "perseguir": 4.3
+          }
         }
       },
       {
@@ -1608,6 +2206,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 16,
+          "RF": 14,
+          "VG": 13,
+          "VE": 8,
+          "AG": 9,
+          "PE": 9,
+          "IT": 10,
+          "VO": 13,
+          "TC": 13,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3,
+            "esquivar": 3,
+            "dialogar": 1.7,
+            "huir": 1,
+            "esperar": 2,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -1677,6 +2301,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 13,
+          "RF": 13,
+          "VG": 13,
+          "VE": 10,
+          "AG": 11,
+          "PE": 11,
+          "IT": 12,
+          "VO": 14,
+          "TC": 15,
+          "PM": 0,
+          "RM": 6
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 2.6,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -1763,6 +2413,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 10,
+          "VG": 12,
+          "VE": 16,
+          "AG": 14,
+          "PE": 12,
+          "IT": 10,
+          "VO": 12,
+          "TC": 13,
+          "PM": 12,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Impulsivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 2.4,
+            "esquivar": 2.7,
+            "dialogar": 2,
+            "huir": 1.6,
+            "esperar": 1.7,
+            "perseguir": 4.3
+          }
         }
       },
       {
@@ -1830,7 +2506,33 @@
         "w": 4.535147392290249,
         "t": "Poco común",
         "reencarnacionInicial": true,
-        "key": "HUM-027"
+        "key": "HUM-027",
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 6,
+          "VG": 7,
+          "VE": 6,
+          "AG": 6,
+          "PE": 9,
+          "IT": 10,
+          "VO": 9,
+          "TC": 5,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Orgulloso",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 3.3,
+            "dialogar": 1.9,
+            "huir": 1.6,
+            "esperar": 2.6,
+            "perseguir": 3.7
+          }
+        }
       },
       {
         "id": "HUM-028",
@@ -1900,7 +2602,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "HUM-028"
+        "key": "HUM-028",
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 10,
+          "VG": 11,
+          "VE": 8,
+          "AG": 9,
+          "PE": 11,
+          "IT": 15,
+          "VO": 13,
+          "TC": 14,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 3.3,
+            "huir": 2.3,
+            "esperar": 4,
+            "perseguir": 3.7
+          }
+        }
       },
       {
         "id": "HUM-029",
@@ -1970,7 +2698,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "HUM-029"
+        "key": "HUM-029",
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 11,
+          "VG": 12,
+          "VE": 8,
+          "AG": 10,
+          "PE": 12,
+          "IT": 17,
+          "VO": 14,
+          "TC": 15,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 4,
+            "esquivar": 3.7,
+            "dialogar": 3.7,
+            "huir": 2.7,
+            "esperar": 4,
+            "perseguir": 3.3
+          }
+        }
       },
       {
         "id": "HUM-030",
@@ -2037,7 +2791,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "HUM-030"
+        "key": "HUM-030",
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 8,
+          "VE": 6,
+          "AG": 6,
+          "PE": 12,
+          "IT": 15,
+          "VO": 15,
+          "TC": 8,
+          "PM": 0,
+          "RM": 7
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.6,
+            "esperar": 4.4,
+            "perseguir": 2
+          }
+        }
       },
       {
         "id": "HUM-031",
@@ -2104,7 +2884,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "HUM-031"
+        "key": "HUM-031",
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 8,
+          "VE": 6,
+          "AG": 7,
+          "PE": 10,
+          "IT": 6,
+          "VO": 10,
+          "TC": 3,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Pacífico",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 1.6,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.7,
+            "huir": 3.4,
+            "esperar": 3.6,
+            "perseguir": 1.3
+          }
+        }
       },
       {
         "id": "HUM-032",
@@ -2179,7 +2985,33 @@
         "w": 0.45351473922902497,
         "t": "Épico",
         "reencarnacionInicial": true,
-        "key": "HUM-032"
+        "key": "HUM-032",
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 7,
+          "VE": 5,
+          "AG": 6,
+          "PE": 13,
+          "IT": 9,
+          "VO": 14,
+          "TC": 3,
+          "PM": 10,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.6,
+            "esperar": 4.4,
+            "perseguir": 2
+          }
+        }
       },
       {
         "id": "HUM-033",
@@ -2249,7 +3081,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "HUM-033"
+        "key": "HUM-033",
+        "estadisticasV23": {
+          "FF": 13,
+          "RF": 11,
+          "VG": 11,
+          "VE": 7,
+          "AG": 8,
+          "PE": 8,
+          "IT": 9,
+          "VO": 10,
+          "TC": 13,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 2.3,
+            "esquivar": 2.3,
+            "dialogar": 1.3,
+            "huir": 1,
+            "esperar": 1.3,
+            "perseguir": 4.7
+          }
+        }
       },
       {
         "id": "HUM-034",
@@ -2317,7 +3175,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "HUM-034"
+        "key": "HUM-034",
+        "estadisticasV23": {
+          "FF": 13,
+          "RF": 12,
+          "VG": 13,
+          "VE": 9,
+          "AG": 10,
+          "PE": 8,
+          "IT": 6,
+          "VO": 11,
+          "TC": 10,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Impulsivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.7,
+            "esquivar": 2,
+            "dialogar": 1.3,
+            "huir": 1.6,
+            "esperar": 1,
+            "perseguir": 5
+          }
+        }
       },
       {
         "id": "HUM-035",
@@ -2393,7 +3277,33 @@
         "w": 0.45351473922902497,
         "t": "Épico",
         "reencarnacionInicial": true,
-        "key": "HUM-035"
+        "key": "HUM-035",
+        "estadisticasV23": {
+          "FF": 14,
+          "RF": 15,
+          "VG": 12,
+          "VE": 5,
+          "AG": 6,
+          "PE": 9,
+          "IT": 8,
+          "VO": 13,
+          "TC": 10,
+          "PM": 10,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2,
+            "esperar": 3.6,
+            "perseguir": 2
+          }
+        }
       },
       {
         "id": "HUM-036",
@@ -2463,7 +3373,33 @@
         "w": 1.7006802721088434,
         "t": "Raro",
         "reencarnacionInicial": true,
-        "key": "HUM-036"
+        "key": "HUM-036",
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 11,
+          "VG": 12,
+          "VE": 8,
+          "AG": 9,
+          "PE": 9,
+          "IT": 11,
+          "VO": 12,
+          "TC": 14,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 4.3,
+            "defender": 3.7,
+            "esquivar": 3,
+            "dialogar": 2.7,
+            "huir": 1.7,
+            "esperar": 3.4,
+            "perseguir": 4
+          }
+        }
       },
       {
         "id": "HUM-037",
@@ -2533,7 +3469,33 @@
         "w": 1.7006802721088434,
         "t": "Raro",
         "reencarnacionInicial": true,
-        "key": "HUM-037"
+        "key": "HUM-037",
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 11,
+          "VG": 12,
+          "VE": 8,
+          "AG": 9,
+          "PE": 9,
+          "IT": 10,
+          "VO": 11,
+          "TC": 13,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 2.6,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
+        }
       },
       {
         "id": "HUM-038",
@@ -2603,7 +3565,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "HUM-038"
+        "key": "HUM-038",
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 12,
+          "VG": 13,
+          "VE": 10,
+          "AG": 11,
+          "PE": 11,
+          "IT": 12,
+          "VO": 13,
+          "TC": 15,
+          "PM": 0,
+          "RM": 6
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3.3,
+            "esquivar": 3,
+            "dialogar": 2.3,
+            "huir": 1.3,
+            "esperar": 2.6,
+            "perseguir": 4
+          }
+        }
       },
       {
         "id": "HUM-039",
@@ -2684,7 +3672,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "HUM-039"
+        "key": "HUM-039",
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 12,
+          "VG": 12,
+          "VE": 10,
+          "AG": 11,
+          "PE": 11,
+          "IT": 10,
+          "VO": 12,
+          "TC": 13,
+          "PM": 9,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.3,
+            "esquivar": 3.3,
+            "dialogar": 2.6,
+            "huir": 1.3,
+            "esperar": 2.9,
+            "perseguir": 3.4
+          }
+        }
       },
       {
         "id": "HUM-040",
@@ -2761,7 +3775,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "HUM-040"
+        "key": "HUM-040",
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 12,
+          "VG": 13,
+          "VE": 10,
+          "AG": 10,
+          "PE": 10,
+          "IT": 10,
+          "VO": 13,
+          "TC": 13,
+          "PM": 9,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Impulsivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 2.4,
+            "esquivar": 2.7,
+            "dialogar": 2,
+            "huir": 1.6,
+            "esperar": 1.7,
+            "perseguir": 4.3
+          }
+        }
       },
       {
         "id": "HUM-041",
@@ -2840,7 +3880,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "HUM-041"
+        "key": "HUM-041",
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 10,
+          "VE": 7,
+          "AG": 8,
+          "PE": 12,
+          "IT": 10,
+          "VO": 14,
+          "TC": 6,
+          "PM": 12,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 1.6,
+            "esquivar": 2.6,
+            "dialogar": 2.6,
+            "huir": 3,
+            "esperar": 1.9,
+            "perseguir": 4.4
+          }
+        }
       },
       {
         "id": "HUM-042",
@@ -2916,7 +3982,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "HUM-042"
+        "key": "HUM-042",
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 7,
+          "VG": 9,
+          "VE": 8,
+          "AG": 11,
+          "PE": 12,
+          "IT": 9,
+          "VO": 12,
+          "TC": 5,
+          "PM": 11,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Pacífico",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 1.9,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4.7,
+            "huir": 3.7,
+            "esperar": 3.3,
+            "perseguir": 1.6
+          }
+        }
       },
       {
         "id": "HUM-043",
@@ -3002,7 +4094,33 @@
         "w": 0.45351473922902497,
         "t": "Épico",
         "reencarnacionInicial": true,
-        "key": "HUM-043"
+        "key": "HUM-043",
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 7,
+          "VG": 10,
+          "VE": 14,
+          "AG": 13,
+          "PE": 11,
+          "IT": 9,
+          "VO": 12,
+          "TC": 7,
+          "PM": 11,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Orgulloso",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 3.3,
+            "dialogar": 1.9,
+            "huir": 1.9,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
+        }
       },
       {
         "id": "HUM-044",
@@ -3081,7 +4199,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "HUM-044"
+        "key": "HUM-044",
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 8,
+          "VE": 7,
+          "AG": 9,
+          "PE": 12,
+          "IT": 11,
+          "VO": 12,
+          "TC": 6,
+          "PM": 12,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 3.7,
+            "dialogar": 3.1,
+            "huir": 2.4,
+            "esperar": 3.4,
+            "perseguir": 3.3
+          }
+        }
       },
       {
         "id": "HUM-045",
@@ -3156,7 +4300,33 @@
         "w": 0,
         "t": "Poco común",
         "reencarnacionInicial": false,
-        "key": "HUM-045"
+        "key": "HUM-045",
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 10,
+          "VE": 9,
+          "AG": 10,
+          "PE": 7,
+          "IT": 5,
+          "VO": 10,
+          "TC": 6,
+          "PM": 5,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Agresivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.3,
+            "esquivar": 2,
+            "dialogar": 1.7,
+            "huir": 2.4,
+            "esperar": 1,
+            "perseguir": 5
+          }
+        }
       },
       {
         "id": "HUM-046",
@@ -3231,7 +4401,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "HUM-046"
+        "key": "HUM-046",
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 9,
+          "VG": 11,
+          "VE": 11,
+          "AG": 12,
+          "PE": 8,
+          "IT": 7,
+          "VO": 11,
+          "TC": 9,
+          "PM": 6,
+          "RM": 6
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Impulsivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.7,
+            "esquivar": 2,
+            "dialogar": 1.3,
+            "huir": 1.6,
+            "esperar": 1,
+            "perseguir": 5
+          }
+        }
       },
       {
         "id": "HUM-047",
@@ -3310,7 +4506,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "HUM-047"
+        "key": "HUM-047",
+        "estadisticasV23": {
+          "FF": 13,
+          "RF": 12,
+          "VG": 13,
+          "VE": 10,
+          "AG": 10,
+          "PE": 7,
+          "IT": 5,
+          "VO": 11,
+          "TC": 9,
+          "PM": 8,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Cruel",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 2,
+            "esquivar": 2.3,
+            "dialogar": 1,
+            "huir": 1.3,
+            "esperar": 1.3,
+            "perseguir": 5
+          }
+        }
       },
       {
         "id": "HUM-049",
@@ -3389,7 +4611,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "HUM-049"
+        "key": "HUM-049",
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 8,
+          "VE": 7,
+          "AG": 8,
+          "PE": 13,
+          "IT": 11,
+          "VO": 13,
+          "TC": 5,
+          "PM": 13,
+          "RM": 12
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3,
+            "esperar": 4,
+            "perseguir": 3
+          }
+        }
       },
       {
         "id": "HUM-050",
@@ -3448,6 +4696,32 @@
           "interna": 4.535147392290249,
           "global": 1.179138321995465,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 10,
+          "VG": 10,
+          "VE": 7,
+          "AG": 6,
+          "PE": 6,
+          "IT": 4,
+          "VO": 8,
+          "TC": 7,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Cruel",
+          "secundario": "Agresivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 2,
+            "esquivar": 2.7,
+            "dialogar": 1,
+            "huir": 1.7,
+            "esperar": 1.7,
+            "perseguir": 5
+          }
         }
       },
       {
@@ -3507,6 +4781,32 @@
           "interna": 1.7006802721088434,
           "global": 0.4421768707482993,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 16,
+          "RF": 15,
+          "VG": 14,
+          "VE": 8,
+          "AG": 6,
+          "PE": 6,
+          "IT": 5,
+          "VO": 10,
+          "TC": 8,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Impulsivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.7,
+            "esquivar": 2,
+            "dialogar": 1.3,
+            "huir": 1.6,
+            "esperar": 1,
+            "perseguir": 5
+          }
         }
       },
       {
@@ -3569,6 +4869,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 16,
+          "RF": 15,
+          "VG": 14,
+          "VE": 7,
+          "AG": 6,
+          "PE": 6,
+          "IT": 7,
+          "VO": 11,
+          "TC": 12,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 2.3,
+            "esquivar": 2.3,
+            "dialogar": 1.3,
+            "huir": 1,
+            "esperar": 1.3,
+            "perseguir": 4.7
+          }
         }
       },
       {
@@ -3631,6 +4957,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 12,
+          "VG": 12,
+          "VE": 7,
+          "AG": 8,
+          "PE": 10,
+          "IT": 12,
+          "VO": 13,
+          "TC": 15,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 4.3,
+            "esquivar": 3,
+            "dialogar": 3.3,
+            "huir": 2,
+            "esperar": 3.7,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -3690,6 +5042,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 9,
+          "VG": 11,
+          "VE": 8,
+          "AG": 9,
+          "PE": 11,
+          "IT": 11,
+          "VO": 11,
+          "TC": 9,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -3749,6 +5127,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 8,
+          "VG": 10,
+          "VE": 7,
+          "AG": 9,
+          "PE": 11,
+          "IT": 10,
+          "VO": 12,
+          "TC": 8,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 4,
+            "esquivar": 3.7,
+            "dialogar": 3.7,
+            "huir": 2,
+            "esperar": 4.7,
+            "perseguir": 2.6
+          }
         }
       },
       {
@@ -3808,6 +5212,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 7,
+          "VE": 5,
+          "AG": 6,
+          "PE": 11,
+          "IT": 8,
+          "VO": 14,
+          "TC": 3,
+          "PM": 12,
+          "RM": 12
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.3,
+            "huir": 2.6,
+            "esperar": 4.4,
+            "perseguir": 1.7
+          }
         }
       },
       {
@@ -3867,6 +5297,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 9,
+          "VE": 5,
+          "AG": 6,
+          "PE": 14,
+          "IT": 13,
+          "VO": 16,
+          "TC": 5,
+          "PM": 15,
+          "RM": 14
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.3,
+            "esperar": 4.7,
+            "perseguir": 2.3
+          }
         }
       },
       {
@@ -3926,6 +5382,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 6,
+          "VG": 10,
+          "VE": 9,
+          "AG": 9,
+          "PE": 9,
+          "IT": 6,
+          "VO": 12,
+          "TC": 5,
+          "PM": 9,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 3.3,
+            "huir": 2,
+            "esperar": 4.3,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -3987,6 +5469,32 @@
           "interna": 0.45351473922902497,
           "global": 0.1179138321995465,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 3,
+          "RF": 5,
+          "VG": 7,
+          "VE": 5,
+          "AG": 6,
+          "PE": 16,
+          "IT": 14,
+          "VO": 15,
+          "TC": 4,
+          "PM": 16,
+          "RM": 15
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.3,
+            "esperar": 4.7,
+            "perseguir": 2.3
+          }
         }
       },
       {
@@ -4048,6 +5556,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 7,
+          "VE": 5,
+          "AG": 6,
+          "PE": 13,
+          "IT": 10,
+          "VO": 14,
+          "TC": 4,
+          "PM": 15,
+          "RM": 13
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3,
+            "esperar": 4,
+            "perseguir": 3
+          }
         }
       },
       {
@@ -4109,6 +5643,32 @@
           "interna": 1.7006802721088434,
           "global": 0.4421768707482993,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 7,
+          "VE": 7,
+          "AG": 9,
+          "PE": 13,
+          "IT": 10,
+          "VO": 13,
+          "TC": 4,
+          "PM": 14,
+          "RM": 12
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -4170,6 +5730,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 5,
+          "VG": 7,
+          "VE": 6,
+          "AG": 8,
+          "PE": 12,
+          "IT": 11,
+          "VO": 12,
+          "TC": 4,
+          "PM": 14,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.6,
+            "esquivar": 3.7,
+            "dialogar": 4,
+            "huir": 2.7,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -4231,6 +5817,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 9,
+          "VE": 10,
+          "AG": 14,
+          "PE": 10,
+          "IT": 6,
+          "VO": 11,
+          "TC": 4,
+          "PM": 11,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.3,
+            "esperar": 4.7,
+            "perseguir": 2.3
+          }
         }
       },
       {
@@ -4293,6 +5905,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 10,
+          "VG": 11,
+          "VE": 9,
+          "AG": 11,
+          "PE": 10,
+          "IT": 12,
+          "VO": 13,
+          "TC": 14,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3,
+            "esquivar": 3,
+            "dialogar": 1.7,
+            "huir": 1,
+            "esperar": 2,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -4352,6 +5990,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 8,
+          "VE": 6,
+          "AG": 7,
+          "PE": 9,
+          "IT": 6,
+          "VO": 8,
+          "TC": 2,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Oportunista",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 2.6,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 4,
+            "esperar": 3,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -4413,6 +6077,32 @@
           "interna": 0.45351473922902497,
           "global": 0.1179138321995465,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 3,
+          "RF": 4,
+          "VG": 7,
+          "VE": 5,
+          "AG": 6,
+          "PE": 17,
+          "IT": 15,
+          "VO": 17,
+          "TC": 3,
+          "PM": 15,
+          "RM": 15
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.3,
+            "esperar": 4.7,
+            "perseguir": 2.3
+          }
         }
       },
       {
@@ -4472,6 +6162,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 7,
+          "VG": 9,
+          "VE": 6,
+          "AG": 6,
+          "PE": 8,
+          "IT": 4,
+          "VO": 10,
+          "TC": 2,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4.3,
+            "huir": 2.6,
+            "esperar": 3,
+            "perseguir": 1.7
+          }
         }
       },
       {
@@ -4531,6 +6247,32 @@
           "interna": 11.337868480725623,
           "global": 2.947845804988662,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 7,
+          "VG": 10,
+          "VE": 6,
+          "AG": 7,
+          "PE": 9,
+          "IT": 7,
+          "VO": 9,
+          "TC": 3,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Oportunista",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 2.6,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 3.4,
+            "esperar": 3.6,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -4590,6 +6332,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 7,
+          "VE": 6,
+          "AG": 6,
+          "PE": 12,
+          "IT": 7,
+          "VO": 14,
+          "TC": 3,
+          "PM": 11,
+          "RM": 12
+        },
+        "temperamento": {
+          "principal": "Pacífico",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 1.6,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.7,
+            "huir": 3.4,
+            "esperar": 3.6,
+            "perseguir": 1.3
+          }
         }
       },
       {
@@ -4649,6 +6417,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 9,
+          "VE": 9,
+          "AG": 12,
+          "PE": 13,
+          "IT": 11,
+          "VO": 11,
+          "TC": 3,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Oportunista",
+          "predisposicion": {
+            "atacar": 4,
+            "defender": 2.7,
+            "esquivar": 3.7,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 3
+          }
         }
       },
       {
@@ -4708,6 +6502,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 10,
+          "VE": 11,
+          "AG": 14,
+          "PE": 8,
+          "IT": 4,
+          "VO": 8,
+          "TC": 3,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Pacífico",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 1.9,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4.7,
+            "huir": 3.7,
+            "esperar": 3.3,
+            "perseguir": 1.6
+          }
         }
       },
       {
@@ -4770,6 +6590,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 7,
+          "VG": 10,
+          "VE": 10,
+          "AG": 12,
+          "PE": 12,
+          "IT": 9,
+          "VO": 9,
+          "TC": 12,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -4829,6 +6675,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 7,
+          "VG": 10,
+          "VE": 7,
+          "AG": 8,
+          "PE": 15,
+          "IT": 10,
+          "VO": 14,
+          "TC": 3,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Compasivo",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 2.3,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 4.7,
+            "huir": 2.7,
+            "esperar": 3.6,
+            "perseguir": 1.3
+          }
         }
       },
       {
@@ -4888,6 +6760,32 @@
           "interna": 11.337868480725623,
           "global": 2.947845804988662,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 8,
+          "VE": 5,
+          "AG": 11,
+          "PE": 11,
+          "IT": 5,
+          "VO": 11,
+          "TC": 2,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 4,
+            "esquivar": 3.7,
+            "dialogar": 3.7,
+            "huir": 2,
+            "esperar": 4.7,
+            "perseguir": 2.6
+          }
         }
       },
       {
@@ -4947,6 +6845,32 @@
           "interna": 11.337868480725623,
           "global": 2.947845804988662,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 7,
+          "VG": 10,
+          "VE": 8,
+          "AG": 9,
+          "PE": 9,
+          "IT": 5,
+          "VO": 8,
+          "TC": 3,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Prudente",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.3,
+            "huir": 4,
+            "esperar": 3,
+            "perseguir": 1.7
+          }
         }
       },
       {
@@ -5006,6 +6930,32 @@
           "interna": 4.535147392290249,
           "global": 1.179138321995465,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 7,
+          "VE": 6,
+          "AG": 7,
+          "PE": 10,
+          "IT": 10,
+          "VO": 10,
+          "TC": 4,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Orgulloso",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 3.3,
+            "dialogar": 1.9,
+            "huir": 1.6,
+            "esperar": 2.6,
+            "perseguir": 3.7
+          }
         }
       },
       {
@@ -5065,6 +7015,32 @@
           "interna": 1.7006802721088434,
           "global": 0.4421768707482993,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 7,
+          "VG": 9,
+          "VE": 8,
+          "AG": 9,
+          "PE": 14,
+          "IT": 13,
+          "VO": 14,
+          "TC": 6,
+          "PM": 0,
+          "RM": 6
+        },
+        "temperamento": {
+          "principal": "Orgulloso",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 3.3,
+            "dialogar": 1.9,
+            "huir": 1.9,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -5127,6 +7103,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 10,
+          "VG": 12,
+          "VE": 16,
+          "AG": 15,
+          "PE": 12,
+          "IT": 11,
+          "VO": 12,
+          "TC": 14,
+          "PM": 6,
+          "RM": 6
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3,
+            "esquivar": 3.3,
+            "dialogar": 2.6,
+            "huir": 1.6,
+            "esperar": 2.6,
+            "perseguir": 3.7
+          }
         }
       },
       {
@@ -5186,6 +7188,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 11,
+          "VG": 13,
+          "VE": 15,
+          "AG": 15,
+          "PE": 11,
+          "IT": 11,
+          "VO": 12,
+          "TC": 14,
+          "PM": 4,
+          "RM": 6
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3,
+            "esquivar": 3,
+            "dialogar": 1.7,
+            "huir": 1,
+            "esperar": 2,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -5245,6 +7273,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 8,
+          "VG": 12,
+          "VE": 17,
+          "AG": 15,
+          "PE": 13,
+          "IT": 11,
+          "VO": 12,
+          "TC": 8,
+          "PM": 8,
+          "RM": 7
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 4,
+            "defender": 3.7,
+            "esquivar": 3.3,
+            "dialogar": 3.3,
+            "huir": 2.3,
+            "esperar": 4,
+            "perseguir": 3.7
+          }
         }
       },
       {
@@ -5307,6 +7361,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 15,
+          "RF": 14,
+          "VG": 14,
+          "VE": 10,
+          "AG": 9,
+          "PE": 11,
+          "IT": 11,
+          "VO": 13,
+          "TC": 13,
+          "PM": 10,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3,
+            "esquivar": 3,
+            "dialogar": 1.7,
+            "huir": 1,
+            "esperar": 2,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -5369,6 +7449,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 14,
+          "RF": 13,
+          "VG": 13,
+          "VE": 10,
+          "AG": 10,
+          "PE": 11,
+          "IT": 12,
+          "VO": 13,
+          "TC": 15,
+          "PM": 9,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 2.6,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -5432,6 +7538,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 10,
+          "VG": 11,
+          "VE": 12,
+          "AG": 15,
+          "PE": 11,
+          "IT": 10,
+          "VO": 11,
+          "TC": 8,
+          "PM": 4,
+          "RM": 7
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -5493,6 +7625,32 @@
           "interna": 4.535147392290249,
           "global": 1.179138321995465,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 7,
+          "VG": 8,
+          "VE": 6,
+          "AG": 7,
+          "PE": 9,
+          "IT": 5,
+          "VO": 7,
+          "TC": 4,
+          "PM": 10,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.3,
+            "huir": 2.6,
+            "esperar": 4.4,
+            "perseguir": 1.7
+          }
         }
       },
       {
@@ -5556,6 +7714,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 9,
+          "VE": 9,
+          "AG": 10,
+          "PE": 15,
+          "IT": 12,
+          "VO": 15,
+          "TC": 8,
+          "PM": 16,
+          "RM": 15
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.6,
+            "esquivar": 3.7,
+            "dialogar": 4,
+            "huir": 2.7,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -5619,6 +7803,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 9,
+          "VE": 9,
+          "AG": 10,
+          "PE": 15,
+          "IT": 12,
+          "VO": 15,
+          "TC": 8,
+          "PM": 16,
+          "RM": 15
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.7,
+            "esperar": 4.3,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -5680,6 +7890,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 6,
+          "VG": 8,
+          "VE": 8,
+          "AG": 11,
+          "PE": 12,
+          "IT": 8,
+          "VO": 12,
+          "TC": 4,
+          "PM": 13,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Orgulloso",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 4,
+            "defender": 3,
+            "esquivar": 3.3,
+            "dialogar": 1.9,
+            "huir": 1.6,
+            "esperar": 2.6,
+            "perseguir": 3.7
+          }
         }
       },
       {
@@ -5742,6 +7978,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 9,
+          "VG": 11,
+          "VE": 11,
+          "AG": 13,
+          "PE": 14,
+          "IT": 10,
+          "VO": 11,
+          "TC": 13,
+          "PM": 4,
+          "RM": 6
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -5804,6 +8066,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 13,
+          "RF": 12,
+          "VG": 12,
+          "VE": 9,
+          "AG": 10,
+          "PE": 9,
+          "IT": 11,
+          "VO": 12,
+          "TC": 15,
+          "PM": 3,
+          "RM": 6
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3.3,
+            "esquivar": 3,
+            "dialogar": 2.3,
+            "huir": 1.3,
+            "esperar": 2.6,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -5863,6 +8151,32 @@
           "interna": 1.7006802721088434,
           "global": 0.4421768707482993,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 10,
+          "VG": 11,
+          "VE": 9,
+          "AG": 10,
+          "PE": 10,
+          "IT": 9,
+          "VO": 12,
+          "TC": 9,
+          "PM": 8,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 2.6,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -5929,6 +8243,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 15,
+          "RF": 14,
+          "VG": 14,
+          "VE": 11,
+          "AG": 10,
+          "PE": 10,
+          "IT": 12,
+          "VO": 14,
+          "TC": 15,
+          "PM": 11,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3.3,
+            "esquivar": 3,
+            "dialogar": 2.3,
+            "huir": 1.3,
+            "esperar": 2.6,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -5995,6 +8335,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 10,
+          "VG": 11,
+          "VE": 8,
+          "AG": 9,
+          "PE": 9,
+          "IT": 11,
+          "VO": 12,
+          "TC": 13,
+          "PM": 5,
+          "RM": 6
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 4.3,
+            "defender": 3.7,
+            "esquivar": 3,
+            "dialogar": 2.7,
+            "huir": 1.7,
+            "esperar": 3.4,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -6063,6 +8429,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 7,
+          "VG": 10,
+          "VE": 8,
+          "AG": 9,
+          "PE": 16,
+          "IT": 12,
+          "VO": 16,
+          "TC": 6,
+          "PM": 18,
+          "RM": 16
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 4,
+            "esquivar": 3.7,
+            "dialogar": 3.7,
+            "huir": 2.7,
+            "esperar": 4,
+            "perseguir": 3.3
+          }
         }
       },
       {
@@ -6130,6 +8522,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 8,
+          "VE": 7,
+          "AG": 8,
+          "PE": 15,
+          "IT": 11,
+          "VO": 15,
+          "TC": 5,
+          "PM": 17,
+          "RM": 15
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3,
+            "esperar": 4,
+            "perseguir": 3
+          }
         }
       }
     ]
@@ -6204,6 +8622,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 9,
+          "VG": 10,
+          "VE": 9,
+          "AG": 10,
+          "PE": 9,
+          "IT": 9,
+          "VO": 10,
+          "TC": 12,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3.3,
+            "esquivar": 3,
+            "dialogar": 2.3,
+            "huir": 1.3,
+            "esperar": 2.6,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -6275,7 +8719,33 @@
         "w": 0,
         "t": "Poco común",
         "reencarnacionInicial": false,
-        "key": "AMA-002"
+        "key": "AMA-002",
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 8,
+          "VG": 10,
+          "VE": 10,
+          "AG": 12,
+          "PE": 13,
+          "IT": 10,
+          "VO": 9,
+          "TC": 13,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Prudente",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.7,
+            "esperar": 3.3,
+            "perseguir": 2.3
+          }
+        }
       },
       {
         "id": "AMA-003",
@@ -6346,7 +8816,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "AMA-003"
+        "key": "AMA-003",
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 10,
+          "VG": 12,
+          "VE": 9,
+          "AG": 11,
+          "PE": 10,
+          "IT": 11,
+          "VO": 11,
+          "TC": 13,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3.3,
+            "esquivar": 3,
+            "dialogar": 2.3,
+            "huir": 1.3,
+            "esperar": 2.6,
+            "perseguir": 4
+          }
+        }
       },
       {
         "id": "AMA-004",
@@ -6414,7 +8910,33 @@
         "w": 92.5925925925926,
         "t": "Común",
         "reencarnacionInicial": true,
-        "key": "AMA-004"
+        "key": "AMA-004",
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 10,
+          "VG": 11,
+          "VE": 8,
+          "AG": 10,
+          "PE": 8,
+          "IT": 7,
+          "VO": 9,
+          "TC": 11,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3,
+            "esquivar": 3,
+            "dialogar": 1.7,
+            "huir": 1,
+            "esperar": 2,
+            "perseguir": 4
+          }
+        }
       },
       {
         "id": "AMA-005",
@@ -6482,7 +9004,33 @@
         "w": 0,
         "t": "Poco común",
         "reencarnacionInicial": false,
-        "key": "AMA-005"
+        "key": "AMA-005",
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 10,
+          "VG": 10,
+          "VE": 5,
+          "AG": 6,
+          "PE": 8,
+          "IT": 5,
+          "VO": 9,
+          "TC": 5,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 3.3,
+            "huir": 2,
+            "esperar": 4.3,
+            "perseguir": 3.4
+          }
+        }
       },
       {
         "id": "AMA-006",
@@ -6557,7 +9105,33 @@
         "w": 0,
         "t": "Poco común",
         "reencarnacionInicial": false,
-        "key": "AMA-006"
+        "key": "AMA-006",
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 8,
+          "VE": 6,
+          "AG": 7,
+          "PE": 11,
+          "IT": 7,
+          "VO": 12,
+          "TC": 4,
+          "PM": 9,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.3,
+            "huir": 2.6,
+            "esperar": 4.4,
+            "perseguir": 1.7
+          }
+        }
       },
       {
         "id": "AMA-007",
@@ -6636,7 +9210,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "AMA-007"
+        "key": "AMA-007",
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 7,
+          "VG": 9,
+          "VE": 7,
+          "AG": 8,
+          "PE": 12,
+          "IT": 9,
+          "VO": 13,
+          "TC": 6,
+          "PM": 11,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.3,
+            "esperar": 4.7,
+            "perseguir": 2.3
+          }
+        }
       },
       {
         "id": "AMA-008",
@@ -6715,7 +9315,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "AMA-008"
+        "key": "AMA-008",
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 8,
+          "VE": 7,
+          "AG": 9,
+          "PE": 13,
+          "IT": 10,
+          "VO": 13,
+          "TC": 6,
+          "PM": 13,
+          "RM": 12
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3,
+            "esperar": 4,
+            "perseguir": 3
+          }
+        }
       },
       {
         "id": "AMA-009",
@@ -6790,7 +9416,33 @@
         "w": 3.7037037037037037,
         "t": "Épico",
         "reencarnacionInicial": true,
-        "key": "AMA-009"
+        "key": "AMA-009",
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 8,
+          "VE": 6,
+          "AG": 7,
+          "PE": 16,
+          "IT": 12,
+          "VO": 15,
+          "TC": 4,
+          "PM": 13,
+          "RM": 14
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.3,
+            "esperar": 4.7,
+            "perseguir": 2.3
+          }
+        }
       },
       {
         "id": "AMA-010",
@@ -6860,7 +9512,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "AMA-010"
+        "key": "AMA-010",
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 11,
+          "VG": 12,
+          "VE": 9,
+          "AG": 10,
+          "PE": 12,
+          "IT": 15,
+          "VO": 13,
+          "TC": 14,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 3.3,
+            "huir": 2.3,
+            "esperar": 4,
+            "perseguir": 3.7
+          }
+        }
       },
       {
         "id": "AMA-011",
@@ -6937,7 +9615,33 @@
         "w": 3.7037037037037037,
         "t": "Épico",
         "reencarnacionInicial": true,
-        "key": "AMA-011"
+        "key": "AMA-011",
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 10,
+          "VG": 12,
+          "VE": 11,
+          "AG": 12,
+          "PE": 12,
+          "IT": 11,
+          "VO": 13,
+          "TC": 12,
+          "PM": 7,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Orgulloso",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 1.9,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
+        }
       },
       {
         "id": "AMA-012",
@@ -7018,7 +9722,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "AMA-012"
+        "key": "AMA-012",
+        "estadisticasV23": {
+          "FF": 13,
+          "RF": 12,
+          "VG": 13,
+          "VE": 10,
+          "AG": 12,
+          "PE": 13,
+          "IT": 15,
+          "VO": 15,
+          "TC": 15,
+          "PM": 8,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 4.7,
+            "esquivar": 3,
+            "dialogar": 3.7,
+            "huir": 2,
+            "esperar": 3.3,
+            "perseguir": 2.6
+          }
+        }
       },
       {
         "id": "AMA-013",
@@ -7095,7 +9825,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "AMA-013"
+        "key": "AMA-013",
+        "estadisticasV23": {
+          "FF": 14,
+          "RF": 13,
+          "VG": 14,
+          "VE": 12,
+          "AG": 13,
+          "PE": 11,
+          "IT": 12,
+          "VO": 15,
+          "TC": 16,
+          "PM": 7,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 2.6,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
+        }
       }
     ]
   },
@@ -7170,6 +9926,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 14,
+          "RF": 12,
+          "VG": 13,
+          "VE": 14,
+          "AG": 9,
+          "PE": 9,
+          "IT": 9,
+          "VO": 10,
+          "TC": 12,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Agresivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 2.7,
+            "esquivar": 2.7,
+            "dialogar": 1.7,
+            "huir": 1,
+            "esperar": 1.7,
+            "perseguir": 4.3
+          }
         }
       },
       {
@@ -7241,7 +10023,33 @@
         "w": 0,
         "t": "Poco común",
         "reencarnacionInicial": false,
-        "key": "CEN-002"
+        "key": "CEN-002",
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 10,
+          "VG": 12,
+          "VE": 14,
+          "AG": 11,
+          "PE": 13,
+          "IT": 10,
+          "VO": 9,
+          "TC": 13,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
+        }
       },
       {
         "id": "CEN-003",
@@ -7311,7 +10119,33 @@
         "w": 32.89473684210526,
         "t": "Común",
         "reencarnacionInicial": true,
-        "key": "CEN-003"
+        "key": "CEN-003",
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 11,
+          "VG": 12,
+          "VE": 14,
+          "AG": 10,
+          "PE": 13,
+          "IT": 9,
+          "VO": 9,
+          "TC": 10,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Prudente",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.7,
+            "esperar": 3.3,
+            "perseguir": 2.3
+          }
+        }
       },
       {
         "id": "CEN-004",
@@ -7382,7 +10216,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "CEN-004"
+        "key": "CEN-004",
+        "estadisticasV23": {
+          "FF": 15,
+          "RF": 14,
+          "VG": 14,
+          "VE": 14,
+          "AG": 11,
+          "PE": 11,
+          "IT": 13,
+          "VO": 13,
+          "TC": 15,
+          "PM": 0,
+          "RM": 7
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3,
+            "esquivar": 3,
+            "dialogar": 1.7,
+            "huir": 1,
+            "esperar": 2,
+            "perseguir": 4
+          }
+        }
       },
       {
         "id": "CEN-005",
@@ -7450,7 +10310,33 @@
         "w": 32.89473684210526,
         "t": "Común",
         "reencarnacionInicial": true,
-        "key": "CEN-005"
+        "key": "CEN-005",
+        "estadisticasV23": {
+          "FF": 13,
+          "RF": 11,
+          "VG": 13,
+          "VE": 14,
+          "AG": 9,
+          "PE": 8,
+          "IT": 5,
+          "VO": 8,
+          "TC": 6,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Impulsivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.7,
+            "esquivar": 2,
+            "dialogar": 1.3,
+            "huir": 1.6,
+            "esperar": 1,
+            "perseguir": 5
+          }
+        }
       },
       {
         "id": "CEN-006",
@@ -7518,7 +10404,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "CEN-006"
+        "key": "CEN-006",
+        "estadisticasV23": {
+          "FF": 15,
+          "RF": 13,
+          "VG": 14,
+          "VE": 13,
+          "AG": 8,
+          "PE": 8,
+          "IT": 6,
+          "VO": 9,
+          "TC": 11,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 2.3,
+            "esquivar": 2.3,
+            "dialogar": 1.3,
+            "huir": 1,
+            "esperar": 1.3,
+            "perseguir": 4.7
+          }
+        }
       },
       {
         "id": "CEN-007",
@@ -7595,7 +10507,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "CEN-007"
+        "key": "CEN-007",
+        "estadisticasV23": {
+          "FF": 15,
+          "RF": 14,
+          "VG": 14,
+          "VE": 14,
+          "AG": 11,
+          "PE": 10,
+          "IT": 12,
+          "VO": 14,
+          "TC": 15,
+          "PM": 7,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 2.6,
+            "esquivar": 2.3,
+            "dialogar": 1.6,
+            "huir": 1.3,
+            "esperar": 1.9,
+            "perseguir": 4.7
+          }
+        }
       },
       {
         "id": "CEN-008",
@@ -7670,7 +10608,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "CEN-008"
+        "key": "CEN-008",
+        "estadisticasV23": {
+          "FF": 13,
+          "RF": 11,
+          "VG": 13,
+          "VE": 13,
+          "AG": 11,
+          "PE": 10,
+          "IT": 9,
+          "VO": 11,
+          "TC": 10,
+          "PM": 9,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Oportunista",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 1.3,
+            "esquivar": 2.3,
+            "dialogar": 2.6,
+            "huir": 3.3,
+            "esperar": 1.6,
+            "perseguir": 4.4
+          }
+        }
       },
       {
         "id": "CEN-009",
@@ -7749,7 +10713,33 @@
         "w": 1.3157894736842106,
         "t": "Épico",
         "reencarnacionInicial": true,
-        "key": "CEN-009"
+        "key": "CEN-009",
+        "estadisticasV23": {
+          "FF": 16,
+          "RF": 15,
+          "VG": 14,
+          "VE": 14,
+          "AG": 11,
+          "PE": 11,
+          "IT": 11,
+          "VO": 13,
+          "TC": 12,
+          "PM": 11,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.6,
+            "esquivar": 2.3,
+            "dialogar": 2,
+            "huir": 2.4,
+            "esperar": 1.3,
+            "perseguir": 4.7
+          }
+        }
       },
       {
         "id": "CEN-010",
@@ -7820,7 +10810,33 @@
         "w": 32.89473684210526,
         "t": "Común",
         "reencarnacionInicial": true,
-        "key": "CEN-010"
+        "key": "CEN-010",
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 10,
+          "VG": 12,
+          "VE": 14,
+          "AG": 12,
+          "PE": 13,
+          "IT": 10,
+          "VO": 9,
+          "TC": 12,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Prudente",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.7,
+            "esperar": 3.3,
+            "perseguir": 2.3
+          }
+        }
       },
       {
         "id": "CEN-011",
@@ -7891,7 +10907,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "CEN-011"
+        "key": "CEN-011",
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 11,
+          "VG": 13,
+          "VE": 14,
+          "AG": 12,
+          "PE": 11,
+          "IT": 11,
+          "VO": 12,
+          "TC": 14,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 2.6,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
+        }
       }
     ]
   },
@@ -7972,6 +11014,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 8,
+          "VG": 10,
+          "VE": 10,
+          "AG": 12,
+          "PE": 10,
+          "IT": 7,
+          "VO": 8,
+          "TC": 4,
+          "PM": 9,
+          "RM": 7
+        },
+        "temperamento": {
+          "principal": "Pacífico",
+          "secundario": "Oportunista",
+          "predisposicion": {
+            "atacar": 1.9,
+            "defender": 3.4,
+            "esquivar": 3.7,
+            "dialogar": 4.7,
+            "huir": 4,
+            "esperar": 3,
+            "perseguir": 1.6
+          }
         }
       },
       {
@@ -8044,7 +11112,33 @@
         "w": 0,
         "t": "Común",
         "reencarnacionInicial": false,
-        "key": "SAT-002"
+        "key": "SAT-002",
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 10,
+          "VE": 10,
+          "AG": 10,
+          "PE": 11,
+          "IT": 6,
+          "VO": 8,
+          "TC": 5,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2.6,
+            "esperar": 3,
+            "perseguir": 2
+          }
+        }
       },
       {
         "id": "SAT-003",
@@ -8123,7 +11217,33 @@
         "w": 0,
         "t": "Común",
         "reencarnacionInicial": false,
-        "key": "SAT-003"
+        "key": "SAT-003",
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 8,
+          "VG": 11,
+          "VE": 12,
+          "AG": 12,
+          "PE": 13,
+          "IT": 9,
+          "VO": 9,
+          "TC": 10,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Oportunista",
+          "predisposicion": {
+            "atacar": 4,
+            "defender": 2.7,
+            "esquivar": 3.7,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 3
+          }
+        }
       },
       {
         "id": "SAT-004",
@@ -8196,7 +11316,33 @@
         "w": 84.03361344537815,
         "t": "Común",
         "reencarnacionInicial": true,
-        "key": "SAT-004"
+        "key": "SAT-004",
+        "estadisticasV23": {
+          "FF": 10,
+          "RF": 9,
+          "VG": 12,
+          "VE": 11,
+          "AG": 11,
+          "PE": 7,
+          "IT": 5,
+          "VO": 8,
+          "TC": 7,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Agresivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.3,
+            "esquivar": 2,
+            "dialogar": 1.7,
+            "huir": 2.4,
+            "esperar": 1,
+            "perseguir": 5
+          }
+        }
       },
       {
         "id": "SAT-005",
@@ -8227,7 +11373,7 @@
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
-        "rareza": "Raro",
+        "rareza": "Épico",
         "subraza": "Sátiro",
         "ocupacion": "Devoto de Dioniso",
         "habitat": [
@@ -8279,7 +11425,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "SAT-005"
+        "key": "SAT-005",
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 11,
+          "VG": 14,
+          "VE": 12,
+          "AG": 12,
+          "PE": 9,
+          "IT": 8,
+          "VO": 12,
+          "TC": 11,
+          "PM": 11,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.6,
+            "esquivar": 2.3,
+            "dialogar": 2,
+            "huir": 2.4,
+            "esperar": 1.3,
+            "perseguir": 4.7
+          }
+        }
       },
       {
         "id": "SAT-006",
@@ -8358,7 +11530,33 @@
         "w": 0,
         "t": "Poco común",
         "reencarnacionInicial": false,
-        "key": "SAT-006"
+        "key": "SAT-006",
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 9,
+          "VG": 12,
+          "VE": 11,
+          "AG": 11,
+          "PE": 10,
+          "IT": 7,
+          "VO": 10,
+          "TC": 8,
+          "PM": 7,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Oportunista",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 1.3,
+            "esquivar": 2.3,
+            "dialogar": 2.6,
+            "huir": 3.3,
+            "esperar": 1.6,
+            "perseguir": 4.4
+          }
+        }
       },
       {
         "id": "SAT-007",
@@ -8437,7 +11635,33 @@
         "w": 3.361344537815126,
         "t": "Épico",
         "reencarnacionInicial": true,
-        "key": "SAT-007"
+        "key": "SAT-007",
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 9,
+          "VG": 10,
+          "VE": 7,
+          "AG": 7,
+          "PE": 15,
+          "IT": 12,
+          "VO": 15,
+          "TC": 5,
+          "PM": 14,
+          "RM": 14
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.3,
+            "esperar": 4.7,
+            "perseguir": 2.3
+          }
+        }
       },
       {
         "id": "SAT-008",
@@ -8520,7 +11744,33 @@
         "w": 12.605042016806722,
         "t": "Raro",
         "reencarnacionInicial": true,
-        "key": "SAT-008"
+        "key": "SAT-008",
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 11,
+          "VG": 13,
+          "VE": 12,
+          "AG": 12,
+          "PE": 11,
+          "IT": 9,
+          "VO": 11,
+          "TC": 10,
+          "PM": 8,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 2.3,
+            "esquivar": 2.3,
+            "dialogar": 1.3,
+            "huir": 1,
+            "esperar": 1.3,
+            "perseguir": 4.7
+          }
+        }
       }
     ]
   },
@@ -8604,6 +11854,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 10,
+          "VE": 10,
+          "AG": 12,
+          "PE": 11,
+          "IT": 7,
+          "VO": 10,
+          "TC": 3,
+          "PM": 6,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4.3,
+            "huir": 2.6,
+            "esperar": 3,
+            "perseguir": 1.7
+          }
         }
       },
       {
@@ -8684,6 +11960,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 6,
+          "VG": 10,
+          "VE": 11,
+          "AG": 13,
+          "PE": 14,
+          "IT": 10,
+          "VO": 10,
+          "TC": 11,
+          "PM": 5,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Prudente",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.7,
+            "esperar": 3.3,
+            "perseguir": 2.3
+          }
         }
       },
       {
@@ -8765,6 +12067,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 7,
+          "VG": 13,
+          "VE": 10,
+          "AG": 12,
+          "PE": 10,
+          "IT": 7,
+          "VO": 12,
+          "TC": 5,
+          "PM": 8,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Oportunista",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 1.3,
+            "esquivar": 2.3,
+            "dialogar": 2.6,
+            "huir": 3.3,
+            "esperar": 1.6,
+            "perseguir": 4.4
+          }
         }
       },
       {
@@ -8845,6 +12173,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 7,
+          "VG": 11,
+          "VE": 10,
+          "AG": 12,
+          "PE": 10,
+          "IT": 9,
+          "VO": 11,
+          "TC": 12,
+          "PM": 5,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 2.6,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -8930,6 +12284,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 10,
+          "VE": 9,
+          "AG": 11,
+          "PE": 13,
+          "IT": 7,
+          "VO": 13,
+          "TC": 3,
+          "PM": 9,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.3,
+            "huir": 2.6,
+            "esperar": 4.4,
+            "perseguir": 1.7
+          }
         }
       },
       {
@@ -9015,6 +12395,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 11,
+          "VE": 10,
+          "AG": 12,
+          "PE": 15,
+          "IT": 10,
+          "VO": 14,
+          "TC": 4,
+          "PM": 14,
+          "RM": 13
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3,
+            "esperar": 4,
+            "perseguir": 3
+          }
         }
       },
       {
@@ -9094,6 +12500,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 8,
+          "VG": 11,
+          "VE": 10,
+          "AG": 12,
+          "PE": 12,
+          "IT": 10,
+          "VO": 11,
+          "TC": 8,
+          "PM": 5,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 4.7,
+            "esquivar": 3,
+            "dialogar": 3.7,
+            "huir": 2,
+            "esperar": 3.3,
+            "perseguir": 2.6
+          }
         }
       },
       {
@@ -9187,6 +12619,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 6,
+          "VG": 11,
+          "VE": 13,
+          "AG": 15,
+          "PE": 15,
+          "IT": 11,
+          "VO": 13,
+          "TC": 13,
+          "PM": 7,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 3.3,
+            "huir": 2.6,
+            "esperar": 3.7,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -9265,6 +12723,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 7,
+          "VG": 11,
+          "VE": 12,
+          "AG": 15,
+          "PE": 15,
+          "IT": 11,
+          "VO": 10,
+          "TC": 8,
+          "PM": 5,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -9344,6 +12828,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 12,
+          "VE": 10,
+          "AG": 12,
+          "PE": 12,
+          "IT": 10,
+          "VO": 10,
+          "TC": 9,
+          "PM": 5,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2.6,
+            "esperar": 3,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -9430,6 +12940,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 11,
+          "VE": 10,
+          "AG": 12,
+          "PE": 14,
+          "IT": 10,
+          "VO": 14,
+          "TC": 4,
+          "PM": 9,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 4.4,
+            "esquivar": 3,
+            "dialogar": 3.1,
+            "huir": 1.7,
+            "esperar": 2.7,
+            "perseguir": 2.6
+          }
         }
       },
       {
@@ -9514,6 +13050,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 10,
+          "VE": 9,
+          "AG": 11,
+          "PE": 10,
+          "IT": 7,
+          "VO": 10,
+          "TC": 3,
+          "PM": 6,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2,
+            "esperar": 3.6,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -9602,6 +13164,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 6,
+          "VG": 12,
+          "VE": 10,
+          "AG": 12,
+          "PE": 10,
+          "IT": 7,
+          "VO": 10,
+          "TC": 3,
+          "PM": 8,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2.6,
+            "esperar": 3,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -9690,6 +13278,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 6,
+          "VG": 13,
+          "VE": 9,
+          "AG": 11,
+          "PE": 10,
+          "IT": 7,
+          "VO": 12,
+          "TC": 5,
+          "PM": 8,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Oportunista",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 1.3,
+            "esquivar": 2.3,
+            "dialogar": 2.6,
+            "huir": 3.3,
+            "esperar": 1.6,
+            "perseguir": 4.4
+          }
         }
       },
       {
@@ -9777,6 +13391,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 5,
+          "VG": 10,
+          "VE": 10,
+          "AG": 12,
+          "PE": 14,
+          "IT": 10,
+          "VO": 10,
+          "TC": 11,
+          "PM": 5,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Prudente",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.7,
+            "esperar": 3.3,
+            "perseguir": 2.3
+          }
         }
       },
       {
@@ -9864,6 +13504,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 7,
+          "VG": 11,
+          "VE": 10,
+          "AG": 12,
+          "PE": 10,
+          "IT": 9,
+          "VO": 11,
+          "TC": 12,
+          "PM": 5,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3.3,
+            "esquivar": 3,
+            "dialogar": 2.3,
+            "huir": 1.3,
+            "esperar": 2.6,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -9949,6 +13615,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 11,
+          "VE": 9,
+          "AG": 11,
+          "PE": 11,
+          "IT": 9,
+          "VO": 11,
+          "TC": 6,
+          "PM": 5,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Prudente",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.3,
+            "esquivar": 3.7,
+            "dialogar": 4,
+            "huir": 3.4,
+            "esperar": 3,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -10020,7 +13712,7 @@
           "frontal": "1PaWImAuUD2rdGJSalRKJyf39cD8td4y8",
           "espalda": "1eDW69ynyIKz0Uq-Mcd3BBxfdQC4e0jzL"
         },
-        "rareza": "Raro",
+        "rareza": "Épico",
         "probabilidadPropuesta": {
           "interna": 0,
           "global": 0,
@@ -10033,6 +13725,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 12,
+          "VE": 10,
+          "AG": 12,
+          "PE": 12,
+          "IT": 10,
+          "VO": 12,
+          "TC": 4,
+          "PM": 13,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2.3,
+            "esperar": 3.3,
+            "perseguir": 2.3
+          }
         }
       },
       {
@@ -10113,7 +13831,7 @@
           "frontal": "1G420n8SNl6lE1JiEdCXBMOTUgaL9SWAF",
           "espalda": "1stNU6-T3f_9tX7-aYXrQ26XtMX1N_avv"
         },
-        "rareza": "Raro",
+        "rareza": "Épico",
         "probabilidadPropuesta": {
           "interna": 0,
           "global": 0,
@@ -10126,6 +13844,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 10,
+          "VE": 10,
+          "AG": 12,
+          "PE": 14,
+          "IT": 9,
+          "VO": 12,
+          "TC": 3,
+          "PM": 12,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Oportunista",
+          "predisposicion": {
+            "atacar": 4,
+            "defender": 2.7,
+            "esquivar": 3.7,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 3
+          }
         }
       },
       {
@@ -10219,6 +13963,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 11,
+          "VE": 9,
+          "AG": 11,
+          "PE": 15,
+          "IT": 10,
+          "VO": 14,
+          "TC": 4,
+          "PM": 14,
+          "RM": 13
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3,
+            "esperar": 4,
+            "perseguir": 3
+          }
         }
       },
       {
@@ -10303,6 +14073,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 8,
+          "VG": 11,
+          "VE": 8,
+          "AG": 10,
+          "PE": 12,
+          "IT": 9,
+          "VO": 11,
+          "TC": 5,
+          "PM": 10,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 3.3,
+            "huir": 2.6,
+            "esperar": 3.7,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -10389,6 +14185,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 8,
+          "VG": 11,
+          "VE": 9,
+          "AG": 11,
+          "PE": 14,
+          "IT": 10,
+          "VO": 10,
+          "TC": 11,
+          "PM": 6,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.3,
+            "esquivar": 3.3,
+            "dialogar": 2.6,
+            "huir": 1.9,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -10470,6 +14292,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 11,
+          "VE": 10,
+          "AG": 12,
+          "PE": 14,
+          "IT": 11,
+          "VO": 10,
+          "TC": 10,
+          "PM": 6,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.6,
+            "esquivar": 3.7,
+            "dialogar": 4,
+            "huir": 2.7,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -10551,6 +14399,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 11,
+          "VE": 9,
+          "AG": 10,
+          "PE": 12,
+          "IT": 9,
+          "VO": 10,
+          "TC": 10,
+          "PM": 6,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Agresivo",
+          "predisposicion": {
+            "atacar": 3.6,
+            "defender": 4.1,
+            "esquivar": 2.7,
+            "dialogar": 3.1,
+            "huir": 1.7,
+            "esperar": 2.4,
+            "perseguir": 2.9
+          }
         }
       },
       {
@@ -10630,6 +14504,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 10,
+          "VE": 8,
+          "AG": 10,
+          "PE": 11,
+          "IT": 7,
+          "VO": 10,
+          "TC": 4,
+          "PM": 7,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2.6,
+            "esperar": 3,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -10716,6 +14616,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 8,
+          "VG": 11,
+          "VE": 8,
+          "AG": 10,
+          "PE": 15,
+          "IT": 10,
+          "VO": 14,
+          "TC": 4,
+          "PM": 16,
+          "RM": 14
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.7,
+            "esperar": 4.3,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -10796,6 +14722,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 11,
+          "VE": 8,
+          "AG": 10,
+          "PE": 13,
+          "IT": 9,
+          "VO": 11,
+          "TC": 9,
+          "PM": 6,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 3.6,
+            "defender": 4.4,
+            "esquivar": 3,
+            "dialogar": 3.4,
+            "huir": 1.7,
+            "esperar": 2.7,
+            "perseguir": 2.6
+          }
         }
       },
       {
@@ -10877,6 +14829,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 11,
+          "VE": 9,
+          "AG": 12,
+          "PE": 14,
+          "IT": 11,
+          "VO": 10,
+          "TC": 10,
+          "PM": 6,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       },
       {
@@ -10954,6 +14932,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 3,
+          "RF": 4,
+          "VG": 10,
+          "VE": 9,
+          "AG": 12,
+          "PE": 11,
+          "IT": 7,
+          "VO": 10,
+          "TC": 3,
+          "PM": 6,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4.3,
+            "huir": 2.6,
+            "esperar": 3,
+            "perseguir": 1.7
+          }
         }
       },
       {
@@ -11036,6 +15040,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 3,
+          "RF": 4,
+          "VG": 11,
+          "VE": 9,
+          "AG": 12,
+          "PE": 13,
+          "IT": 7,
+          "VO": 11,
+          "TC": 3,
+          "PM": 10,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Compasivo",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 2.3,
+            "defender": 4.3,
+            "esquivar": 3,
+            "dialogar": 4.7,
+            "huir": 2.7,
+            "esperar": 3,
+            "perseguir": 1.3
+          }
         }
       },
       {
@@ -11114,6 +15144,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 3,
+          "RF": 5,
+          "VG": 10,
+          "VE": 9,
+          "AG": 12,
+          "PE": 12,
+          "IT": 9,
+          "VO": 11,
+          "TC": 5,
+          "PM": 10,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Agresivo",
+          "predisposicion": {
+            "atacar": 3.6,
+            "defender": 4.1,
+            "esquivar": 2.7,
+            "dialogar": 3.1,
+            "huir": 1.7,
+            "esperar": 2.4,
+            "perseguir": 2.9
+          }
         }
       },
       {
@@ -11193,6 +15249,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 6,
+          "VG": 11,
+          "VE": 8,
+          "AG": 10,
+          "PE": 12,
+          "IT": 7,
+          "VO": 10,
+          "TC": 3,
+          "PM": 6,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Compasivo",
+          "predisposicion": {
+            "atacar": 2.7,
+            "defender": 4.7,
+            "esquivar": 3,
+            "dialogar": 4.3,
+            "huir": 2.3,
+            "esperar": 3,
+            "perseguir": 1.7
+          }
         }
       },
       {
@@ -11269,6 +15351,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 11,
+          "VE": 9,
+          "AG": 10,
+          "PE": 12,
+          "IT": 9,
+          "VO": 11,
+          "TC": 6,
+          "PM": 6,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 3.6,
+            "defender": 4.4,
+            "esquivar": 3,
+            "dialogar": 3.4,
+            "huir": 1.7,
+            "esperar": 2.7,
+            "perseguir": 2.6
+          }
         }
       },
       {
@@ -11346,6 +15454,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 11,
+          "VE": 8,
+          "AG": 10,
+          "PE": 12,
+          "IT": 9,
+          "VO": 11,
+          "TC": 12,
+          "PM": 6,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 2.6,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -11425,6 +15559,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 3,
+          "RF": 5,
+          "VG": 10,
+          "VE": 8,
+          "AG": 10,
+          "PE": 15,
+          "IT": 10,
+          "VO": 13,
+          "TC": 3,
+          "PM": 9,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.3,
+            "esquivar": 3.7,
+            "dialogar": 4,
+            "huir": 2,
+            "esperar": 4.4,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -11513,6 +15673,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 11,
+          "VE": 11,
+          "AG": 13,
+          "PE": 16,
+          "IT": 13,
+          "VO": 14,
+          "TC": 14,
+          "PM": 10,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 3.3,
+            "huir": 2.6,
+            "esperar": 3.7,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -11592,6 +15778,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 12,
+          "VG": 13,
+          "VE": 9,
+          "AG": 10,
+          "PE": 13,
+          "IT": 11,
+          "VO": 13,
+          "TC": 12,
+          "PM": 11,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 3.6,
+            "defender": 4.4,
+            "esquivar": 3,
+            "dialogar": 3.4,
+            "huir": 1.7,
+            "esperar": 2.7,
+            "perseguir": 2.6
+          }
         }
       },
       {
@@ -11669,6 +15881,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 10,
+          "VE": 9,
+          "AG": 11,
+          "PE": 11,
+          "IT": 7,
+          "VO": 10,
+          "TC": 3,
+          "PM": 7,
+          "RM": 8
+        },
+        "temperamento": {
+          "principal": "Compasivo",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 2.3,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 4.7,
+            "huir": 2.7,
+            "esperar": 3.6,
+            "perseguir": 1.3
+          }
         }
       },
       {
@@ -11759,6 +15997,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 6,
+          "VG": 11,
+          "VE": 9,
+          "AG": 11,
+          "PE": 15,
+          "IT": 12,
+          "VO": 15,
+          "TC": 5,
+          "PM": 15,
+          "RM": 15
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Calculador",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.3,
+            "esperar": 4.7,
+            "perseguir": 2.3
+          }
         }
       },
       {
@@ -11850,6 +16114,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 13,
+          "VG": 13,
+          "VE": 6,
+          "AG": 8,
+          "PE": 12,
+          "IT": 10,
+          "VO": 14,
+          "TC": 5,
+          "PM": 12,
+          "RM": 13
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2,
+            "esperar": 3.6,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -11929,6 +16219,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 6,
+          "VG": 11,
+          "VE": 9,
+          "AG": 11,
+          "PE": 12,
+          "IT": 8,
+          "VO": 12,
+          "TC": 4,
+          "PM": 12,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2,
+            "esperar": 3.6,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -12009,6 +16325,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 3,
+          "RF": 4,
+          "VG": 10,
+          "VE": 13,
+          "AG": 15,
+          "PE": 12,
+          "IT": 10,
+          "VO": 11,
+          "TC": 3,
+          "PM": 10,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 2.6,
+            "esperar": 4.4,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -12094,6 +16436,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 6,
+          "VG": 12,
+          "VE": 9,
+          "AG": 11,
+          "PE": 14,
+          "IT": 10,
+          "VO": 14,
+          "TC": 4,
+          "PM": 12,
+          "RM": 13
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2,
+            "esperar": 3.6,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -12169,6 +16537,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 5,
+          "VG": 10,
+          "VE": 11,
+          "AG": 12,
+          "PE": 12,
+          "IT": 10,
+          "VO": 9,
+          "TC": 3,
+          "PM": 5,
+          "RM": 7
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2.6,
+            "esperar": 3,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -12248,6 +16642,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 9,
+          "VG": 11,
+          "VE": 9,
+          "AG": 11,
+          "PE": 14,
+          "IT": 9,
+          "VO": 12,
+          "TC": 4,
+          "PM": 11,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2.6,
+            "esperar": 3,
+            "perseguir": 2
+          }
         }
       },
       {
@@ -12335,6 +16755,32 @@
           "habitat": "original_preservado",
           "dano": "original_preservado",
           "descripcion": "original_preservado"
+        },
+        "estadisticasV23": {
+          "FF": 3,
+          "RF": 4,
+          "VG": 11,
+          "VE": 17,
+          "AG": 15,
+          "PE": 12,
+          "IT": 10,
+          "VO": 11,
+          "TC": 3,
+          "PM": 12,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 1.9,
+            "esquivar": 2.6,
+            "dialogar": 2.6,
+            "huir": 2.7,
+            "esperar": 2.2,
+            "perseguir": 4.1
+          }
         }
       },
       {
@@ -12418,7 +16864,33 @@
         "w": 0.5988023952095808,
         "t": "Épico",
         "reencarnacionInicial": true,
-        "key": "NIN-047"
+        "key": "NIN-047",
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 9,
+          "VG": 12,
+          "VE": 10,
+          "AG": 12,
+          "PE": 12,
+          "IT": 10,
+          "VO": 13,
+          "TC": 10,
+          "PM": 14,
+          "RM": 12
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 1.6,
+            "esquivar": 2.6,
+            "dialogar": 2.6,
+            "huir": 3,
+            "esperar": 1.9,
+            "perseguir": 4.4
+          }
+        }
       },
       {
         "id": "NIN-048",
@@ -12508,7 +16980,33 @@
         "w": 0.5988023952095808,
         "t": "Épico",
         "reencarnacionInicial": true,
-        "key": "NIN-048"
+        "key": "NIN-048",
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 8,
+          "VG": 11,
+          "VE": 10,
+          "AG": 12,
+          "PE": 13,
+          "IT": 11,
+          "VO": 14,
+          "TC": 6,
+          "PM": 14,
+          "RM": 14
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 4.4,
+            "esquivar": 3,
+            "dialogar": 3.1,
+            "huir": 1.7,
+            "esperar": 2.7,
+            "perseguir": 2.6
+          }
+        }
       },
       {
         "id": "NIN-049",
@@ -12593,7 +17091,33 @@
         "w": 0.5988023952095808,
         "t": "Épico",
         "reencarnacionInicial": true,
-        "key": "NIN-049"
+        "key": "NIN-049",
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 11,
+          "VG": 12,
+          "VE": 9,
+          "AG": 11,
+          "PE": 13,
+          "IT": 11,
+          "VO": 14,
+          "TC": 11,
+          "PM": 13,
+          "RM": 13
+        },
+        "temperamento": {
+          "principal": "Orgulloso",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 1.9,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
+        }
       },
       {
         "id": "NIN-050",
@@ -12678,7 +17202,33 @@
         "w": 0,
         "t": "Poco común",
         "reencarnacionInicial": false,
-        "key": "NIN-050"
+        "key": "NIN-050",
+        "estadisticasV23": {
+          "FF": 6,
+          "RF": 8,
+          "VG": 10,
+          "VE": 8,
+          "AG": 10,
+          "PE": 13,
+          "IT": 8,
+          "VO": 13,
+          "TC": 4,
+          "PM": 11,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 4,
+            "esquivar": 3.7,
+            "dialogar": 3.7,
+            "huir": 2,
+            "esperar": 4.7,
+            "perseguir": 2.6
+          }
+        }
       },
       {
         "id": "NIN-051",
@@ -12769,7 +17319,33 @@
         "w": 0,
         "t": "Poco común",
         "reencarnacionInicial": false,
-        "key": "NIN-051"
+        "key": "NIN-051",
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 10,
+          "VE": 9,
+          "AG": 11,
+          "PE": 13,
+          "IT": 8,
+          "VO": 13,
+          "TC": 3,
+          "PM": 11,
+          "RM": 12
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.3,
+            "huir": 2.6,
+            "esperar": 4.4,
+            "perseguir": 1.7
+          }
+        }
       },
       {
         "id": "NIN-052",
@@ -12867,7 +17443,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "NIN-052"
+        "key": "NIN-052",
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 9,
+          "VG": 12,
+          "VE": 12,
+          "AG": 13,
+          "PE": 12,
+          "IT": 10,
+          "VO": 12,
+          "TC": 10,
+          "PM": 12,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 2.3,
+            "esquivar": 2.6,
+            "dialogar": 1.9,
+            "huir": 1.6,
+            "esperar": 1.9,
+            "perseguir": 4.4
+          }
+        }
       },
       {
         "id": "NIN-053",
@@ -12948,7 +17550,33 @@
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
-        "key": "NIN-053"
+        "key": "NIN-053",
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 9,
+          "VG": 11,
+          "VE": 10,
+          "AG": 12,
+          "PE": 14,
+          "IT": 11,
+          "VO": 11,
+          "TC": 12,
+          "PM": 6,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 3.6,
+            "defender": 4.4,
+            "esquivar": 3,
+            "dialogar": 3.4,
+            "huir": 1.7,
+            "esperar": 2.7,
+            "perseguir": 2.6
+          }
+        }
       },
       {
         "id": "NIN-054",
@@ -13037,7 +17665,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "NIN-054"
+        "key": "NIN-054",
+        "estadisticasV23": {
+          "FF": 14,
+          "RF": 14,
+          "VG": 13,
+          "VE": 8,
+          "AG": 8,
+          "PE": 11,
+          "IT": 7,
+          "VO": 12,
+          "TC": 10,
+          "PM": 8,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 2.9,
+            "esquivar": 2.3,
+            "dialogar": 1.9,
+            "huir": 1.3,
+            "esperar": 1.6,
+            "perseguir": 4.1
+          }
+        }
       },
       {
         "id": "NIN-055",
@@ -13098,6 +17752,32 @@
           "interna": 2.245508982035928,
           "global": 0.3817365269461078,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 6,
+          "VG": 10,
+          "VE": 9,
+          "AG": 12,
+          "PE": 12,
+          "IT": 8,
+          "VO": 11,
+          "TC": 3,
+          "PM": 15,
+          "RM": 13
+        },
+        "temperamento": {
+          "principal": "Pacífico",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 1.6,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.7,
+            "huir": 3.4,
+            "esperar": 3.6,
+            "perseguir": 1.3
+          }
         }
       },
       {
@@ -13170,6 +17850,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 8,
+          "VG": 12,
+          "VE": 13,
+          "AG": 15,
+          "PE": 13,
+          "IT": 10,
+          "VO": 12,
+          "TC": 4,
+          "PM": 13,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Impulsivo",
+          "predisposicion": {
+            "atacar": 4.3,
+            "defender": 2.4,
+            "esquivar": 3.4,
+            "dialogar": 3.4,
+            "huir": 3,
+            "esperar": 3.1,
+            "perseguir": 3.6
+          }
         }
       },
       {
@@ -13235,6 +17941,32 @@
           "interna": 2.245508982035928,
           "global": 0.3817365269461078,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 4,
+          "RF": 6,
+          "VG": 12,
+          "VE": 11,
+          "AG": 13,
+          "PE": 12,
+          "IT": 9,
+          "VO": 12,
+          "TC": 3,
+          "PM": 14,
+          "RM": 12
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 2.2,
+            "esquivar": 2.3,
+            "dialogar": 2.6,
+            "huir": 2.7,
+            "esperar": 1.6,
+            "perseguir": 4.1
+          }
         }
       }
     ]
@@ -13320,7 +18052,33 @@
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
-        "key": "GIG-003"
+        "key": "GIG-003",
+        "estadisticasV23": {
+          "FF": 14,
+          "RF": 14,
+          "VG": 13,
+          "VE": 8,
+          "AG": 9,
+          "PE": 10,
+          "IT": 11,
+          "VO": 13,
+          "TC": 14,
+          "PM": 0,
+          "RM": 6
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 2.6,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
+        }
       },
       {
         "id": "GIG-004",
@@ -13379,6 +18137,32 @@
           "interna": 50,
           "global": 1,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 17,
+          "RF": 15,
+          "VG": 12,
+          "VE": 5,
+          "AG": 5,
+          "PE": 7,
+          "IT": 5,
+          "VO": 9,
+          "TC": 7,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Impulsivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.7,
+            "esquivar": 2,
+            "dialogar": 1.3,
+            "huir": 1.6,
+            "esperar": 1,
+            "perseguir": 5
+          }
         }
       },
       {
@@ -13438,6 +18222,32 @@
           "interna": 50,
           "global": 1,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 16,
+          "RF": 14,
+          "VG": 12,
+          "VE": 6,
+          "AG": 7,
+          "PE": 7,
+          "IT": 5,
+          "VO": 9,
+          "TC": 6,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Impulsivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.7,
+            "esquivar": 2,
+            "dialogar": 1.3,
+            "huir": 1.6,
+            "esperar": 1,
+            "perseguir": 5
+          }
         }
       },
       {
@@ -13500,6 +18310,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 15,
+          "RF": 12,
+          "VG": 10,
+          "VE": 7,
+          "AG": 9,
+          "PE": 10,
+          "IT": 9,
+          "VO": 8,
+          "TC": 9,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Oportunista",
+          "predisposicion": {
+            "atacar": 4,
+            "defender": 2.7,
+            "esquivar": 3.7,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 3
+          }
         }
       }
     ]
@@ -13567,6 +18403,32 @@
           "interna": 100,
           "global": 0.5,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 14,
+          "RF": 10,
+          "VG": 11,
+          "VE": 10,
+          "AG": 10,
+          "PE": 10,
+          "IT": 8,
+          "VO": 12,
+          "TC": 8,
+          "PM": 13,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Orgulloso",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 2.3,
+            "esquivar": 2.3,
+            "dialogar": 1,
+            "huir": 1,
+            "esperar": 1.3,
+            "perseguir": 4.7
+          }
         }
       }
     ]
@@ -13635,6 +18497,32 @@
           "interna": 100,
           "global": 1.5,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 8,
+          "VG": 11,
+          "VE": 11,
+          "AG": 11,
+          "PE": 13,
+          "IT": 9,
+          "VO": 9,
+          "TC": 11,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       }
     ]
@@ -13703,6 +18591,32 @@
           "interna": 100,
           "global": 1,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 7,
+          "VG": 10,
+          "VE": 10,
+          "AG": 12,
+          "PE": 12,
+          "IT": 11,
+          "VO": 9,
+          "TC": 12,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Astuto",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 3.3,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3.3,
+            "esperar": 3.7,
+            "perseguir": 2.7
+          }
         }
       }
     ]
@@ -13771,6 +18685,32 @@
           "interna": 100,
           "global": 1,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 11,
+          "VG": 11,
+          "VE": 7,
+          "AG": 7,
+          "PE": 10,
+          "IT": 8,
+          "VO": 10,
+          "TC": 10,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.3,
+            "esquivar": 3.3,
+            "dialogar": 2.6,
+            "huir": 1.9,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
         }
       }
     ]
@@ -13840,6 +18780,32 @@
           "interna": 100,
           "global": 2,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 6,
+          "VG": 11,
+          "VE": 15,
+          "AG": 14,
+          "PE": 12,
+          "IT": 6,
+          "VO": 9,
+          "TC": 8,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 1.6,
+            "esquivar": 2.6,
+            "dialogar": 2.6,
+            "huir": 3,
+            "esperar": 1.9,
+            "perseguir": 4.4
+          }
         }
       }
     ]
@@ -13905,6 +18871,32 @@
           "interna": 100,
           "global": 1,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 11,
+          "RF": 13,
+          "VG": 12,
+          "VE": 9,
+          "AG": 8,
+          "PE": 8,
+          "IT": 5,
+          "VO": 9,
+          "TC": 7,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Impulsivo",
+          "secundario": "Agresivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.3,
+            "esquivar": 2,
+            "dialogar": 1.7,
+            "huir": 2.4,
+            "esperar": 1,
+            "perseguir": 5
+          }
         }
       }
     ]
@@ -13971,6 +18963,32 @@
           "interna": 100,
           "global": 1,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 15,
+          "RF": 13,
+          "VG": 12,
+          "VE": 7,
+          "AG": 6,
+          "PE": 8,
+          "IT": 5,
+          "VO": 10,
+          "TC": 7,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Agresivo",
+          "secundario": "Impulsivo",
+          "predisposicion": {
+            "atacar": 5,
+            "defender": 1.7,
+            "esquivar": 2,
+            "dialogar": 1.3,
+            "huir": 1.6,
+            "esperar": 1,
+            "perseguir": 5
+          }
         }
       }
     ]
@@ -14039,6 +19057,32 @@
           "interna": 23.25581395348837,
           "global": 0.9302325581395349,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 14,
+          "RF": 14,
+          "VG": 12,
+          "VE": 7,
+          "AG": 6,
+          "PE": 9,
+          "IT": 8,
+          "VO": 10,
+          "TC": 10,
+          "PM": 0,
+          "RM": 4
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 3.6,
+            "defender": 4.4,
+            "esquivar": 3,
+            "dialogar": 3.4,
+            "huir": 1.7,
+            "esperar": 2.7,
+            "perseguir": 2.6
+          }
         }
       },
       {
@@ -14106,6 +19150,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 9,
+          "VG": 11,
+          "VE": 10,
+          "AG": 11,
+          "PE": 12,
+          "IT": 10,
+          "VO": 12,
+          "TC": 9,
+          "PM": 10,
+          "RM": 10
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 4.4,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2.3,
+            "esperar": 3.3,
+            "perseguir": 2.3
+          }
         }
       },
       {
@@ -14174,6 +19244,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 5,
+          "RF": 7,
+          "VG": 10,
+          "VE": 9,
+          "AG": 10,
+          "PE": 13,
+          "IT": 9,
+          "VO": 15,
+          "TC": 5,
+          "PM": 15,
+          "RM": 14
+        },
+        "temperamento": {
+          "principal": "Sereno",
+          "secundario": "Pacífico",
+          "predisposicion": {
+            "atacar": 2.4,
+            "defender": 4,
+            "esquivar": 4,
+            "dialogar": 4.3,
+            "huir": 2.6,
+            "esperar": 4.4,
+            "perseguir": 1.7
+          }
         }
       },
       {
@@ -14241,6 +19337,32 @@
           "interna": 0,
           "global": 0,
           "inicial": false
+        },
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 9,
+          "VG": 12,
+          "VE": 12,
+          "AG": 10,
+          "PE": 11,
+          "IT": 10,
+          "VO": 12,
+          "TC": 11,
+          "PM": 9,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Disciplinado",
+          "secundario": "Prudente",
+          "predisposicion": {
+            "atacar": 3.7,
+            "defender": 4,
+            "esquivar": 3.3,
+            "dialogar": 3.3,
+            "huir": 2.6,
+            "esperar": 3.7,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -14310,6 +19432,32 @@
           "interna": 2.3255813953488373,
           "global": 0.09302325581395349,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 14,
+          "RF": 13,
+          "VG": 14,
+          "VE": 12,
+          "AG": 11,
+          "PE": 12,
+          "IT": 13,
+          "VO": 14,
+          "TC": 15,
+          "PM": 12,
+          "RM": 11
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Protector",
+          "predisposicion": {
+            "atacar": 4.4,
+            "defender": 3.6,
+            "esquivar": 3,
+            "dialogar": 2.6,
+            "huir": 1.3,
+            "esperar": 2.3,
+            "perseguir": 3.4
+          }
         }
       },
       {
@@ -14379,6 +19527,32 @@
           "interna": 2.3255813953488373,
           "global": 0.09302325581395349,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 7,
+          "RF": 9,
+          "VG": 11,
+          "VE": 9,
+          "AG": 13,
+          "PE": 14,
+          "IT": 13,
+          "VO": 15,
+          "TC": 8,
+          "PM": 17,
+          "RM": 15
+        },
+        "temperamento": {
+          "principal": "Calculador",
+          "secundario": "Astuto",
+          "predisposicion": {
+            "atacar": 3.3,
+            "defender": 3.7,
+            "esquivar": 4,
+            "dialogar": 4,
+            "huir": 3,
+            "esperar": 4,
+            "perseguir": 3
+          }
         }
       },
       {
@@ -14443,6 +19617,32 @@
           "interna": 23.25581395348837,
           "global": 0.9302325581395349,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 12,
+          "RF": 10,
+          "VG": 12,
+          "VE": 8,
+          "AG": 11,
+          "PE": 10,
+          "IT": 9,
+          "VO": 10,
+          "TC": 12,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3.3,
+            "esquivar": 3,
+            "dialogar": 2.3,
+            "huir": 1.3,
+            "esperar": 2.6,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -14508,6 +19708,32 @@
           "interna": 2.3255813953488373,
           "global": 0.09302325581395349,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 16,
+          "RF": 14,
+          "VG": 14,
+          "VE": 13,
+          "AG": 10,
+          "PE": 12,
+          "IT": 11,
+          "VO": 13,
+          "TC": 14,
+          "PM": 10,
+          "RM": 9
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Valiente",
+          "predisposicion": {
+            "atacar": 3.6,
+            "defender": 4.4,
+            "esquivar": 3,
+            "dialogar": 3.4,
+            "huir": 1.7,
+            "esperar": 2.7,
+            "perseguir": 2.6
+          }
         }
       },
       {
@@ -14570,6 +19796,32 @@
           "interna": 23.25581395348837,
           "global": 0.9302325581395349,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 9,
+          "RF": 9,
+          "VG": 11,
+          "VE": 10,
+          "AG": 9,
+          "PE": 10,
+          "IT": 9,
+          "VO": 10,
+          "TC": 12,
+          "PM": 0,
+          "RM": 5
+        },
+        "temperamento": {
+          "principal": "Valiente",
+          "secundario": "Disciplinado",
+          "predisposicion": {
+            "atacar": 4.7,
+            "defender": 3.3,
+            "esquivar": 3,
+            "dialogar": 2.3,
+            "huir": 1.3,
+            "esperar": 2.6,
+            "perseguir": 4
+          }
         }
       },
       {
@@ -14632,6 +19884,32 @@
           "interna": 23.25581395348837,
           "global": 0.9302325581395349,
           "inicial": true
+        },
+        "estadisticasV23": {
+          "FF": 8,
+          "RF": 8,
+          "VG": 10,
+          "VE": 11,
+          "AG": 12,
+          "PE": 10,
+          "IT": 7,
+          "VO": 9,
+          "TC": 8,
+          "PM": 5,
+          "RM": 6
+        },
+        "temperamento": {
+          "principal": "Protector",
+          "secundario": "Sereno",
+          "predisposicion": {
+            "atacar": 3,
+            "defender": 4.7,
+            "esquivar": 3.3,
+            "dialogar": 4,
+            "huir": 2,
+            "esperar": 3.6,
+            "perseguir": 2
+          }
         }
       }
     ]
