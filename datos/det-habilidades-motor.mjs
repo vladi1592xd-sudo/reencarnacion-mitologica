@@ -59,7 +59,7 @@ export function resolverProteccionFluvial({poseeHabilidad,contexto,tipo,impacto,
 export function prepararControlAcuatico({habilidad,contexto,energia,objetivoCompatible,probabilidad,efecto}) {
   if(!['Corriente atrapante','Oleaje marino'].includes(habilidad)||objetivoCompatible!==true)return null;
   if(contexto?.fuente!==(habilidad==='Corriente atrapante'?'Rio':'Mar')||contexto.alcanzable!==true||contexto.barrera!==false||contexto.compatible!==true)return null;
-  if(!Number.isFinite(probabilidad)||probabilidad<0||probabilidad>100||!['inmovilizacion','derribo'].includes(efecto))return null;
+  if(!Number.isFinite(probabilidad)||probabilidad<0||probabilidad>100||!['inmovilizacion','derribo','agilidad-2','agilidad-1','precision-10','precision-5'].includes(efecto))return null;
   const reserva=accionEnergia(energia,'consumir',2);
   return reserva?{reserva,probabilidad,efecto,danio:0}:null;
 }
@@ -150,4 +150,18 @@ export function ejecutarEconomiaDET(estado,solicitud,catalogo){
  if(!receta)return null;
  const resultado=transformarDET(estado,receta);
  return resultado?{...resultado,registro:[...estado.registro,clave]}:null;
+}
+
+export function ejecutarAcuaticaDET(s,rng){
+ if(s?.habilitada!==true||s.objetivoCompatible!==true||typeof rng!=='function')return null;
+ const p=parametrosAcuaticos(s.habilidad,s.rival);
+ if(!p||p.probabilidad===0)return null;
+ if(s.habilidad==='Torrente fluvial'){
+  if(!rioAccesible(s.contexto)||s.cooldown!==0||typeof s.impacto!=='boolean')return null;
+  const danio=torrenteDano(s.danoMagicoBase),reserva=accionEnergia(s.energia,'consumir',3);
+  if(danio===null||!reserva)return null;
+  return {reserva,danio:s.impacto?danio:0,cooldown:2,efecto:s.impacto&&rng()*100<p.probabilidad?'derribo':null};
+ }
+ const plan=prepararControlAcuatico({...s,...p});
+ return plan?{reserva:plan.reserva,danio:0,efecto:rng()*100<plan.probabilidad?plan.efecto:null}:null;
 }
