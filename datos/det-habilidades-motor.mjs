@@ -138,3 +138,16 @@ export function pescaDET(estado,solicitud,catalogo){
  if(!pez||pez.aprobado!==true||!Array.isArray(pez.habitats)||!pez.habitats.includes(solicitud.habitat)||!Array.isArray(pez.herramientas)||!pez.herramientas.includes(solicitud.herramienta))return null;
  return producirDET(estado,{...solicitud,recursoValidado:true});
 }
+
+const proveedoresEconomicosDET={Despensa:'HUM-067',Taberna:'HUM-068',Comercio:'HUM-065'};
+export function ejecutarEconomiaDET(estado,solicitud,catalogo){
+ if(!estado||!Array.isArray(estado.registro)||!Array.isArray(catalogo)||solicitud?.vivo!==true||solicitud.enEquipo!==true||solicitud.entreEncuentros!==true||solicitud.habilitada!==true)return null;
+ const {habilidad,personaje,operacion,transaccion,partida}=solicitud;
+ if(!Object.hasOwn(proveedoresEconomicosDET,habilidad)||proveedoresEconomicosDET[habilidad]!==personaje||![operacion,transaccion,partida].every(x=>typeof x==='string'&&x.length))return null;
+ const clave=JSON.stringify([partida,transaccion,personaje,habilidad]);
+ if(estado.registro.includes(clave))return estado;
+ const receta=catalogo.find(x=>x.id===operacion&&x.habilidad===habilidad&&x.aprobada===true);
+ if(!receta)return null;
+ const resultado=transformarDET(estado,receta);
+ return resultado?{...resultado,registro:[...estado.registro,clave]}:null;
+}
