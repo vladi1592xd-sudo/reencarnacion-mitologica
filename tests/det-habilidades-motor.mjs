@@ -99,3 +99,15 @@ assert.equal(ejecutarEconomiaDET(cosechado,{...economiaFixture,entreEncuentros:f
 assert.equal(ejecutarEconomiaDET(cosechado,economiaFixture,[{...despensaFixture,aprobada:false}]),null);
 assert.equal(ejecutarEconomiaDET(inventario,economiaFixture,[despensaFixture]),null);
 console.log('6 assertions economia passed');
+
+import {ejecutarAcuaticaDET} from '../datos/det-habilidades-motor.mjs';
+const acuFixture={habilitada:true,objetivoCompatible:true,habilidad:'Corriente atrapante',rival:'Acuático',contexto:rio,energia:energiaDET(10,5)};
+assert.deepEqual(ejecutarAcuaticaDET(acuFixture,()=>0),{reserva:{max:20,actual:3},danio:0,efecto:'agilidad-2'});
+assert.equal(ejecutarAcuaticaDET(acuFixture,()=>.99).efecto,null);
+assert.equal(ejecutarAcuaticaDET({...acuFixture,rival:'Volador en vuelo'},()=>{throw Error('RNG incompatible')}),null);
+assert.equal(ejecutarAcuaticaDET({...acuFixture,energia:energiaDET(10,1)},()=>{throw Error('RNG sin energía')}),null);
+const torrFixture={...acuFixture,habilidad:'Torrente fluvial',rival:'Terrestre',cooldown:0,impacto:true,danoMagicoBase:5};
+assert.deepEqual(ejecutarAcuaticaDET(torrFixture,()=>0),{reserva:{max:20,actual:2},danio:7,cooldown:2,efecto:'derribo'});
+assert.equal(ejecutarAcuaticaDET({...torrFixture,impacto:false},()=>{throw Error('RNG sin impacto')}).danio,0);
+assert.equal(ejecutarAcuaticaDET({...torrFixture,cooldown:1},()=>{throw Error('RNG cooldown')}),null);
+console.log('7 assertions ejecución acuática passed');
