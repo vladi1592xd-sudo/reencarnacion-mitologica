@@ -1,0 +1,46 @@
+{
+  "estado": "Reglas de diseño aprobadas; ejecución web pendiente",
+  "fuentes": [
+    "Seduccion_aprobada.csv",
+    "Acuaticas_aprobadas.csv",
+    "Reglas_territoriales_aprobadas.csv"
+  ],
+  "reglasCSV": {
+    "seduccion": [
+      "0,SED-01,Aprobada,Activación inicial automática rival masculino elegible",
+      "1,SED-02,Aprobada,40 + 5 por diferencia de Voluntad",
+      "2,SED-03,Aprobada,Límites 5 a 85 por ciento",
+      "3,SED-04,Aprobada,\"Evaluar temperamentos -10,0,+10 antes de asignar\"",
+      "4,SED-05,Aprobada,Coste cero",
+      "5,SED-06,Aprobada,Una evaluación inicial sin reactivación por sustitución",
+      "6,SED-07,Aprobada,Impedir una acción propia rival",
+      "7,SED-08,Aprobada,Interrumpir al ejecutar ataque válido",
+      "8,SED-09,Aprobada,Separar reclutamiento; probabilidades pendientes",
+      "9,SED-10,Aprobada,No acumular con Canto hipnótico; no RNG incompatibles"
+    ],
+    "acuaticas": [
+      "0,ACU-01,Aprobada,Protección fluvial coste 0 y una evaluación por impacto compatible",
+      "1,ACU-02,Aprobada,Mantener electricidad pendiente",
+      "2,ACU-03,Aprobada,Corriente y Oleaje coste 2 sin daño",
+      "3,ACU-04,Aprobada,Inmovilización bloquea desplazamiento; derribo impide una acción propia",
+      "4,ACU-05,Aprobada,Inmunidad a nueva inmovilización durante siguiente acción propia posterior al efecto",
+      "5,ACU-06,Aprobada,\"Torrente coste 3, potencia histórica 150%, reutilización dos turnos propios completos posteriores\"",
+      "6,ACU-07,Aprobada,Derribo Torrente una acción propia; evaluar tras impacto válido",
+      "7,ACU-08,Aprobada,No ajustar probabilidades históricas hasta aprobar resistencia específica",
+      "8,ACU-09,Aprobada,No consumir Vigor ni RNG por incompatibilidad previa; fallo de acción válida consume coste",
+      "9,ACU-10,Aprobada,No acumular ni renovar el mismo control; resolver prioridad entre controles antes de implementar"
+    ],
+    "territorio": [
+      "0,TER-01,\"Separar territorio, fuente, accesibilidad y posición\",Aprobada por usuario V1.08.21",
+      "1,TER-02,\"Río accesible: corriente presente, alcanzable, sin barrera y compatible\",Aprobada por usuario V1.08.21",
+      "2,TER-03,\"Lluvia, agua en inventario y lago no equivalen a río\",Aprobada por usuario V1.08.21",
+      "3,TER-04,Protección fluvial conserva requisito histórico y 20% compatible,Aprobada por usuario V1.08.21",
+      "4,TER-05,\"Corriente, Oleaje y Torrente requieren fuente compatible; excepciones mágicas pendientes\",Aprobada por usuario V1.08.21",
+      "5,TER-06,Posición del rival independiente del territorio,Aprobada por usuario V1.08.21",
+      "6,TER-07,Animales acuáticos requieren hábitat compatible; transición sin muerte automática,Aprobada por usuario V1.08.21",
+      "7,TER-08,\"Llamados, pesca y ceremonias validan requisitos específicos\",Aprobada por usuario V1.08.21",
+      "8,TER-09,No consumir Vigor ni RNG si condición ambiental falla,Aprobada por usuario V1.08.21",
+      "9,TER-10,Persistir contexto ambiental; no inferir fuentes por territorio,Aprobada por usuario V1.08.21"
+    ]
+  }
+}
