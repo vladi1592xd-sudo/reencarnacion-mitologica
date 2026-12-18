@@ -73,3 +73,26 @@ export function finalizarInmovilizacion(estado) {
 export function completarAccionPosterior(estado) {
   return estado?.inmunidad&&!estado.activa?{activa:false,inmunidad:false}:estado;
 }
+
+export const matrizAcuatica=Object.freeze({
+ 'Terrestre': [35,'inmovilizacion',40,'derribo',60],
+ 'Acuático': [10,'agilidad-2',30,'precision-10',20],
+ 'Anfibio': [20,'agilidad-1',25,'precision-5',35],
+ 'Volador en tierra': [25,'inmovilizacion',30,'derribo',50],
+ 'Volador en vuelo': [0,null,0,null,0]
+});
+export function parametrosAcuaticos(habilidad,rival){
+ const fila=matrizAcuatica[rival];if(!Array.isArray(fila))return null;
+ if(habilidad==='Corriente atrapante')return {probabilidad:fila[0],efecto:fila[1]};
+ if(habilidad==='Oleaje marino')return {probabilidad:fila[2],efecto:fila[3]};
+ if(habilidad==='Torrente fluvial')return {probabilidad:fila[4],efecto:'derribo'};
+ return null;
+}
+export function aplicarDerribo(estado){return estado?.acciones>0?estado:{acciones:1}}
+export function consumirDerribo(estado){return estado?.acciones>0?{estado:{acciones:0},bloqueada:true}:{estado,bloqueada:false}}
+export function cooldownTorrente(restante,evento){
+ if(!Number.isInteger(restante)||restante<0||restante>2)return null;
+ if(evento==='lanzamiento')return restante===0?2:null;
+ if(evento==='turnoPropioPosteriorCompleto')return Math.max(0,restante-1);
+ return restante;
+}
