@@ -13686,6 +13686,29 @@
             "esperar": 2.6,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "fuente": "Repertorio_13.csv",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Protección fluvial",
+              "habilitada": false
+            },
+            {
+              "nombre": "Táctica de combate",
+              "habilitada": false
+            },
+            {
+              "nombre": "Guardia amazónica",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -14074,6 +14097,33 @@
             "esperar": 3.7,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "fuente": "Repertorio_13.csv",
+          "ataqueBase": "Azote de agua",
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Canto hipnótico",
+              "habilitada": false
+            },
+            {
+              "nombre": "Corriente atrapante",
+              "habilitada": false
+            },
+            {
+              "nombre": "Protección fluvial",
+              "habilitada": false
+            },
+            {
+              "nombre": "Canto Tormenta",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -14193,6 +14243,29 @@
             "esperar": 4,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "fuente": "Repertorio_13.csv",
+          "ataqueBase": "Azote de agua",
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Torrente misterioso",
+              "habilitada": false
+            },
+            {
+              "nombre": "Torrente fluvial",
+              "habilitada": false
+            },
+            {
+              "nombre": "Hechizo de Maldición",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -17210,6 +17283,29 @@
             "esperar": 2.7,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "fuente": "Repertorio_13.csv",
+          "ataqueBase": "Ataque",
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Llamado del héroe",
+              "habilitada": false
+            },
+            {
+              "nombre": "Venganza del Potamoi",
+              "habilitada": false
+            },
+            {
+              "nombre": "Llamado de Hermandad",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -17549,6 +17645,25 @@
             "esperar": 4.4,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "fuente": "Repertorio_13.csv",
+          "ataqueBase": "Ataque",
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Recolección ceremonial",
+              "habilitada": false
+            },
+            {
+              "nombre": "Consagración de las aguas",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -17673,6 +17788,29 @@
             "esperar": 1.9,
             "perseguir": 4.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "fuente": "Repertorio_13.csv",
+          "ataqueBase": null,
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Canto hipnótico",
+              "habilitada": false
+            },
+            {
+              "nombre": "Protección fluvial",
+              "habilitada": false
+            },
+            {
+              "nombre": "Azote de las aguas",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -18080,6 +18218,29 @@
             "esperar": 3.1,
             "perseguir": 3.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
+          "fuente": "Repertorio_13.csv",
+          "ataqueBase": "Desgarro",
+          "habilidades": [
+            {
+              "nombre": "Seducción",
+              "habilitada": false
+            },
+            {
+              "nombre": "Canto hipnótico",
+              "habilitada": false
+            },
+            {
+              "nombre": "Evasión aérea",
+              "habilitada": false
+            },
+            {
+              "nombre": "Canto Tormenta",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
