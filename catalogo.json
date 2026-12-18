@@ -9495,12 +9495,12 @@
           }
         },
         "habilidadesDET": {
-          "estado": "Diseño recuperado; ejecución pendiente",
+          "estado": "Piloto funcional web; repertorio incompleto",
           "ataqueBase": null,
           "habilidades": [
             {
               "nombre": "Recolección",
-              "habilitada": false,
+              "habilitada": true,
               "categoria": "Producción",
               "condicion": "Una vez por fase compatible",
               "efecto": "Una unidad de recurso vegetal",
@@ -9525,7 +9525,8 @@
                 "aprobacion": "LEEME V1.04.10; núcleo histórico aprobado, parámetros pendientes",
                 "resultado": "Recurso vegetal",
                 "estado": "Efecto documentado; revisión pendiente"
-              }
+              },
+              "estado": "Piloto web; distribución uniforme provisional"
             }
           ]
         }
