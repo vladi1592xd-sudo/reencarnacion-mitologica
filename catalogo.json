@@ -409,6 +409,21 @@
             "esperar": 3,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Tesoro",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -608,6 +623,21 @@
             "esperar": 2.6,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Espadazo",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -701,6 +731,21 @@
             "esperar": 3.4,
             "perseguir": 3.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Lanzamiento",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -796,6 +841,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Flechazo",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -887,6 +947,21 @@
             "esperar": 3,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Negociación",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -978,6 +1053,21 @@
             "esperar": 3.6,
             "perseguir": 1.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Melodía inspiradora",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -1070,6 +1160,21 @@
             "esperar": 4.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Forja",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -1162,6 +1267,21 @@
             "esperar": 2,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Llave de combate",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -1256,6 +1376,21 @@
             "esperar": 3.7,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Hurto",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -1348,6 +1483,21 @@
             "esperar": 3.4,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Preparación física",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -1442,6 +1592,21 @@
             "esperar": 2.4,
             "perseguir": 3.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Saqueo",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -1533,6 +1698,21 @@
             "esperar": 4.4,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Ceremonia",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -1627,6 +1807,21 @@
             "esperar": 3.4,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Formación defensiva",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -1721,6 +1916,21 @@
             "esperar": 1.7,
             "perseguir": 4.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Tridentazo",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -1813,6 +2023,21 @@
             "esperar": 2.6,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Carga ecuestre",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -1904,6 +2129,21 @@
             "esperar": 3.6,
             "perseguir": 1.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Tratamiento",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -1999,6 +2239,21 @@
             "esperar": 4,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Daga envenenada",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -2095,6 +2350,21 @@
             "esperar": 4.7,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Sueño profético",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -2188,6 +2458,21 @@
             "esperar": 1.7,
             "perseguir": 4.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Arremetida",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -2288,6 +2573,21 @@
             "esperar": 2,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Fortaleza heráclida",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -2383,6 +2683,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Hazaña heroica",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -2495,6 +2810,21 @@
             "esperar": 1.7,
             "perseguir": 4.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Viento del norte",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -2588,6 +2918,21 @@
             "esperar": 2.6,
             "perseguir": 3.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Influencia",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -2684,6 +3029,21 @@
             "esperar": 4,
             "perseguir": 3.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Instrucción militar",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -2780,6 +3140,21 @@
             "esperar": 4,
             "perseguir": 3.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Estrategia militar",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -2873,6 +3248,21 @@
             "esperar": 4.4,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Consejo real",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -2966,6 +3356,21 @@
             "esperar": 3.6,
             "perseguir": 1.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Canto heroico",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -3067,6 +3472,21 @@
             "esperar": 4.4,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Presagio divino",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -3163,6 +3583,21 @@
             "esperar": 1.3,
             "perseguir": 4.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Hachazo",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -3257,6 +3692,21 @@
             "esperar": 1,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Furia bestial",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -3359,6 +3809,21 @@
             "esperar": 3.6,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Fuerza de la tierra",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -3455,6 +3920,21 @@
             "esperar": 3.4,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Disciplina mirmidona",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -3551,6 +4031,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Cazador de centauros",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -3647,6 +4142,21 @@
             "esperar": 2.6,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Gloria mortal",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -3754,6 +4264,21 @@
             "esperar": 2.9,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Corriente fluvial",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -3857,6 +4382,21 @@
             "esperar": 1.7,
             "perseguir": 4.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Fervor dionisíaco",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -3962,6 +4502,21 @@
             "esperar": 1.9,
             "perseguir": 4.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Misterios de Dioniso",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -4064,6 +4619,21 @@
             "esperar": 3.3,
             "perseguir": 1.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Melodía divina",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -4176,6 +4746,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Aliento glacial",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -4281,6 +4866,21 @@
             "esperar": 3.4,
             "perseguir": 3.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Maldición real",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -4382,6 +4982,21 @@
             "esperar": 1,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Frenesí dionisíaco",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -4483,6 +5098,21 @@
             "esperar": 1,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Embestida felina",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -4588,6 +5218,21 @@
             "esperar": 1.3,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Instinto salvaje",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -4693,6 +5338,21 @@
             "esperar": 4,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Hechicería tesálica",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -4778,6 +5438,21 @@
             "esperar": 1.7,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Devoración",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -4863,6 +5538,21 @@
             "esperar": 1,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Cornada",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -4951,6 +5641,21 @@
             "esperar": 1.3,
             "perseguir": 4.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Golpe devastador",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5039,6 +5744,21 @@
             "esperar": 3.7,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Bastión de bronce",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5124,6 +5844,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Retirada veloz",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5209,6 +5944,21 @@
             "esperar": 4.7,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Domesticación",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5294,6 +6044,21 @@
             "esperar": 4.4,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Misterios de Eleusis",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5379,6 +6144,21 @@
             "esperar": 4.7,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Hospitalidad sagrada",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5464,6 +6244,21 @@
             "esperar": 4.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Antorcha sagrada",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5551,6 +6346,21 @@
             "esperar": 4.7,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Encrucijada de Hécate",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5638,6 +6448,21 @@
             "esperar": 4,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Consulta a los muertos",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5725,6 +6550,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Encantamiento",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5812,6 +6652,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Guardián fiel",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5899,6 +6754,21 @@
             "esperar": 4.7,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Danza ritual",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -5987,6 +6857,21 @@
             "esperar": 2,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Defensa real",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -6173,6 +7058,21 @@
             "esperar": 4.7,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Revelación",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -6456,6 +7356,21 @@
             "esperar": 3.6,
             "perseguir": 1.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Consagración",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -6541,6 +7456,21 @@
             "esperar": 3.7,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Relaciones sociales",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -6626,6 +7556,21 @@
             "esperar": 3.3,
             "perseguir": 1.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Danza",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -6714,6 +7659,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Cacería especializada",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -6799,6 +7759,21 @@
             "esperar": 3.6,
             "perseguir": 1.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Preparación medicinal",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -6884,6 +7859,21 @@
             "esperar": 4.7,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Tejido",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -7068,6 +8058,21 @@
             "esperar": 2.6,
             "perseguir": 3.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Patronazgo",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -7153,6 +8158,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Alianza real",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -7241,6 +8261,21 @@
             "esperar": 2.6,
             "perseguir": 3.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Rapidez divina",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -7326,6 +8361,21 @@
             "esperar": 2,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Contraataque veloz",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -7411,6 +8461,21 @@
             "esperar": 4,
             "perseguir": 3.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Mensaje divino",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -7499,6 +8564,21 @@
             "esperar": 2,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Embestida marina",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -7587,6 +8667,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Dominio del tridente",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -7676,6 +8771,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Telaraña",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -7763,6 +8873,21 @@
             "esperar": 4.4,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Loto del olvido",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -7852,6 +8977,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Guardián de la encrucijada",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -7941,6 +9081,21 @@
             "esperar": 4.3,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Ritual de Hécate",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -8028,6 +9183,21 @@
             "esperar": 2.6,
             "perseguir": 3.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Encanto divino",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -8116,6 +9286,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Cacería extraordinaria",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -8204,6 +9389,21 @@
             "esperar": 2.6,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Réplica heroica",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -8289,6 +9489,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Herencia divina",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -8381,6 +9596,21 @@
             "esperar": 2.6,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Carga poseidónida",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -8473,6 +9703,21 @@
             "esperar": 3.4,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Consagración marina",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -8567,6 +9812,21 @@
             "esperar": 4,
             "perseguir": 3.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Ruptura sobrenatural",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -8660,6 +9920,21 @@
             "esperar": 4,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Alquimia arcana",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -8760,6 +10035,21 @@
             "esperar": 2.6,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Guardia amazónica",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -8857,6 +10147,21 @@
             "esperar": 3.3,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Disparo preciso",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -8954,6 +10259,21 @@
             "esperar": 2.6,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Maniobra ecuestre",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -9048,6 +10368,21 @@
             "esperar": 2,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Derribo",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -9142,6 +10477,21 @@
             "esperar": 4.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Armería amazónica",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -9243,6 +10593,21 @@
             "esperar": 4.4,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Ofrenda amazónica",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -9348,6 +10713,21 @@
             "esperar": 4.7,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Sabiduría de la naturaleza",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -9453,6 +10833,21 @@
             "esperar": 4,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Espada maldita",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -9554,6 +10949,21 @@
             "esperar": 4.7,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Augurio guerrero",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -9650,6 +11060,21 @@
             "esperar": 4,
             "perseguir": 3.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Formación amazónica",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -9753,6 +11178,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Alianza tribal",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -9860,6 +11300,21 @@
             "esperar": 3.3,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Convocatoria real",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -9963,6 +11418,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Última resistencia",
+              "estado": "Propuesta histórica; conciliar aprobación",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -10064,6 +11534,21 @@
             "esperar": 1.7,
             "perseguir": 4.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Carga de espada",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Terreno terrestre apto; espada",
+              "efecto": "Ataque físico con bonificación temporal de impacto",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -10161,6 +11646,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Tiro en marcha",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Arco disponible; terreno apto",
+              "efecto": "Mejora precisión de una acción sin cambiar velocidad base",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -10257,6 +11757,21 @@
             "esperar": 3.3,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Caza del monte",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Producción",
+              "condicion": "Cierre en bosque o monte",
+              "efecto": "Obtiene recurso de presa compatible; no animal vivo automático",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -10354,6 +11869,21 @@
             "esperar": 2,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Disciplina del campeón",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Apoyo",
+              "condicion": "Antes del encuentro",
+              "efecto": "Mejora temporalmente técnica propia",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -10448,6 +11978,21 @@
             "esperar": 1,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Huida del paraje",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Supervivencia",
+              "condicion": "Ruta terrestre apta",
+              "efecto": "Mejora opción de huida; ejecución bloqueada hasta aprobar motor Huir",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -10542,6 +12087,21 @@
             "esperar": 1.3,
             "perseguir": 4.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Golpe de mazo",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Impacto con mazo",
+              "efecto": "Penaliza defensa rival temporalmente",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -10645,6 +12205,21 @@
             "esperar": 1.9,
             "perseguir": 4.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Voto de Ares",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ceremonia",
+              "condicion": "Entre encuentros",
+              "efecto": "Solicita favor marcial temporal",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -10746,6 +12321,21 @@
             "esperar": 1.6,
             "perseguir": 4.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Libación del centauro",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ceremonia",
+              "condicion": "Entre encuentros",
+              "efecto": "Solicita favor compatible sin efecto permanente",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -10851,6 +12441,21 @@
             "esperar": 1.3,
             "perseguir": 4.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Fuerza consagrada",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Apoyo",
+              "condicion": "Antes del encuentro; rito compatible",
+              "efecto": "Bonificación temporal de fuerza propia; no altera base",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -10948,6 +12553,21 @@
             "esperar": 3.3,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Flecha de cobertura",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Arco disponible",
+              "efecto": "Penaliza precisión rival durante una acción tras impacto",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -11045,6 +12665,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Doble guardia",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Dos espadas disponibles",
+              "efecto": "Mejora defensa temporal; no concede ataques adicionales automáticos",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -11152,6 +12787,21 @@
             "esperar": 3,
             "perseguir": 1.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Melodía cautivadora",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Control",
+              "condicion": "Rival susceptible; instrumento confirmado",
+              "efecto": "Penaliza precisión rival; flauta no registrada como arma",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -11250,6 +12900,21 @@
             "esperar": 3,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Pastoreo silvestre",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Producción",
+              "condicion": "Cierre en pastizal",
+              "efecto": "Obtiene animal vivo compatible",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -11355,6 +13020,21 @@
             "esperar": 3.7,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Rastro agudo",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Producción",
+              "condicion": "Cierre en bosque; presa compatible",
+              "efecto": "Obtiene recurso mediante rastreo C24",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -11454,6 +13134,21 @@
             "esperar": 1,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Desfogue festivo",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Recuperación",
+              "condicion": "Entre encuentros; consumo compatible",
+              "efecto": "Propone recuperación parcial de Vigor propio; no PV",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -11563,6 +13258,21 @@
             "esperar": 1.3,
             "perseguir": 4.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Misterio dionisíaco",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ceremonia",
+              "condicion": "Entre encuentros",
+              "efecto": "Solicita favor temporal; control mental solo susceptible",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -11668,6 +13378,21 @@
             "esperar": 1.6,
             "perseguir": 4.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Comitiva festiva",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Apoyo",
+              "condicion": "Entre encuentros; consumo compatible",
+              "efecto": "Bonificación temporal de voluntad propia",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -11773,6 +13498,21 @@
             "esperar": 4.7,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Consejo del sileno",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Antes de elegir rival",
+              "efecto": "Revela indicio de riesgo mediante C17; no predicción infalible",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -11882,6 +13622,21 @@
             "esperar": 1.3,
             "perseguir": 4.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Vigilancia arcaica",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Antes del encuentro",
+              "efecto": "Mejora temporalmente percepción propia mediante C24",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -11992,6 +13747,21 @@
             "esperar": 3,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Refugio del bosque",
+              "estado": "Propuesta V1.04.10",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "Recuperación parcial de PV de un aliado vivo al cierre del encuentro en bosque; no regeneración propia automática.",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -12098,6 +13868,21 @@
             "esperar": 3.3,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Caza del bosque",
+              "estado": "Propuesta V1.04.10",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "Una evaluación de caza al cierre de fase en bosque; pieza compatible al inventario.",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -12205,6 +13990,21 @@
             "esperar": 1.6,
             "perseguir": 4.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Ofrenda de la vid",
+              "estado": "Propuesta V1.04.10",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "Ceremonia manual con uvas, vino e hiedra; favor de Dioniso.",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -12311,6 +14111,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Emboscada vegetal",
+              "estado": "Propuesta V1.04.10",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "Ataque válido en entorno vegetal: posible inmovilización compatible.",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -12422,6 +14237,21 @@
             "esperar": 4.4,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Bendición del bosque",
+              "estado": "Propuesta V1.04.10",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "Ritual manual con hierbas y flores: protección o tratamiento compatible.",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -12533,6 +14363,21 @@
             "esperar": 4,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Lianas encantadas",
+              "estado": "Propuesta V1.04.10",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "Control vegetal condicionado: posible contención del rival; verificar capacidad.",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -12638,6 +14483,21 @@
             "esperar": 3.3,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Vigilancia forestal",
+              "estado": "Propuesta V1.04.10",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "Antes de confirmar rival en bosque: advertencia de peligro.",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -12757,6 +14617,21 @@
             "esperar": 3.7,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Ofrenda de Artemisa",
+              "estado": "Propuesta V1.04.10",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "Ofrenda manual de recursos de caza y vegetales: favor de Artemisa.",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -12861,6 +14736,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Acecho del lince",
+              "estado": "Propuesta V1.04.10",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "Intervención ofensiva del lince propio si modalidad confirmada; no genera animal.",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -12966,6 +14856,21 @@
             "esperar": 3,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Sendero del ciervo",
+              "estado": "Propuesta V1.04.10",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "Apoyo de movilidad o huida en bosque si modalidad confirmada; depende de V1.09.",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -13078,6 +14983,21 @@
             "esperar": 2.7,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Pacto del bosque",
+              "estado": "Propuesta V1.04.10",
+              "categoria": "",
+              "condicion": "",
+              "efecto": "Alianza manual con ofrendas vegetales: posible aliado forestal al inventario.",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -14414,6 +16334,21 @@
             "esperar": 3.7,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Llamado del monte",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Invocación",
+              "condicion": "Cierre en montaña",
+              "efecto": "Propone encuentro con aliado existente compatible; no garantiza reclutamiento",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -14526,6 +16461,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Flecha veloz",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Ataque con arco",
+              "efecto": "Bonificación temporal de iniciativa en una acción",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -14633,6 +16583,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Rastreo del lobo",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Montura disponible; montaña",
+              "efecto": "Facilita búsqueda de recurso cinegético sin crear animal extra",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -14740,6 +16705,21 @@
             "esperar": 2.4,
             "perseguir": 2.9
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Embestida del jabalí",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Montura disponible; terreno apto",
+              "efecto": "Impacto físico con penalización temporal de equilibrio",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -14845,6 +16825,21 @@
             "esperar": 3,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Piedra del monte",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Producción",
+              "condicion": "Cierre en montaña",
+              "efecto": "Recoge material mineral para artesanía",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -14957,6 +16952,21 @@
             "esperar": 4.3,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Remedio de montaña",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Curación",
+              "condicion": "Entre encuentros; objetivo vivo compatible",
+              "efecto": "Recupera PV mediante C14; cantidad pendiente",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -15063,6 +17073,21 @@
             "esperar": 2.7,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Guardia del oso",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Acompañante disponible",
+              "efecto": "Interposición defensiva limitada; no duplica estadísticas del oso",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -15170,6 +17195,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Vista del águila",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Acompañante disponible; terreno abierto",
+              "efecto": "Revela información de ruta sin garantizar botín",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -15273,6 +17313,21 @@
             "esperar": 3,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Frutos del bosque",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Producción",
+              "condicion": "Cierre en bosque",
+              "efecto": "Obtiene fruto compatible con catálogo de recolección",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -15381,6 +17436,21 @@
             "esperar": 3,
             "perseguir": 1.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Ungüento floral",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Transformación y curación",
+              "condicion": "Entre encuentros; objetivo vivo compatible",
+              "efecto": "Elabora preparado; su consumo posterior recupera PV mediante C14",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -15485,6 +17555,21 @@
             "esperar": 2.4,
             "perseguir": 2.9
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Espinas defensivas",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Control",
+              "condicion": "Vegetación compatible; rival susceptible",
+              "efecto": "Penaliza movilidad del rival temporalmente",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -15590,6 +17675,21 @@
             "esperar": 3,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Custodia del rebaño",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Producción",
+              "condicion": "Cierre en pastizal",
+              "efecto": "Facilita obtención de animal vivo compatible, no duplicación",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -15692,6 +17792,21 @@
             "esperar": 2.7,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Arremetida del carnero",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Montura disponible",
+              "efecto": "Ataque contundente con efecto temporal de desequilibrio",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -15795,6 +17910,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Guardia del rebaño",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Aliado o animal bajo amenaza",
+              "efecto": "Protege durante una acción mediante defensa corporal compatible",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -15900,6 +18030,21 @@
             "esperar": 4.4,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Presagio estelar",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Entre encuentros con cielo visible",
+              "efecto": "Revela indicio de riesgo de siguiente ruta; no certeza absoluta",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -16014,6 +18159,21 @@
             "esperar": 3.7,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Ofrenda de la cazadora",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ceremonia",
+              "condicion": "Entre encuentros; culto compatible",
+              "efecto": "Solicita favor temporal de caza; sin aumento permanente",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -16119,6 +18279,21 @@
             "esperar": 2.7,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Lanza del fresno",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Lanza de roca disponible",
+              "efecto": "Impacto físico con penalización defensiva temporal; no cambia material del arma",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -16222,6 +18397,21 @@
             "esperar": 3.6,
             "perseguir": 1.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Lluvia fértil",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Apoyo",
+              "condicion": "Fase agrícola al aire libre",
+              "efecto": "Facilita producción de Agricultor; no cosecha duplicada automática",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -16338,6 +18528,21 @@
             "esperar": 4.7,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Rito de Hécate",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ceremonia",
+              "condicion": "Lugar ritual compatible",
+              "efecto": "Solicita protección temporal; sin resurrección ni artefacto inventado",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -16455,6 +18660,21 @@
             "esperar": 3.6,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Custodia del árbol",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Apoyo",
+              "condicion": "Árbol sagrado identificado y accesible",
+              "efecto": "Protege vínculo narrativo; regeneración en combate y alcance quedan bloqueados",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -16560,6 +18780,21 @@
             "esperar": 3.6,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Luz del día",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Recuperación",
+              "condicion": "Entre encuentros con luz solar",
+              "efecto": "Propone recuperación temporal de Vigor propio mediante C27; no PV",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -16666,6 +18901,21 @@
             "esperar": 4.4,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Velo de nubes",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Entorno atmosférico compatible",
+              "efecto": "Reduce precisión de ataque a distancia durante una acción",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -16777,6 +19027,21 @@
             "esperar": 3.6,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Fruto del ocaso",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Curación",
+              "condicion": "Entre encuentros; objetivo vivo compatible",
+              "efecto": "Recupera PV mediante C14; no atribuye inmortalidad",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -16878,6 +19143,21 @@
             "esperar": 3,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Sendero seguro",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Ruta natural terrestre",
+              "efecto": "Reduce riesgo de evento de viaje; no evita todos los encuentros",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -16983,6 +19263,21 @@
             "esperar": 3,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Remedio del Pelión",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Transformación",
+              "condicion": "Entre encuentros en terreno compatible",
+              "efecto": "Elabora remedio para uso posterior por objetivo compatible; PV mediante C14",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -17096,6 +19391,21 @@
             "esperar": 2.2,
             "perseguir": 4.1
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Ráfaga evasiva",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Medio aéreo o terrestre compatible",
+              "efecto": "Bonificación temporal de evasión propia",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -17205,6 +19515,21 @@
             "esperar": 1.9,
             "perseguir": 4.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Éxtasis ritual",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ceremonia",
+              "condicion": "Entre encuentros; culto compatible",
+              "efecto": "Solicita favor temporal; influencia mental solo en susceptibles",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -17459,6 +19784,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Amparo del monte",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ceremonia",
+              "condicion": "Montaña compatible",
+              "efecto": "Patrono y efecto sujetos a maestro",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -17570,6 +19910,21 @@
             "esperar": 4.7,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Consagración del monte",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Transformación ritual",
+              "condicion": "Lugar ritual terrestre",
+              "efecto": "Prepara ofrenda para culto compatible; no favor automático",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -17960,6 +20315,21 @@
             "esperar": 2.7,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Acecho del león",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Montura disponible; montaña",
+              "efecto": "Facilita rastreo; no concede otro león",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -18075,6 +20445,21 @@
             "esperar": 1.6,
             "perseguir": 4.1
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Zarpazo de la mutada",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Forma animal vigente; anatomía compatible",
+              "efecto": "Ataque corporal; no utiliza armas ni herramientas humanas",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -18162,6 +20547,21 @@
             "esperar": 3.6,
             "perseguir": 1.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Búsqueda de loto",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Territorio terrestre con loto confirmado",
+              "efecto": "Busca recurso; bloqueado hasta recuperar descripción y compatibilidad botánica",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -18374,6 +20774,21 @@
             "esperar": 1.6,
             "perseguir": 4.1
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Ruta de las olas",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Medio acuático",
+              "efecto": "Identifica ruta acuática; control elemental no supuesto",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -18485,6 +20900,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Tajo imponente",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Impacto con espada",
+              "efecto": "Penaliza defensa rival durante una acción",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -18570,6 +21000,21 @@
             "esperar": 1,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Mazazo salvaje",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Impacto con maza de madera",
+              "efecto": "Penaliza movilidad rival; sin fuerza sobrenatural inferida",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -18655,6 +21100,21 @@
             "esperar": 1,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Resistencia del paraje",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Encuentro terrestre",
+              "efecto": "Bonificación temporal de defensa propia; sin inmunidad",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -18743,6 +21203,21 @@
             "esperar": 3.7,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Hurto oportunista",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Obtención",
+              "condicion": "Cierre; botín existente y accesible",
+              "efecto": "Recupera objeto disponible; no crea recursos ni roba aliados",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -18836,6 +21311,21 @@
             "esperar": 1.3,
             "perseguir": 4.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Vigilancia terrestre",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Ruta terrestre",
+              "efecto": "Busca indicios; visión extraordinaria no inferida",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -18930,6 +21420,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Caza con lanza",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Producción",
+              "condicion": "Cierre terrestre; presa compatible",
+              "efecto": "Obtiene recurso de caza; no sentidos sobrenaturales inferidos",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -19024,6 +21529,21 @@
             "esperar": 3.7,
             "perseguir": 2.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Rastreo de presa",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Terreno terrestre",
+              "efecto": "Facilita localización de presa; sin anatomía inferida",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -19118,6 +21638,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Lanza de acecho",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Ataque con lanza",
+              "efecto": "Mejora precisión de una acción; sin rasgos oculares inferidos",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -19213,6 +21748,21 @@
             "esperar": 1.9,
             "perseguir": 4.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Vigilancia del cielo",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Medio compatible confirmado",
+              "efecto": "Revela indicio de ruta; vuelo operativo sujeto a anatomía",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -19304,6 +21854,21 @@
             "esperar": 1,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Retirada terrestre",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Supervivencia",
+              "condicion": "Ruta terrestre apta",
+              "efecto": "Facilita retirada; bloqueada hasta motor Huir; no extremidades inferidas",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -19396,6 +21961,21 @@
             "esperar": 1,
             "perseguir": 5
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Guardia salvaje",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Encuentro terrestre",
+              "efecto": "Bonificación defensiva temporal; sin anatomía inferida",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
@@ -19490,6 +22070,21 @@
             "esperar": 2.7,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Guardia litoral",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Medio litoral compatible",
+              "efecto": "Reduce daño de una acción; sin pinzas ni caparazón inferidos",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -19583,6 +22178,21 @@
             "esperar": 3.3,
             "perseguir": 2.3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Custodia marina",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Animal registrado disponible; medio acuático",
+              "efecto": "Apoyo defensivo del animal; sin veneno inferido",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -19677,6 +22287,21 @@
             "esperar": 4.4,
             "perseguir": 1.7
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Rito marino",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ceremonia",
+              "condicion": "Lugar ritual marino",
+              "efecto": "Prepara ofrenda para culto documentado; no favor garantizado",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -19770,6 +22395,21 @@
             "esperar": 3.7,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Aviso del heraldo",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Exploración",
+              "condicion": "Medio acuático",
+              "efecto": "Revela indicio de encuentro; no invocación sobrenatural",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -19865,6 +22505,21 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Tridente heroico",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Impacto con tridente",
+              "efecto": "Bonificación temporal de daño físico compatible",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -19960,6 +22615,21 @@
             "esperar": 4,
             "perseguir": 3
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Preparado marino",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Transformación",
+              "condicion": "Entre encuentros; ingredientes compatibles",
+              "efecto": "Elabora consumible candidato; curación mágica bloqueada sin C14",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -20050,6 +22720,21 @@
             "esperar": 2.6,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Guardia del tridente",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Defensiva",
+              "condicion": "Tridente disponible",
+              "efecto": "Mejora defensa de una acción; no tentáculos inferidos",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -20141,6 +22826,21 @@
             "esperar": 2.7,
             "perseguir": 2.6
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Lanza de corriente",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Lanza disponible; medio acuático",
+              "efecto": "Mejora precisión de una acción; sin control elemental inferido",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -20229,6 +22929,21 @@
             "esperar": 2.6,
             "perseguir": 4
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Punta marina",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Ofensiva",
+              "condicion": "Impacto con tridente",
+              "efecto": "Penaliza defensa rival temporalmente",
+              "habilitada": false
+            }
+          ]
         }
       },
       {
@@ -20317,6 +23032,21 @@
             "esperar": 3.6,
             "perseguir": 2
           }
+        },
+        "habilidadesDET": {
+          "estado": "Propuesta documental; aprobación individual pendiente",
+          "ataqueBase": null,
+          "fuente": "DET_Maestro_Habilidades_V1_04_11.csv",
+          "habilidades": [
+            {
+              "nombre": "Recolección marina",
+              "estado": "Propuesta nueva pendiente de aprobación",
+              "categoria": "Producción",
+              "condicion": "Cierre en mar",
+              "efecto": "Obtiene recurso compatible con catálogo acuático; sin duplicar pesca",
+              "habilitada": false
+            }
+          ]
         }
       }
     ]
