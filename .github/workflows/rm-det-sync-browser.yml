@@ -8,7 +8,7 @@ permissions:
 jobs:
   regression:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,11 +21,36 @@ jobs:
           cp node_modules/world-atlas/land-10m.json datos/land-10m.json
           node -e "const t=require('./datos/land-10m.json');if(t.type!=='Topology'||!t.objects.land||!t.arcs.length)process.exit(1)"
       - run: npx playwright install --with-deps chromium
-      - run: |
+      - name: Chromium - evidencia incremental y límite de ejecución
+        timeout-minutes: 15
+        run: |
           mkdir -p rm-browser-evidence
           python3 -m http.server 8765 > rm-browser-evidence/server.log 2>&1 &
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8765/catalogo.json >/dev/null && break; sleep 1; done
-          node tests/rm-arbol-08-browser.cjs
+          curl -fsS http://127.0.0.1:8765/catalogo.json >/dev/null
+          # Instrumenta únicamente una copia temporal de la suite; las aserciones,
+          # los casos y el total esperado se conservan sin cambios.
+          node <<'NODE'
+          const fs=require('node:fs');
+          const source=fs.readFileSync('tests/rm-arbol-08-browser.cjs','utf8');
+          const anchor='const report=[];';
+          if(source.split(anchor).length!==2)throw Error('Ancla de instrumentación no única');
+          const hook=String.raw`const report=[];
+          {
+            const append=Array.prototype.push.bind(report);
+            report.push=(...rows)=>{
+              const count=append(...rows);
+              fs.writeFileSync('rm-browser-evidence/progress.json.tmp',JSON.stringify({completed:count,passed:report.filter(x=>x.passed).length,results:report},null,2));
+              fs.renameSync('rm-browser-evidence/progress.json.tmp','rm-browser-evidence/progress.json');
+              for(const row of rows)console.log('[Chromium '+count+'] '+(row.passed?'PASS':'FAIL')+' '+row.name+(row.error?' '+row.error:''));
+              return count;
+            };
+          }`;
+          fs.writeFileSync('rm-browser-evidence/progress.json',JSON.stringify({completed:0,passed:0,results:[]},null,2));
+          fs.writeFileSync('tests/rm-arbol-08-browser.diagnostic.cjs',source.replace(anchor,hook));
+          NODE
+          node --check tests/rm-arbol-08-browser.diagnostic.cjs
+          timeout --signal=TERM --kill-after=10s 13m node tests/rm-arbol-08-browser.diagnostic.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
