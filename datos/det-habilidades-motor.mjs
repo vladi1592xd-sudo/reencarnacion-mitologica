@@ -96,3 +96,28 @@ export function cooldownTorrente(restante,evento){
  if(evento==='turnoPropioPosteriorCompleto')return Math.max(0,restante-1);
  return restante;
 }
+
+// Producción por cierre válido: transacción pura, identificada por partida/fase/instancia/habilidad.
+export function producirDET(estado, solicitud){
+ const {partida,fase,instancia,habilidad,recurso}=solicitud||{};
+ if(!estado||!Array.isArray(estado.registro)||!estado.recursos||![partida,fase,instancia,habilidad,recurso].every(x=>typeof x==='string'&&x.length))return null;
+ if(solicitud.cierreValido!==true||solicitud.vivo!==true||solicitud.enEquipo!==true||solicitud.compatible!==true)return null;
+ if(!['Cosecha','Pastoreo','Pesca','Recolección'].includes(habilidad)||solicitud.recursoValidado!==true)return null;
+ const clave=JSON.stringify([partida,fase,instancia,habilidad]);
+ if(estado.registro.includes(clave))return estado;
+ const cantidad=Object.hasOwn(estado.recursos,recurso)?estado.recursos[recurso]:0;
+ if(!Number.isSafeInteger(cantidad)||cantidad<0||cantidad===Number.MAX_SAFE_INTEGER)return null;
+ return {...estado,recursos:{...estado.recursos,[recurso]:cantidad+1},registro:[...estado.registro,clave]};
+}
+export function transformarDET(estado,receta){
+ if(!estado?.recursos||receta?.aprobada!==true||!Array.isArray(receta.entradas)||!Array.isArray(receta.salidas)||!receta.entradas.length||!receta.salidas.length)return null;
+ const recursos={...estado.recursos};
+ for(const [lista,signo] of [[receta.entradas,-1],[receta.salidas,1]])for(const x of lista){
+  if(typeof x?.id!=='string'||!x.id||!Number.isSafeInteger(x.cantidad)||x.cantidad<=0)return null;
+  const anterior=Object.hasOwn(recursos,x.id)?recursos[x.id]:0;
+  const nuevo=anterior+signo*x.cantidad;
+  if(!Number.isSafeInteger(anterior)||anterior<0||!Number.isSafeInteger(nuevo)||nuevo<0)return null;
+  Object.defineProperty(recursos,x.id,{value:nuevo,writable:true,enumerable:true,configurable:true});
+ }
+ return {...estado,recursos};
+}
