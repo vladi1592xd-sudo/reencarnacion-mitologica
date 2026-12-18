@@ -1,0 +1,18 @@
+{
+  "HUM-001": {
+    "rareza": "Común",
+    "estadisticasV23": {
+      "Fuerza física": 9,
+      "Resistencia física": 9,
+      "Vigor": 10,
+      "Velocidad": 6,
+      "Agilidad": 6,
+      "Percepción": 7,
+      "Inteligencia táctica": 5,
+      "Voluntad": 8,
+      "Técnica de combate": 3,
+      "Poder mágico": 0,
+      "Resistencia mágica": 4
+    }
+  }
+}
