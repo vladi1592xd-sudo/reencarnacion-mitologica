@@ -121,3 +121,20 @@ export function transformarDET(estado,receta){
  }
  return {...estado,recursos};
 }
+
+ // Animales vivos: instancias independientes, sin incorporarlos al catálogo oficial de personajes.
+export function pastoreoDET(estado,solicitud){
+ if(!estado||!Array.isArray(estado.animales)||!Array.isArray(estado.registro)||solicitud?.habilidad!=='Pastoreo'||solicitud.cierreValido!==true||solicitud.vivo!==true||solicitud.enEquipo!==true||solicitud.compatible!==true||solicitud.especieValidada!==true)return null;
+ const {partida,fase,instancia,animal}=solicitud;
+ if(![partida,fase,instancia,animal?.id,animal?.especie,animal?.raza,animal?.genero].every(x=>typeof x==='string'&&x.length))return null;
+ const clave=JSON.stringify([partida,fase,instancia,'Pastoreo']);
+ if(estado.registro.includes(clave))return estado;
+ if(estado.animales.some(x=>x.id===animal.id))return null;
+ return {...estado,animales:[...estado.animales,{id:animal.id,especie:animal.especie,raza:animal.raza,genero:animal.genero,vivo:true}],registro:[...estado.registro,clave]};
+}
+export function pescaDET(estado,solicitud,catalogo){
+ if(solicitud?.habilidad!=='Pesca'||!Array.isArray(catalogo)||solicitud.accesoAgua!==true)return null;
+ const pez=catalogo.find(x=>x.id===solicitud.recurso);
+ if(!pez||pez.aprobado!==true||!Array.isArray(pez.habitats)||!pez.habitats.includes(solicitud.habitat)||!Array.isArray(pez.herramientas)||!pez.herramientas.includes(solicitud.herramienta))return null;
+ return producirDET(estado,{...solicitud,recursoValidado:true});
+}
