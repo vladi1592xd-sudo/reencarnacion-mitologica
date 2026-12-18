@@ -109,6 +109,50 @@ await probe('det-seduccion-sed08-invalidez-sin-consumo',()=>{const base=shiaStat
 
 await probe('det-seduccion-sed04-matriz-aprobada',()=>{const esperada={"Agresivo":0,"Valiente":0,"Prudente":-10,"Pacífico":0,"Temeroso":0,"Calculador":-10,"Impulsivo":10,"Protector":0,"Orgulloso":0,"Cruel":0,"Compasivo":0,"Astuto":-10,"Disciplinado":-10,"Oportunista":10,"Sereno":-10},m=DET_SEDUCCION_MODIFICADORES_APROBADOS;let n=0;if(DET_SEDUCCION_ACTIVACION_CERTIFICADA!==false||Object.keys(m).length!==15||!Object.isFrozen(m))return false;for(const [p,a] of Object.entries(esperada))for(const [s,b] of Object.entries(esperada)){const ponderado=.7*a+.3*b,valor=ponderado< -5?-10:ponderado>5?10:0;if(m[p]!==a||detModificadorSeduccionTemperamento({temperamento:{principal:p,secundario:s}})!==valor)return false;n++}const j={temperamento:{principal:'Prudente',secundario:'Impulsivo'}},r={temperamento:{principal:'Impulsivo',secundario:'Protector'}},mods=detModificadoresSeduccionEncuentro(j,r);return n===225&&mods.jugador===0&&mods.rival===10&&detModificadorSeduccionTemperamento({temperamento:{principal:'Prudente'}})===null&&detModificadorSeduccionTemperamento({temperamento:{principal:'toString',secundario:'Pacífico'}})===null&&detModificadorSeduccionTemperamento(null)===null&&races.flatMap(r=>r.items).every(i=>[-10,0,10].includes(detModificadorSeduccionTemperamento(i)))});
 
+// Piloto SED: exclusivamente copias efímeras, sin habilitar catálogo ni puerta real.
+for(const id of ["NIN-012","NIN-013","NIN-014","NIN-015","NIN-016","NIN-017","NIN-018","NIN-019","NIN-020","NIN-048","NIN-051","NIN-052","NIN-056"])await probe('det-seduccion-piloto-'+id,id=>{
+ const all=races.flatMap(r=>r.items),original=all.find(i=>i.id===id),male=all.filter(i=>i.genero==='Masculino'),hasSed=i=>i?.habilidadesDET?.habilidades?.find(h=>h.nombre==='Seducción');
+ if(!original||original.genero!=='Femenino'||hasSed(original)?.habilitada!==false||male.length!==91||all.filter(i=>hasSed(i)).length!==13||DET_SEDUCCION_ACTIVACION_CERTIFICADA!==false)return false;
+ const emisor=JSON.parse(JSON.stringify(original));hasSed(emisor).habilitada=true;
+ const s={alive:true,vigorActual:10,location:'Tierra',detEnergia:{max:10,actual:7}},e={conduct:{phase:'combatPending'},detTerritorio:{fuente:null}};
+ const makeBattle=()=>({round:1,enemyVigor:10,detEnergia:{max:10,actual:7}});
+ const m=DET_SEDUCCION_MODIFICADORES_APROBADOS,prohibido=()=>{throw Error('RNG no permitido en piloto')};
+ let pares=0,validos=0;
+ for(const objetivo of male){
+   const t=objetivo.temperamento,w=.7*m[t.principal]+.3*m[t.secundario],mod=w< -5?-10:w>5?10:0;
+   const esperado=Math.max(5,Math.min(85,40+5*(original.estadisticasV23.VO-objetivo.estadisticasV23.VO)+mod));
+   // La emisión se prueba desde ambos lados del enfrentamiento.
+   for(const lado of ['jugador','rival']){
+     const opuesto=lado==='jugador'?'rival':'jugador',j=lado==='jugador'?objetivo:emisor,r=lado==='jugador'?emisor:objetivo,mods=detModificadoresSeduccionEncuentro(j,r);
+     if(mods[lado]!==mod)return false;
+     for(const sorteo of [0,esperado/100]){
+       const b=makeBattle(),c=detContextoSeduccionEncuentro(s,e,b,j,r);let n=0;
+       const x=detInicializarSeduccionEncuentro(b,j,r,c,mods,()=>{n++;return sorteo});
+       if(!c[lado].elegible||c[lado].controlIncompatible||n!==1||x[lado].probabilidad!==esperado||x[lado].acciones!==Number(sorteo===0)||x[opuesto].acciones!==0||s.detEnergia.actual!==7||b.detEnergia.actual!==7)return false;
+       const recargado=JSON.parse(JSON.stringify(b));
+       if(detInicializarSeduccionEncuentro(recargado,j,r,c,mods,prohibido)!==recargado.detSeduccion)return false;
+       if(sorteo===0){
+         const ev={emisor:opuesto,objetivo:lado,tipo:'ataqueBase',ejecutado:true,danioPrevio:1,danioAplicado:0};
+         if(detResolverInterrupcionSeduccion(recargado,ev,DET_SEDUCCION_INTERRUPCION_APROBADA)||recargado.detSeduccion[lado].acciones!==1||!detResolverInterrupcionSeduccion(recargado,{...ev,danioAplicado:1},DET_SEDUCCION_INTERRUPCION_APROBADA)||recargado.detSeduccion[lado].acciones!==0)return false;
+       }
+       validos++;
+     }
+     pares++;
+   }
+ }
+ // Un objeto incompleto e igualmente masculino no puede provocar sorteo.
+ const desconocido={...male[0],temperamento:{principal:'Desconocido',secundario:'Pacífico'}},b=makeBattle(),mods=detModificadoresSeduccionEncuentro(desconocido,emisor);
+ if(mods.jugador!==null||detInicializarSeduccionEncuentro(b,desconocido,emisor,detContextoSeduccionEncuentro(s,e,b,desconocido,emisor),mods,prohibido).jugador.acciones!==0)return false;
+ // La puerta real debe impedir el sorteo incluso con una copia de emisor habilitada.
+ const previo=selected,rand=Math.random;try{
+  selected=male[0];Math.random=prohibido;
+  const estado=shiaState(),enc={id:original.id,stock:{},conduct:{phase:'combatPending'},detTerritorio:{fuente:null}};
+  const real=battleInit(estado,enc,emisor);
+  if(real.detSeduccion.jugador.acciones!==0||real.detSeduccion.rival.acciones!==0)return false;
+ }finally{selected=previo;Math.random=rand}
+ return pares===182&&validos===364&&hasSed(original).habilitada===false&&DET_SEDUCCION_ACTIVACION_CERTIFICADA===false;
+},id);
+
 await probe('det-fluvial-impact-gates',()=>{const d={habilidadesDET:{habilidades:[{nombre:'Protección fluvial',habilitada:true}]}},c={fuente:'Rio',alcanzable:true,barrera:false,compatible:true},a={clasificacionDano:'Físico'};return detBloqueoFluvial(d,a,c,3,()=>.19)&&!detBloqueoFluvial(d,a,c,3,()=>.2)&&detBloqueoFluvial(d,{clasificacionDano:'Mágico',tiposDano:['Fuego']},c,3,()=>0)&&!detBloqueoFluvial(d,{...a,tiposDano:['Electricidad']},c,3,()=>{throw Error('RNG incompatible')})&&!detBloqueoFluvial(d,a,c,0,()=>{throw Error('RNG sin impacto')})});
 await probe('det-cosecha-gates',()=>{const previo=selected;const agricultor=races.flatMap(r=>r.items).find(i=>i.id==='HUM-001');const skill=agricultor.habilidadesDET.habilidades.find(x=>x.nombre==='Cosecha'),flag=skill.habilitada;try{selected=agricultor;const s={alive:true,id:'HUM-001',location:'Tierra'},b={result:'victory'};skill.habilitada=false;if(detCosechaCierre(s,b))return false;skill.habilitada=true;return !detCosechaCierre({...s,alive:false},{result:'victory'})&&!detCosechaCierre({...s,location:'Agua'},{result:'victory'})&&!detCosechaCierre(s,{result:'escape'})&&detCosechaCierre(s,b)&&s.detInventario.recursos['Saco de Cereal']===1&&!detCosechaCierre(s,b)&&s.detInventario.recursos['Saco de Cereal']===1}finally{skill.habilitada=flag;selected=previo}});
 await probe('det-recoleccion-gates',()=>{const previo=selected;const recolectora=races.flatMap(r=>r.items).find(i=>i.id==='HUM-075');const skill=recolectora.habilidadesDET.habilidades.find(x=>x.nombre==='Recolección'),flag=skill.habilitada;try{selected=recolectora;const s={alive:true,id:'HUM-075',location:'Tierra',nav:{ubicado:'fixture-camino'}},b={result:'victory'};skill.habilitada=false;if(detRecoleccionCierre(s,b,()=>{throw Error('RNG deshabilitado')}))return false;skill.habilitada=true;return detRecoleccionCierre(s,b,()=>0)==='Hierba'&&s.detInventario.recursos.Hierba===1&&detRecoleccionCierre(s,b,()=>{throw Error('RNG duplicado')})===null&&detRecoleccionCierre({...s,location:'Agua'},{result:'victory'})===null}finally{skill.habilitada=flag;selected=previo}});
@@ -198,4 +242,4 @@ report.push({name,passed:true,...row,...info});
 for(const [name,viewport] of [['desktop',{width:1440,height:900}],['mobile',{width:390,height:844}]]){
 const page=await browser.newPage({viewport,isMobile:name==='mobile',hasTouch:name==='mobile'});const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try{await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});await page.locator('#roll').waitFor({state:'visible'});await page.waitForFunction(()=>!document.querySelector('#roll').disabled);await page.locator('#roll').click();await page.waitForFunction(()=>!document.querySelector('#startAdventure').disabled&&!document.querySelector('#startAdventure').hidden);const selected=await page.evaluate(()=>({id:selected.id,eligible:selected.reencarnacionInicial}));assert.equal(selected.eligible,true);assert.ok(catalog.flatMap(r=>r.items).some(i=>i.id===selected.id&&i.reencarnacionInicial));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.screenshot({path:'rm-browser-evidence/'+name+'-roll.png',fullPage:true});assert.deepEqual(errors,[]);report.push({name,selected,passed:true});}catch(e){report.push({name,passed:false,error:String(e),errors});await page.screenshot({path:'rm-browser-evidence/'+name+'-failure.png',fullPage:true}).catch(()=>{});}finally{await page.close();}
-}await recovery(browser,report);await combat(browser,report);await expanded(browser,report);await naturalAdventures(browser,report);await versionedSprites(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}console.log(JSON.stringify({total:report.length,passed:report.filter(x=>x.passed).length,failures:report.filter(x=>!x.passed)},null,2));if(report.length!==250||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
+}await recovery(browser,report);await combat(browser,report);await expanded(browser,report);await naturalAdventures(browser,report);await versionedSprites(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}console.log(JSON.stringify({total:report.length,passed:report.filter(x=>x.passed).length,failures:report.filter(x=>!x.passed)},null,2));if(report.length!==263||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
