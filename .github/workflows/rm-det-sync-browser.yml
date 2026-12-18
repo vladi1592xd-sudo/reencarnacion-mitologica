@@ -14,7 +14,7 @@ jobs:
       max-parallel: 3
       matrix:
         include:
-          - {scope: functional, expected: 186, start: 0, end: 0}
+          - {scope: functional, expected: 199, start: 0, end: 0}
           - {scope: graphics-1, expected: 21, start: 0, end: 21}
           - {scope: graphics-2, expected: 21, start: 21, end: 42}
           - {scope: graphics-3, expected: 21, start: 42, end: 63}
@@ -51,14 +51,14 @@ jobs:
           let source=fs.readFileSync('tests/rm-arbol-08-browser.cjs','utf8');
           const full=source.match(/report\.length!==([0-9]+)/);
           const graphics=source.match(/async function versionedSprites\(browser,report\)\{\s*const rows=(\[.*?\]);/s);
-          if(!full||Number(full[1])!==270||!graphics||JSON.parse(graphics[1]).length!==84)throw Error('Recuento original no coincide con matriz 186+84');
+          if(!full||Number(full[1])!==283||!graphics||JSON.parse(graphics[1]).length!==84)throw Error('Recuento original no coincide con matriz 199+84');
           const scope=process.env.RM_SCOPE, expected=Number(process.env.RM_EXPECTED), start=Number(process.env.RM_GRAPH_START), end=Number(process.env.RM_GRAPH_END);
-          if(scope==='functional'?(expected!==186||start!==0||end!==0):(!/^graphics-[1-4]$/.test(scope)||expected!==21||start!==(Number(scope.slice(-1))-1)*21||end!==start+21))throw Error('Partición inválida');
+          if(scope==='functional'?(expected!==199||start!==0||end!==0):(!/^graphics-[1-4]$/.test(scope)||expected!==21||start!==(Number(scope.slice(-1))-1)*21||end!==start+21))throw Error('Partición inválida');
           const one=(a,b)=>{if(source.split(a).length!==2)throw Error('Ancla no única: '+a);source=source.replace(a,b)};
           one('try{\nfor(const [name,viewport]','try{\nif(process.env.RM_SCOPE==="functional"){\nfor(const [name,viewport]');
           one('await naturalAdventures(browser,report);await versionedSprites(browser,report);','await naturalAdventures(browser,report);}else{await versionedSprites(browser,report);}');
           one('for(const row of rows){','for(const row of rows.slice(Number(process.env.RM_GRAPH_START),Number(process.env.RM_GRAPH_END))){');
-          one('report.length!==270','report.length!==Number(process.env.RM_EXPECTED)');
+          one('report.length!==283','report.length!==Number(process.env.RM_EXPECTED)');
           const anchor='const report=[];';
           if(source.split(anchor).length!==2)throw Error('Ancla de instrumentación no única');
           const hook=String.raw`const report=[];
@@ -95,11 +95,11 @@ jobs:
         with:
           pattern: rm-det-sync-evidence-*
           path: collected
-      - name: Validar integridad y las 270 pruebas sin excluir fallos
+      - name: Validar integridad y las 283 pruebas sin excluir fallos
         run: |
           node <<'NODE'
           const fs=require('node:fs');
-          const scopes=[['functional',186],['graphics-1',21],['graphics-2',21],['graphics-3',21],['graphics-4',21]];
+          const scopes=[['functional',199],['graphics-1',21],['graphics-2',21],['graphics-3',21],['graphics-4',21]];
           const all=[], summaries=[];
           let complete=process.env.RM_MATRIX_RESULT==='success';
           const current=Number(process.env.RM_RUN_ATTEMPT);
@@ -120,10 +120,10 @@ jobs:
             if(valid)all.push(...rows);
           }
           const unique=new Set(all.map(r=>r.name));
-          const summary={complete:complete&&all.length===270&&unique.size===270,total:all.length,passed:all.filter(r=>r.passed).length,scopes:summaries,failures:all.filter(r=>!r.passed)};
+          const summary={complete:complete&&all.length===283&&unique.size===283,total:all.length,passed:all.filter(r=>r.passed).length,scopes:summaries,failures:all.filter(r=>!r.passed)};
           fs.writeFileSync('aggregate.json',JSON.stringify(summary,null,2));
           console.log(JSON.stringify(summary,null,2));
-          if(!summary.complete||summary.passed!==270)process.exitCode=1;
+          if(!summary.complete||summary.passed!==283)process.exitCode=1;
           NODE
       - uses: actions/upload-artifact@v4
         if: always()

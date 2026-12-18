@@ -149,3 +149,43 @@ console.log('7 assertions ejecución acuática passed');
  igual(controles,171);
  console.log('172 assertions Seduccion V1.01.63: hipótesis y persistencia passed');
 }
+
+// V1.01.73: género opuesto 100%, bilateral, persistencia sin RNG.
+import {detGenerosOpuestos,detEstadoSeduccionPermanente,detSeduccionPermanenteActiva} from '../datos/det-habilidades-motor.mjs';
+import fs from 'node:fs';
+{
+ const all=JSON.parse(fs.readFileSync(new URL('../catalogo.json',import.meta.url),'utf8')).flatMap(r=>r.items);
+ const nayades=all.filter(i=>i.habilidadesDET?.habilidades?.some(h=>h.nombre==='Seducción'));
+ assert.equal(nayades.length,13);
+ let pares=0,controles=0;
+ const check=(a,b)=>{assert.equal(a,b);controles++};
+ const anterior=Math.random;
+ try{
+  Math.random=()=>{throw Error('Seducción permanente no admite RNG')};
+  for(const n of nayades){
+   const emisor={...n,habilidadesDET:{...n.habilidadesDET,habilidades:n.habilidadesDET.habilidades.map(h=>({...h,habilitada:h.nombre==='Seducción'}))}};
+   for(const objetivo of all){
+    for(const lado of ['jugador','rival']){
+     const j=lado==='jugador'?objetivo:emisor,r=lado==='jugador'?emisor:objetivo,opuesto=lado==='jugador'?'rival':'jugador';
+     const x=detEstadoSeduccionPermanente(j,r,true),esperado=objetivo.genero==='Masculino';
+     check(detSeduccionPermanenteActiva({detSeduccion:x},lado),esperado);
+     check(x[lado].probabilidad,esperado?100:0);
+     check(x[opuesto].activo,false);
+     check(detEstadoSeduccionPermanente(j,r,false)[lado].activo,false);
+     check(JSON.stringify(detEstadoSeduccionPermanente(j,r,true)),JSON.stringify(x));
+     pares++;
+    }
+   }
+  }
+  check(detGenerosOpuestos('Masculino','Femenino'),true);
+  check(detGenerosOpuestos('Femenino','Masculino'),true);
+  check(detGenerosOpuestos('Masculino','Masculino'),false);
+  check(detGenerosOpuestos('Femenino','Femenino'),false);
+  check(detGenerosOpuestos('Masculino',null),false);
+  const masculino={id:'fixture',genero:'Masculino',habilidadesDET:{habilidades:[{nombre:'Seducción',habilitada:true}]}};
+  const femenino={id:'objetivo',genero:'Femenino'};
+  check(detEstadoSeduccionPermanente(masculino,femenino,true).rival.activo,true);
+  check(detEstadoSeduccionPermanente(femenino,masculino,true).jugador.activo,true);
+ }finally{Math.random=anterior}
+ console.log(`V1.01.73: ${pares} pares; ${controles} controles Seducción permanente superados`);
+}

@@ -165,3 +165,19 @@ export function ejecutarAcuaticaDET(s,rng){
  const plan=prepararControlAcuatico({...s,...p});
  return plan?{reserva:plan.reserva,danio:0,efecto:rng()*100<plan.probabilidad?plan.efecto:null}:null;
 }
+
+// V1.01.73: reglas nuevas; las funciones V1 quedan como antecedentes de auditoría.
+export function detGenerosOpuestos(a,b){
+ return (a==='Femenino'&&b==='Masculino')||(a==='Masculino'&&b==='Femenino');
+}
+export function detEstadoSeduccionPermanente(jugador,rival,vigente){
+ const estado={version:2,inicializada:true};
+ for(const [lado,emisor,objetivo] of [['jugador',rival,jugador],['rival',jugador,rival]]){
+  const activo=vigente===true&&Boolean(emisor?.id&&objetivo?.id&&emisor.id!==objetivo.id&&emisor.habilidadesDET?.habilidades?.some(h=>h.nombre==='Seducción'&&h.habilitada===true)&&detGenerosOpuestos(emisor.genero,objetivo.genero));
+  estado[lado]={evaluada:true,activo,acciones:activo?1:0,probabilidad:activo?100:0,emisorId:activo?emisor.id:null,objetivoId:activo?objetivo.id:null};
+ }
+ return estado;
+}
+export function detSeduccionPermanenteActiva(b,lado){
+ return b?.detSeduccion?.version===2&&b.detSeduccion?.[lado]?.activo===true;
+}

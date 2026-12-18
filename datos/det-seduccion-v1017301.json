@@ -1,0 +1,23 @@
+{
+  "version": "RM-DET-HABILIDADES V1.01.73.01",
+  "fecha": "2026-12-18",
+  "base": "94b5bd748b019bcc483141e4f37df96f077e90f2",
+  "aprobacion": "Vladimir: revisión funcional finalizada; 'Si 100%'; 'Integrala al juego'; 'Donde dice prueba: alta hechicera deberá decir Nadade del Rio'.",
+  "alcance": "13 náyades oficiales; rama DET existente; piloto explícito, partida aislada, catálogo y main sin cambios de Seducción",
+  "reglas": {
+    "tipo": "pasiva",
+    "activacion": "100% género opuesto, bilateral; sin RNG, temperamento ni Voluntad",
+    "costeVigor": 0,
+    "duracion": "mientras ambos combatientes estén presentes y el enfrentamiento esté vigente",
+    "ataqueYHabilidadActivaContraSeductor": "bloqueados",
+    "recibirAtaque": "no interrumpe",
+    "sustitucion": "reevaluación por identidad del personaje presente, se conserva estado subyacente",
+    "dialogo": "100% seductor hacia objetivo seducido; termina pacíficamente, no es reclutamiento",
+    "migracion": "estado v1 del piloto se recalcula a v2",
+    "accionesNoOfensivas": "defender, esperar y huir conservan sus reglas; no se impone restricción adicional",
+    "botonPrueba": "NIN-012 Náyade del Río; habilita iniciar aventura solo en piloto"
+  },
+  "antecedentes": "SED-02, SED-03, SED-04, SED-06, SED-07 y SED-08 previas sustituidas para Seducción vigente; se preservan antecedentes y pruebas históricas. Canto hipnótico sigue apagado.",
+  "limitacion": "El consumidor web DET actual usa un solo personaje activo; la reevaluación ante cambio de identidad está integrada y probada, pero no agrega una interfaz de equipo o inventa un sistema de sustitución.",
+  "certificacion": "pendiente de resultado de Chromium en GitHub Actions"
+}

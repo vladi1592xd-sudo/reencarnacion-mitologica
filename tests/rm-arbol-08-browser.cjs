@@ -242,14 +242,14 @@ async function pilotReal(browser,report){
   await loaded(page,pilot);assert.equal(await page.evaluate(()=>{const all=races.flatMap(r=>r.items),sed=i=>i?.habilidadesDET?.habilidades?.find(h=>h.nombre==='Seducción'),canto=i=>i?.habilidadesDET?.habilidades?.find(h=>h.nombre==='Canto hipnótico');const before=JSON.stringify(all),activos=all.filter(i=>sed(detPerfilSeduccionPiloto(i))?.habilitada===true).map(i=>i.id);const clon=JSON.parse(JSON.stringify(all.find(i=>i.id===DET_SEDUCCION_PILOTO_IDS[0])));sed(clon).habilitada=true;return activos.length===13&&DET_SEDUCCION_PILOTO_IDS.every(id=>activos.includes(id))&&sed(detPerfilSeduccionPiloto(clon)).habilitada===false&&all.every(i=>canto(detPerfilSeduccionPiloto(i))?.habilitada!==true)&&JSON.stringify(all)===before;}),true);
  });
  await check('det-seduccion-piloto-real-inicio-13-bidireccional',async page=>{
-  await loaded(page,pilot);await seed(page);assert.equal(await page.evaluate(()=>{const all=races.flatMap(r=>r.items),male=all.find(i=>i.id==='HUM-001'),base=shiaState(),previo=selected,rand=Math.random;let ok=0;try{for(const id of DET_SEDUCCION_PILOTO_IDS){const n=all.find(i=>i.id===id);for(const lado of ['jugador','rival']){const j=lado==='jugador'?male:n,r=lado==='jugador'?n:male,opuesto=lado==='jugador'?'rival':'jugador';selected=j;const s=JSON.parse(JSON.stringify(base));s.id=j.id;s.vigorActual=10;s.detEnergia={max:2*j.estadisticasV23.VG,actual:3};const e={id:r.id,stock:{},detTerritorio:{fuente:null},conduct:{phase:'combatPending',initiator:'player'},initialVigor:5};s.perception.encounter=e;let draws=0;Math.random=()=>{draws++;return 0};const b=battleInit(s,e,r),p=clamp(40+5*(n.estadisticasV23.VO-male.estadisticasV23.VO)+detModificadorSeduccionTemperamento(male),5,85);if(draws!==1||b.detSeduccion[lado].acciones!==1||b.detSeduccion[lado].probabilidad!==p||b.detSeduccion[opuesto].acciones!==0)return false;Math.random=()=>{throw Error('Sorteo repetido en piloto')};if(battleInit(s,e,r)!==b)return false;ok++;}}return ok===26&&all.filter(i=>i.habilidadesDET?.habilidades?.some(h=>h.nombre==='Seducción'&&h.habilitada===true)).length===0}finally{selected=previo;Math.random=rand}}),true);
+  await loaded(page,pilot);await seed(page);assert.equal(await page.evaluate(()=>{const all=races.flatMap(r=>r.items),male=all.find(i=>i.id==='HUM-001'),base=shiaState(),previo=selected,rand=Math.random;let ok=0;try{for(const id of DET_SEDUCCION_PILOTO_IDS){const n=all.find(i=>i.id===id);for(const lado of ['jugador','rival']){const j=lado==='jugador'?male:n,r=lado==='jugador'?n:male,opuesto=lado==='jugador'?'rival':'jugador';selected=j;const s=JSON.parse(JSON.stringify(base));s.id=j.id;s.vigorActual=10;s.detEnergia={max:2*j.estadisticasV23.VG,actual:3};const e={id:r.id,stock:{},detTerritorio:{fuente:null},conduct:{phase:'combatPending',initiator:'player'},initialVigor:5};s.perception.encounter=e;let draws=0;Math.random=()=>{draws++;return 0};const b=battleInit(s,e,r),p=100;if(draws!==0||b.detSeduccion.version!==2||b.detSeduccion[lado].acciones!==1||b.detSeduccion[lado].probabilidad!==p||b.detSeduccion[opuesto].acciones!==0)return false;Math.random=()=>{throw Error('Sorteo repetido en piloto')};if(battleInit(s,e,r)!==b)return false;ok++;}}return ok===26&&all.filter(i=>i.habilidadesDET?.habilidades?.some(h=>h.nombre==='Seducción'&&h.habilitada===true)).length===0}finally{selected=previo;Math.random=rand}}),true);
  });
  await check('det-seduccion-piloto-real-accion-y-persistencia',async page=>{
   await loaded(page,pilot);await seed(page);
   assert.equal(await page.evaluate(()=>{const s=shiaState(),r=races.flatMap(x=>x.items).find(i=>i.id==='NIN-012'),old=Math.random;const e={id:r.id,stock:{},detTerritorio:{fuente:null,alcanzable:false,barrera:false,compatible:false},conduct:{phase:'combatPending',initiator:'player',temperament:'Neutral',emotion:'Normal'},initialVigor:5};s.perception.encounter=e;s.detEnergia={max:2*selected.estadisticasV23.VG,actual:3};try{Math.random=()=>0;const b=battleInit(s,e,r);return b.detSeduccion.jugador.acciones===1&&s.detEnergia.actual===3}finally{Math.random=old}}),true);
   await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});assert.equal(await page.evaluate(()=>shiaState().perception.encounter.battle.detSeduccion.jugador.acciones),1);
-  assert.equal(await page.evaluate(()=>{const hit=battleHit,ret=rivalRetreatChance,rand=Math.random;try{battleHit=()=>0;rivalRetreatChance=()=>0;Math.random=()=>.99;battleTurn('wait');const s=shiaState(),b=s.perception.encounter.battle;return b.detSeduccion.jugador.acciones===0&&s.detEnergia.actual===3&&b.log.includes('pierde su acción')}finally{battleHit=hit;rivalRetreatChance=ret;Math.random=rand}}),true);
-  await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});assert.equal(await page.evaluate(()=>shiaState().perception.encounter.battle.detSeduccion.jugador.acciones),0);
+  assert.equal(await page.evaluate(()=>{const hit=battleHit,ret=rivalRetreatChance,rand=Math.random;try{battleHit=()=>0;rivalRetreatChance=()=>0;Math.random=()=>.99;battleTurn('wait');const s=shiaState(),b=s.perception.encounter.battle;return b.detSeduccion.jugador.acciones===1&&s.detEnergia.actual===4&&b.log.includes('recuperado energía')}finally{battleHit=hit;rivalRetreatChance=ret;Math.random=rand}}),true);
+  await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});assert.equal(await page.evaluate(()=>shiaState().perception.encounter.battle.detSeduccion.jugador.acciones),1);
  });
 
  await check('det-seduccion-piloto-real-interfaz-y-estado-visible',async page=>{
@@ -261,7 +261,7 @@ async function pilotReal(browser,report){
    await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});
    const panel=page.locator('#encounterPanel'),skills=panel.locator('details').filter({hasText:'Habilidades especiales'});
    await skills.locator('summary').click();
-   await skills.getByText(url===pilot?'Seducción · Automática en piloto; al iniciar el combate':'Seducción · No disponible',{exact:true}).waitFor({state:'visible'});
+   await skills.getByText(url===pilot?'Seducción · Pasiva en piloto; permanente frente a género opuesto':'Seducción · No disponible',{exact:true}).waitFor({state:'visible'});
    await skills.getByText('Canto hipnótico · No disponible',{exact:true}).waitFor({state:'visible'});
    assert.equal(await skills.getByRole('button',{name:/Usar Seducción/}).count(),0);
    const status=panel.getByText(/ · Seducido$/);
@@ -271,10 +271,10 @@ async function pilotReal(browser,report){
    await page.screenshot({path:'rm-browser-evidence/det-seduccion-piloto-estado-inicial.png',fullPage:true});
    await page.evaluate(()=>{window.__detUiRand=Math.random;window.__detUiHit=battleHit;window.__detUiRet=rivalRetreatChance;Math.random=()=>.99;battleHit=()=>0;rivalRetreatChance=()=>0;});
    try{await panel.getByRole('button',{name:'Esperar (Vigor +1)',exact:true}).click();}finally{await page.evaluate(()=>{Math.random=window.__detUiRand;battleHit=window.__detUiHit;rivalRetreatChance=window.__detUiRet;});}
-   await panel.getByText(/pierde su acción/).waitFor({state:'visible'});
-   assert.equal(await status.count(),0);assert.equal(await page.evaluate(()=>shiaState().perception.encounter.battle.detSeduccion.rival.acciones),0);
+   await panel.getByText(/está seducido y no puede atacar/).waitFor({state:'visible'});
+   assert.equal(await status.count(),1);assert.equal(await page.evaluate(()=>shiaState().perception.encounter.battle.detSeduccion.rival.acciones),1);
    await page.waitForFunction(()=>{const imgs=[...document.querySelectorAll('.combatField img')];return imgs.length===2&&imgs.every(i=>i.complete&&i.naturalWidth>0&&i.naturalHeight>0)},null,{timeout:45000});
-   await page.screenshot({path:'rm-browser-evidence/det-seduccion-piloto-estado-consumido.png',fullPage:true});
+   await page.screenshot({path:'rm-browser-evidence/det-seduccion-piloto-estado-persistente.png',fullPage:true});
   }
  });
 
@@ -294,8 +294,83 @@ async function pilotReal(browser,report){
    assert.equal(await field.locator('[data-det-estado="seducido"]').count(),1);
    await page.evaluate(()=>{window.__detUiRand=Math.random;window.__detUiHit=battleHit;window.__detUiRet=rivalRetreatChance;Math.random=()=>.99;battleHit=()=>0;rivalRetreatChance=()=>0;});
    try{await page.locator('#encounterPanel').getByRole('button',{name:'Esperar (Vigor +1)',exact:true}).click();}finally{await page.evaluate(()=>{Math.random=window.__detUiRand;battleHit=window.__detUiHit;rivalRetreatChance=window.__detUiRet;});}
-   assert.equal(await field.locator('[data-det-estado]').count(),0);assert.equal(await page.evaluate(lado=>shiaState().perception.encounter.battle.detSeduccion[lado].acciones,lado),0);
+   assert.equal(await field.locator('[data-det-estado]').count(),1);assert.equal(await page.evaluate(lado=>shiaState().perception.encounter.battle.detSeduccion[lado].acciones,lado),1);
   }
+ });
+
+ // V1.01.73 — diez enfrentamientos de motor y no solamente fórmulas.
+ for(const [id,masculino] of [['HUM-001',true],['CEN-001',true],['SAT-001',true],['AMA-001',false],['HUM-067',false]]){
+  for(const lado of ['jugador','rival'])await check('det-seduccion-v2-'+id+'-nayade-'+lado,async page=>{
+   await loaded(page,pilot);
+   const j=lado==='jugador'?'NIN-012':id,r=lado==='jugador'?id:'NIN-012';
+   await page.evaluate(({j})=>{localStorage.setItem(ADVENTURE_KEY,JSON.stringify({id:j,location:'Tierra',alive:true}))},{j});
+   await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});
+   assert.equal(await page.evaluate(({r,lado,masculino})=>{
+    const s=shiaState(),item=races.flatMap(x=>x.items).find(i=>i.id===r);
+    const e={id:r,stock:{},detTerritorio:{fuente:null},conduct:{phase:'combatPending',initiator:'player',temperament:'Neutral',emotion:'Alerta'},initialVigor:10};
+    s.perception.encounter=e;s.vigorActual=10;s.vigorMax=10;s.detEnergia={max:2*selected.estadisticasV23.VG,actual:8};
+    const hit=battleHit,ret=rivalRetreatChance,rand=Math.random,injury=makeInjury;
+    try{
+     Math.random=()=>{throw Error('Seducción no puede sortear')};
+     const b=battleInit(s,e,item),objetivo=lado==='jugador'?'rival':'jugador';
+     if(detSeduccionPermanenteActiva(b,objetivo)!==masculino||b.detSeduccion.version!==2||e.conduct.emotion!=='Alerta')return false;
+     b.enemyVigor=10;b.enemyMax=10;b.detEnergia.actual=8;
+     localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));
+     Math.random=()=>.99;battleHit=()=>.25;rivalRetreatChance=()=>0;makeInjury=()=>null;
+     for(let i=0;i<3;i++){
+      const antes=shiaState(),old=antes.perception.encounter.battle;
+      if(masculino&&lado==='rival'){
+       battleTurn('attack'); // La acción ofensiva inválida no cambia turno ni energía.
+       const intento=shiaState();if(intento.perception.encounter.battle.round!==old.round||intento.detEnergia.actual!==antes.detEnergia.actual)return false;
+       battleTurn('wait');
+      }else battleTurn('attack');
+      const despues=shiaState(),nuevo=despues.perception.encounter.battle;
+      if(detSeduccionPermanenteActiva(nuevo,objetivo)!==masculino||nuevo.round!==old.round+1)return false;
+      if(masculino&&lado==='jugador'&&(despues.vigorActual!==antes.vigorActual||nuevo.enemyVigor>=old.enemyVigor||nuevo.detEnergia.actual!==old.detEnergia.actual))return false;
+      if(masculino&&lado==='rival'&&(nuevo.enemyVigor!==old.enemyVigor||despues.vigorActual>=antes.vigorActual))return false;
+      if(!masculino&&(nuevo.enemyVigor>=old.enemyVigor||despues.vigorActual>=antes.vigorActual))return false;
+     }return true;
+    }finally{battleHit=hit;rivalRetreatChance=ret;Math.random=rand;makeInjury=injury}
+   },{r,lado,masculino}),true);
+  });
+ }
+ await check('det-seduccion-v2-boton-reencarnacion-nayade-rio',async page=>{
+  for(const url of [base,pilot]){
+   await loaded(page,url);
+   await page.getByRole('button',{name:'Prueba: Náyade del Río',exact:true}).click();
+   assert.equal(await page.evaluate(()=>selected.id),'NIN-012');
+   assert.equal(await page.locator('#startAdventure').isEnabled(),url===pilot);
+   assert.equal(await page.locator('#variant').textContent(),'Náyade del Río');
+  }
+ });
+ await check('det-seduccion-v2-dialogo-real-y-sin-recompensas',async page=>{
+  await loaded(page,pilot);
+  await page.evaluate(()=>localStorage.setItem(ADVENTURE_KEY,JSON.stringify({id:'NIN-012',location:'Tierra',alive:true})));
+  await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});
+  await page.evaluate(()=>{const s=shiaState(),r=races.flatMap(x=>x.items).find(i=>i.id==='HUM-001');s.perception.encounter={id:r.id,stock:{},conduct:{phase:'combatPending',initiator:'player',temperament:'Neutral',emotion:'Normal'},initialVigor:5};localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));renderPerception(s)});
+  const antes=await page.evaluate(()=>{const s=shiaState();return {vigor:s.detEnergia.actual,bag:s.shia?.bag,history:s.combatHistory}});
+  await page.locator('#encounterPanel').getByRole('button',{name:'Dialogar (100 %)',exact:true}).click();
+  const despues=await page.evaluate(()=>{const s=shiaState();return {enc:s.perception.encounter,msg:s.perception.message,vigor:s.detEnergia.actual,bag:s.shia?.bag,history:s.combatHistory}});
+  assert.equal(despues.enc,null);assert.match(despues.msg,/Diálogo exitoso/);assert.equal(despues.vigor,antes.vigor);assert.deepEqual(despues.bag,antes.bag);assert.deepEqual(despues.history,antes.history);
+  assert.equal(await page.evaluate(()=>detDialogarSeduccion()),false);
+ });
+ await check('det-seduccion-v2-migracion-y-cambio-de-identidad',async page=>{
+  await loaded(page,pilot);await seed(page);
+  assert.equal(await page.evaluate(()=>{
+   const all=races.flatMap(r=>r.items),n=all.find(i=>i.id==='NIN-012'),m=all.find(i=>i.id==='HUM-001'),f=all.find(i=>i.id==='AMA-004'),prev=selected,rand=Math.random;
+   const s=shiaState(),e={id:n.id,stock:{},conduct:{phase:'combatPending',emotion:'Alerta'},detTerritorio:{fuente:null}};
+   s.vigorActual=8;s.id=m.id;s.perception.encounter=e;selected=m;
+   e.battle={round:4,enemyVigor:7,enemyMax:7,detSeduccion:{version:1,inicializada:true,jugador:{evaluada:true,acciones:0},rival:{evaluada:true,acciones:0}},detEnergia:{max:2*n.estadisticasV23.VG,actual:3}};
+   try{
+    Math.random=()=>{throw Error('Migración y sustitución no sortean')};
+    const b=battleInit(s,e,n);if(!detSeduccionPermanenteActiva(b,'jugador'))return false;
+    const recarga=JSON.parse(JSON.stringify(s));if(!detSeduccionPermanenteActiva(battleInit(recarga,recarga.perception.encounter,n),'jugador'))return false;
+    selected=f;s.id=f.id;if(detSeduccionPermanenteActiva(battleInit(s,e,n),'jugador'))return false;
+    selected=m;s.id=m.id;if(!detSeduccionPermanenteActiva(battleInit(s,e,n),'jugador'))return false;
+    e.id=f.id;if(detSeduccionPermanenteActiva(battleInit(s,e,f),'jugador')||e.conduct.emotion!=='Alerta')return false;
+    return true;
+   }finally{selected=prev;Math.random=rand}
+  }),true)
  });
 
 }
@@ -332,4 +407,4 @@ report.push({name,passed:true,...row,...info,sources,diagnostics});
 for(const [name,viewport] of [['desktop',{width:1440,height:900}],['mobile',{width:390,height:844}]]){
 const page=await browser.newPage({viewport,isMobile:name==='mobile',hasTouch:name==='mobile'});const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try{await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});await page.locator('#roll').waitFor({state:'visible'});await page.waitForFunction(()=>!document.querySelector('#roll').disabled);await page.locator('#roll').click();await page.waitForFunction(()=>!document.querySelector('#startAdventure').disabled&&!document.querySelector('#startAdventure').hidden);const selected=await page.evaluate(()=>({id:selected.id,eligible:selected.reencarnacionInicial}));assert.equal(selected.eligible,true);assert.ok(catalog.flatMap(r=>r.items).some(i=>i.id===selected.id&&i.reencarnacionInicial));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.screenshot({path:'rm-browser-evidence/'+name+'-roll.png',fullPage:true});assert.deepEqual(errors,[]);report.push({name,selected,passed:true});}catch(e){report.push({name,passed:false,error:String(e),errors});await page.screenshot({path:'rm-browser-evidence/'+name+'-failure.png',fullPage:true}).catch(()=>{});}finally{await page.close();}
-}await recovery(browser,report);await combat(browser,report);await expanded(browser,report);await pilotReal(browser,report);await naturalAdventures(browser,report);await versionedSprites(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}console.log(JSON.stringify({total:report.length,passed:report.filter(x=>x.passed).length,failures:report.filter(x=>!x.passed)},null,2));if(report.length!==270||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
+}await recovery(browser,report);await combat(browser,report);await expanded(browser,report);await pilotReal(browser,report);await naturalAdventures(browser,report);await versionedSprites(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}console.log(JSON.stringify({total:report.length,passed:report.filter(x=>x.passed).length,failures:report.filter(x=>!x.passed)},null,2));if(report.length!==283||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
