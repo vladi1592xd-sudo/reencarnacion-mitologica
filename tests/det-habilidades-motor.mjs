@@ -111,3 +111,41 @@ assert.deepEqual(ejecutarAcuaticaDET(torrFixture,()=>0),{reserva:{max:20,actual:
 assert.equal(ejecutarAcuaticaDET({...torrFixture,impacto:false},()=>{throw Error('RNG sin impacto')}).danio,0);
 assert.equal(ejecutarAcuaticaDET({...torrFixture,cooldown:1},()=>{throw Error('RNG cooldown')}),null);
 console.log('7 assertions ejecución acuática passed');
+
+
+// V1.01.63 — Casos de evaluación y persistencia; valores hipotéticos, sin aprobar
+// una matriz de temperamentos ni conectar/activar la habilidad.
+{
+ const prohibido=()=>{throw Error('RNG no autorizado')};
+ let controles=0;
+ const igual=(actual,esperado)=>{assert.deepEqual(actual,esperado);controles++};
+ for(const principal of [-10,0,10])for(const secundario of [-10,0,10]){
+  // El ponderado continuo es solo un escenario de análisis, no una regla del motor.
+  const ponderado=(7*principal+3*secundario)/10;
+  const discreto=ponderado>=5?10:ponderado<=-5?-10:0;
+  const p=seduccionProbabilidad(10,8,discreto);
+  igual(p,50+discreto);
+  igual(seduccionProbabilidad(10,8,ponderado),[-10,0,10].includes(ponderado)?50+ponderado:null);
+  const c={...ctx,voluntadRival:8,modificador:discreto};
+  let sorteos=0;
+  const activo=evaluarSeduccion(null,c,()=>{sorteos++;return 0});
+  igual(activo,{evaluada:true,acciones:1});
+  igual(sorteos,1);
+  const recargado=JSON.parse(JSON.stringify(activo));
+  igual(evaluarSeduccion(recargado,{...c,modificador:-discreto},prohibido),recargado);
+  const consumido=resolverSeduccion(recargado,'accionPropiaObjetivo');
+  igual(consumido,{estado:{evaluada:true,acciones:0},bloqueada:true});
+  igual(resolverSeduccion(consumido.estado,'accionPropiaObjetivo'),{estado:consumido.estado,bloqueada:false});
+  igual(evaluarSeduccion(JSON.parse(JSON.stringify(consumido.estado)),c,prohibido),consumido.estado);
+  igual(resolverSeduccion(recargado,'ataqueValidoEmisor'),{estado:{evaluada:true,acciones:0},bloqueada:false});
+  igual(resolverSeduccion(recargado,'ataqueFallidoEmisor'),{estado:recargado,bloqueada:false});
+  igual(evaluarSeduccion(null,c,()=>p/100),{evaluada:true,acciones:0});
+  for(const cambio of [{elegible:false},{masculino:false},{controlIncompatible:true},{modificador:undefined}]){
+   const omitido=evaluarSeduccion(null,{...c,...cambio},prohibido);
+   igual(omitido,{evaluada:true,acciones:0});
+   igual(evaluarSeduccion(JSON.parse(JSON.stringify(omitido)),c,prohibido),omitido);
+  }
+ }
+ igual(controles,171);
+ console.log('172 assertions Seduccion V1.01.63: hipótesis y persistencia passed');
+}
