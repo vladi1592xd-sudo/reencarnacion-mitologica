@@ -27,3 +27,20 @@ export function accionEnergia(reserva, accion, coste=0, valida=true) {
   if(accion!=='consumir'||!Number.isInteger(coste)||coste<0||coste>reserva.actual)return null;
   return {...reserva,actual:reserva.actual-coste};
 }
+
+// Estado de control aislado: el adaptador debe aportar elegibilidad y modificador explícitos.
+export function evaluarSeduccion(estado, contexto, rng) {
+  if(estado?.evaluada)return estado;
+  const base={evaluada:true,acciones:0};
+  if(contexto?.elegible!==true||contexto?.masculino!==true||contexto?.controlIncompatible!==false)return base;
+  const p=seduccionProbabilidad(contexto.voluntadEmisor,contexto.voluntadRival,contexto.modificador);
+  if(p===null)return base;
+  if(typeof rng!=='function')return base;
+  return {...base,acciones:rng()*100<p?1:0};
+}
+export function resolverSeduccion(estado, evento) {
+  if(!estado?.acciones)return {estado,bloqueada:false};
+  if(evento==='ataqueValidoEmisor')return {estado:{...estado,acciones:0},bloqueada:false};
+  if(evento==='accionPropiaObjetivo')return {estado:{...estado,acciones:0},bloqueada:true};
+  return {estado,bloqueada:false};
+}
