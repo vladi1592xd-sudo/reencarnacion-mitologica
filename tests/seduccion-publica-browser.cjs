@@ -13,6 +13,16 @@ const assert=require('node:assert/strict');
    await page.reload({waitUntil:'domcontentloaded'});
    await page.locator('#adventureScreen').waitFor({state:'visible'});
    await page.evaluate(r=>{const s=shiaState();s.vigorActual=s.vigorMax/2;
+     s.perception.encounter={id:r,origin:'forzado',stock:{},conduct:{phase:'peaceful',initiator:null,temperament:'Neutral',emotion:'Alerta'}};
+     localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));renderPerception(s);
+   },r);
+   const peaceAttack=page.locator('#encounterPanel').getByRole('button',{name:'Atacar',exact:true});
+   await peaceAttack.waitFor();
+   assert.equal(await peaceAttack.isDisabled(),male&&lado==='rival');
+   const peaceDialog=page.getByRole('button',{name:'Dialogar (100 %)',exact:true});
+   assert.equal(await peaceDialog.count(),male&&lado==='jugador'?1:0);
+   if(male&&lado==='jugador'){assert((await page.locator('#encounterPanel').innerText()).includes('Estado: Seducido'));await peaceDialog.click();assert.equal(await page.evaluate(()=>shiaState().perception.encounter),null)}
+   await page.evaluate(r=>{const s=shiaState();s.vigorActual=s.vigorMax/2;
     const e={id:r,origin:'forzado',stock:{},conduct:{phase:'combatPending',initiator:'player',temperament:'Neutral',emotion:'Alerta'},battle:{round:4,enemyVigor:10,enemyMax:10,injuries:[],log:'Daño anterior',result:null}};
     s.perception.encounter=e;localStorage.setItem(ADVENTURE_KEY,JSON.stringify(s));renderPerception(s);},r);
    await page.reload({waitUntil:'domcontentloaded'});

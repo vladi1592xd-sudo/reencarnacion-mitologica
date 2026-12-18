@@ -20,6 +20,7 @@ for(const id of SEDUCCION_PUBLICA_IDS)for(const target of all)for(const lado of 
 }
 for(const [id,male] of [['HUM-001',true],['CEN-003',true],['SAT-001',true],['AMA-001',false],['HUM-067',false]])for(const lado of ['jugador','rival']){
  const j=lado==='jugador'?'NIN-012':id,r=lado==='jugador'?id:'NIN-012',target=lado==='jugador'?'rival':'jugador';
+ const peace=pair(j,r,true);delete peace.e.battle;peace.e.conduct.phase='peaceful';localStorage.setItem(ADVENTURE_KEY,JSON.stringify(peace.s));const peaceful=detSeduccionEncuentroPacífico(peace.s,peace.e,selected,peace.rival);check(detSeduccionPermanenteActiva(peaceful,target)===male,'Encuentro antes de atacar');check(detDialogarSeduccionPublica()===(male&&lado==='jugador'),'Diálogo frente a frente');check(shiaState().vigorActual===5,'Diálogo sin recuperar vigor');
  const {b}=pair(j,r,true);check(detSeduccionPermanenteActiva(b,target)===male,'migración');check(b.round===4,'turno anterior');
  for(let t=0;t<3;t++){
   const prev=shiaState();hits=0;
