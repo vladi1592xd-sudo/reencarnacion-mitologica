@@ -13191,7 +13191,7 @@
         },
         "habilidadesDET": {
           "estado": "Diseño recuperado; ejecución pendiente",
-          "ataqueBase": null,
+          "ataqueBase": "Ataque",
           "habilidades": [
             {
               "nombre": "Seducción",
@@ -13205,7 +13205,8 @@
               "nombre": "Corriente atrapante",
               "habilitada": false
             }
-          ]
+          ],
+          "fuente": "Repertorio_13.csv"
         }
       },
       {
@@ -13323,7 +13324,7 @@
         },
         "habilidadesDET": {
           "estado": "Diseño recuperado; ejecución pendiente",
-          "ataqueBase": null,
+          "ataqueBase": "Ataque",
           "habilidades": [
             {
               "nombre": "Seducción",
@@ -13337,7 +13338,8 @@
               "nombre": "Llamado marino",
               "habilitada": false
             }
-          ]
+          ],
+          "fuente": "Repertorio_13.csv"
         }
       },
       {
@@ -13455,7 +13457,7 @@
         },
         "habilidadesDET": {
           "estado": "Diseño recuperado; ejecución pendiente",
-          "ataqueBase": null,
+          "ataqueBase": "Ataque",
           "habilidades": [
             {
               "nombre": "Seducción",
@@ -13473,7 +13475,8 @@
               "nombre": "Llamado al Séquito",
               "habilitada": false
             }
-          ]
+          ],
+          "fuente": "Repertorio_13.csv"
         }
       },
       {
@@ -13604,7 +13607,8 @@
               "nombre": "Flecha de ribera",
               "habilitada": false
             }
-          ]
+          ],
+          "fuente": "Repertorio_13.csv"
         }
       },
       {
@@ -13873,7 +13877,8 @@
               "nombre": "Intimidación de tortuga",
               "habilitada": false
             }
-          ]
+          ],
+          "fuente": "Repertorio_13.csv"
         }
       },
       {
@@ -14009,7 +14014,8 @@
               "nombre": "Ofrenda a los Potamoi",
               "habilitada": false
             }
-          ]
+          ],
+          "fuente": "Repertorio_13.csv"
         }
       },
       {
@@ -17336,6 +17342,10 @@
             {
               "nombre": "Llamado de Hermandad",
               "habilitada": false
+            },
+            {
+              "nombre": "Amparo de las aguas",
+              "habilitada": false
             }
           ]
         }
@@ -17824,7 +17834,7 @@
         "habilidadesDET": {
           "estado": "Diseño recuperado; conciliación individual y ejecución pendientes",
           "fuente": "Repertorio_13.csv",
-          "ataqueBase": null,
+          "ataqueBase": "Ataque",
           "habilidades": [
             {
               "nombre": "Seducción",
