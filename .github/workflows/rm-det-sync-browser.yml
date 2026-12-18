@@ -29,6 +29,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: node tests/det-respaldo-grafico.mjs
       - run: node tests/det-habilidades-motor.mjs
       - run: npm install --no-save --no-package-lock playwright@1.51.1 world-atlas@2.0.2
       - run: |

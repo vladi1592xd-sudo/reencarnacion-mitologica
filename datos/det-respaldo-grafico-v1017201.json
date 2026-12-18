@@ -1,0 +1,590 @@
+{
+  "etapa": "RM-DET-HABILIDADES V1.01.72.01",
+  "base": "02569eb1ba1d891fc94d811c96815693782e8983",
+  "run80": 50290886961,
+  "intentos": {
+    "1": "269/270; 20/21 graphics-4",
+    "2": "250/270; 1/21 graphics-4"
+  },
+  "diagnostico": "19 miniaturas Drive pasaron en intento 1 y fallaron en intento 2; GIG-004 espalda falló ambos; HUM-090 frontal vía respaldo local pasó ambos. Los 20 PNG originales se descargaron por conexión autenticada a Drive, SHA-256 y MD5 coincidieron con metadatos y SHA-256 fijado, decodificación completa RGBA correcta. La causa HTTP exacta del timeout no está registrada en run80; no se afirma pérdida ni corrupción del original. Respaldo versionado de los mismos bytes en DET, sin cambiar catálogo, motor, reglas ni criterios de Chromium.",
+  "sprites": [
+    {
+      "id": "HUM-088",
+      "key": "Humana_Semidios_Cazadora",
+      "view": "espalda",
+      "driveId": "1qaBEvnRGT1dOzRH6RmnVOPDzTPJWGQg7",
+      "sha256": "bc3260b551416ebf6017dd62aa7de30c52bafc91fe7eb1ea35f0a6cd783c6793",
+      "bytes": 3230147,
+      "dimensions": [
+        2572,
+        2897
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-088_espalda_bc3260b551416ebf6017dd62aa7de30c52bafc91fe7eb1ea35f0a6cd783c6793.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1qaBEvnRGT1dOzRH6RmnVOPDzTPJWGQg7&sz=w800&v=5991984",
+        "width": 800,
+        "height": 901
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1qaBEvnRGT1dOzRH6RmnVOPDzTPJWGQg7",
+        "https://drive.google.com/thumbnail?id=1qaBEvnRGT1dOzRH6RmnVOPDzTPJWGQg7&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-089",
+      "key": "Humana_Semidios_Guerrera",
+      "view": "frontal",
+      "driveId": "1ocm156ut175u7E5S5rW2_eQLwkf-ICPQ",
+      "sha256": "a2986bbbb7ba6a406f545b523706fe9a7f267758eef3321f03d5015b756706a5",
+      "bytes": 3260255,
+      "dimensions": [
+        2572,
+        2897
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-089_frontal_a2986bbbb7ba6a406f545b523706fe9a7f267758eef3321f03d5015b756706a5.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1ocm156ut175u7E5S5rW2_eQLwkf-ICPQ&sz=w800&v=5991984",
+        "width": 800,
+        "height": 901
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1ocm156ut175u7E5S5rW2_eQLwkf-ICPQ",
+        "https://drive.google.com/thumbnail?id=1ocm156ut175u7E5S5rW2_eQLwkf-ICPQ&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-089",
+      "key": "Humana_Semidios_Guerrera",
+      "view": "espalda",
+      "driveId": "1wJN4vkf58E3E93_o9E4OXZ300e9V9a-q",
+      "sha256": "409802300731259170a373190caf855b347b1f30479a67ef9f63c40f1e7a7a04",
+      "bytes": 2924777,
+      "dimensions": [
+        2572,
+        2897
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-089_espalda_409802300731259170a373190caf855b347b1f30479a67ef9f63c40f1e7a7a04.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1wJN4vkf58E3E93_o9E4OXZ300e9V9a-q&sz=w800&v=5991984",
+        "width": 800,
+        "height": 901
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1wJN4vkf58E3E93_o9E4OXZ300e9V9a-q",
+        "https://drive.google.com/thumbnail?id=1wJN4vkf58E3E93_o9E4OXZ300e9V9a-q&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "HUM-090",
+      "key": "Humana_Semidios",
+      "view": "espalda",
+      "driveId": "1WHecXKA2kyFjk7AQfWkuETwvHT57hkzp",
+      "sha256": "343d9a1222623aa9f3e1f1738c1f4adb95efcc80f0cba329e9bf584d04273aea",
+      "bytes": 3171909,
+      "dimensions": [
+        2388,
+        2891
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/HUM-090_espalda_343d9a1222623aa9f3e1f1738c1f4adb95efcc80f0cba329e9bf584d04273aea.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1WHecXKA2kyFjk7AQfWkuETwvHT57hkzp&sz=w800&v=5991984",
+        "width": 800,
+        "height": 969
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1WHecXKA2kyFjk7AQfWkuETwvHT57hkzp",
+        "https://drive.google.com/thumbnail?id=1WHecXKA2kyFjk7AQfWkuETwvHT57hkzp&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "NIN-055",
+      "key": "Ninfa_Loto",
+      "view": "frontal",
+      "driveId": "1JNIjSGszBsa430Ojozo99qq4U_hv7KRB",
+      "sha256": "73926b8234ee88d0ce1d0378693ff6a98502e64ddbec5e6b0383deed626a8c70",
+      "bytes": 2926719,
+      "dimensions": [
+        2375,
+        2825
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/NIN-055_frontal_73926b8234ee88d0ce1d0378693ff6a98502e64ddbec5e6b0383deed626a8c70.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1JNIjSGszBsa430Ojozo99qq4U_hv7KRB&sz=w800&v=5991984",
+        "width": 800,
+        "height": 952
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1JNIjSGszBsa430Ojozo99qq4U_hv7KRB",
+        "https://drive.google.com/thumbnail?id=1JNIjSGszBsa430Ojozo99qq4U_hv7KRB&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "NIN-055",
+      "key": "Ninfa_Loto",
+      "view": "espalda",
+      "driveId": "1WmTrZR51DOp9xSn48Z8B5gWiowiCN3iS",
+      "sha256": "06293a5c3346a465644b5a7c46a88779aa508af72f098216a073c4f6aefa620f",
+      "bytes": 2526792,
+      "dimensions": [
+        2375,
+        2825
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/NIN-055_espalda_06293a5c3346a465644b5a7c46a88779aa508af72f098216a073c4f6aefa620f.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1WmTrZR51DOp9xSn48Z8B5gWiowiCN3iS&sz=w800&v=5991984",
+        "width": 800,
+        "height": 952
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1WmTrZR51DOp9xSn48Z8B5gWiowiCN3iS",
+        "https://drive.google.com/thumbnail?id=1WmTrZR51DOp9xSn48Z8B5gWiowiCN3iS&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "GIG-004",
+      "key": "Semigigante_Salvaje",
+      "view": "frontal",
+      "driveId": "1SYhGMaFZ4RyV0yHGAfjedvXLg9ccBFnx",
+      "sha256": "920f7f419b26345def02d49b8da7e8b901b861261dbe1205b48cdc6587ce4d66",
+      "bytes": 3043211,
+      "dimensions": [
+        2375,
+        2825
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/GIG-004_frontal_920f7f419b26345def02d49b8da7e8b901b861261dbe1205b48cdc6587ce4d66.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1SYhGMaFZ4RyV0yHGAfjedvXLg9ccBFnx&sz=w800&v=5991984",
+        "width": 800,
+        "height": 952
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1SYhGMaFZ4RyV0yHGAfjedvXLg9ccBFnx",
+        "https://drive.google.com/thumbnail?id=1SYhGMaFZ4RyV0yHGAfjedvXLg9ccBFnx&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "GIG-004",
+      "key": "Semigigante_Salvaje",
+      "view": "espalda",
+      "driveId": "1V1lMLvcPyrQMiTkjR3NIl_RNMY-puPrW",
+      "sha256": "43a72bf9516c9fbccc4c7a59eb4e96ba8b98b5671f8bcdc0fae84b0904cb1cf6",
+      "bytes": 2679307,
+      "dimensions": [
+        2375,
+        2825
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/GIG-004_espalda_43a72bf9516c9fbccc4c7a59eb4e96ba8b98b5671f8bcdc0fae84b0904cb1cf6.png",
+      "attempt1": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1V1lMLvcPyrQMiTkjR3NIl_RNMY-puPrW",
+        "https://drive.google.com/thumbnail?id=1V1lMLvcPyrQMiTkjR3NIl_RNMY-puPrW&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "GIG-005",
+      "key": "Semigiganta_Salvaje",
+      "view": "frontal",
+      "driveId": "12RlP6uWCNCrj3CKZ1zqklC1hlPyaIZxz",
+      "sha256": "d074a1875e743cca42b468a1c323f4c9760ade1a8cb8d27d6a4dbe74ae978932",
+      "bytes": 2959534,
+      "dimensions": [
+        2375,
+        2825
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/GIG-005_frontal_d074a1875e743cca42b468a1c323f4c9760ade1a8cb8d27d6a4dbe74ae978932.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=12RlP6uWCNCrj3CKZ1zqklC1hlPyaIZxz&sz=w800&v=5991984",
+        "width": 800,
+        "height": 952
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=12RlP6uWCNCrj3CKZ1zqklC1hlPyaIZxz",
+        "https://drive.google.com/thumbnail?id=12RlP6uWCNCrj3CKZ1zqklC1hlPyaIZxz&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "GIG-005",
+      "key": "Semigiganta_Salvaje",
+      "view": "espalda",
+      "driveId": "1v8JRbiYbegEuSDwngIaKgtqtxeC7pnD6",
+      "sha256": "6e1dc44680f47b504e62cf63cd06f3332fde0ba91700f708336cb67e0a07af21",
+      "bytes": 2445881,
+      "dimensions": [
+        2375,
+        2825
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/GIG-005_espalda_6e1dc44680f47b504e62cf63cd06f3332fde0ba91700f708336cb67e0a07af21.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1v8JRbiYbegEuSDwngIaKgtqtxeC7pnD6&sz=w800&v=5991984",
+        "width": 800,
+        "height": 952
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1v8JRbiYbegEuSDwngIaKgtqtxeC7pnD6",
+        "https://drive.google.com/thumbnail?id=1v8JRbiYbegEuSDwngIaKgtqtxeC7pnD6&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "GIG-006",
+      "key": "Semigigante_Ladron",
+      "view": "frontal",
+      "driveId": "1ore4avTYwPYqjsqKquds0aQMH0MpMFN_",
+      "sha256": "42f6e33d59a9d2e2d8eba0d301669873dfe3a5c381e065e4f0d7afb365176cd9",
+      "bytes": 2939482,
+      "dimensions": [
+        2375,
+        2825
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/GIG-006_frontal_42f6e33d59a9d2e2d8eba0d301669873dfe3a5c381e065e4f0d7afb365176cd9.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1ore4avTYwPYqjsqKquds0aQMH0MpMFN_&sz=w800&v=5991984",
+        "width": 800,
+        "height": 952
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1ore4avTYwPYqjsqKquds0aQMH0MpMFN_",
+        "https://drive.google.com/thumbnail?id=1ore4avTYwPYqjsqKquds0aQMH0MpMFN_&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "GIG-006",
+      "key": "Semigigante_Ladron",
+      "view": "espalda",
+      "driveId": "1m5WUg5SvQI4KKDpd4wCvke6IGEqD-Hwt",
+      "sha256": "480fb1c07dabe57b27603ee75bf9d884b2f707b7c1063335706790543c29abec",
+      "bytes": 2417022,
+      "dimensions": [
+        2375,
+        2825
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/GIG-006_espalda_480fb1c07dabe57b27603ee75bf9d884b2f707b7c1063335706790543c29abec.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1m5WUg5SvQI4KKDpd4wCvke6IGEqD-Hwt&sz=w800&v=5991984",
+        "width": 800,
+        "height": 952
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1m5WUg5SvQI4KKDpd4wCvke6IGEqD-Hwt",
+        "https://drive.google.com/thumbnail?id=1m5WUg5SvQI4KKDpd4wCvke6IGEqD-Hwt&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "TET-001",
+      "key": "Tetraphalmo_Nomada",
+      "view": "frontal",
+      "driveId": "1-dx3E84o_R272JGMhCR2-6SgA_bdJ8oo",
+      "sha256": "17499e9ce3ff082150a994b2182e1be234be7194d24f52c9877f144a6c85b22a",
+      "bytes": 3374645,
+      "dimensions": [
+        2375,
+        2825
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/TET-001_frontal_17499e9ce3ff082150a994b2182e1be234be7194d24f52c9877f144a6c85b22a.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1-dx3E84o_R272JGMhCR2-6SgA_bdJ8oo&sz=w800&v=5991984",
+        "width": 800,
+        "height": 952
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1-dx3E84o_R272JGMhCR2-6SgA_bdJ8oo",
+        "https://drive.google.com/thumbnail?id=1-dx3E84o_R272JGMhCR2-6SgA_bdJ8oo&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "TET-001",
+      "key": "Tetraphalmo_Nomada",
+      "view": "espalda",
+      "driveId": "1dgPTaHY1L1d084kzofgR-PfbOqiTOxBP",
+      "sha256": "121a8ac17a794e2ac5f35841bac853fff9beb9b65ddfdf8b0f53c1725ae4d532",
+      "bytes": 2906631,
+      "dimensions": [
+        2375,
+        2825
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/TET-001_espalda_121a8ac17a794e2ac5f35841bac853fff9beb9b65ddfdf8b0f53c1725ae4d532.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1dgPTaHY1L1d084kzofgR-PfbOqiTOxBP&sz=w800&v=5991984",
+        "width": 800,
+        "height": 952
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1dgPTaHY1L1d084kzofgR-PfbOqiTOxBP",
+        "https://drive.google.com/thumbnail?id=1dgPTaHY1L1d084kzofgR-PfbOqiTOxBP&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "CIN-001",
+      "key": "Cinocefalo_Cazador",
+      "view": "frontal",
+      "driveId": "11QxrAhoWJqTfYKiedSjM6RS63E3OqbkT",
+      "sha256": "cec3ed967b1628f32d32c51a8888bc887d364f3e5d2f7482f296af29c6504029",
+      "bytes": 2961675,
+      "dimensions": [
+        2478,
+        2906
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/CIN-001_frontal_cec3ed967b1628f32d32c51a8888bc887d364f3e5d2f7482f296af29c6504029.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=11QxrAhoWJqTfYKiedSjM6RS63E3OqbkT&sz=w800&v=5991984",
+        "width": 800,
+        "height": 938
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=11QxrAhoWJqTfYKiedSjM6RS63E3OqbkT",
+        "https://drive.google.com/thumbnail?id=11QxrAhoWJqTfYKiedSjM6RS63E3OqbkT&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "CIN-001",
+      "key": "Cinocefalo_Cazador",
+      "view": "espalda",
+      "driveId": "1AQqGe1CTx0negLMUt3jTQk9ID5iFsG8c",
+      "sha256": "f9b89761c1551c7adaf9e5cd2a6d32e2fb59d746a196eee56e414d3b818972f3",
+      "bytes": 2567839,
+      "dimensions": [
+        2478,
+        2906
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/CIN-001_espalda_f9b89761c1551c7adaf9e5cd2a6d32e2fb59d746a196eee56e414d3b818972f3.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1AQqGe1CTx0negLMUt3jTQk9ID5iFsG8c&sz=w800&v=5991984",
+        "width": 800,
+        "height": 938
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1AQqGe1CTx0negLMUt3jTQk9ID5iFsG8c",
+        "https://drive.google.com/thumbnail?id=1AQqGe1CTx0negLMUt3jTQk9ID5iFsG8c&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "AGR-001",
+      "key": "Agripiano_Cazador",
+      "view": "frontal",
+      "driveId": "1kdpVMvhjab1xYDaN7cUKAX5Jho2CHOwS",
+      "sha256": "be8330d2b4eadad27b05187be567b1e49a890bf810c4530f07d4287abc252e1e",
+      "bytes": 3495858,
+      "dimensions": [
+        2478,
+        2906
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/AGR-001_frontal_be8330d2b4eadad27b05187be567b1e49a890bf810c4530f07d4287abc252e1e.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1kdpVMvhjab1xYDaN7cUKAX5Jho2CHOwS&sz=w800&v=5991984",
+        "width": 800,
+        "height": 938
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1kdpVMvhjab1xYDaN7cUKAX5Jho2CHOwS",
+        "https://drive.google.com/thumbnail?id=1kdpVMvhjab1xYDaN7cUKAX5Jho2CHOwS&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "AGR-001",
+      "key": "Agripiano_Cazador",
+      "view": "espalda",
+      "driveId": "1N9_jOOZe3B-R2NcxvypSaASSRQgpf7os",
+      "sha256": "cd87a61d38ea0996148fc19cb768bd6b72f3730e4da6985b0a9ed019ec143917",
+      "bytes": 2989418,
+      "dimensions": [
+        2478,
+        2906
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/AGR-001_espalda_cd87a61d38ea0996148fc19cb768bd6b72f3730e4da6985b0a9ed019ec143917.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1N9_jOOZe3B-R2NcxvypSaASSRQgpf7os&sz=w800&v=5991984",
+        "width": 800,
+        "height": 938
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1N9_jOOZe3B-R2NcxvypSaASSRQgpf7os",
+        "https://drive.google.com/thumbnail?id=1N9_jOOZe3B-R2NcxvypSaASSRQgpf7os&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "ARI-001",
+      "key": "Arimaspo_Cazador",
+      "view": "frontal",
+      "driveId": "1x5iYfXNQw-pz-eOW2Nd3qodG3n7JsALG",
+      "sha256": "49d82fdfc2261c8f9c458086e49c43264efbfd63c7c37206224324ed6f77db30",
+      "bytes": 4031104,
+      "dimensions": [
+        2478,
+        2906
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/ARI-001_frontal_49d82fdfc2261c8f9c458086e49c43264efbfd63c7c37206224324ed6f77db30.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=1x5iYfXNQw-pz-eOW2Nd3qodG3n7JsALG&sz=w800&v=5991984",
+        "width": 800,
+        "height": 938
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=1x5iYfXNQw-pz-eOW2Nd3qodG3n7JsALG",
+        "https://drive.google.com/thumbnail?id=1x5iYfXNQw-pz-eOW2Nd3qodG3n7JsALG&sz=w800"
+      ],
+      "originalVerificado": true
+    },
+    {
+      "id": "ARI-001",
+      "key": "Arimaspo_Cazador",
+      "view": "espalda",
+      "driveId": "14ZM-WQt2-QvMKLgj7FAJM7hE_XHLGAAk",
+      "sha256": "8eb54437aac5ee9060dc00b8e32491bf2778a79b1f0b87cfebdb9ba20728114f",
+      "bytes": 3682891,
+      "dimensions": [
+        2478,
+        2906
+      ],
+      "mode": "RGBA",
+      "path": "sprites/versionados/ARI-001_espalda_8eb54437aac5ee9060dc00b8e32491bf2778a79b1f0b87cfebdb9ba20728114f.png",
+      "attempt1": {
+        "passed": true,
+        "src": "https://drive.google.com/thumbnail?id=14ZM-WQt2-QvMKLgj7FAJM7hE_XHLGAAk&sz=w800&v=5991984",
+        "width": 800,
+        "height": 938
+      },
+      "attempt2": {
+        "passed": false,
+        "error": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded."
+      },
+      "fuentesCanonicas": [
+        "https://drive.google.com/uc?export=download&id=14ZM-WQt2-QvMKLgj7FAJM7hE_XHLGAAk",
+        "https://drive.google.com/thumbnail?id=14ZM-WQt2-QvMKLgj7FAJM7hE_XHLGAAk&sz=w800"
+      ],
+      "originalVerificado": true
+    }
+  ]
+}
