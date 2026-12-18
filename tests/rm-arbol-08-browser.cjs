@@ -339,8 +339,13 @@ async function pilotReal(browser,report){
    await loaded(page,url);
    await page.getByRole('button',{name:'Prueba: Náyade del Río',exact:true}).click();
    assert.equal(await page.evaluate(()=>selected.id),'NIN-012');
-   assert.equal(await page.locator('#startAdventure').isEnabled(),url===pilot);
+   assert.equal(await page.locator('#startAdventure').isEnabled(),true);
    assert.equal(await page.locator('#variant').textContent(),'Náyade del Río');
+   await page.getByRole('button',{name:'Iniciar aventura',exact:true}).click();
+   await page.locator('#adventureScreen').waitFor({state:'visible'});
+   assert.equal(await page.evaluate(()=>shiaState().id),'NIN-012');
+   assert.equal(await page.evaluate(()=>shiaState().alive),true);
+   assert.equal(await page.evaluate(()=>['Tierra','Agua'].includes(shiaState().location)),true);
   }
  });
  await check('det-seduccion-v2-dialogo-real-y-sin-recompensas',async page=>{
