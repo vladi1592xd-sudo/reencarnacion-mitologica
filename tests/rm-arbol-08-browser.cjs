@@ -121,6 +121,9 @@ for(let run=0;run<12;run++){
  await page.locator('#roll').click();await page.locator('#startAdventure').click();
  await page.locator('#adventureScreen').waitFor({state:'visible'});
  const read=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('mythos.activeAdventure.v1')));
+ await page.waitForFunction(()=>{const s=JSON.parse(localStorage.getItem('mythos.activeAdventure.v1'));return !['Tierra','Agua'].includes(s.location)||!!coastPolygons||coastFailed},null,{timeout:30000});
+ const coast=await page.evaluate(()=>({ready:!!coastPolygons,failed:coastFailed,location:JSON.parse(localStorage.getItem('mythos.activeAdventure.v1')).location}));
+ assert.ok(!['Tierra','Agua'].includes(coast.location)||coast.ready,'Mapa costero no disponible: '+JSON.stringify(coast));
  const initial=await read(),item=catalog.flatMap(r=>r.items).find(i=>i.id===initial.id);
  assert.equal(item.reencarnacionInicial,true);
  let moves=0,rests=0,transitions=0,encounters=0,stop='budget';
