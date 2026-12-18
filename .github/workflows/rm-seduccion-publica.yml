@@ -1,0 +1,28 @@
+name: RM Seducción pública
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'tests/seduccion-publica*'
+      - '.github/workflows/rm-seduccion-publica.yml'
+  workflow_dispatch:
+jobs:
+  regresion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/seduccion-publica.mjs
+      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - name: Escenario público Chromium
+        run: |
+          python3 -m http.server 8765 > /tmp/rm-server.log 2>&1 &
+          PID=$!
+          trap 'kill "$PID" 2>/dev/null || true' EXIT
+          for i in {1..30}; do curl -fsS http://127.0.0.1:8765/index.html >/dev/null && break; sleep 1; done
+          node tests/seduccion-publica-browser.cjs
