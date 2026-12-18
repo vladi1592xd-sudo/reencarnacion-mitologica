@@ -1,7 +1,7 @@
 name: RM DET SYNC Chromium
 on:
   push:
-    branches: [rm-det-sync-v1-01]
+    branches: [rm-det-sync-v1-01, rm-det-habilidades-v1-01]
   workflow_dispatch:
 permissions:
   contents: read
