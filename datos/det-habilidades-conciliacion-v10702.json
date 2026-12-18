@@ -1,0 +1,1473 @@
+{
+  "fuente": "DET_Maestro_Integral_V1_07_02.csv",
+  "estado": "Índice documental no ejecutable; extracción parcial",
+  "registros": [
+    {
+      "id": "HUM-001",
+      "nombre": "Cosecha",
+      "categoria": "Producción",
+      "condiciones": "Cierre de fase; vivo en equipo; territorio compatible",
+      "efecto": "Obtiene cereal",
+      "estado": "LEEME V1.04.10; núcleo histórico aprobado, parámetros pendientes",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-002",
+      "nombre": "Pastoreo",
+      "categoria": "Producción",
+      "condiciones": "Territorio compatible; momento pendiente",
+      "efecto": "Obtiene animal vivo",
+      "estado": "LEEME V1.04.10; núcleo histórico aprobado, parámetros pendientes",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-003",
+      "nombre": "Pesca",
+      "categoria": "Producción",
+      "condiciones": "Fase compatible",
+      "efecto": "Obtiene recurso acuático",
+      "estado": "LEEME V1.04.10; núcleo histórico aprobado, parámetros pendientes",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-004",
+      "nombre": "Tesoro",
+      "categoria": "Exploración",
+      "condiciones": "Pendiente",
+      "efecto": "Buscar indicios de tesoro; contenido y frecuencia pendientes",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-005",
+      "nombre": "Mensaje",
+      "categoria": "Reclutamiento",
+      "condiciones": "Inicio y cierre del enfrentamiento",
+      "efecto": "Sale temporalmente y regresa con aliado",
+      "estado": "LEEME V1.04.10; núcleo histórico aprobado, parámetros pendientes",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-006",
+      "nombre": "Espadazo",
+      "categoria": "Control",
+      "condiciones": "Pendiente",
+      "efecto": "Aplica Hemorragia; parámetros pendientes",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-007",
+      "nombre": "Lanzamiento",
+      "categoria": "Ofensiva",
+      "condiciones": "Pendiente",
+      "efecto": "Contraataca inmediatamente al recibir daño; orden y límites pendientes",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-008",
+      "nombre": "Flechazo",
+      "categoria": "Ofensiva",
+      "condiciones": "Pendiente",
+      "efecto": "Ataca antes de recibir daño; orden y límites pendientes",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-009",
+      "nombre": "Negociación",
+      "categoria": "Comercio",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Negocia una oferta de intercambio de objetos existentes; precio pendiente",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-010",
+      "nombre": "Melodía inspiradora",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Refuerza temporalmente la Voluntad de un aliado mediante música",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-011",
+      "nombre": "Forja",
+      "categoria": "Transformación",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Transforma materiales autorizados en equipamiento compatible; receta pendiente",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-012",
+      "nombre": "Llave de combate",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Restringe temporalmente el movimiento de un rival susceptible mediante llave corporal",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-013",
+      "nombre": "Hurto",
+      "categoria": "Obtención",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Busca un objeto disponible ajeno al equipo; no genera botín inexistente",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-014",
+      "nombre": "Preparación física",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Mejora temporalmente la técnica física propia mediante preparación",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-015",
+      "nombre": "Saqueo",
+      "categoria": "Obtención",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Busca botín disponible tras sobrevivir; sin creación automática de objetos",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-016",
+      "nombre": "Ceremonia",
+      "categoria": "Ceremonia",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Realiza una ceremonia de culto confirmado; bloqueada hasta identificar divinidad y ofrenda",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-017",
+      "nombre": "Formación defensiva",
+      "categoria": "Defensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Refuerza la defensa física propia mediante formación y equipo registrado",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-018",
+      "nombre": "Tridentazo",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Ejecuta ataque perforante con tridente mediante M11; bonificación pendiente",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-019",
+      "nombre": "Carga ecuestre",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Carga con caballo registrado; mejora temporal de impacto físico",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-020",
+      "nombre": "Tratamiento",
+      "categoria": "Curación",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Aplica tratamiento físico a aliado vivo compatible usando material medicinal autorizado; recupera PV",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-021",
+      "nombre": "Daga envenenada",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Aplica veneno solo si existe sustancia autorizada y objetivo susceptible; bloqueado mientras falte fuente",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-022",
+      "nombre": "Sueño profético",
+      "categoria": "Exploración",
+      "condiciones": "Pendiente",
+      "efecto": "Indicio de riesgo mediante sueño; no certeza",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-023",
+      "nombre": "Arremetida",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Arremete con toro registrado; propone desequilibrio tras impacto válido",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-024",
+      "nombre": "Fortaleza heráclida",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Refuerza temporalmente fuerza propia mediante C01; sin cambiar base",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-025",
+      "nombre": "Hazaña heroica",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Mejora precisión de una acción heroica con espada",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-026",
+      "nombre": "Viento del norte",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Usa viento C13 para dificultar evasión rival durante una acción compatible",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-027",
+      "nombre": "Influencia",
+      "categoria": "Reclutamiento",
+      "condiciones": "Pendiente",
+      "efecto": "Contacto social compatible; no incorporación automática",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-028",
+      "nombre": "Instrucción militar",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Instruye a un aliado en técnica de combate temporal",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-029",
+      "nombre": "Estrategia militar",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Mejora temporalmente inteligencia táctica de un aliado",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-030",
+      "nombre": "Consejo real",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Ofrece consejo que mejora temporalmente inteligencia táctica de un aliado",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-031",
+      "nombre": "Canto heroico",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Canto que refuerza temporalmente Voluntad de un aliado",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-032",
+      "nombre": "Presagio divino",
+      "categoria": "Exploración",
+      "condiciones": "Pendiente",
+      "efecto": "Presagio de riesgo; no certeza",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-033",
+      "nombre": "Hachazo",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Ataque cortante con hacha; efecto adicional pendiente",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-034",
+      "nombre": "Furia bestial",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Golpe con maza que mejora temporalmente daño físico propio",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-035",
+      "nombre": "Fuerza de la tierra",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Usa control de tierra C13 para protección temporal en terreno compatible",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-036",
+      "nombre": "Disciplina mirmidona",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Refuerza guardia propia con equipamiento registrado",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-037",
+      "nombre": "Cazador de centauros",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Mejora precisión contra centauros compatibles; sin daño racial automático",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-038",
+      "nombre": "Gloria mortal",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Refuerza temporalmente técnica propia durante una acción",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-039",
+      "nombre": "Corriente fluvial",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Usa agua C13 presente en entorno compatible para dificultar impacto rival",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-040",
+      "nombre": "Fervor dionisíaco",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Solicita apoyo temporal de Dioniso mediante ofrenda compatible; sin garantía",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-041",
+      "nombre": "Misterios de Dioniso",
+      "categoria": "Ceremonia",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Realiza rito de Dioniso con ofrenda compatible; C16 no implica control universal",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-042",
+      "nombre": "Melodía divina",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Influencia musical C16 sobre objetivo susceptible; propone reducir precisión rival",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-043",
+      "nombre": "Aliento glacial",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Usa viento C13 para dificultar impacto; no concede hielo por nombre",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-044",
+      "nombre": "Maldición real",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Aplica maldición C29 temporal a objetivo susceptible; efecto exacto pendiente",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-045",
+      "nombre": "Frenesí dionisíaco",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Solicita favor dionisíaco temporal; ofrenda y vínculo por conciliar",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-046",
+      "nombre": "Embestida felina",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Intervención de leopardo registrado en ataque físico; sin turno animal extra",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-047",
+      "nombre": "Instinto salvaje",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Usa sentidos C24 para localizar indicios de recursos compatibles",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-049",
+      "nombre": "Hechicería tesálica",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Aplica maldición C29 a objetivo susceptible; efecto pendiente",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-050",
+      "nombre": "Devoración",
+      "categoria": "Supervivencia",
+      "condiciones": "Pendiente",
+      "efecto": "Bloquear consumo hasta definir recurso y compatibilidad; no consumir personajes del equipo",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-051",
+      "nombre": "Cornada",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Propone ataque corporal; cornada bloqueada hasta confirmar anatomía",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-052",
+      "nombre": "Golpe devastador",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Golpe con hacha que propone exposición defensiva tras impacto",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-053",
+      "nombre": "Bastión de bronce",
+      "categoria": "Defensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Refuerza defensa con equipo registrado; sin inferir cuerpo metálico",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-054",
+      "nombre": "Retirada veloz",
+      "categoria": "Supervivencia",
+      "condiciones": "Pendiente",
+      "efecto": "Retirada mediante vehículo; verificar modalidad y motor Huir",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-055",
+      "nombre": "Domesticación",
+      "categoria": "Transformación",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Intenta domesticar animal vivo compatible del inventario; no duplica animal ni crea personaje",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-056",
+      "nombre": "Misterios de Eleusis",
+      "categoria": "Ceremonia",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Ofrenda de cereal a Deméter y Perséfone; solicita favor productivo",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-057",
+      "nombre": "Hospitalidad sagrada",
+      "categoria": "Supervivencia",
+      "condiciones": "Pendiente",
+      "efecto": "Hospitalidad mediante alimento compatible; Vigor, no PV automático",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-058",
+      "nombre": "Antorcha sagrada",
+      "categoria": "Ceremonia",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Rito eleusino con antorcha registrada y ofrenda compatible; solicita orientación",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-059",
+      "nombre": "Encrucijada de Hécate",
+      "categoria": "Exploración",
+      "condiciones": "Pendiente",
+      "efecto": "Indicio de ruta relacionado con Hécate",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-060",
+      "nombre": "Consulta a los muertos",
+      "categoria": "Exploración",
+      "condiciones": "Pendiente",
+      "efecto": "Consulta informativa; no resurrección",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-061",
+      "nombre": "Encantamiento",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Propone efecto de encantamiento temporal; bloqueado hasta verificar capacidad y mecanismo",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-062",
+      "nombre": "Guardián fiel",
+      "categoria": "Defensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Intervención defensiva del perro registrado; sin PV independientes inferidos",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-063",
+      "nombre": "Danza ritual",
+      "categoria": "Ceremonia",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Danza ritual de Hécate con ofrenda compatible; solicita protección temporal",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-064",
+      "nombre": "Defensa real",
+      "categoria": "Defensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Refuerza guardia propia con equipo registrado",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-065",
+      "nombre": "Comercio",
+      "categoria": "Comercio",
+      "condiciones": "Entre encuentros; manual",
+      "efecto": "Intercambio comercial",
+      "estado": "LEEME V1.04.10; núcleo histórico aprobado, parámetros pendientes",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-066",
+      "nombre": "Revelación",
+      "categoria": "Exploración",
+      "condiciones": "Pendiente",
+      "efecto": "Indicio de encuentro; no certeza",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-067",
+      "nombre": "Despensa",
+      "categoria": "Transformación",
+      "condiciones": "Momento pendiente",
+      "efecto": "Preparación alimentaria; comida recupera Vigor individual completo",
+      "estado": "LEEME V1.04.10; núcleo histórico aprobado, parámetros pendientes",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-068",
+      "nombre": "Taberna",
+      "categoria": "Transformación",
+      "condiciones": "Momento pendiente",
+      "efecto": "Preparación; banquete recupera Vigor colectivo completo",
+      "estado": "LEEME V1.04.10; núcleo histórico aprobado, parámetros pendientes",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-069",
+      "nombre": "Consagración",
+      "categoria": "Ceremonia",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Consagra ofrenda; bloqueada hasta confirmar culto y receta",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-070",
+      "nombre": "Relaciones sociales",
+      "categoria": "Comercio",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Facilita contacto social compatible; sin reclutamiento automático",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-071",
+      "nombre": "Danza",
+      "categoria": "Control",
+      "condiciones": "Pendiente",
+      "efecto": "Cautiva al rival masculino al inicio; duración pendiente",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-072",
+      "nombre": "Cacería especializada",
+      "categoria": "Producción",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Busca recurso cinegético compatible mediante arco; requiere territorio y catálogo",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-073",
+      "nombre": "Preparación medicinal",
+      "categoria": "Transformación",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Elabora preparado medicinal con receta autorizada; no implica curación mágica",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-074",
+      "nombre": "Tejido",
+      "categoria": "Producción",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Agrega una Tela Ceremonial al inventario",
+      "estado": "Núcleo histórico explícito recuperado 2026-12-14; conciliación de fase pendiente",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-075",
+      "nombre": "Recolección",
+      "categoria": "Producción",
+      "condiciones": "Fase compatible",
+      "efecto": "Obtiene recurso vegetal",
+      "estado": "LEEME V1.04.10; núcleo histórico aprobado, parámetros pendientes",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-076",
+      "nombre": "Patronazgo",
+      "categoria": "Reclutamiento",
+      "condiciones": "Pendiente",
+      "efecto": "Contacto mediante patronazgo compatible",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-077",
+      "nombre": "Alianza real",
+      "categoria": "Reclutamiento",
+      "condiciones": "Pendiente",
+      "efecto": "Contacto por linaje compatible",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-078",
+      "nombre": "Rapidez divina",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Mejora temporalmente iniciativa propia; no infiere velocidad sobrenatural",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-079",
+      "nombre": "Contraataque veloz",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Propone réplica corporal si sobrevive; sin turno adicional ilimitado",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-080",
+      "nombre": "Mensaje divino",
+      "categoria": "Reclutamiento",
+      "condiciones": "Pendiente",
+      "efecto": "Búsqueda de aliado relacionado; no duplicar Mensaje sin diferenciar",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-081",
+      "nombre": "Embestida marina",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Embestida dependiente de montura; bloqueada por discrepancia del toro y sin poder acuático inferido",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-082",
+      "nombre": "Dominio del tridente",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Mejora precisión de ataque con tridente; sin control elemental inferido",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-083",
+      "nombre": "Telaraña",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Propone elaboración de material tejido; telaraña sobrenatural bloqueada hasta verificar capacidad",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-084",
+      "nombre": "Loto del olvido",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Consume loto compatible; efecto de olvido pendiente y bloqueado hasta identificar recurso",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-085",
+      "nombre": "Guardián de la encrucijada",
+      "categoria": "Defensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Intervención del perro registrado; no concede protección sobrenatural automática",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-086",
+      "nombre": "Ritual de Hécate",
+      "categoria": "Ceremonia",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Rito de Hécate con ofrenda compatible; solicita protección temporal",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-087",
+      "nombre": "Encanto divino",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Propone distracción social de objetivo susceptible; control sobrenatural bloqueado sin capacidad confirmada",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-088",
+      "nombre": "Cacería extraordinaria",
+      "categoria": "Producción",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Busca recurso cinegético mediante arco en territorio compatible; sin éxito garantizado",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-089",
+      "nombre": "Réplica heroica",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Réplica con espada si sobrevive; límite pendiente",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-090",
+      "nombre": "Herencia divina",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Propone apoyo temporal propio; efecto divino bloqueado hasta confirmar mecanismo",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-091",
+      "nombre": "Carga poseidónida",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Carga física con caballo y tridente registrados; sin control de agua inferido",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-092",
+      "nombre": "Consagración marina",
+      "categoria": "Ceremonia",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Ofrenda a Poseidón; solicita protección compatible con territorio",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-093",
+      "nombre": "Ruptura sobrenatural",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Propone disipación de efecto sobrenatural; bloqueada hasta confirmar capacidad y objetivo",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "HUM-094",
+      "nombre": "Alquimia arcana",
+      "categoria": "Transformación",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Propone transformación de ingredientes mediante receta; alquimia sobrenatural bloqueada hasta confirmar capacidad",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-001",
+      "nombre": "Guardia amazónica",
+      "categoria": "Defensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Refuerza guardia propia con equipamiento registrado",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-002",
+      "nombre": "Disparo preciso",
+      "categoria": "Ofensiva",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Mejora precisión de una acción con arco",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-003",
+      "nombre": "Maniobra ecuestre",
+      "categoria": "Supervivencia",
+      "condiciones": "Pendiente",
+      "efecto": "Retirada ecuestre; verificar modalidad y motor Huir",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-004",
+      "nombre": "Derribo",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Propone desequilibrio mediante derribo corporal contra objetivo compatible",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-005",
+      "nombre": "Armería amazónica",
+      "categoria": "Transformación",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Transforma materiales autorizados en equipamiento compatible; receta pendiente",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-006",
+      "nombre": "Ofrenda amazónica",
+      "categoria": "Ceremonia",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Prepara ofrenda compatible; favor bloqueado hasta confirmar culto",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-007",
+      "nombre": "Sabiduría de la naturaleza",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Usa profecía C17 para obtener indicio territorial; sin certeza",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-008",
+      "nombre": "Espada maldita",
+      "categoria": "Control",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Propone maldición C29 mediante espada; no altera arma permanentemente",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-009",
+      "nombre": "Augurio guerrero",
+      "categoria": "Exploración",
+      "condiciones": "Pendiente",
+      "efecto": "Indicio de riesgo de encuentro",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-010",
+      "nombre": "Formación amazónica",
+      "categoria": "Apoyo",
+      "condiciones": "Personaje vivo y disponible; condiciones específicas y parámetros pendientes",
+      "efecto": "Instruye a una aliada compatible en técnica de combate temporal",
+      "estado": "Propuesta nueva V1.05.10; nombre histórico conservado",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-011",
+      "nombre": "Alianza tribal",
+      "categoria": "Reclutamiento",
+      "condiciones": "Pendiente",
+      "efecto": "Contacto tribal compatible",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-012",
+      "nombre": "Convocatoria real",
+      "categoria": "Reclutamiento",
+      "condiciones": "Pendiente",
+      "efecto": "Contacto con amazona compatible; sin incorporación automática",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "AMA-013",
+      "nombre": "Última resistencia",
+      "categoria": "Supervivencia",
+      "condiciones": "Pendiente",
+      "efecto": "Protección previa a derrota; no resurrección; mecanismo pendiente",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "CEN-001",
+      "nombre": "Carga de espada",
+      "categoria": "Ofensiva",
+      "condiciones": "Terreno terrestre apto; espada",
+      "efecto": "Ataque físico con bonificación temporal de impacto",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "CEN-002",
+      "nombre": "Tiro en marcha",
+      "categoria": "Ofensiva",
+      "condiciones": "Arco disponible; terreno apto",
+      "efecto": "Mejora precisión de una acción sin cambiar velocidad base",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "CEN-003",
+      "nombre": "Caza del monte",
+      "categoria": "Producción",
+      "condiciones": "Cierre en bosque o monte",
+      "efecto": "Obtiene recurso de presa compatible; no animal vivo automático",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "CEN-004",
+      "nombre": "Disciplina del campeón",
+      "categoria": "Apoyo",
+      "condiciones": "Antes del encuentro",
+      "efecto": "Mejora temporalmente técnica propia",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "CEN-005",
+      "nombre": "Huida del paraje",
+      "categoria": "Supervivencia",
+      "condiciones": "Ruta terrestre apta",
+      "efecto": "Mejora opción de huida; ejecución bloqueada hasta aprobar motor Huir",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "CEN-006",
+      "nombre": "Golpe de mazo",
+      "categoria": "Ofensiva",
+      "condiciones": "Impacto con mazo",
+      "efecto": "Penaliza defensa rival temporalmente",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "CEN-007",
+      "nombre": "Voto de Ares",
+      "categoria": "Ceremonia",
+      "condiciones": "Entre encuentros",
+      "efecto": "Solicita favor marcial temporal",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "CEN-008",
+      "nombre": "Libación del centauro",
+      "categoria": "Ceremonia",
+      "condiciones": "Entre encuentros",
+      "efecto": "Solicita favor compatible sin efecto permanente",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "CEN-009",
+      "nombre": "Fuerza consagrada",
+      "categoria": "Apoyo",
+      "condiciones": "Antes del encuentro; rito compatible",
+      "efecto": "Bonificación temporal de fuerza propia; no altera base",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "CEN-010",
+      "nombre": "Flecha de cobertura",
+      "categoria": "Defensiva",
+      "condiciones": "Arco disponible",
+      "efecto": "Penaliza precisión rival durante una acción tras impacto",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "CEN-011",
+      "nombre": "Doble guardia",
+      "categoria": "Defensiva",
+      "condiciones": "Dos espadas disponibles",
+      "efecto": "Mejora defensa temporal; no concede ataques adicionales automáticos",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "SAT-001",
+      "nombre": "Melodía cautivadora",
+      "categoria": "Control",
+      "condiciones": "Rival susceptible; instrumento confirmado",
+      "efecto": "Penaliza precisión rival; flauta no registrada como arma",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "SAT-002",
+      "nombre": "Pastoreo silvestre",
+      "categoria": "Producción",
+      "condiciones": "Cierre en pastizal",
+      "efecto": "Obtiene animal vivo compatible",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "SAT-003",
+      "nombre": "Rastro agudo",
+      "categoria": "Producción",
+      "condiciones": "Cierre en bosque; presa compatible",
+      "efecto": "Obtiene recurso mediante rastreo C24",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "SAT-004",
+      "nombre": "Desfogue festivo",
+      "categoria": "Recuperación",
+      "condiciones": "Entre encuentros; consumo compatible",
+      "efecto": "Propone recuperación parcial de Vigor propio; no PV",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "SAT-005",
+      "nombre": "Misterio dionisíaco",
+      "categoria": "Ceremonia",
+      "condiciones": "Entre encuentros",
+      "efecto": "Solicita favor temporal; control mental solo susceptible",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "SAT-006",
+      "nombre": "Comitiva festiva",
+      "categoria": "Apoyo",
+      "condiciones": "Entre encuentros; consumo compatible",
+      "efecto": "Bonificación temporal de voluntad propia",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "SAT-007",
+      "nombre": "Consejo del sileno",
+      "categoria": "Exploración",
+      "condiciones": "Antes de elegir rival",
+      "efecto": "Revela indicio de riesgo mediante C17; no predicción infalible",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "SAT-008",
+      "nombre": "Vigilancia arcaica",
+      "categoria": "Defensiva",
+      "condiciones": "Antes del encuentro",
+      "efecto": "Mejora temporalmente percepción propia mediante C24",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-001",
+      "nombre": "Refugio del bosque",
+      "categoria": "Defensiva",
+      "condiciones": "Pendiente",
+      "efecto": "Recuperación parcial de PV de un aliado vivo al cierre del encuentro en bosque; no regeneración propia automática.",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-002",
+      "nombre": "Caza del bosque",
+      "categoria": "Producción",
+      "condiciones": "Pendiente",
+      "efecto": "Una evaluación de caza al cierre de fase en bosque; pieza compatible al inventario.",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-003",
+      "nombre": "Ofrenda de la vid",
+      "categoria": "Ceremonia",
+      "condiciones": "Pendiente",
+      "efecto": "Ceremonia manual con uvas, vino e hiedra; favor de Dioniso.",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-004",
+      "nombre": "Emboscada vegetal",
+      "categoria": "Ofensiva",
+      "condiciones": "Pendiente",
+      "efecto": "Ataque válido en entorno vegetal: posible inmovilización compatible.",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-005",
+      "nombre": "Bendición del bosque",
+      "categoria": "Ceremonia",
+      "condiciones": "Pendiente",
+      "efecto": "Ritual manual con hierbas y flores: protección o tratamiento compatible.",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-006",
+      "nombre": "Lianas encantadas",
+      "categoria": "Control",
+      "condiciones": "Pendiente",
+      "efecto": "Control vegetal condicionado: posible contención del rival; verificar capacidad.",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-007",
+      "nombre": "Vigilancia forestal",
+      "categoria": "Exploración",
+      "condiciones": "Pendiente",
+      "efecto": "Antes de confirmar rival en bosque: advertencia de peligro.",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-008",
+      "nombre": "Ofrenda de Artemisa",
+      "categoria": "Ceremonia",
+      "condiciones": "Pendiente",
+      "efecto": "Ofrenda manual de recursos de caza y vegetales: favor de Artemisa.",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-009",
+      "nombre": "Acecho del lince",
+      "categoria": "Ofensiva",
+      "condiciones": "Pendiente",
+      "efecto": "Intervención ofensiva del lince propio si modalidad confirmada; no genera animal.",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-010",
+      "nombre": "Sendero del ciervo",
+      "categoria": "Exploración",
+      "condiciones": "Pendiente",
+      "efecto": "Apoyo de movilidad o huida en bosque si modalidad confirmada; depende de V1.09.",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-011",
+      "nombre": "Pacto del bosque",
+      "categoria": "Reclutamiento",
+      "condiciones": "Pendiente",
+      "efecto": "Alianza manual con ofrendas vegetales: posible aliado forestal al inventario.",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-012",
+      "nombre": "Agua del río",
+      "categoria": "Producción",
+      "condiciones": "Cierre de fase fluvial",
+      "efecto": "Recoge agua para cocina y preparados; no cura directamente",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-013",
+      "nombre": "Llamado marino",
+      "categoria": "Invocación",
+      "condiciones": "Cierre en costa o mar",
+      "efecto": "Propone encuentro con aliado acuático existente de rango compatible; sin incorporación automática",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-014",
+      "nombre": "Libación fluvial",
+      "categoria": "Ceremonia",
+      "condiciones": "Entre encuentros junto al agua",
+      "efecto": "Habilita solicitud de favor temporal, sin garantía",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-015",
+      "nombre": "Flecha de ribera",
+      "categoria": "Ofensiva",
+      "condiciones": "Ataque con arco en ribera",
+      "efecto": "Tras impacto reduce temporalmente agilidad rival",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-016",
+      "nombre": "Espada de corriente",
+      "categoria": "Ofensiva",
+      "condiciones": "Ataque con espada junto al agua",
+      "efecto": "Tras impacto aplica penalización temporal de movilidad",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-017",
+      "nombre": "Resguardo de tortuga",
+      "categoria": "Defensiva",
+      "condiciones": "Montura disponible y terreno compatible",
+      "efecto": "Reduce daño recibido en una acción; sin inmunidad",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-018",
+      "nombre": "Corriente protectora",
+      "categoria": "Defensiva",
+      "condiciones": "Encuentro fluvial",
+      "efecto": "Desvía un ataque compatible mediante agua; no barrera permanente",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-019",
+      "nombre": "Canto hipnótico",
+      "categoria": "Control",
+      "condiciones": "Rival susceptible al canto",
+      "efecto": "Reduce precisión durante una acción; no control absoluto",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-020",
+      "nombre": "Agua curativa",
+      "categoria": "Curación",
+      "condiciones": "Entre encuentros; objetivo vivo compatible",
+      "efecto": "Recupera PV limitados mediante C14; no Vigor automático",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-021",
+      "nombre": "Llamado del monte",
+      "categoria": "Invocación",
+      "condiciones": "Cierre en montaña",
+      "efecto": "Propone encuentro con aliado existente compatible; no garantiza reclutamiento",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-022",
+      "nombre": "Flecha veloz",
+      "categoria": "Ofensiva",
+      "condiciones": "Ataque con arco",
+      "efecto": "Bonificación temporal de iniciativa en una acción",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-023",
+      "nombre": "Rastreo del lobo",
+      "categoria": "Exploración",
+      "condiciones": "Montura disponible; montaña",
+      "efecto": "Facilita búsqueda de recurso cinegético sin crear animal extra",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-024",
+      "nombre": "Embestida del jabalí",
+      "categoria": "Ofensiva",
+      "condiciones": "Montura disponible; terreno apto",
+      "efecto": "Impacto físico con penalización temporal de equilibrio",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-025",
+      "nombre": "Piedra del monte",
+      "categoria": "Producción",
+      "condiciones": "Cierre en montaña",
+      "efecto": "Recoge material mineral para artesanía",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-026",
+      "nombre": "Remedio de montaña",
+      "categoria": "Curación",
+      "condiciones": "Entre encuentros; objetivo vivo compatible",
+      "efecto": "Recupera PV mediante C14; cantidad pendiente",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-027",
+      "nombre": "Guardia del oso",
+      "categoria": "Defensiva",
+      "condiciones": "Acompañante disponible",
+      "efecto": "Interposición defensiva limitada; no duplica estadísticas del oso",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-028",
+      "nombre": "Vista del águila",
+      "categoria": "Exploración",
+      "condiciones": "Acompañante disponible; terreno abierto",
+      "efecto": "Revela información de ruta sin garantizar botín",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-029",
+      "nombre": "Frutos del bosque",
+      "categoria": "Producción",
+      "condiciones": "Cierre en bosque",
+      "efecto": "Obtiene fruto compatible con catálogo de recolección",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-030",
+      "nombre": "Ungüento floral",
+      "categoria": "Transformación y curación",
+      "condiciones": "Entre encuentros; objetivo vivo compatible",
+      "efecto": "Elabora preparado; su consumo posterior recupera PV mediante C14",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-031",
+      "nombre": "Espinas defensivas",
+      "categoria": "Control",
+      "condiciones": "Vegetación compatible; rival susceptible",
+      "efecto": "Penaliza movilidad del rival temporalmente",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-032",
+      "nombre": "Custodia del rebaño",
+      "categoria": "Producción",
+      "condiciones": "Cierre en pastizal",
+      "efecto": "Facilita obtención de animal vivo compatible, no duplicación",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-033",
+      "nombre": "Arremetida del carnero",
+      "categoria": "Ofensiva",
+      "condiciones": "Montura disponible",
+      "efecto": "Ataque contundente con efecto temporal de desequilibrio",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-034",
+      "nombre": "Guardia del rebaño",
+      "categoria": "Defensiva",
+      "condiciones": "Aliado o animal bajo amenaza",
+      "efecto": "Protege durante una acción mediante defensa corporal compatible",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-035",
+      "nombre": "Presagio estelar",
+      "categoria": "Exploración",
+      "condiciones": "Entre encuentros con cielo visible",
+      "efecto": "Revela indicio de riesgo de siguiente ruta; no certeza absoluta",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-036",
+      "nombre": "Ofrenda de la cazadora",
+      "categoria": "Ceremonia",
+      "condiciones": "Entre encuentros; culto compatible",
+      "efecto": "Solicita favor temporal de caza; sin aumento permanente",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-037",
+      "nombre": "Lanza del fresno",
+      "categoria": "Ofensiva",
+      "condiciones": "Lanza de roca disponible",
+      "efecto": "Impacto físico con penalización defensiva temporal; no cambia material del arma",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    },
+    {
+      "id": "NIN-038",
+      "nombre": "Lluvia fértil",
+      "categoria": "Apoyo",
+      "condiciones": "Fase agrícola al aire libre",
+      "efecto": "Facilita producción de Agricultor; no cosecha duplicada automática",
+      "estado": "CSV V1.05.08; propuesta o antecedente sin aprobación individual verificada",
+      "habilitada": false
+    }
+  ]
+}
