@@ -267,12 +267,34 @@ async function pilotReal(browser,report){
    const status=panel.getByText(/ · Seducido$/);
    if(url===base){assert.equal(await status.count(),0);continue;}
    await status.waitFor({state:'visible'});
+   await page.waitForFunction(()=>{const imgs=[...document.querySelectorAll('.combatField img')];return imgs.length===2&&imgs.every(i=>i.complete&&i.naturalWidth>0&&i.naturalHeight>0)},null,{timeout:45000});
    await page.screenshot({path:'rm-browser-evidence/det-seduccion-piloto-estado-inicial.png',fullPage:true});
    await page.evaluate(()=>{window.__detUiRand=Math.random;window.__detUiHit=battleHit;window.__detUiRet=rivalRetreatChance;Math.random=()=>.99;battleHit=()=>0;rivalRetreatChance=()=>0;});
    try{await panel.getByRole('button',{name:'Esperar (Vigor +1)',exact:true}).click();}finally{await page.evaluate(()=>{Math.random=window.__detUiRand;battleHit=window.__detUiHit;rivalRetreatChance=window.__detUiRet;});}
    await panel.getByText(/pierde su acción/).waitFor({state:'visible'});
    assert.equal(await status.count(),0);assert.equal(await page.evaluate(()=>shiaState().perception.encounter.battle.detSeduccion.rival.acciones),0);
+   await page.waitForFunction(()=>{const imgs=[...document.querySelectorAll('.combatField img')];return imgs.length===2&&imgs.every(i=>i.complete&&i.naturalWidth>0&&i.naturalHeight>0)},null,{timeout:45000});
    await page.screenshot({path:'rm-browser-evidence/det-seduccion-piloto-estado-consumido.png',fullPage:true});
+  }
+ });
+
+
+ await check('det-seduccion-piloto-escenario-bilateral',async page=>{
+  await loaded(page,pilot);await seed(page);
+  for(const lado of ['jugador','rival']){
+   const id=lado==='jugador'?'HUM-001':'NIN-012';
+   const rival=lado==='jugador'?'NIN-012':'HUM-001';
+   await page.evaluate(({id,rival,lado})=>{localStorage.setItem(ADVENTURE_KEY,JSON.stringify({id,location:'Tierra',alive:true}));},{id,rival,lado});
+   await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});
+   assert.equal(await page.evaluate(({rival,lado})=>{const s=shiaState(),r=races.flatMap(x=>x.items).find(i=>i.id===rival),rand=Math.random;const e={id:r.id,stock:{},detTerritorio:{fuente:null,alcanzable:false,barrera:false,compatible:false},conduct:{phase:'combatPending',initiator:lado==='jugador'?'player':'rival',temperament:'Neutral',emotion:'Normal'},initialVigor:5};s.perception.encounter=e;s.detEnergia={max:2*selected.estadisticasV23.VG,actual:3};try{Math.random=()=>0;const b=battleInit(s,e,r);return b.detSeduccion[lado].acciones===1}finally{Math.random=rand}},{rival,lado}),true);
+   await page.reload({waitUntil:'domcontentloaded'});await page.locator('#adventureScreen').waitFor({state:'visible'});
+   const field=page.locator('.combatField'),cls=lado==='jugador'?'.combatPlayer':'.combatEnemy',opuesto=lado==='jugador'?'.combatEnemy':'.combatPlayer';
+   const badge=field.locator(cls+' figcaption [data-det-estado="seducido"]');
+   await badge.waitFor({state:'visible'});assert.equal(await badge.textContent(),'Seducido');assert.equal(await field.locator(opuesto+' [data-det-estado]').count(),0);
+   assert.equal(await field.locator('[data-det-estado="seducido"]').count(),1);
+   await page.evaluate(()=>{window.__detUiRand=Math.random;window.__detUiHit=battleHit;window.__detUiRet=rivalRetreatChance;Math.random=()=>.99;battleHit=()=>0;rivalRetreatChance=()=>0;});
+   try{await page.locator('#encounterPanel').getByRole('button',{name:'Esperar (Vigor +1)',exact:true}).click();}finally{await page.evaluate(()=>{Math.random=window.__detUiRand;battleHit=window.__detUiHit;rivalRetreatChance=window.__detUiRet;});}
+   assert.equal(await field.locator('[data-det-estado]').count(),0);assert.equal(await page.evaluate(lado=>shiaState().perception.encounter.battle.detSeduccion[lado].acciones,lado),0);
   }
  });
 
@@ -302,4 +324,4 @@ report.push({name,passed:true,...row,...info});
 for(const [name,viewport] of [['desktop',{width:1440,height:900}],['mobile',{width:390,height:844}]]){
 const page=await browser.newPage({viewport,isMobile:name==='mobile',hasTouch:name==='mobile'});const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try{await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});await page.locator('#roll').waitFor({state:'visible'});await page.waitForFunction(()=>!document.querySelector('#roll').disabled);await page.locator('#roll').click();await page.waitForFunction(()=>!document.querySelector('#startAdventure').disabled&&!document.querySelector('#startAdventure').hidden);const selected=await page.evaluate(()=>({id:selected.id,eligible:selected.reencarnacionInicial}));assert.equal(selected.eligible,true);assert.ok(catalog.flatMap(r=>r.items).some(i=>i.id===selected.id&&i.reencarnacionInicial));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.screenshot({path:'rm-browser-evidence/'+name+'-roll.png',fullPage:true});assert.deepEqual(errors,[]);report.push({name,selected,passed:true});}catch(e){report.push({name,passed:false,error:String(e),errors});await page.screenshot({path:'rm-browser-evidence/'+name+'-failure.png',fullPage:true}).catch(()=>{});}finally{await page.close();}
-}await recovery(browser,report);await combat(browser,report);await expanded(browser,report);await pilotReal(browser,report);await naturalAdventures(browser,report);await versionedSprites(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}console.log(JSON.stringify({total:report.length,passed:report.filter(x=>x.passed).length,failures:report.filter(x=>!x.passed)},null,2));if(report.length!==269||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
+}await recovery(browser,report);await combat(browser,report);await expanded(browser,report);await pilotReal(browser,report);await naturalAdventures(browser,report);await versionedSprites(browser,report);}finally{await browser.close();fs.writeFileSync('rm-browser-evidence/report.json',JSON.stringify(report,null,2));}console.log(JSON.stringify({total:report.length,passed:report.filter(x=>x.passed).length,failures:report.filter(x=>!x.passed)},null,2));if(report.length!==270||report.some(x=>!x.passed))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1;});
