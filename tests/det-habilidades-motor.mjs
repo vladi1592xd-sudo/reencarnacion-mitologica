@@ -21,3 +21,15 @@ assert.equal(accionEnergia(e,'esperar',0,false),null);
 assert.equal(accionEnergia(energiaDET(10),'esperar').actual,20);
 assert.equal(accionEnergia(energiaDET(10,3),'consumir',3).actual,0);
 console.log('18 assertions DET passed');
+
+import {evaluarSeduccion,resolverSeduccion} from '../datos/det-habilidades-motor.mjs';
+const ctx={elegible:true,masculino:true,controlIncompatible:false,voluntadEmisor:10,voluntadRival:10,modificador:0};
+const sed=evaluarSeduccion(null,ctx,()=>.1);
+assert.equal(sed.acciones,1);
+assert.equal(evaluarSeduccion(sed,ctx,()=>{throw Error('RNG repetido')}),sed);
+assert.equal(evaluarSeduccion(null,{...ctx,modificador:undefined},()=>{throw Error('RNG inválido')}).acciones,0);
+assert.equal(evaluarSeduccion(null,{...ctx,masculino:false},()=>{throw Error('RNG incompatible')}).acciones,0);
+assert.equal(resolverSeduccion(sed,'accionPropiaObjetivo').bloqueada,true);
+assert.equal(resolverSeduccion(sed,'ataqueValidoEmisor').estado.acciones,0);
+assert.equal(resolverSeduccion(sed,'render').estado.acciones,1);
+console.log('7 assertions Seduccion passed');
