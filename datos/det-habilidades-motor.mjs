@@ -44,3 +44,12 @@ export function resolverSeduccion(estado, evento) {
   if(evento==='accionPropiaObjetivo')return {estado:{...estado,acciones:0},bloqueada:true};
   return {estado,bloqueada:false};
 }
+
+// Evaluación por impacto válido; no consume RNG ante incompatibilidad.
+export function resolverProteccionFluvial({poseeHabilidad,contexto,tipo,impacto,danio},rng) {
+  const resultado={bloqueado:false,danio};
+  if(poseeHabilidad!==true||impacto!==true||!Number.isFinite(danio)||danio<=0)return resultado;
+  const p=proteccionFluvialProbabilidad(contexto,tipo);
+  if(p===null||typeof rng!=='function')return resultado;
+  return rng()*100<p?{bloqueado:true,danio:0}:resultado;
+}
