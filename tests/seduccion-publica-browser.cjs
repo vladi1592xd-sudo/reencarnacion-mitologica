@@ -34,7 +34,7 @@ const assert=require('node:assert/strict');
    assert.equal(await atk.isDisabled(),blocked);
    const snap=()=>page.evaluate(()=>{const s=shiaState(),e=s.perception.encounter;return [s.vigorActual,e?.battle?.enemyVigor,e?.battle?.round,e?.conduct?.emotion]});
    const old=await snap();assert.equal(old[2],4);assert.equal(old[3],'Alerta');
-   await page.evaluate(()=>{Math.random=()=>.99;battleHit=()=>.25;rivalRetreatChance=()=>0;makeInjury=()=>null;});
+   await page.evaluate(()=>{Math.random=()=>.25;battleHit=()=>.25;rivalRetreatChance=()=>0;makeInjury=()=>null;});
    for(let t=0;t<3;t++){
     await (blocked?page.getByRole('button',{name:'Defender',exact:true}):atk).click();
     const now=await snap();
