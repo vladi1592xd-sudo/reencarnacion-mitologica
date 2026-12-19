@@ -13424,7 +13424,7 @@
         "name": "Náyade Amazona",
         "id": "NIN-016",
         "w": 0,
-        "t": "Raro",
+        "t": "Poco común",
         "attributes": [
           5,
           5,
@@ -13491,7 +13491,7 @@
           "frontal": "1bG1wRZwV5yn4rkjzTs-Q3SnU_OKY5Afc",
           "espalda": "1mNdzQCpOAk-CXaDEK8BoFosnwW3jkqzr"
         },
-        "rareza": "Raro",
+        "rareza": "Poco común",
         "probabilidadPropuesta": {
           "interna": 0,
           "global": 0,
@@ -13499,7 +13499,7 @@
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
-          "rareza": "original",
+          "rareza": "aprobada_por_usuario",
           "identidad": "original_preservado",
           "habitat": "original_preservado",
           "dano": "original_preservado",
@@ -16921,7 +16921,7 @@
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
-        "rareza": "Épico",
+        "rareza": "Raro",
         "subraza": "Náyade",
         "ocupacion": "Princesa",
         "habitat": [
@@ -16969,7 +16969,7 @@
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
-          "rareza": "asignada_en_fase_CAT",
+          "rareza": "aprobada_por_usuario",
           "identidad": "propuesta_pendiente_contraste",
           "habitat": "propuesta_pendiente_contraste",
           "dano": "propuesta_pendiente_contraste",
@@ -16978,7 +16978,7 @@
         "genero": "Femenino",
         "personajeBaseId": null,
         "w": 0.5988023952095808,
-        "t": "Épico",
+        "t": "Raro",
         "reencarnacionInicial": true,
         "key": "NIN-048",
         "estadisticasV23": {
@@ -17376,7 +17376,7 @@
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
-        "rareza": "Raro",
+        "rareza": "Poco común",
         "subraza": "Náyade",
         "ocupacion": "Maldita",
         "habitat": [
@@ -17432,7 +17432,7 @@
         },
         "estadoIntegracion": "no_activo",
         "estadoMetadatos": {
-          "rareza": "provisional",
+          "rareza": "aprobada_por_usuario",
           "identidad": "propuesta_pendiente_contraste",
           "habitat": "propuesta_pendiente_contraste",
           "dano": "propuesta_pendiente_contraste",
@@ -17441,7 +17441,7 @@
         "genero": "Femenino",
         "personajeBaseId": null,
         "w": 0,
-        "t": "Raro",
+        "t": "Poco común",
         "reencarnacionInicial": false,
         "key": "NIN-052",
         "estadisticasV23": {
