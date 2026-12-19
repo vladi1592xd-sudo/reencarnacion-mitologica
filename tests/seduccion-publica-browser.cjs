@@ -3,13 +3,13 @@ const assert=require('node:assert/strict');
 (async()=>{
  const browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{})});
  try {
-  for(const portador of ['NIN-012','NIN-001','NIN-025','NIN-040','NIN-057']) for(const [id,male] of [['CEN-003',true],['HUM-001',true],['SAT-001',true],['AMA-001',false],['HUM-067',false]]) for(const lado of ['jugador','rival']){
+  for(const portador of ['NIN-012','NIN-001','NIN-025','NIN-040','NIN-057']) for(const [id,male] of (portador==='NIN-057'?[['TRI-001',true],['TRI-003',true],['TRI-004',true],['TRI-002',false],['NIN-013',false]]:[['CEN-003',true],['HUM-001',true],['SAT-001',true],['AMA-001',false],['HUM-067',false]])) for(const lado of ['jugador','rival']){
    const page=await browser.newPage({viewport:{width:390,height:844}});
    await page.route('**/*',r=>{const u=new URL(r.request().url());return u.hostname==='127.0.0.1'?r.continue():r.abort()});
    await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});
    await page.waitForFunction(()=>typeof races!=='undefined'&&races.flatMap(r=>r.items).length===203);
    const j=lado==='jugador'?portador:id,r=lado==='jugador'?id:portador;
-   await page.evaluate(j=>localStorage.setItem(ADVENTURE_KEY,JSON.stringify({id:j,location:'Tierra',alive:true})),j);
+   await page.evaluate(({j,location})=>localStorage.setItem(ADVENTURE_KEY,JSON.stringify({id:j,location,alive:true})),{j,location:portador==='NIN-057'?'Agua':'Tierra'});
    await page.reload({waitUntil:'domcontentloaded'});
    await page.locator('#adventureScreen').waitFor({state:'visible'});
    await page.evaluate(r=>{const s=shiaState();s.vigorActual=s.vigorMax/2;
