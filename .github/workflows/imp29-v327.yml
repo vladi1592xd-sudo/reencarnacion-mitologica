@@ -1,0 +1,16 @@
+name: IMP29 V327 - validacion aislada
+on:
+  push:
+    branches: [imp29-v327-web]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/imp29-v327.test.mjs
