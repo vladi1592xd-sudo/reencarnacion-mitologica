@@ -27,3 +27,19 @@ test('registro unificado 232: consulta, origen y aislamiento',()=>{
  assert.throws(()=>crearRegistroUnificado(base,[...fichas.slice(0,28),fichas[0]]));
  assert.throws(()=>crearRegistroUnificado(base,fichas.map((p,i)=>i===0?{...p,activo:true}:p)));
 });
+
+import {crearRegistro} from '../conversiones.mjs';
+test('F4.06: 211 rutas originales preservadas y 41 referencias IMP29 aisladas',()=>{
+ const rutas=read('../conversiones.json'), personajes=base.flatMap(g=>g.items);
+ const registro=crearRegistro(rutas,personajes);
+ assert.equal(rutas.length,211);assert.equal(paquete.rutas.length,41);
+ const key=r=>r.origen+'>'+r.destino;
+ const historicas=new Set(rutas.map(key)), pendientes=new Set(paquete.rutas.map(key));
+ assert.equal(historicas.size,211);assert.equal(pendientes.size,41);
+ assert.equal(new Set([...historicas,...pendientes]).size,249);
+ assert.deepEqual([...pendientes].filter(k=>historicas.has(k)).sort(),['CEN-003>CEN-004','CEN-003>CEN-007','CEN-005>CEN-006']);
+ assert.ok(paquete.rutas.every(r=>r.activo===false));
+ for(const r of rutas)assert.deepEqual(registro.ruta(r.origen,r.destino),r);
+ for(const r of paquete.rutas)if(!historicas.has(key(r)))assert.equal(registro.ruta(r.origen,r.destino),null);
+ assert.equal(personajes.filter(p=>p.reencarnacionInicial===true).length,72);
+});
