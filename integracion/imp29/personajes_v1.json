@@ -1,0 +1,2738 @@
+{
+  "version": "1.0-preintegracion",
+  "activo": false,
+  "ordenAfinidades": [
+    "Ciudad",
+    "Pueblo",
+    "Campo",
+    "Pradera",
+    "Camino",
+    "Bosque",
+    "Montaña",
+    "Cueva",
+    "Templo",
+    "Costa",
+    "Puerto",
+    "Isla",
+    "Ribera",
+    "Río",
+    "Lago",
+    "Mar",
+    "Cielo",
+    "Inframundo"
+  ],
+  "ordenAdaptacion": [
+    "Tierra",
+    "Agua",
+    "Cielo",
+    "Inframundo"
+  ],
+  "personajes": [
+    {
+      "id": "CEN-012",
+      "nombre": "Centauro Tesálico",
+      "rarezaHistorica": "Común (histórica)",
+      "clasificacion": "Principal aprobado históricamente",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-11",
+        "frontal": "1xVtkrlznDcUPnQGNWIZHHA9498wiuMpi",
+        "posterior": "1PPetTqwIWXrljv-dg1459MMZai0Eg5U9"
+      },
+      "estadisticasV23": {
+        "FF": 12,
+        "RF": 11,
+        "VG": 12,
+        "VE": 14,
+        "AG": 10,
+        "PE": 10,
+        "IT": 8,
+        "VO": 10,
+        "TC": 6,
+        "PM": 0,
+        "RM": 4
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Prudente/Valiente",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          10,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-012",
+          "destino": "CEN-001"
+        },
+        {
+          "origen": "CEN-012",
+          "destino": "CEN-002"
+        },
+        {
+          "origen": "CEN-012",
+          "destino": "CEN-003"
+        },
+        {
+          "origen": "CEN-012",
+          "destino": "CEN-016"
+        },
+        {
+          "origen": "CEN-012",
+          "destino": "CEN-008"
+        }
+      ]
+    },
+    {
+      "id": "CEN-013",
+      "nombre": "Centáuride Tesálica",
+      "rarezaHistorica": "Común (histórica)",
+      "clasificacion": "Principal aprobado históricamente",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-12",
+        "frontal": "1K6OmC5W2JUqV0dijzfkFMLnmRmRt70CR",
+        "posterior": "1JNP-3rmpHpNXj4JedSbAo7vB4zda_UPj"
+      },
+      "estadisticasV23": {
+        "FF": 11,
+        "RF": 10,
+        "VG": 12,
+        "VE": 14,
+        "AG": 11,
+        "PE": 11,
+        "IT": 8,
+        "VO": 10,
+        "TC": 6,
+        "PM": 0,
+        "RM": 4
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Prudente/Protector",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          10,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-013",
+          "destino": "CEN-010"
+        },
+        {
+          "origen": "CEN-013",
+          "destino": "CEN-022"
+        },
+        {
+          "origen": "CEN-013",
+          "destino": "CEN-023"
+        },
+        {
+          "origen": "CEN-013",
+          "destino": "CEN-024"
+        },
+        {
+          "origen": "CEN-013",
+          "destino": "CEN-025"
+        },
+        {
+          "origen": "CEN-013",
+          "destino": "CEN-011"
+        }
+      ]
+    },
+    {
+      "id": "CEN-014",
+      "nombre": "Centauro de Quirón",
+      "rarezaHistorica": "Raro (histórica)",
+      "clasificacion": "Principal aprobado históricamente",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-13",
+        "frontal": "1C8Zvkcm-g1aigVfXCuY-sYZZ9RpFdBua",
+        "posterior": "1UQxYnjRtukqTLI8o4S3nhb9BamOv9HMP"
+      },
+      "estadisticasV23": {
+        "FF": 12,
+        "RF": 12,
+        "VG": 13,
+        "VE": 13,
+        "AG": 10,
+        "PE": 14,
+        "IT": 13,
+        "VO": 14,
+        "TC": 9,
+        "PM": 5,
+        "RM": 8
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 72,
+      "vigor": 26,
+      "temperamento": "Sereno/Protector",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-014",
+          "destino": "CEN-017"
+        },
+        {
+          "origen": "CEN-014",
+          "destino": "CEN-019"
+        },
+        {
+          "origen": "CEN-014",
+          "destino": "CEN-018"
+        },
+        {
+          "origen": "CEN-014",
+          "destino": "CEN-030"
+        }
+      ]
+    },
+    {
+      "id": "CEN-015",
+      "nombre": "Centauro Campeón de Ares",
+      "rarezaHistorica": "Épico (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-14",
+        "frontal": "1a89oDLPahHQLZyteSXH0Bjsx05d3aBYJ",
+        "posterior": "1kyoorpIKZqM-ehBrAD6nziYqtecp_KFz"
+      },
+      "estadisticasV23": {
+        "FF": 17,
+        "RF": 15,
+        "VG": 14,
+        "VE": 14,
+        "AG": 12,
+        "PE": 11,
+        "IT": 12,
+        "VO": 14,
+        "TC": 16,
+        "PM": 7,
+        "RM": 9
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 76,
+      "vigor": 28,
+      "temperamento": "Agresivo/Disciplinado",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          10,
+          7,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-007",
+          "destino": "CEN-015"
+        },
+        {
+          "origen": "CEN-004",
+          "destino": "CEN-015"
+        }
+      ]
+    },
+    {
+      "id": "CEN-016",
+      "nombre": "Recolector",
+      "rarezaHistorica": "Poco común (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-15",
+        "frontal": "1FhReN6dH37_tdLXBR8U5xoIX67oZH0qM",
+        "posterior": "11GE4Mbc4uOlUfiK6g2rL45rS978KugIe"
+      },
+      "estadisticasV23": {
+        "FF": 12,
+        "RF": 12,
+        "VG": 12,
+        "VE": 14,
+        "AG": 10,
+        "PE": 14,
+        "IT": 8,
+        "VO": 10,
+        "TC": 5,
+        "PM": 0,
+        "RM": 4
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Prudente/Pacífico",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          10,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-012",
+          "destino": "CEN-016"
+        }
+      ]
+    },
+    {
+      "id": "CEN-017",
+      "nombre": "Centauro Sanador",
+      "rarezaHistorica": "Raro (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-16",
+        "frontal": "1yYtZDqy93tJIZURvBS54aiwAHQWFABkA",
+        "posterior": "1-piWcqtvPTCMR72f3oWSKXaklYQRwijp"
+      },
+      "estadisticasV23": {
+        "FF": 11,
+        "RF": 12,
+        "VG": 13,
+        "VE": 13,
+        "AG": 10,
+        "PE": 14,
+        "IT": 14,
+        "VO": 14,
+        "TC": 6,
+        "PM": 5,
+        "RM": 8
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 72,
+      "vigor": 26,
+      "temperamento": "Protector/Sereno",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-014",
+          "destino": "CEN-017"
+        }
+      ]
+    },
+    {
+      "id": "CEN-018",
+      "nombre": "Centauro Sabio",
+      "rarezaHistorica": "Épico (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-17",
+        "frontal": "108YjONUfRNqGQySRAQatAPnC5IzXXPFo",
+        "posterior": "1jfi61VVsorCWogW9P-bn19EFga8ZIiwm"
+      },
+      "estadisticasV23": {
+        "FF": 11,
+        "RF": 12,
+        "VG": 13,
+        "VE": 13,
+        "AG": 10,
+        "PE": 16,
+        "IT": 17,
+        "VO": 16,
+        "TC": 8,
+        "PM": 7,
+        "RM": 10
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 72,
+      "vigor": 26,
+      "temperamento": "Sereno/Calculador",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-014",
+          "destino": "CEN-018"
+        }
+      ]
+    },
+    {
+      "id": "CEN-019",
+      "nombre": "Centauro Sacerdote",
+      "rarezaHistorica": "Raro (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-18",
+        "frontal": "1mfKhsrmq3oO3ovBtDNTSdXhiYMHqYAuA",
+        "posterior": "1nJioyTTv_pHqI1_yldkWAzdYtaI5cU4q"
+      },
+      "estadisticasV23": {
+        "FF": 12,
+        "RF": 12,
+        "VG": 13,
+        "VE": 13,
+        "AG": 10,
+        "PE": 12,
+        "IT": 13,
+        "VO": 15,
+        "TC": 7,
+        "PM": 8,
+        "RM": 9
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 72,
+      "vigor": 26,
+      "temperamento": "Disciplinado/Sereno",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-014",
+          "destino": "CEN-019"
+        }
+      ]
+    },
+    {
+      "id": "CEN-020",
+      "nombre": "Centauro Campeón de Zeus",
+      "rarezaHistorica": "Épico (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-19",
+        "frontal": "1bQRc6EODjW3kdP3w6PgSSSiEcvpUmPzT",
+        "posterior": "1Inq4GAja65ESgitm_l3tXDgy8ASd-FT4"
+      },
+      "estadisticasV23": {
+        "FF": 15,
+        "RF": 15,
+        "VG": 14,
+        "VE": 14,
+        "AG": 12,
+        "PE": 11,
+        "IT": 12,
+        "VO": 14,
+        "TC": 15,
+        "PM": 9,
+        "RM": 10
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 76,
+      "vigor": 28,
+      "temperamento": "Valiente/Orgulloso",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          10,
+          7,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-004",
+          "destino": "CEN-020"
+        }
+      ]
+    },
+    {
+      "id": "CEN-021",
+      "nombre": "Centauro Campeón de Poseidón",
+      "rarezaHistorica": "Épico (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-20",
+        "frontal": "1zVAkk5RHOl3lCsWZt5W3xzFJj495D41P",
+        "posterior": "1GKhLifC2YUzw0Ger4HJa3-j-GF3K0XxI"
+      },
+      "estadisticasV23": {
+        "FF": 17,
+        "RF": 15,
+        "VG": 14,
+        "VE": 14,
+        "AG": 11,
+        "PE": 11,
+        "IT": 11,
+        "VO": 14,
+        "TC": 15,
+        "PM": 9,
+        "RM": 10
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 76,
+      "vigor": 28,
+      "temperamento": "Valiente/Disciplinado",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          10,
+          7,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-004",
+          "destino": "CEN-021"
+        }
+      ]
+    },
+    {
+      "id": "CEN-022",
+      "nombre": "Centáuride Cazadora",
+      "rarezaHistorica": "Poco común (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-21",
+        "frontal": "1CpWtUpgNwU_GWyl_VX5eikSVud8JwYvK",
+        "posterior": "1hhlJ52Ta86BAsWzQI8os3KzAIU0Ns-xK"
+      },
+      "estadisticasV23": {
+        "FF": 11,
+        "RF": 10,
+        "VG": 12,
+        "VE": 14,
+        "AG": 13,
+        "PE": 14,
+        "IT": 10,
+        "VO": 10,
+        "TC": 11,
+        "PM": 0,
+        "RM": 4
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Prudente/Astuto",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          10,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-013",
+          "destino": "CEN-022"
+        },
+        {
+          "origen": "CEN-022",
+          "destino": "CEN-027"
+        }
+      ]
+    },
+    {
+      "id": "CEN-023",
+      "nombre": "Centáuride Recolectora",
+      "rarezaHistorica": "Poco común (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-22",
+        "frontal": "1LzhAL9rqnhSxyIHHm-QsYHtoWSy_lEtU",
+        "posterior": "1cx4_nOiNa2y9VyOf5CznjtIPsZMDtNw5"
+      },
+      "estadisticasV23": {
+        "FF": 11,
+        "RF": 11,
+        "VG": 12,
+        "VE": 14,
+        "AG": 12,
+        "PE": 14,
+        "IT": 8,
+        "VO": 10,
+        "TC": 5,
+        "PM": 0,
+        "RM": 4
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Prudente/Pacífico",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          10,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-013",
+          "destino": "CEN-023"
+        }
+      ]
+    },
+    {
+      "id": "CEN-024",
+      "nombre": "Centáuride Sanadora",
+      "rarezaHistorica": "Poco común (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-23",
+        "frontal": "1Lm_yk_YR8ICfgVf22NGp-Gij_AQ5FkWJ",
+        "posterior": "1ikZ4WGElEGMN8gJGX0XM_nk1DI1pN6zX"
+      },
+      "estadisticasV23": {
+        "FF": 10,
+        "RF": 11,
+        "VG": 12,
+        "VE": 14,
+        "AG": 11,
+        "PE": 13,
+        "IT": 12,
+        "VO": 12,
+        "TC": 5,
+        "PM": 3,
+        "RM": 6
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Protector/Sereno",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-013",
+          "destino": "CEN-024"
+        }
+      ]
+    },
+    {
+      "id": "CEN-025",
+      "nombre": "Centáuride Sacerdotisa",
+      "rarezaHistorica": "Raro (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-24",
+        "frontal": "1F7xQPlh3EGdo_xeeKZXCbleBEJqKvoN1",
+        "posterior": "1LawjuCmHrxNgwLbfSjfPxp6slB8KdDrL"
+      },
+      "estadisticasV23": {
+        "FF": 11,
+        "RF": 11,
+        "VG": 13,
+        "VE": 14,
+        "AG": 12,
+        "PE": 13,
+        "IT": 13,
+        "VO": 14,
+        "TC": 7,
+        "PM": 8,
+        "RM": 9
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 72,
+      "vigor": 26,
+      "temperamento": "Sereno/Disciplinado",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-013",
+          "destino": "CEN-025"
+        }
+      ]
+    },
+    {
+      "id": "CEN-026",
+      "nombre": "Centáuride Campeona",
+      "rarezaHistorica": "Épico (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-25",
+        "frontal": "1HgZOYmoXVjwNwRrWf1ZR7dN_VG5OCmtV",
+        "posterior": "1O3JfuAlBRHHXOYj5S3tjciUl0p21DHIV"
+      },
+      "estadisticasV23": {
+        "FF": 14,
+        "RF": 14,
+        "VG": 14,
+        "VE": 15,
+        "AG": 14,
+        "PE": 12,
+        "IT": 13,
+        "VO": 14,
+        "TC": 16,
+        "PM": 0,
+        "RM": 8
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 76,
+      "vigor": 28,
+      "temperamento": "Valiente/Disciplinado",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          10,
+          7,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-011",
+          "destino": "CEN-026"
+        }
+      ]
+    },
+    {
+      "id": "CEN-027",
+      "nombre": "Centáuride Cazadora de Artemisa",
+      "rarezaHistorica": "Épico (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-26",
+        "frontal": "1Jsbakl5W1bSTjYsH9_cL3JvSfOTu-CvH",
+        "posterior": "1pL5YWCJpAHOGpDJnsY_vkKT_-FvrxpjY"
+      },
+      "estadisticasV23": {
+        "FF": 12,
+        "RF": 12,
+        "VG": 13,
+        "VE": 15,
+        "AG": 15,
+        "PE": 16,
+        "IT": 13,
+        "VO": 13,
+        "TC": 15,
+        "PM": 5,
+        "RM": 8
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 72,
+      "vigor": 26,
+      "temperamento": "Prudente/Disciplinado",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          10,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-010",
+          "destino": "CEN-027"
+        },
+        {
+          "origen": "CEN-022",
+          "destino": "CEN-027"
+        }
+      ]
+    },
+    {
+      "id": "CEN-028",
+      "nombre": "Centauro Forjador",
+      "rarezaHistorica": "Raro (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-27",
+        "frontal": "1gaxlaYLhuJr6oaanP_ekfspn7mylQdZ3",
+        "posterior": "1M62uCBcgIBIIDT9f_3fO8xtaNMSh1E-q"
+      },
+      "estadisticasV23": {
+        "FF": 16,
+        "RF": 15,
+        "VG": 14,
+        "VE": 12,
+        "AG": 9,
+        "PE": 10,
+        "IT": 10,
+        "VO": 12,
+        "TC": 10,
+        "PM": 0,
+        "RM": 6
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 76,
+      "vigor": 28,
+      "temperamento": "Disciplinado/Sereno",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          4,
+          7,
+          7,
+          4,
+          4,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-005",
+          "destino": "CEN-028"
+        }
+      ]
+    },
+    {
+      "id": "CEN-029",
+      "nombre": "Centauro Bestial",
+      "rarezaHistorica": "Raro (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-28",
+        "frontal": "1KeUc3H9VfUJ_UtB5lnzXKth3tjJolrNa",
+        "posterior": "1nuf1VDD2IVBrvgl_AnftWf7lQ6kdTL63"
+      },
+      "estadisticasV23": {
+        "FF": 17,
+        "RF": 14,
+        "VG": 14,
+        "VE": 14,
+        "AG": 10,
+        "PE": 10,
+        "IT": 5,
+        "VO": 10,
+        "TC": 12,
+        "PM": 0,
+        "RM": 5
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 76,
+      "vigor": 28,
+      "temperamento": "Agresivo/Impulsivo",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          7,
+          7,
+          10,
+          10,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-005",
+          "destino": "CEN-029"
+        }
+      ]
+    },
+    {
+      "id": "CEN-030",
+      "nombre": "Centauro Heroico",
+      "rarezaHistorica": "Épico (histórica)",
+      "clasificacion": "Variante contextual",
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-29",
+        "frontal": "1MuFmZie038dWH6-G4gr_DvNPVIk6pTMW",
+        "posterior": "15CMh3pzOez-jy4abMkvS0ZeDn6H0H-MX"
+      },
+      "estadisticasV23": {
+        "FF": 16,
+        "RF": 15,
+        "VG": 14,
+        "VE": 14,
+        "AG": 12,
+        "PE": 13,
+        "IT": 14,
+        "VO": 15,
+        "TC": 15,
+        "PM": 4,
+        "RM": 9
+      },
+      "estadoAtributos": "propuesto V2",
+      "pv": 76,
+      "vigor": 28,
+      "temperamento": "Valiente/Protector",
+      "estadoTemperamento": "propuesto",
+      "territorio": {
+        "afinidad": [
+          2,
+          4,
+          7,
+          10,
+          7,
+          7,
+          7,
+          2,
+          4,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra"
+        ],
+        "estadoHabitat": "propuesto",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": null,
+        "estadoAdaptacion": null,
+        "movilidad": null,
+        "alcance": null,
+        "modalidad": null,
+        "animal": null,
+        "compatibilidadConjunto": null
+      },
+      "habilidades": null,
+      "conversiones": [
+        {
+          "origen": "CEN-014",
+          "destino": "CEN-030"
+        }
+      ]
+    },
+    {
+      "id": "NIN-058",
+      "nombre": "Tíade, Náyade del Vino",
+      "rarezaHistorica": "Épico",
+      "clasificacion": null,
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-01",
+        "frontal": "16K4VGYUYHltbb18mGRfi_rAwNXuqDfnB",
+        "posterior": "13AFy4uiP7Um4FU3VSgwddZ9EJuR3VGsc"
+      },
+      "estadisticasV23": {
+        "FF": 8,
+        "RF": 7,
+        "VG": 14,
+        "VE": 10,
+        "AG": 12,
+        "PE": 12,
+        "IT": 9,
+        "VO": 14,
+        "TC": 6,
+        "PM": 12,
+        "RM": 11
+      },
+      "estadoAtributos": "aprobado histórico",
+      "pv": 76,
+      "vigor": 28,
+      "temperamento": "Impulsivo/Oportunista",
+      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "territorio": {
+        "afinidad": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          10,
+          10,
+          1,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "estadoHabitat": "histórico",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": [
+          4,
+          4,
+          0,
+          0
+        ],
+        "estadoAdaptacion": "propuesto no habilitado",
+        "movilidad": [
+          "Terrestre",
+          "Acuática superficial",
+          "Acuática sumergida"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "modalidad": "Solitario",
+        "animal": "ninguno (0)",
+        "compatibilidadConjunto": "según hábitat individual"
+      },
+      "habilidades": {
+        "ataqueBase": "Golpe de tirso (Aprobado)",
+        "antecedentes": [
+          "Seducción",
+          "Corriente atrapante",
+          "Libación dionisíaca",
+          "Llamado al Séquito"
+        ],
+        "pendientes": 1,
+        "activas": []
+      },
+      "conversiones": [
+        {
+          "origen": "NIN-014",
+          "destino": "NIN-058"
+        }
+      ]
+    },
+    {
+      "id": "NIN-059",
+      "nombre": "Náyade Cazadora de Artemisa",
+      "rarezaHistorica": "Épico",
+      "clasificacion": null,
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-02",
+        "frontal": "1CTM1f8vn6TSsZTJ-wGYmIf1YFhDjndLy",
+        "posterior": "1A0lnWD0_qj8KsEUbNn3rn1IvG_eKt9qb"
+      },
+      "estadisticasV23": {
+        "FF": 9,
+        "RF": 6,
+        "VG": 12,
+        "VE": 12,
+        "AG": 14,
+        "PE": 16,
+        "IT": 12,
+        "VO": 13,
+        "TC": 15,
+        "PM": 7,
+        "RM": 10
+      },
+      "estadoAtributos": "aprobado histórico",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Prudente/Astuto",
+      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "territorio": {
+        "afinidad": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          10,
+          10,
+          4,
+          1,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "estadoHabitat": "histórico",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": [
+          4,
+          4,
+          0,
+          0
+        ],
+        "estadoAdaptacion": "propuesto no habilitado",
+        "movilidad": [
+          "Terrestre",
+          "Acuática superficial",
+          "Acuática sumergida"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático",
+          "Cielo"
+        ],
+        "modalidad": "Solitario",
+        "animal": "ninguno (0)",
+        "compatibilidadConjunto": "según hábitat individual"
+      },
+      "habilidades": {
+        "ataqueBase": "Flechazo (Aprobado)",
+        "antecedentes": [
+          "Seducción",
+          "Protección fluvial",
+          "Flecha de ribera"
+        ],
+        "pendientes": 2,
+        "activas": []
+      },
+      "conversiones": [
+        {
+          "origen": "NIN-015",
+          "destino": "NIN-059"
+        }
+      ]
+    },
+    {
+      "id": "NIN-060",
+      "nombre": "Náyade Alta Hechicera",
+      "rarezaHistorica": "Épico",
+      "clasificacion": null,
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-03",
+        "frontal": "1x_MoH5qMCCR18ZMpq4pCg9Z55Gk_a6vS",
+        "posterior": "1-sWefBXJLZe3QlIYqgZxbeiKbuAPm0Ff"
+      },
+      "estadisticasV23": {
+        "FF": 4,
+        "RF": 6,
+        "VG": 12,
+        "VE": 10,
+        "AG": 12,
+        "PE": 16,
+        "IT": 13,
+        "VO": 16,
+        "TC": 5,
+        "PM": 17,
+        "RM": 15
+      },
+      "estadoAtributos": "aprobado histórico",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Calculador/Astuto",
+      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "territorio": {
+        "afinidad": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          1,
+          4,
+          10,
+          10,
+          1,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "estadoHabitat": "histórico",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": [
+          4,
+          4,
+          0,
+          0
+        ],
+        "estadoAdaptacion": "propuesto no habilitado",
+        "movilidad": [
+          "Terrestre",
+          "Acuática superficial",
+          "Acuática sumergida"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático",
+          "Cielo"
+        ],
+        "modalidad": "Solitario",
+        "animal": "ninguno (0)",
+        "compatibilidadConjunto": "según hábitat individual"
+      },
+      "habilidades": {
+        "ataqueBase": "Azote de agua (Aprobado)",
+        "antecedentes": [
+          "Seducción",
+          "Corriente atrapante",
+          "Torrente misterioso",
+          "Hechizo de Maldición",
+          "Canto Tormenta"
+        ],
+        "pendientes": 0,
+        "activas": []
+      },
+      "conversiones": [
+        {
+          "origen": "NIN-020",
+          "destino": "NIN-060"
+        }
+      ]
+    },
+    {
+      "id": "NIN-061",
+      "nombre": "Náyade Elemental",
+      "rarezaHistorica": "Épico",
+      "clasificacion": null,
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-04",
+        "frontal": "1-Ob9HiJE00KuMyubB_AwzyxtNk2qPN4D",
+        "posterior": "1j8iOEXwiSmYbbvlIZf0XRsDFsvyJ5bUH"
+      },
+      "estadisticasV23": {
+        "FF": 4,
+        "RF": 6,
+        "VG": 12,
+        "VE": 10,
+        "AG": 13,
+        "PE": 13,
+        "IT": 10,
+        "VO": 15,
+        "TC": 5,
+        "PM": 17,
+        "RM": 15
+      },
+      "estadoAtributos": "aprobado histórico",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Protector/Sereno",
+      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "territorio": {
+        "afinidad": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          10,
+          4,
+          1,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "estadoHabitat": "histórico",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": [
+          4,
+          4,
+          0,
+          0
+        ],
+        "estadoAdaptacion": "propuesto no habilitado",
+        "movilidad": [
+          "Terrestre",
+          "Acuática superficial",
+          "Acuática sumergida"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "modalidad": "Solitario",
+        "animal": "ninguno (0)",
+        "compatibilidadConjunto": "según hábitat individual"
+      },
+      "habilidades": {
+        "ataqueBase": "Azote de agua (Aprobado)",
+        "antecedentes": [
+          "Seducción",
+          "Vórtice fluvial",
+          "Ofrenda a los Potamoi",
+          "Cuerpo agua",
+          "Torrente fluvial"
+        ],
+        "pendientes": 0,
+        "activas": []
+      },
+      "conversiones": [
+        {
+          "origen": "NIN-012",
+          "destino": "NIN-061"
+        }
+      ]
+    },
+    {
+      "id": "NIN-062",
+      "nombre": "Náyade del Río y el Bosque",
+      "rarezaHistorica": "Épico",
+      "clasificacion": null,
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-05",
+        "frontal": "1WsNEqN1APY_wuth0YtZ8Nf9KIm3sLIRj",
+        "posterior": "1ZIRwc3aLigVnsXL4y588Rs7kIc4wSs3v"
+      },
+      "estadisticasV23": {
+        "FF": 5,
+        "RF": 7,
+        "VG": 12,
+        "VE": 10,
+        "AG": 13,
+        "PE": 14,
+        "IT": 11,
+        "VO": 15,
+        "TC": 5,
+        "PM": 16,
+        "RM": 14
+      },
+      "estadoAtributos": "aprobado histórico",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Protector/Compasivo",
+      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "territorio": {
+        "afinidad": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          10,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          10,
+          4,
+          1,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "estadoHabitat": "histórico",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": [
+          4,
+          4,
+          0,
+          0
+        ],
+        "estadoAdaptacion": "propuesto no habilitado",
+        "movilidad": [
+          "Terrestre",
+          "Acuática superficial",
+          "Acuática sumergida"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "modalidad": "Solitario",
+        "animal": "ninguno (0)",
+        "compatibilidadConjunto": "según hábitat individual"
+      },
+      "habilidades": {
+        "ataqueBase": "Azote de raíces (Aprobado)",
+        "antecedentes": [
+          "Seducción",
+          "Llamado del bosque",
+          "Vórtice fluvial",
+          "Protección fluvial",
+          "NutriRaíces"
+        ],
+        "pendientes": 0,
+        "activas": []
+      },
+      "conversiones": [
+        {
+          "origen": "NIN-012",
+          "destino": "NIN-062"
+        }
+      ]
+    },
+    {
+      "id": "NIN-063",
+      "nombre": "Náyade Campeona Amazona",
+      "rarezaHistorica": "Raro",
+      "clasificacion": null,
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-06",
+        "frontal": "1OgQHp7QrKZloIDdA3pSWUNm9c2ptduw9",
+        "posterior": "1lT229vi4EUXigQxJzf2Exq9WgUT0OZgW"
+      },
+      "estadisticasV23": {
+        "FF": 9,
+        "RF": 8,
+        "VG": 12,
+        "VE": 11,
+        "AG": 13,
+        "PE": 11,
+        "IT": 10,
+        "VO": 12,
+        "TC": 14,
+        "PM": 5,
+        "RM": 9
+      },
+      "estadoAtributos": "aprobado histórico",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Valiente/Disciplinado",
+      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "territorio": {
+        "afinidad": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          10,
+          10,
+          1,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "estadoHabitat": "histórico",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": [
+          4,
+          4,
+          0,
+          0
+        ],
+        "estadoAdaptacion": "propuesto no habilitado",
+        "movilidad": [
+          "Terrestre",
+          "Acuática superficial",
+          "Acuática sumergida"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "modalidad": "Solitario",
+        "animal": "ninguno (0)",
+        "compatibilidadConjunto": "según hábitat individual"
+      },
+      "habilidades": {
+        "ataqueBase": "Espadazo (Aprobado)",
+        "antecedentes": [
+          "Seducción",
+          "Protección fluvial",
+          "Táctica de combate"
+        ],
+        "pendientes": 1,
+        "activas": []
+      },
+      "conversiones": [
+        {
+          "origen": "NIN-016",
+          "destino": "NIN-063"
+        }
+      ]
+    },
+    {
+      "id": "NIN-064",
+      "nombre": "Náyade Sacerdotisa Marina",
+      "rarezaHistorica": "Raro",
+      "clasificacion": null,
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-07",
+        "frontal": "1DsFryD3NnWHwjXKXrj6O-olpbwbIvevf",
+        "posterior": "1jbdL6F3GECzXvYWdlgKkHQZQay0g1ok0"
+      },
+      "estadisticasV23": {
+        "FF": 4,
+        "RF": 6,
+        "VG": 12,
+        "VE": 10,
+        "AG": 12,
+        "PE": 12,
+        "IT": 9,
+        "VO": 13,
+        "TC": 3,
+        "PM": 11,
+        "RM": 12
+      },
+      "estadoAtributos": "aprobado histórico",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Sereno/Protector",
+      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "territorio": {
+        "afinidad": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          10,
+          4,
+          4,
+          1,
+          1,
+          1,
+          10,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "estadoHabitat": "histórico",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": [
+          4,
+          4,
+          0,
+          0
+        ],
+        "estadoAdaptacion": "propuesto no habilitado",
+        "movilidad": [
+          "Terrestre",
+          "Acuática superficial",
+          "Acuática sumergida"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "modalidad": "Solitario",
+        "animal": "ninguno (0)",
+        "compatibilidadConjunto": "según hábitat individual"
+      },
+      "habilidades": {
+        "ataqueBase": "Azote de agua (Aprobado)",
+        "antecedentes": [
+          "Seducción",
+          "Oleaje marino",
+          "Llamado marino"
+        ],
+        "pendientes": 1,
+        "activas": []
+      },
+      "conversiones": [
+        {
+          "origen": "NIN-013",
+          "destino": "NIN-064"
+        }
+      ]
+    },
+    {
+      "id": "NIN-065",
+      "nombre": "Náyade Don Marino",
+      "rarezaHistorica": "Épico",
+      "clasificacion": null,
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-08",
+        "frontal": "1ix4sRAQUwQC9Zwbzq0SN6hwxAazRUyiF",
+        "posterior": "1BiWLxiw1CQJ8U3EuITfWSxUnGB0wCRYO"
+      },
+      "estadisticasV23": {
+        "FF": 5,
+        "RF": 7,
+        "VG": 13,
+        "VE": 11,
+        "AG": 13,
+        "PE": 13,
+        "IT": 11,
+        "VO": 14,
+        "TC": 6,
+        "PM": 15,
+        "RM": 12
+      },
+      "estadoAtributos": "aprobado histórico",
+      "pv": 72,
+      "vigor": 26,
+      "temperamento": "Protector/Valiente",
+      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "territorio": {
+        "afinidad": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          10,
+          4,
+          4,
+          1,
+          1,
+          1,
+          10,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "estadoHabitat": "histórico",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": [
+          4,
+          4,
+          0,
+          0
+        ],
+        "estadoAdaptacion": "propuesto no habilitado",
+        "movilidad": [
+          "Terrestre",
+          "Acuática superficial",
+          "Acuática sumergida"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático"
+        ],
+        "modalidad": "Acompañado",
+        "animal": "Delfines (2)",
+        "compatibilidadConjunto": "pendiente"
+      },
+      "habilidades": {
+        "ataqueBase": "Azote de agua (Aprobado)",
+        "antecedentes": [],
+        "pendientes": 5,
+        "activas": []
+      },
+      "conversiones": [
+        {
+          "origen": "NIN-013",
+          "destino": "NIN-065"
+        }
+      ]
+    },
+    {
+      "id": "NIN-066",
+      "nombre": "Náyade Marina del Hipocampo",
+      "rarezaHistorica": "Épico",
+      "clasificacion": null,
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-09",
+        "frontal": "1WtBlh79giOCl2K_tKHpBplbTzbr66OFF",
+        "posterior": "1RhkWfeRmNsnX-A9OYfQbQZ5O7m6RARGM"
+      },
+      "estadisticasV23": {
+        "FF": 7,
+        "RF": 9,
+        "VG": 13,
+        "VE": 14,
+        "AG": 12,
+        "PE": 12,
+        "IT": 11,
+        "VO": 13,
+        "TC": 9,
+        "PM": 12,
+        "RM": 10
+      },
+      "estadoAtributos": "aprobado histórico",
+      "pv": 72,
+      "vigor": 26,
+      "temperamento": "Valiente/Protector",
+      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "territorio": {
+        "afinidad": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          10,
+          0,
+          0
+        ],
+        "habitat": [
+          "Agua"
+        ],
+        "estadoHabitat": "histórico",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": [
+          1,
+          4,
+          0,
+          0
+        ],
+        "estadoAdaptacion": "propuesto no habilitado",
+        "movilidad": [
+          "Acuática superficial",
+          "Acuática sumergida"
+        ],
+        "alcance": [
+          "Acuático"
+        ],
+        "modalidad": "Montura",
+        "animal": "Hipocampo (1)",
+        "compatibilidadConjunto": "Agua exclusivamente"
+      },
+      "habilidades": {
+        "ataqueBase": "Azote de agua (Aprobado)",
+        "antecedentes": [],
+        "pendientes": 5,
+        "activas": []
+      },
+      "conversiones": [
+        {
+          "origen": "NIN-013",
+          "destino": "NIN-066"
+        }
+      ]
+    },
+    {
+      "id": "NIN-067",
+      "nombre": "Náyade Hechicera de la Serpiente",
+      "rarezaHistorica": "Raro",
+      "clasificacion": null,
+      "activo": false,
+      "alta": "pendiente",
+      "sprites": {
+        "carpeta": "ALTA-10",
+        "frontal": "1ANEk_GrRRZ0FivPiRp-0AUMg5lvX_Fn8",
+        "posterior": "1lTzRXbPCgfPHoTwGUVo-G4NYT_MA-eJJ"
+      },
+      "estadisticasV23": {
+        "FF": 5,
+        "RF": 6,
+        "VG": 12,
+        "VE": 10,
+        "AG": 12,
+        "PE": 14,
+        "IT": 10,
+        "VO": 14,
+        "TC": 5,
+        "PM": 14,
+        "RM": 12
+      },
+      "estadoAtributos": "aprobado histórico",
+      "pv": 68,
+      "vigor": 24,
+      "temperamento": "Calculador/Protector",
+      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "territorio": {
+        "afinidad": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          1,
+          4,
+          10,
+          10,
+          1,
+          0,
+          0
+        ],
+        "habitat": [
+          "Tierra",
+          "Agua"
+        ],
+        "estadoHabitat": "histórico",
+        "estadoAfinidad": "propuesto",
+        "adaptacion": [
+          4,
+          4,
+          0,
+          0
+        ],
+        "estadoAdaptacion": "propuesto no habilitado",
+        "movilidad": [
+          "Terrestre",
+          "Acuática superficial",
+          "Acuática sumergida"
+        ],
+        "alcance": [
+          "Terrestre",
+          "Acuático",
+          "Cielo"
+        ],
+        "modalidad": "Acompañado",
+        "animal": "Serpiente gigante (1)",
+        "compatibilidadConjunto": "pendiente"
+      },
+      "habilidades": {
+        "ataqueBase": "Azote de agua (Aprobado)",
+        "antecedentes": [],
+        "pendientes": 4,
+        "activas": []
+      },
+      "conversiones": [
+        {
+          "origen": "NIN-020",
+          "destino": "NIN-067"
+        }
+      ]
+    }
+  ],
+  "rutas": [
+    {
+      "origen": "CEN-012",
+      "destino": "CEN-001",
+      "tipoMT08": "R",
+      "requisitos": 8,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-012",
+      "destino": "CEN-002",
+      "tipoMT08": "R",
+      "requisitos": 9,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-012",
+      "destino": "CEN-003",
+      "tipoMT08": "R",
+      "requisitos": 10,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-012",
+      "destino": "CEN-016",
+      "tipoMT08": "R",
+      "requisitos": 8,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-012",
+      "destino": "CEN-008",
+      "tipoMT08": "I",
+      "requisitos": 14,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-013",
+      "destino": "CEN-010",
+      "tipoMT08": "R",
+      "requisitos": 9,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-013",
+      "destino": "CEN-022",
+      "tipoMT08": "R",
+      "requisitos": 10,
+      "estado": "conflicto histórico I frente a MT08 R",
+      "activo": false
+    },
+    {
+      "origen": "CEN-013",
+      "destino": "CEN-023",
+      "tipoMT08": "R",
+      "requisitos": 8,
+      "estado": "conflicto histórico I frente a MT08 R",
+      "activo": false
+    },
+    {
+      "origen": "CEN-013",
+      "destino": "CEN-024",
+      "tipoMT08": "R",
+      "requisitos": 11,
+      "estado": "conflicto histórico I frente a MT08 R",
+      "activo": false
+    },
+    {
+      "origen": "CEN-013",
+      "destino": "CEN-025",
+      "tipoMT08": "I",
+      "requisitos": 13,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-013",
+      "destino": "CEN-011",
+      "tipoMT08": "I",
+      "requisitos": 14,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-014",
+      "destino": "CEN-017",
+      "tipoMT08": "R",
+      "requisitos": 15,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-014",
+      "destino": "CEN-019",
+      "tipoMT08": "I",
+      "requisitos": 13,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-014",
+      "destino": "CEN-018",
+      "tipoMT08": "I",
+      "requisitos": 20,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-014",
+      "destino": "CEN-030",
+      "tipoMT08": "I",
+      "requisitos": 21,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-005",
+      "destino": "CEN-028",
+      "tipoMT08": "R",
+      "requisitos": 16,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-005",
+      "destino": "CEN-006",
+      "tipoMT08": "R",
+      "requisitos": 10,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-005",
+      "destino": "CEN-029",
+      "tipoMT08": "I",
+      "requisitos": 14,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-001",
+      "destino": "CEN-007",
+      "tipoMT08": "R",
+      "requisitos": 19,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-001",
+      "destino": "CEN-004",
+      "tipoMT08": "I",
+      "requisitos": 18,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-002",
+      "destino": "CEN-007",
+      "tipoMT08": "R",
+      "requisitos": 19,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-002",
+      "destino": "CEN-004",
+      "tipoMT08": "I",
+      "requisitos": 18,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-007",
+      "tipoMT08": "R",
+      "requisitos": 19,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-003",
+      "destino": "CEN-004",
+      "tipoMT08": "I",
+      "requisitos": 18,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-007",
+      "destino": "CEN-015",
+      "tipoMT08": "I",
+      "requisitos": 23,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-004",
+      "destino": "CEN-015",
+      "tipoMT08": "I",
+      "requisitos": 23,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-004",
+      "destino": "CEN-020",
+      "tipoMT08": "I",
+      "requisitos": 23,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-004",
+      "destino": "CEN-021",
+      "tipoMT08": "I",
+      "requisitos": 23,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-011",
+      "destino": "CEN-026",
+      "tipoMT08": "I",
+      "requisitos": 20,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-010",
+      "destino": "CEN-027",
+      "tipoMT08": "I",
+      "requisitos": 24,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "CEN-022",
+      "destino": "CEN-027",
+      "tipoMT08": "I",
+      "requisitos": 24,
+      "estado": "referencia histórica aprobada",
+      "activo": false
+    },
+    {
+      "origen": "NIN-014",
+      "destino": "NIN-058",
+      "estadoOrigen": "referencia histórica",
+      "tipo": null,
+      "requisitos": null,
+      "activo": false
+    },
+    {
+      "origen": "NIN-015",
+      "destino": "NIN-059",
+      "estadoOrigen": "referencia histórica",
+      "tipo": null,
+      "requisitos": null,
+      "activo": false
+    },
+    {
+      "origen": "NIN-020",
+      "destino": "NIN-060",
+      "estadoOrigen": "referencia histórica",
+      "tipo": null,
+      "requisitos": null,
+      "activo": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-061",
+      "estadoOrigen": "propuesto",
+      "tipo": null,
+      "requisitos": null,
+      "activo": false
+    },
+    {
+      "origen": "NIN-012",
+      "destino": "NIN-062",
+      "estadoOrigen": "propuesto",
+      "tipo": null,
+      "requisitos": null,
+      "activo": false
+    },
+    {
+      "origen": "NIN-016",
+      "destino": "NIN-063",
+      "estadoOrigen": "referencia histórica",
+      "tipo": null,
+      "requisitos": null,
+      "activo": false
+    },
+    {
+      "origen": "NIN-013",
+      "destino": "NIN-064",
+      "estadoOrigen": "referencia histórica",
+      "tipo": null,
+      "requisitos": null,
+      "activo": false
+    },
+    {
+      "origen": "NIN-013",
+      "destino": "NIN-065",
+      "estadoOrigen": "referencia histórica",
+      "tipo": "irreversible histórico",
+      "requisitos": null,
+      "activo": false
+    },
+    {
+      "origen": "NIN-013",
+      "destino": "NIN-066",
+      "estadoOrigen": "referencia histórica",
+      "tipo": "irreversible histórico",
+      "requisitos": null,
+      "activo": false
+    },
+    {
+      "origen": "NIN-020",
+      "destino": "NIN-067",
+      "estadoOrigen": "referencia histórica",
+      "tipo": "irreversible histórico",
+      "requisitos": null,
+      "activo": false
+    }
+  ],
+  "restricciones": {
+    "activar": false,
+    "ejecutarConversiones": false,
+    "ejecutarHabilidades": false,
+    "probabilidadesDefinitivas": false
+  },
+  "validacion": {
+    "personajes": 29,
+    "rutas": 41,
+    "rutasUnicas": 41,
+    "extremosFaltantes": [],
+    "referenciasSinRuta": []
+  }
+}
