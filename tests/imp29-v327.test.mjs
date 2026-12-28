@@ -43,3 +43,25 @@ test('F4.06: 211 rutas originales preservadas y 41 referencias IMP29 aisladas',(
  for(const r of paquete.rutas)if(!historicas.has(key(r)))assert.equal(registro.ruta(r.origen,r.destino),null);
  assert.equal(personajes.filter(p=>p.reencarnacionInicial===true).length,72);
 });
+
+import vm from 'node:vm';
+test('F4.07: probabilidades y territorios originales V327',()=>{
+ const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+ const all=base.flatMap(g=>g.items);
+ assert.equal(all.length,203);assert.equal(base.length,14);
+ assert.equal(all.filter(p=>p.reencarnacionInicial===true).length,72);
+ assert.ok(Math.abs(base.reduce((s,g)=>s+g.w,0)-100)<1e-8);
+ for(const g of base){
+  const pool=g.items.filter(p=>p.reencarnacionInicial===true);
+  assert.ok(Math.abs(pool.reduce((s,p)=>s+p.w,0)-(g.w>0?100:0))<1e-8,g.name);
+ }
+ const places=JSON.parse(html.match(/const PLACES=(\[[^\n]*?\]);/)[1]);
+ const ctx=vm.createContext({PLACES:places,coastPolygons:null});
+ for(const name of ['spawnPool','spawnOptions','spawn'])vm.runInContext(html.split('\n').find(l=>l.startsWith('function '+name+'(')),ctx);
+ for(const p of all){
+  assert.equal(p.attributes.length,15);assert.ok(p.sprites.frontal&&p.sprites.espalda);
+  const options=ctx.spawnOptions(p);assert.ok(options.length,p.id);
+  for(const o of options)assert.ok(p.habitat.includes(o.habitat),p.id);
+  for(const h of new Set(options.map(o=>o.habitat)))assert.ok(options.some(o=>o.habitat===h&&o.p===ctx.spawn(p,h))||ctx.spawnPool(p,h).length>0,p.id);
+ }
+});
