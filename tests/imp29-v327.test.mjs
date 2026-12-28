@@ -15,3 +15,15 @@ for(const [nombre,mutar] of [
 ['ruta duplicada',p=>p.rutas[1]=p.rutas[0]],
 ['restricción levantada',p=>p.restricciones.activar=true]
 ])test(nombre,()=>{const p=structuredClone(paquete);mutar(p);assert.throws(()=>prepararIMP29(p,base));});
+
+import {crearRegistroUnificado} from '../integracion/imp29/registro-unificado.mjs';
+test('registro unificado 232: consulta, origen y aislamiento',()=>{
+ const before=JSON.stringify(base), fichas=prepararIMP29(paquete,base);
+ const r=crearRegistroUnificado(base,fichas);
+ assert.equal(r.total,232);assert.equal(r.originales,203);assert.equal(r.pendientes,29);
+ for(const p of base.flatMap(g=>g.items)){assert.deepEqual(r.consultar(p.id),p);assert.equal(r.origen(p.id),'original');}
+ for(const p of fichas){assert.deepEqual(r.consultar(p.id),p);assert.equal(r.origen(p.id),'IMP29');assert.equal(r.consultar(p.id).activo,false);assert.ok(Object.isFrozen(r.consultar(p.id).sprites));}
+ assert.equal(r.consultar('INVALIDO'),null);assert.equal(JSON.stringify(base),before);
+ assert.throws(()=>crearRegistroUnificado(base,[...fichas.slice(0,28),fichas[0]]));
+ assert.throws(()=>crearRegistroUnificado(base,fichas.map((p,i)=>i===0?{...p,activo:true}:p)));
+});
