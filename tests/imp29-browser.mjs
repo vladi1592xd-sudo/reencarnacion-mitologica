@@ -29,4 +29,12 @@ try{
  assert.equal(result.count,29);assert.ok(result.frozen);assert.ok(result.inactive);
  assert.deepEqual(result.ids.sort(),p.personajes.map(x=>x.id).sort());
  console.log('Motor WEB: 29/29 registros inactivos e inmutables');
+ assert.equal(await page.locator('html').getAttribute('data-v327-registro'),'232');
+ const base=JSON.parse(readFileSync(new URL('../catalogo.json',import.meta.url)));
+ const originales=base.flatMap(g=>g.items).map(x=>x.id);
+ const nuevos=p.personajes.map(x=>x.id);
+ const unified=await page.evaluate(({originales,nuevos})=>{const r=window.V327Registro;return {total:r.total,originales:r.originales,pendientes:r.pendientes,base:originales.every(id=>r.consultar(id)?.id===id&&r.origen(id)==='original'),nuevos:nuevos.every(id=>r.consultar(id)?.activo===false&&r.consultar(id)?.reencarnacionInicial===false&&r.origen(id)==='IMP29'&&Object.isFrozen(r.consultar(id))),frozen:Object.isFrozen(r),unknown:r.consultar('INVALIDO')};},{originales,nuevos});
+ assert.deepEqual(unified,{total:232,originales:203,pendientes:29,base:true,nuevos:true,frozen:true,unknown:null});
+ console.log('Motor WEB: registro unificado 232/232 verificado');
+
 }finally{await browser.close();}
