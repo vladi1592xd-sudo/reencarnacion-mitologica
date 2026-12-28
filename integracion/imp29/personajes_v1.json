@@ -2446,24 +2446,27 @@
       "destino": "CEN-022",
       "tipoMT08": "R",
       "requisitos": 10,
-      "estado": "conflicto histórico I frente a MT08 R",
-      "activo": false
+      "estado": "reversible aprobado explícitamente",
+      "activo": false,
+      "antecedente": "conflicto histórico I frente a MT08 R"
     },
     {
       "origen": "CEN-013",
       "destino": "CEN-023",
       "tipoMT08": "R",
       "requisitos": 8,
-      "estado": "conflicto histórico I frente a MT08 R",
-      "activo": false
+      "estado": "reversible aprobado explícitamente",
+      "activo": false,
+      "antecedente": "conflicto histórico I frente a MT08 R"
     },
     {
       "origen": "CEN-013",
       "destino": "CEN-024",
       "tipoMT08": "R",
       "requisitos": 11,
-      "estado": "conflicto histórico I frente a MT08 R",
-      "activo": false
+      "estado": "reversible aprobado explícitamente",
+      "activo": false,
+      "antecedente": "conflicto histórico I frente a MT08 R"
     },
     {
       "origen": "CEN-013",
@@ -2645,7 +2648,7 @@
       "origen": "NIN-014",
       "destino": "NIN-058",
       "estadoOrigen": "referencia histórica",
-      "tipo": null,
+      "tipo": "irreversible",
       "requisitos": null,
       "activo": false
     },
@@ -2653,7 +2656,7 @@
       "origen": "NIN-015",
       "destino": "NIN-059",
       "estadoOrigen": "referencia histórica",
-      "tipo": null,
+      "tipo": "irreversible",
       "requisitos": null,
       "activo": false
     },
@@ -2661,23 +2664,23 @@
       "origen": "NIN-020",
       "destino": "NIN-060",
       "estadoOrigen": "referencia histórica",
-      "tipo": null,
+      "tipo": "irreversible",
       "requisitos": null,
       "activo": false
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-061",
-      "estadoOrigen": "propuesto",
-      "tipo": null,
+      "estadoOrigen": "aprobado explícitamente",
+      "tipo": "irreversible",
       "requisitos": null,
       "activo": false
     },
     {
       "origen": "NIN-012",
       "destino": "NIN-062",
-      "estadoOrigen": "propuesto",
-      "tipo": null,
+      "estadoOrigen": "rechazado explícitamente",
+      "tipo": "irreversible (antecedente de propuesta rechazada)",
       "requisitos": null,
       "activo": false
     },
@@ -2685,7 +2688,7 @@
       "origen": "NIN-016",
       "destino": "NIN-063",
       "estadoOrigen": "referencia histórica",
-      "tipo": null,
+      "tipo": "irreversible",
       "requisitos": null,
       "activo": false
     },
@@ -2693,7 +2696,7 @@
       "origen": "NIN-013",
       "destino": "NIN-064",
       "estadoOrigen": "referencia histórica",
-      "tipo": null,
+      "tipo": "reversible",
       "requisitos": null,
       "activo": false
     },
