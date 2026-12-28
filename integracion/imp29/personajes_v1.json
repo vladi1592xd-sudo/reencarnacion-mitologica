@@ -53,11 +53,11 @@
         "PM": 0,
         "RM": 4
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 68,
       "vigor": 24,
       "temperamento": "Prudente/Valiente",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -82,8 +82,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -141,11 +141,11 @@
         "PM": 0,
         "RM": 4
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 68,
       "vigor": 24,
       "temperamento": "Prudente/Protector",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -170,8 +170,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -233,11 +233,11 @@
         "PM": 5,
         "RM": 8
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 72,
       "vigor": 26,
       "temperamento": "Sereno/Protector",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -262,8 +262,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -317,11 +317,11 @@
         "PM": 7,
         "RM": 9
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 76,
       "vigor": 28,
       "temperamento": "Agresivo/Disciplinado",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -346,8 +346,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -393,11 +393,11 @@
         "PM": 0,
         "RM": 4
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 68,
       "vigor": 24,
       "temperamento": "Prudente/Pacífico",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -422,8 +422,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -465,11 +465,11 @@
         "PM": 5,
         "RM": 8
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 72,
       "vigor": 26,
       "temperamento": "Protector/Sereno",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -494,8 +494,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -537,11 +537,11 @@
         "PM": 7,
         "RM": 10
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 72,
       "vigor": 26,
       "temperamento": "Sereno/Calculador",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -566,8 +566,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -609,11 +609,11 @@
         "PM": 8,
         "RM": 9
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 72,
       "vigor": 26,
       "temperamento": "Disciplinado/Sereno",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -638,8 +638,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -681,11 +681,11 @@
         "PM": 9,
         "RM": 10
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 76,
       "vigor": 28,
       "temperamento": "Valiente/Orgulloso",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -710,8 +710,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -753,11 +753,11 @@
         "PM": 9,
         "RM": 10
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 76,
       "vigor": 28,
       "temperamento": "Valiente/Disciplinado",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -782,8 +782,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -825,11 +825,11 @@
         "PM": 0,
         "RM": 4
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 68,
       "vigor": 24,
       "temperamento": "Prudente/Astuto",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -854,8 +854,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -901,11 +901,11 @@
         "PM": 0,
         "RM": 4
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 68,
       "vigor": 24,
       "temperamento": "Prudente/Pacífico",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -930,8 +930,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -973,11 +973,11 @@
         "PM": 3,
         "RM": 6
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 68,
       "vigor": 24,
       "temperamento": "Protector/Sereno",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -1002,8 +1002,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -1045,11 +1045,11 @@
         "PM": 8,
         "RM": 9
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 72,
       "vigor": 26,
       "temperamento": "Sereno/Disciplinado",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -1074,8 +1074,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -1117,11 +1117,11 @@
         "PM": 0,
         "RM": 8
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 76,
       "vigor": 28,
       "temperamento": "Valiente/Disciplinado",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -1146,8 +1146,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -1189,11 +1189,11 @@
         "PM": 5,
         "RM": 8
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 72,
       "vigor": 26,
       "temperamento": "Prudente/Disciplinado",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -1218,8 +1218,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -1265,11 +1265,11 @@
         "PM": 0,
         "RM": 6
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 76,
       "vigor": 28,
       "temperamento": "Disciplinado/Sereno",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           4,
@@ -1294,8 +1294,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -1337,11 +1337,11 @@
         "PM": 0,
         "RM": 5
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 76,
       "vigor": 28,
       "temperamento": "Agresivo/Impulsivo",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -1366,8 +1366,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -1409,11 +1409,11 @@
         "PM": 4,
         "RM": 9
       },
-      "estadoAtributos": "propuesto V2",
+      "estadoAtributos": "aprobado V2",
       "pv": 76,
       "vigor": 28,
       "temperamento": "Valiente/Protector",
-      "estadoTemperamento": "propuesto",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           2,
@@ -1438,8 +1438,8 @@
         "habitat": [
           "Tierra"
         ],
-        "estadoHabitat": "propuesto",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": null,
         "estadoAdaptacion": null,
         "movilidad": null,
@@ -1460,7 +1460,7 @@
       "id": "NIN-058",
       "nombre": "Tíade, Náyade del Vino",
       "rarezaHistorica": "Épico",
-      "clasificacion": null,
+      "clasificacion": "Variante contextual aprobada",
       "activo": false,
       "alta": "pendiente",
       "sprites": {
@@ -1485,7 +1485,7 @@
       "pv": 76,
       "vigor": 28,
       "temperamento": "Impulsivo/Oportunista",
-      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           1,
@@ -1511,15 +1511,15 @@
           "Tierra",
           "Agua"
         ],
-        "estadoHabitat": "histórico",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": [
           4,
           4,
           0,
           0
         ],
-        "estadoAdaptacion": "propuesto no habilitado",
+        "estadoAdaptacion": "aprobado no habilitado",
         "movilidad": [
           "Terrestre",
           "Acuática superficial",
@@ -1555,7 +1555,7 @@
       "id": "NIN-059",
       "nombre": "Náyade Cazadora de Artemisa",
       "rarezaHistorica": "Épico",
-      "clasificacion": null,
+      "clasificacion": "Variante contextual aprobada",
       "activo": false,
       "alta": "pendiente",
       "sprites": {
@@ -1580,7 +1580,7 @@
       "pv": 68,
       "vigor": 24,
       "temperamento": "Prudente/Astuto",
-      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           1,
@@ -1606,15 +1606,15 @@
           "Tierra",
           "Agua"
         ],
-        "estadoHabitat": "histórico",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": [
           4,
           4,
           0,
           0
         ],
-        "estadoAdaptacion": "propuesto no habilitado",
+        "estadoAdaptacion": "aprobado no habilitado",
         "movilidad": [
           "Terrestre",
           "Acuática superficial",
@@ -1650,7 +1650,7 @@
       "id": "NIN-060",
       "nombre": "Náyade Alta Hechicera",
       "rarezaHistorica": "Épico",
-      "clasificacion": null,
+      "clasificacion": "Variante contextual aprobada",
       "activo": false,
       "alta": "pendiente",
       "sprites": {
@@ -1675,7 +1675,7 @@
       "pv": 68,
       "vigor": 24,
       "temperamento": "Calculador/Astuto",
-      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           1,
@@ -1701,15 +1701,15 @@
           "Tierra",
           "Agua"
         ],
-        "estadoHabitat": "histórico",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": [
           4,
           4,
           0,
           0
         ],
-        "estadoAdaptacion": "propuesto no habilitado",
+        "estadoAdaptacion": "aprobado no habilitado",
         "movilidad": [
           "Terrestre",
           "Acuática superficial",
@@ -1747,7 +1747,7 @@
       "id": "NIN-061",
       "nombre": "Náyade Elemental",
       "rarezaHistorica": "Épico",
-      "clasificacion": null,
+      "clasificacion": "Variante contextual aprobada",
       "activo": false,
       "alta": "pendiente",
       "sprites": {
@@ -1772,7 +1772,7 @@
       "pv": 68,
       "vigor": 24,
       "temperamento": "Protector/Sereno",
-      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           1,
@@ -1798,15 +1798,15 @@
           "Tierra",
           "Agua"
         ],
-        "estadoHabitat": "histórico",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": [
           4,
           4,
           0,
           0
         ],
-        "estadoAdaptacion": "propuesto no habilitado",
+        "estadoAdaptacion": "aprobado no habilitado",
         "movilidad": [
           "Terrestre",
           "Acuática superficial",
@@ -1843,7 +1843,7 @@
       "id": "NIN-062",
       "nombre": "Náyade del Río y el Bosque",
       "rarezaHistorica": "Épico",
-      "clasificacion": null,
+      "clasificacion": "Variante contextual aprobada",
       "activo": false,
       "alta": "pendiente",
       "sprites": {
@@ -1868,7 +1868,7 @@
       "pv": 68,
       "vigor": 24,
       "temperamento": "Protector/Compasivo",
-      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           1,
@@ -1894,15 +1894,15 @@
           "Tierra",
           "Agua"
         ],
-        "estadoHabitat": "histórico",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": [
           4,
           4,
           0,
           0
         ],
-        "estadoAdaptacion": "propuesto no habilitado",
+        "estadoAdaptacion": "aprobado no habilitado",
         "movilidad": [
           "Terrestre",
           "Acuática superficial",
@@ -1939,7 +1939,7 @@
       "id": "NIN-063",
       "nombre": "Náyade Campeona Amazona",
       "rarezaHistorica": "Raro",
-      "clasificacion": null,
+      "clasificacion": "Variante contextual aprobada",
       "activo": false,
       "alta": "pendiente",
       "sprites": {
@@ -1964,7 +1964,7 @@
       "pv": 68,
       "vigor": 24,
       "temperamento": "Valiente/Disciplinado",
-      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           1,
@@ -1990,15 +1990,15 @@
           "Tierra",
           "Agua"
         ],
-        "estadoHabitat": "histórico",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": [
           4,
           4,
           0,
           0
         ],
-        "estadoAdaptacion": "propuesto no habilitado",
+        "estadoAdaptacion": "aprobado no habilitado",
         "movilidad": [
           "Terrestre",
           "Acuática superficial",
@@ -2033,7 +2033,7 @@
       "id": "NIN-064",
       "nombre": "Náyade Sacerdotisa Marina",
       "rarezaHistorica": "Raro",
-      "clasificacion": null,
+      "clasificacion": "Variante contextual aprobada",
       "activo": false,
       "alta": "pendiente",
       "sprites": {
@@ -2058,7 +2058,7 @@
       "pv": 68,
       "vigor": 24,
       "temperamento": "Sereno/Protector",
-      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           1,
@@ -2084,15 +2084,15 @@
           "Tierra",
           "Agua"
         ],
-        "estadoHabitat": "histórico",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": [
           4,
           4,
           0,
           0
         ],
-        "estadoAdaptacion": "propuesto no habilitado",
+        "estadoAdaptacion": "aprobado no habilitado",
         "movilidad": [
           "Terrestre",
           "Acuática superficial",
@@ -2127,7 +2127,7 @@
       "id": "NIN-065",
       "nombre": "Náyade Don Marino",
       "rarezaHistorica": "Épico",
-      "clasificacion": null,
+      "clasificacion": "Variante contextual aprobada",
       "activo": false,
       "alta": "pendiente",
       "sprites": {
@@ -2152,7 +2152,7 @@
       "pv": 72,
       "vigor": 26,
       "temperamento": "Protector/Valiente",
-      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           1,
@@ -2178,15 +2178,15 @@
           "Tierra",
           "Agua"
         ],
-        "estadoHabitat": "histórico",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": [
           4,
           4,
           0,
           0
         ],
-        "estadoAdaptacion": "propuesto no habilitado",
+        "estadoAdaptacion": "aprobado no habilitado",
         "movilidad": [
           "Terrestre",
           "Acuática superficial",
@@ -2217,7 +2217,7 @@
       "id": "NIN-066",
       "nombre": "Náyade Marina del Hipocampo",
       "rarezaHistorica": "Épico",
-      "clasificacion": null,
+      "clasificacion": "Variante contextual aprobada",
       "activo": false,
       "alta": "pendiente",
       "sprites": {
@@ -2242,7 +2242,7 @@
       "pv": 72,
       "vigor": 26,
       "temperamento": "Valiente/Protector",
-      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           0,
@@ -2267,15 +2267,15 @@
         "habitat": [
           "Agua"
         ],
-        "estadoHabitat": "histórico",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": [
           1,
           4,
           0,
           0
         ],
-        "estadoAdaptacion": "propuesto no habilitado",
+        "estadoAdaptacion": "aprobado no habilitado",
         "movilidad": [
           "Acuática superficial",
           "Acuática sumergida"
@@ -2304,7 +2304,7 @@
       "id": "NIN-067",
       "nombre": "Náyade Hechicera de la Serpiente",
       "rarezaHistorica": "Raro",
-      "clasificacion": null,
+      "clasificacion": "Variante contextual aprobada",
       "activo": false,
       "alta": "pendiente",
       "sprites": {
@@ -2329,7 +2329,7 @@
       "pv": 68,
       "vigor": 24,
       "temperamento": "Calculador/Protector",
-      "estadoTemperamento": "histórico, vigencia individual pendiente",
+      "estadoTemperamento": "aprobado nominalmente",
       "territorio": {
         "afinidad": [
           1,
@@ -2355,15 +2355,15 @@
           "Tierra",
           "Agua"
         ],
-        "estadoHabitat": "histórico",
-        "estadoAfinidad": "propuesto",
+        "estadoHabitat": "aprobado",
+        "estadoAfinidad": "aprobado",
         "adaptacion": [
           4,
           4,
           0,
           0
         ],
-        "estadoAdaptacion": "propuesto no habilitado",
+        "estadoAdaptacion": "aprobado no habilitado",
         "movilidad": [
           "Terrestre",
           "Acuática superficial",
