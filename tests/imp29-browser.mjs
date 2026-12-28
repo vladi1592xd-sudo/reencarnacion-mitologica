@@ -22,4 +22,11 @@ try{
  await page.selectOption('#f','CEN');assert.equal(await page.locator('article').count(),19);
  await page.selectOption('#f','NIN');assert.equal(await page.locator('article').count(),10);
  console.log('Vista previa y filtros correctos');
+ await page.goto('http://127.0.0.1:8765/');
+ await page.waitForFunction(()=>document.documentElement.dataset.imp29);
+ assert.equal(await page.locator('html').getAttribute('data-imp29'),'inactivo');
+ const result=await page.evaluate(()=>{const r=window.IMP29Registro;return {count:Object.keys(r).length,frozen:Object.isFrozen(r)&&Object.values(r).every(p=>Object.isFrozen(p)&&Object.isFrozen(p.sprites)),inactive:Object.values(r).every(p=>p.activo===false&&p.reencarnacionInicial===false),ids:Object.keys(r)}});
+ assert.equal(result.count,29);assert.ok(result.frozen);assert.ok(result.inactive);
+ assert.deepEqual(result.ids.sort(),p.personajes.map(x=>x.id).sort());
+ console.log('Motor WEB: 29/29 registros inactivos e inmutables');
 }finally{await browser.close();}
