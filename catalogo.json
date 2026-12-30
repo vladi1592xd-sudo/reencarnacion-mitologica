@@ -51,8 +51,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Cosecha",
-          "frontal": "1JrGT3RBJZDImD0VXekiaRbA58gWupe5g",
-          "espalda": "1Wk6yhQRPd_tqDoTxDnoiQpZHiOTrSiAC"
+          "frontal": "1x5sabKWuNHrJxH0EFz_PKsfV4CA7kFyM",
+          "espalda": "1i7c0hjHdmSU6nUwRYltMzDm1W6nXuAfS"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -142,8 +142,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Pastor",
-          "frontal": "1SBgnXOcnmB6IRDenqguO9-Fb8g-3CrRm",
-          "espalda": "1oi9qNS93IJ_dV7RL1V4qwc2IF4THXZuO"
+          "frontal": "1jt9nznLstAtaUqzvLeHeVRgB8VkmsYUG",
+          "espalda": "1bjDBPoY3By5qMS5xUsiapiFoWEXDR-HC"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -234,8 +234,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Pescador",
-          "frontal": "1HzCrRBFAk_Lej5q93fWh6VbHKNBgYksj",
-          "espalda": "15Oofez9wLU1Q9HUCrKAEweQjzAzaV9gw"
+          "frontal": "1BqvKy21ay2alYengcI_gA5OBDrT0pi-G",
+          "espalda": "1ulkn2MT1jxX1GafjYpRwDaHYo5Ia3LeF"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -325,8 +325,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Viajero",
-          "frontal": "16WveTVmURvN1wPfYWp_DHxouMkdOrJMF",
-          "espalda": "1RbxHYON4Jtp527r4MQ-4Pc99KXfS5msn"
+          "frontal": "1lvQDDrQL8bA6aLcabx7pWRPxe6G3O4sh",
+          "espalda": "1DE6AAxrJ01OZMJpT4mDFjhMaN34ZxZ_F"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -416,8 +416,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Mensajero",
-          "frontal": "1Rw2wEc8M2_rnI6-u3kzjFD24qMhfczJX",
-          "espalda": "1ALZMTiKEi3SpQ0mtg6zuW-b_w1ml48XH"
+          "frontal": "1ZHxbNbeYxSVOh-JEhSzdZQr3CSGcdxoL",
+          "espalda": "17A0sJhtu8NYbY69Ox3uIpnGsxqPTecqd"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -510,8 +510,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Espada",
-          "frontal": "1Ejzb1sa4n0g7jdm_Lukl-Yw3AOoHH6mA",
-          "espalda": "105OZjOgtdAZRwocPVbtyvZ56qnbbf6NV"
+          "frontal": "1rePWHb2WiHtXFW8xSrb--zue9TZWWF6b",
+          "espalda": "1uFw3wwb9QS5Ybx-8FmTaHuxxaTxASfk6"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -603,8 +603,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Lanza",
-          "frontal": "1Px1zUguMLtfTNW5c5gtSdggno36IrL08",
-          "espalda": "1gI-EpeGxa_uYbLS5Z6fwKmyYzHMxMZrV"
+          "frontal": "1e4BKL5EQBpj34jL-lpE9stm0jGrQ1k0A",
+          "espalda": "1pOHzzaY_eQW_mK9KrVpkG8U_RbfjGlUs"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -698,8 +698,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Arco",
-          "frontal": "1yD5LEHdUPJwiHuTcbsQiTgD0ydQtKebS",
-          "espalda": "1yxRs3yhYwjDy-jfDXsSdvJwY_Y9zSKFp"
+          "frontal": "1iBw-JClSAARs76s-R5mKXqLmUJAah96n",
+          "espalda": "1TFeCWr_QPyla0kO8m5RiKCEvMUzpnb7b"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -789,8 +789,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Comerciante",
-          "frontal": "1GlIL_xn5SjjecTwmtEeMJeRIG6J9BdTu",
-          "espalda": "13_tGtPU1K4VZf0EeRYGazehvz8Cul8E-"
+          "frontal": "1gmv42gLdL4Y4LQfs1_gqqwQLFw4mlrh_",
+          "espalda": "1rH-ILUWvlUP7bRTYH6lGdKpY5JwrI7Zs"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -880,8 +880,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Musico",
-          "frontal": "1upQJ4rU84Gw4MOpX6omHiiBp-UfHC8fT",
-          "espalda": "1xN9M3irxNGa5Wh_KHQN3rUzOVIOl3icX"
+          "frontal": "1QHuN93EyiWMwaJ4YscmTjEYn7wOKxk4O",
+          "espalda": "1m-Wm4Lq7gZ6Hk45tCzTqf4k2Z8VqOmbT"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -972,8 +972,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Herrero",
-          "frontal": "1goijbPgK6Yw-hbD4VDno_en_QdDoEeEI",
-          "espalda": "1cR8p36tAEjrCWDjY04q4lc2RPg-4f5vq"
+          "frontal": "1p_b-SrcT7KIG1TaL8KMtQBoAOYrQ58_E",
+          "espalda": "1BgQ3cICeu4k7KcEuIJvN1iF3j4HeoBaC"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -1064,8 +1064,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Luchador",
-          "frontal": "1a74JgHDNDreJoCDsQQTDUnLzzok9wzoh",
-          "espalda": "1DNO8MXFhFrVsPkoXRXjBYzUgqC86lTNW"
+          "frontal": "1n5mBUC-BR8-xeepjRBt8TcQBmOtLqPlP",
+          "espalda": "1eKEygwFBRSfDl-l5bq83mAppSpboHjJ9"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -1158,8 +1158,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Ladron",
-          "frontal": "1L2Qawz_vty6s-llm490JYFoP7Ns-wYbG",
-          "espalda": "1PN-10p_bJTcHgIR42X_KJKLTCNwZbP1J"
+          "frontal": "1nM67QhcVQIGND50X32csdYtASzu1J-OU",
+          "espalda": "1HBOU-g_dHW6T69zi2OlyezDvtSDVkbTH"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -1250,8 +1250,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Atleta",
-          "frontal": "1Y2Ixxc370OfmKlqm7OSEotYd8Es8qupE",
-          "espalda": "1SJ1j2p0zcFfYnM4nzGSPSmrU6p2151Zp"
+          "frontal": "1pdiu6-fBvAbaWf9UkUQifsZ-1hV5g8vx",
+          "espalda": "1NkcLhcW7jaWB6yVhIqK83HdPPm4Hj_Iu"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -1344,8 +1344,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Pirata",
-          "frontal": "1QhQzeWVoO8ffirIi1bMDYP3Ivoi4GSg_",
-          "espalda": "1pg93qs-cnB1L9Y_siQ61zeg5OjBQX9mI"
+          "frontal": "1ihs6W1yAfx3IaNZ3yKyV2gQuEQgdqVJI",
+          "espalda": "1QuWzpNHLt-CNFcWJKDJ4hfPo_7dHkbVo"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -1435,8 +1435,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Sacerdote",
-          "frontal": "16JYN5tRaWK-aAdr6r6VgB-tb9L1NIm9Y",
-          "espalda": "1Ss_CCfLWzxslBACtI_NzWNQ-ELaabdFX"
+          "frontal": "1HI5KGFmF4Pu0A2Q38tG1YGzyZYauUsd4",
+          "espalda": "185kuJJHWcSXrlK7pUIgdmMVk8kWIE9SS"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -1529,8 +1529,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Hoplita",
-          "frontal": "129MJk4ze1gEw1DTLqx4rKSj1ozYFlO4S",
-          "espalda": "147BRFnFgRQ4NKEYjNeEF0jq4MuFLpuxP"
+          "frontal": "132CnnDtM35N8Zg01MKfjqktwDU5Xmrsw",
+          "espalda": "1ihNSs2gF2xP5ZXQQzIsHvCfxGvQ7zXjc"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -1623,8 +1623,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Tridente",
-          "frontal": "1I74w8Ny5wp0mLMUHTUzVOibPg7Ot7Y5G",
-          "espalda": "19v7-fMxJTnZLLQckZVfU5Yq_qfdehtnI"
+          "frontal": "1TyC6m-xQS11BS0hsICWgYrhg9GjI210f",
+          "espalda": "1VUIE7aJnzfKLe-2dE8zORUHNYzND7VxA"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -1715,8 +1715,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Jinete_Caballo",
-          "frontal": "19yDqz-xcioTW0WNJEy5TZ6i-ohTRXRq3",
-          "espalda": "1LGFwvOE_35KV5EDy4OtOOMIaBlZcD7WB"
+          "frontal": "1xKzaKrQFdyK2fxJK5os00Mc04GIiWCkF",
+          "espalda": "1Nrrgvjcq1vAVeDxomNW-pZXZOphK0ETi"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -1806,8 +1806,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Medico",
-          "frontal": "1Whf4ulSid4E6Jwxv-aKqU76MaIOf0vLt",
-          "espalda": "1aCkCtjbJpMSUcqUPu7gSQ31BWgQwOadd"
+          "frontal": "16QZkmValozvsXBbc8tKZcu7CoDgsNDdn",
+          "espalda": "1ECTNHLNMv6wAdwEgAJAf3P-k3YVIlDY5"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -1901,8 +1901,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Asesino",
-          "frontal": "1ZmhW-fduVOypXNsuRj68snxA6qsEltm1",
-          "espalda": "1YG_Aljn8JVWuN82k9HwnXbl7bGbnXThD"
+          "frontal": "1wbp_-Cb2nsEZjbK9tWltpxljY0fRQXkp",
+          "espalda": "1XQ3Pn3oW09sBZhPbefUQp9eHckw63-Jb"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -1997,8 +1997,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Oniromante",
-          "frontal": "1BzRVCHdHd7kdKBG6A94l5NnZyXh96vB5",
-          "espalda": "1VF400-2teoJB4sedSs54o6Mp1J9kNAve"
+          "frontal": "1CFx98GsRcuV0XrMmfItYAKRyhRDLrNm0",
+          "espalda": "1pc_LwFHsxKI_S6RZy6iynl_VaAMu0o2g"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -2090,8 +2090,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Jinete_Toro",
-          "frontal": "17G7ZnlKAyVDvfZb1jmD6VyueeNMNSmh0",
-          "espalda": "17JRnQBvyWLaR9H3ceDpZp8ap6WcvE-Eq"
+          "frontal": "1IaYBCMid9rs_ST2tQLs4rLM7JMFRMlLb",
+          "espalda": "1TNf-VXHu8RwS1GUEu4kaKcYQG9h7mtzY"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -2190,8 +2190,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Heraclida",
-          "frontal": "1rsEtUKJm9T25dvrNE74TmAARFFa5omFf",
-          "espalda": "1DyQTcjMTjxNC68he2d38YYoQsLJqvo7c"
+          "frontal": "10moR6Bs0Q8kwFoqJ140Ib6YohH44g407",
+          "espalda": "1f9yP0Aq-UesCuJK5xHJtQ_K6ULRcnjtd"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -2285,8 +2285,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Heroe",
-          "frontal": "1twe6XtqQmIJiL3joC0C4mn-0pq_y8CiH",
-          "espalda": "1M2PTZhbC97KrxkhWh6yDVfnzvAVZXT-g"
+          "frontal": "1mNgYjqcZpABlA8XMtdBmmrz4yZI58LZj",
+          "espalda": "1vJIymVZ7WA5PV4V8bQlDIWetz9YbnS3t"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -2397,8 +2397,8 @@
         "raza": "Humano",
         "sprites": {
           "key": "Humano_Boreada",
-          "frontal": "1vdJRvx3tr901Od1FJbdgtZRWKX4tAdfC",
-          "espalda": "1WPQBG3VRGcaI8vgcZc7Yi3QeWxKVBSs4"
+          "frontal": "1xfXksubN2qNgqn9ARtFWzJTA_2TILe7d",
+          "espalda": "18_IKoIOjnElAJfTCmzpXyO_qS2vlRwqs"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -2465,8 +2465,8 @@
         "total": 75,
         "sprites": {
           "key": "HUM-027",
-          "espalda": "1ldVDw2clgBv5-Q4khs3bOAhHoHz8zEm6",
-          "frontal": "1n9Eg4Aw9-j7HoTGuTSUgxJ3iUs0hpjPU"
+          "espalda": "1rho8wiYeocHV6V-ITL1JU4E4BRFli-PW",
+          "frontal": "18fGf4tr_NFb-Oo5uzKzo15pH2n1ye4v7"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -2558,8 +2558,8 @@
         "total": 100,
         "sprites": {
           "key": "HUM-028",
-          "espalda": "1A07a1cfW22_xeUMh_k_iYIdXzNgW1aVW",
-          "frontal": "1FBdTEaW24iYNPEfzgKFv8Blie-5kiVWb"
+          "espalda": "1MK420-1qbrOpEzSrza4OEcDB_2H3q8Hv",
+          "frontal": "1R5hbKyMzh20bQxwSuDVM47piif8o3WGL"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -2654,8 +2654,8 @@
         "total": 111,
         "sprites": {
           "key": "HUM-029",
-          "espalda": "1mGVT0UcNupbStyJvEVfI8ZDceKKBpP3w",
-          "frontal": "1Uexpd5j29uu-EIUFqlO_P6OtG2GPaie-"
+          "espalda": "18pwK__JmdLHauCWFO0u7hYeR88SNnVQg",
+          "frontal": "1Q8etSz5ROi--apl0Q1keQ-1yCl9L8vTt"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -2750,8 +2750,8 @@
         "total": 96,
         "sprites": {
           "key": "HUM-030",
-          "espalda": "1pfwuy2T7dOhTM_4RnOQeFtRkZ_Yw2dco",
-          "frontal": "1K1j5rVcQG-eUqc2Rb_U7bEegginZ22zb"
+          "espalda": "1Jin9m4q9yvJVOuKhaqOqRS1l_z8t0uvk",
+          "frontal": "1wZU3AIZTv1gRjpob2fspTlDeUNPOO8sn"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -2843,8 +2843,8 @@
         "total": 75,
         "sprites": {
           "key": "HUM-031",
-          "espalda": "10d3PG-6Y36NR0UNKPWDe4cHpKLY72PpY",
-          "frontal": "1rC4lqxwF1mQ_Rv89ikfKkTndfWS-61u3"
+          "espalda": "15MAV-o5sE-15tSAqqNGl7uWNy-80o10k",
+          "frontal": "1zI7FmJcf5HM_u0vRJYSACMljmkuffrtv"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -2936,8 +2936,8 @@
         "total": 95,
         "sprites": {
           "key": "HUM-032",
-          "espalda": "1SdaNrYUUr4No_UFuBENLe0eXutY2gUrZ",
-          "frontal": "1NAio3BExaOpbw6XXK1wnFnZb3XkjJNWs"
+          "espalda": "1l6_QjalNE_Oilql2Uy9PnEzWuiTu8diG",
+          "frontal": "1nNYdyR0h7gpZ8x9eXweBejp9p26OiwWz"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -3037,8 +3037,8 @@
         "total": 93,
         "sprites": {
           "key": "HUM-033",
-          "espalda": "1_g1Is-6as4LPwY1xpCiROeQvScWtaqBH",
-          "frontal": "1vdtcbFYIUY78F_4yvafLZ8yrKO88jHLH"
+          "espalda": "1e2AlVW-F1fjKEy63eaFHO7DP7ztdSZWv",
+          "frontal": "19nbM48s7tYH6_dOEytM-k35_9tLl0RoH"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -3133,8 +3133,8 @@
         "total": 98,
         "sprites": {
           "key": "HUM-034",
-          "espalda": "1H6hdCG_3RSn9hCUhovejo4eAPSQR6-Bw",
-          "frontal": "1IeoAZiIfYmTh7fx6UtBkCk0u3p9Lftm3"
+          "espalda": "1cPrsbr3h0LS3EwXPKuSR68cpk-3jfYVI",
+          "frontal": "1HaJtYBk8ntWDANyUQqAF_nDwerMqA6Zu"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -3227,8 +3227,8 @@
         "total": 106,
         "sprites": {
           "key": "HUM-035",
-          "espalda": "130KLEm5cW9rG93Nnv1_i7t_u8vJMhQnP",
-          "frontal": "1Y6NbLz9DJ28B0v-EZuzlkdnrazogSOXN"
+          "espalda": "11f4b8DIdcfH3MdQNqOgwGul-s8UDVOYr",
+          "frontal": "1RA1mE-EE_Y7l0CMNiDJ4cJYNHHhaBq4i"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -3329,8 +3329,8 @@
         "total": 109,
         "sprites": {
           "key": "HUM-036",
-          "espalda": "1wUcjbnquCOys3xVlZm5djnaFyB3EgQRW",
-          "frontal": "1dRsCFwfKiqj_wOvhAL8AaYBSqnIjJfBe"
+          "espalda": "1Ivj0rU9beu-D2Ped74ZI4aQAnUbQJhj1",
+          "frontal": "1FP01qkweS4kVQACvVUW0MixMyy0uT041"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -3425,8 +3425,8 @@
         "total": 108,
         "sprites": {
           "key": "HUM-037",
-          "espalda": "1ljeT0AUw-L5NeNVQXOg_r6R9jLQ2126j",
-          "frontal": "1l92wl9J1eqjuUQa8HEb7JrBwwRP4t37W"
+          "espalda": "1xq3VWhFMuOO0P35w3L-bg3qiHsDsRPjr",
+          "frontal": "1IrvWyAErb6bsakZRgKMUTHZIOO_YjECQ"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -3521,8 +3521,8 @@
         "total": 123,
         "sprites": {
           "key": "HUM-038",
-          "espalda": "1GauxvmhAL8BBHSnB3YNZ4rBwgRqNV5j9",
-          "frontal": "1ClRes8b_dpf1v1i9lbI8HOjWaZoY17E_"
+          "espalda": "10Mjqpzdj7Dcq8YL8qTP8l0P_KZpER5Hh",
+          "frontal": "1dq8jr67EoXltB45LaT3wVYd7RiHwOUmh"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -3617,8 +3617,8 @@
         "total": 125,
         "sprites": {
           "key": "HUM-039",
-          "espalda": "1phYRxaHiI0_6ggnroIx9FsmklM716cXC",
-          "frontal": "1ZVjBoHIha2HPFde7kyCvhuyzGUOjZQYR"
+          "espalda": "1EfcWoOOxGKyt_OtLyvkc5tBWdxyLaAvO",
+          "frontal": "1N34I-ZZZMlR4xHyXqKjWrz2ZUfDchsdk"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -3724,8 +3724,8 @@
         "total": 128,
         "sprites": {
           "key": "HUM-040",
-          "espalda": "1e4AXOckU5gunDQKc9soQDXRxfrAlW8xQ",
-          "frontal": "1hdeJdSg90kXk5zRjgMexUaXL-UPudjsE"
+          "espalda": "1JMXsZZL4OLKwAm_-F9BIaHMrlRT3SX8m",
+          "frontal": "1caQVdVyNF0WPrKlKCixxPwYdkBn7zykF"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -3827,8 +3827,8 @@
         "total": 117,
         "sprites": {
           "key": "HUM-041",
-          "espalda": "1ysojmfavJK6R9FS1QBQFy7ziiCvcrLd6",
-          "frontal": "1jTkZXijugaOIAWJT-viNpVfNmRZfirQq"
+          "espalda": "1zSaLtYqPzeIqe4PvEXuhr4znq54l9scB",
+          "frontal": "1EN8S1OjTxjvK8fiLNnwFxyBL5cnLJHpx"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -3932,8 +3932,8 @@
         "total": 114,
         "sprites": {
           "key": "HUM-042",
-          "espalda": "1tbouE1Iunm-rkO4dA-Pf0L93XhqHlvhL",
-          "frontal": "1KqZk08ZZKMqUVadxM_lC8oEH32ZsC_U1"
+          "espalda": "1MT4ffXGNaXLxjnfOCTkzjTwSwPIwloiT",
+          "frontal": "1B355dsn3TvvwMYenHkIAlIX5dMMGFUH6"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -4034,8 +4034,8 @@
         "total": 118,
         "sprites": {
           "key": "HUM-043",
-          "espalda": "1koyv3XbuZcDOjDwtnOv_2KeiaTECv0mU",
-          "frontal": "1PqFSpiujh8jYJY4N6cZjpFxGmPZuRsTI"
+          "espalda": "1kbEBkkrOqH503vRwH5zV7YXtfv1QalCA",
+          "frontal": "1mW2cSYYTViUCiN1kAFWe2xhBxkTAc7Fk"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -4146,8 +4146,8 @@
         "total": 111,
         "sprites": {
           "key": "HUM-044",
-          "espalda": "1AFcliIObIU0Frbpx8E1MYJG7wcoGqjMN",
-          "frontal": "1V2tMNJ-Jspnu4w1IsuFRXpb0fYnI4QtY"
+          "espalda": "1I455vr4RuNV56eC_AOqZDFcnQJypbElw",
+          "frontal": "1BWkJ4R_ra2fUqRhNjvGbFzXfdiHOTlIE"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -4251,8 +4251,8 @@
         "total": 98,
         "sprites": {
           "key": "HUM-045",
-          "espalda": "1f5m22Auqp3u36ilMDGybxvVkdydFyl0c",
-          "frontal": "1BlYb3l9ASfYzAy-OyKdGwFarqve1IqJ5"
+          "espalda": "1-6PkAVb1peElJwa6YCH2ZRokXPzigWVo",
+          "frontal": "1nV3AOwxbGl8GIAfHihF-2LqfyC8_lLOB"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -4352,8 +4352,8 @@
         "total": 116,
         "sprites": {
           "key": "HUM-046",
-          "espalda": "1hlEgvtgi0XbuvrlTsbfvEqZ564N6EZ3T",
-          "frontal": "1ozqUUpLXWtEaQHGQBJ0DUhFIXeGK8vj9"
+          "espalda": "1HPu2_RDY8kdnUg6ddqwI2w0-Z1CE736x",
+          "frontal": "1_ZXaD533wWvOoEQCvNHEYKuqMRtheXsy"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -4453,8 +4453,8 @@
         "total": 117,
         "sprites": {
           "key": "HUM-047",
-          "espalda": "1j826LqMdGYLZgkAblTdBrKxM8qLsilbu",
-          "frontal": "1tJUZkgjtREQDCgTyneWzMh6VfjV4_3XN"
+          "espalda": "138__nroLXbLOlwDfBJXIwH46TiKDZaXq",
+          "frontal": "1oRnAA2w_qGyG_hjWPniFRkOKaHQYYAAI"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -4558,8 +4558,8 @@
         "total": 113,
         "sprites": {
           "key": "HUM-049",
-          "espalda": "1H_JDVXXGVINPZv2bYcuRZ-GxK6-_CfqA",
-          "frontal": "1ablt1nYYNzGOorGCf2YIqaKaRFGk3S-S"
+          "espalda": "16ZG6Vzk8n9joTAcWudwfOFRQwxTQAXoe",
+          "frontal": "1gKK08e8bLyIcD2Y99944YUlp-LIU6yDf"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -4687,8 +4687,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Canibal",
-          "frontal": "1BdUREYRGAVKwUF2Qyr7sYFPItKrX0GKz",
-          "espalda": "13CsquDc8T5EQVAgMDRLGN0ArFgqJqZyv"
+          "frontal": "1Ucs0_NykQWjMiNwNAceA-BkKhUQwduNh",
+          "espalda": "1pXHd-Gj0kl55a8VDqVbdzVIG_RcTOpIZ"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -4772,8 +4772,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Minotauro",
-          "frontal": "1052DOd0F5r4X68KGQLGxA9WvvaLq1CPq",
-          "espalda": "1LQZAoCxGWMro7jAvoxF-eOYIMhbyzksK"
+          "frontal": "1AEiM3Kjwh9ZDdDpcUcbXQLXFLbG023vk",
+          "espalda": "1kHgmQG7pufZd4zavwP06JN8jKrcguOHR"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -4860,8 +4860,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Minotauro_Hacha",
-          "frontal": "1E1xXK70R3o1a2uYiONc0P9Svta32XeUz",
-          "espalda": "1uqg_oE1NEPDAnZE6Z_D5UCl86w6trX5K"
+          "frontal": "1rpz0sPw-XLAFFEYQ16wEvhQw-cY_YNvs",
+          "espalda": "1gc-WpXAYjoR5Fc4pr7YKRQUU_KoJx0xH"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -4948,8 +4948,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Campeon_Bronce",
-          "frontal": "17O0DpdVqiKgdnZquuMwxU3qOroFCcWDv",
-          "espalda": "1f1s1GF35FzSD4USnX_l9Fxe8n72cREe9"
+          "frontal": "1UsKf323v23zatpJa9UUpRVKtRg6K8JQs",
+          "espalda": "1GcXaBLz3bIHT1tWMUajZcWIuIl6AXiSP"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5033,8 +5033,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Auriga",
-          "frontal": "12sH5O3gRRPPG9d8jLWFuzVQeGMVGa0Ys",
-          "espalda": "1-pF-pkdlFSZVkkVGLebfW08XIPgtgrYL"
+          "frontal": "14jAwMhNsNnvyuT_oKcUPXsftuoiWmDmA",
+          "espalda": "1welmFaFSCeVlup4IoBF34ecpmsHWaqPW"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5118,8 +5118,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Domador",
-          "frontal": "1fQkUg19NnYOx7tV5t6MHOxA6ACewzZvs",
-          "espalda": "1iIZhdO9ng6tStA1Mi9GpUY3g0COjJjYP"
+          "frontal": "1F6MA4WuWu0XyO-yTjFH-yEv5MCzufXDi",
+          "espalda": "1BbevnfoozI1apcWx4-APNy0wNqOfQoTj"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5203,8 +5203,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Sacerdote_Eleusino",
-          "frontal": "1eOB6fpt9yr3DSIThfUU0j5jKapyxGK2H",
-          "espalda": "1UPiQZ3u5uY5-yqPP4IaYu8Bzu-MPXNlm"
+          "frontal": "1zScIJgbBNf1jGFViMTiW5g2XHUCk7YPS",
+          "espalda": "1SOv7DK7k1flJAkpE7ZV2J6fYuaVJa4WD"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5288,8 +5288,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Rey_Eleusino",
-          "frontal": "1w6kaUU32Og1XTsMMjompjTW_A6inLZvl",
-          "espalda": "1mWa1PuUBuno3NaXfqDnfSyF4-UE2OUDc"
+          "frontal": "1sw2oq-GCGKC_zV5fkn3NL9Fxl_jhvUmA",
+          "espalda": "18ABLB8QoAW9XwlTXn5XfkSf4NAs6ui1n"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5373,8 +5373,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Daduco",
-          "frontal": "16P6dPrbViMl4KcaA6GQ_oE7gdnvyQwMh",
-          "espalda": "1jeIPPcbUCBokiSb55kf4G4v8f1UkAZoK"
+          "frontal": "1-Z_fZu5KpD85no1q2a4Bob4Q2kBEVXyL",
+          "espalda": "1cYYvlkhgf_UfXP7hWVlsMWi5Z6fAZG3q"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5460,8 +5460,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Oraculo_Hecate",
-          "frontal": "17qaPW2tmj6IC3Z-0Ja0JZIhUZLRXbMVh",
-          "espalda": "14ZH_W5nNvrZxPxT4cKOu-gYMPCUerJEN"
+          "frontal": "1vRMOYw7-tkpsdvcV7SPqjUqppH65cD79",
+          "espalda": "1Mr4Fo9GK2KZmnA0bLBEI5XaYP5rf-rJX"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5547,8 +5547,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Nigromante",
-          "frontal": "1T5una4nONvXw4bkcQtXGQ5O-eRzxEqYy",
-          "espalda": "1PFpNFuGonAP9Ze9_6UnGUeg-6f07Odz2"
+          "frontal": "1gmaYxZ-FUCeip4Nm-CcB6YKGwCcK7pbc",
+          "espalda": "1ebVcq-JfyP-ug0bcClgl6h0wcpeEvw1a"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5634,8 +5634,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Hechicera",
-          "frontal": "1scf-GXqMEjCL_SB57KqFsofn6sMQotCR",
-          "espalda": "1_cHAPlHMaJPmnjs5X3EAY0nWCQSl_D3V"
+          "frontal": "14ofyx17DNum2226dwCDwometI46Qsxdm",
+          "espalda": "1WTgl4-X1pMuM3OxL7FvxQB_ZnXHJQEdf"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5721,8 +5721,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Hechicera_Perro",
-          "frontal": "1erKLQ-Yuan93vVP-3t7pGRj4zJ6xRA1v",
-          "espalda": "1-srPh1oE-tw3KxTwZB2Y8Wt3NVMQphcD"
+          "frontal": "1nD1zMcx8fFaSeOFdrNhxcFfT9VceCzsl",
+          "espalda": "1hb-D9l9-QMfLcAfAQBg48E6kJ1pvHFMu"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5808,8 +5808,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Bailarina_Hecate",
-          "frontal": "1N2U-o-fRzQ5KsNMnbJ_z74IEiu8sFF9L",
-          "espalda": "126qdWhODXO_LhlR_ekOGESDOysyfU02e"
+          "frontal": "1Lq9JYpMwMW0y2niaL62BCDEXwiRno2-7",
+          "espalda": "1Gu_gsQsMzP8ucHi9Rcy0zpkuMDsuLf4V"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5896,8 +5896,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Princesa_Guerrera",
-          "frontal": "18Ek8KWhA_0vczoOIxD_eRXVbvGhHeKdT",
-          "espalda": "1jkK3RJmWI4c7P1OPquvVQMosY8ja05TW"
+          "frontal": "1fKXs9lWtYGy8isFltkQHOr0Q6c1kiiL0",
+          "espalda": "1rAgQm4OAw3-xreUlZa05Sq22iGq9dqDL"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -5981,8 +5981,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Vendedora",
-          "frontal": "12uPqSEi6XsMH8ER8Utyn1eQtW11VUv54",
-          "espalda": "19YA45NzMgiEqtNR5ZLxcJw-LWBSee3gg"
+          "frontal": "1PjazySqxq6E6kbTyNzvgZigHvo538Jld",
+          "espalda": "1Ozx_hN1eCHeT5HBnT9DXb_lGFn0j41r0"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -6068,8 +6068,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Oraculo",
-          "frontal": "1g3OS1xd7W-O7hiAFZKhPFG5-ShQv7W0F",
-          "espalda": "1LI27bVXNnhdakQ6aYSGRCzj6bay9w0xj"
+          "frontal": "1lnFpbnt9M3oAQOZgCiFBnGL-515I3LcH",
+          "espalda": "1TfTH3xNryo_BhkzH_ipfF5j7pPh4RyGO"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -6153,8 +6153,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_AmaCasa",
-          "frontal": "1R3QLq9JOenIsMxTyN8sNwxuedylZu0jz",
-          "espalda": "1paICvg4EXMB7oDxcIMHhpKbj0tnU8HkK"
+          "frontal": "1dH2o5CsvSXYvKjL6CHBwXeY28N9MXWjW",
+          "espalda": "1Em1L-nhTQ7EH1oqcS1bEVwNezrn5uuuZ"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -6238,8 +6238,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Tabernera",
-          "frontal": "1832n_-ObUEAKoCOjpR-lg3pYlaPIwN4Y",
-          "espalda": "1_C5C5fEcK5Ik6OdsC-U4iTAHmnqw4OXu"
+          "frontal": "1-9nfR1AjITlG5-iNnKHwLASAJfkHvwgd",
+          "espalda": "1pZVda0U5Ya7b3iAIdalbjB8RG7C0TLVl"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -6323,8 +6323,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Sacerdotisa",
-          "frontal": "1eLnsnwqzw9l72SiqnqjYqqFZHFrnNJ8u",
-          "espalda": "19l3LV6N8jNbwdgpXHgGBcqszbpbxSItp"
+          "frontal": "1WtMZlrA__PNFXBxZYZJnv_08EfUnPbmf",
+          "espalda": "1vuqwjX9i3mxNJsc_t7s950_AyHrVQcxI"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -6408,8 +6408,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Hetaira",
-          "frontal": "1zeWH69manRtGoTbGF4J0RCJJROzrUS5c",
-          "espalda": "1UNKpeoPnlnbCkCuz21vshqjnW4Ac5Iu5"
+          "frontal": "1c1baFApQVhtchu-A8OLzLPMIXVe4uflU",
+          "espalda": "1lzNffcKfJaxpYnKMal5xJuUwd5Gd3ERh"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -6493,8 +6493,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Bailarina",
-          "frontal": "1G-py7BWxUL2H0lMq20xwACbozUhcovu8",
-          "espalda": "1jZFXPHVQAlEVyXOZPxIm9b4PFMju_fW_"
+          "frontal": "1s7fPv6ZZsm4xH_T4GA74sOj46SduiSRV",
+          "espalda": "1FQduYQKm-XxlC51KFlYkS0ZK3XPdL8kL"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -6581,8 +6581,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Cazadora",
-          "frontal": "1GEXE6EdD9BcJn-cQPMDB-vkDdckqJuex",
-          "espalda": "1o9wWMsUmJ1P8xFvZA5SA7ALt_Tfc9oFk"
+          "frontal": "1SoofspGoR943kgMvFWq5b2T41hVvqy8s",
+          "espalda": "1N5HwBbUwh4HEH0j6r2zcNmyEudwwvaOi"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -6666,8 +6666,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Sanadora",
-          "frontal": "1XTiN1ogoFNSQeOHPL_sKrwpHYJQBrloy",
-          "espalda": "1i10vnz516kKJEkABFyPYoaPQttjxHhZ-"
+          "frontal": "12drtOcwuPJtlPWXDgYQ14-HUsH_XS_gs",
+          "espalda": "116W4Q4Ga_o_4cQT412zbJPwXiOYNs-CI"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -6751,8 +6751,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Tejedora",
-          "frontal": "1y8jR4G0bwMPmIbp_0dMEseGB_JZis7My",
-          "espalda": "1WiF8kWige5siUCSGLiu9_ePibYovcjR4"
+          "frontal": "12veyLqpwQe31pfpMToi7lA0st3-QL3xI",
+          "espalda": "1T4bMhF5QsKi6jTSnscIY4z2gpjhsjDEd"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -6836,8 +6836,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Recolectora",
-          "frontal": "1HIlnELoWeCwmsDkworrP5U09MXt26njO",
-          "espalda": "1z7_tfVADjgnlqoda8qakhx2T1vb6GBLD"
+          "frontal": "1YjxMQpj6yjo5yZgCjrtgs6goAboX8pBz",
+          "espalda": "1hFMjzGGBP6KRiZLWCapj6nNIrFvXzcvD"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -6921,8 +6921,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Aristocrata",
-          "frontal": "1_U8ODB8h-LrCdDt5IrysRMhyTbF3J698",
-          "espalda": "19Tp5ENokgHd9zpivn8-oaxCLeNRYqS2s"
+          "frontal": "1Q1kI9md6xIRewUlhx3NIzPwabxkKpv64",
+          "espalda": "14t1i2kGdt1znbZkmAMSdE_H80IvU7b7F"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7006,8 +7006,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Princesa",
-          "frontal": "1OoWs3kKdRP8caQMIISk8-nSOg2-Jrt7c",
-          "espalda": "1xnVoBrxWJpJ5oqnfJOA-hbU0OEac4WUu"
+          "frontal": "1aWRuL65YlVprg_ghvOv-14xCxW5sQxKt",
+          "espalda": "1rdujO94wz9HOx9CyV5_XO_69i_ix4d-1"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7094,8 +7094,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Semidios_Hermes_Heroe",
-          "frontal": "16jemcseNU-7jId9tcIXxqDBMi1CfXJJ_",
-          "espalda": "1n6JsLt9s12Nq6RK7PDV6TMbekVijMr7s"
+          "frontal": "1WSoJfy8rE23EiKOn4rAu4KcRcmqV6ZpG",
+          "espalda": "1yYtfgmXMfPs5LwHwIAzmcDytNZZveXCy"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7179,8 +7179,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Semidios_Hermes_Luchadora",
-          "frontal": "1A3WAIBiLX6dhAxDTQS52C9Winm7YKIHN",
-          "espalda": "1vIhDYM0v4uzvbmpNQK6UXzktB4ZEMyg7"
+          "frontal": "1J0QBrtajo4xsxvVxW4Vu3Kiu3ws0LL3z",
+          "espalda": "1_Vm4XNGejWOvCJbZOD8fUI9aj3HAVGkO"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7264,8 +7264,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Semidios_Hermes_Mensajero",
-          "frontal": "1ugqD5d9UmTU8aXvdsvUWALELPGqthljw",
-          "espalda": "1AWCzX234WxCo0Jy-zU2CLLp-V_ZxMfz_"
+          "frontal": "1OxLdZaLDVpuMsqqcLMJ5a104YUGNGAI7",
+          "espalda": "1wZDrLgJNWhEqelW7I0LIzm2leTk-wfsm"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7352,8 +7352,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Semidios_Poseidon_Jinete",
-          "frontal": "1Wiyi-mzUEubDtvgcb5WcaM4Nk-HhM6_O",
-          "espalda": "1goLpDKfvGzEZUbNBJW-M57whpSbrOTFt"
+          "frontal": "1SshDLZ1etco8D7411o3ZMU05Drm2luhV",
+          "espalda": "1_wDYJMJj6c5Ag-U1X-1zUAutXrkZYFTy"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7440,8 +7440,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Semidios_Heroe_Poseidon",
-          "frontal": "1qLu2pFOUUlZ69PqmkBDwDmFVhvlrqg78",
-          "espalda": "1ZwkYo4chb0GJyD-1di7JAkbNVx5bB5bE"
+          "frontal": "1zUUNGnJKJ9LV60coGbgMH9Lw4diAlzvS",
+          "espalda": "1xnC8V0GOYTRejiZLpLKXU_3bKiUTQG4i"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7529,8 +7529,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Maldecida_Aracne",
-          "frontal": "19Y0h9aPAv6ZOW4iP0xajGV2pnIFz0z4n",
-          "espalda": "1Og4TBsNwwksK__7RNEB55xN9puaSbLmo"
+          "frontal": "1H1-ZTbA_bWsXotqn-uRayAXvCGtodq9l",
+          "espalda": "1SFTQ4LAS1wvLD3WD6WHmEdduBUtLFhFG"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7616,8 +7616,8 @@
         "special": [],
         "sprites": {
           "key": "Humano_Loto",
-          "frontal": "1BnJJ0ccXNTcPZY0rH6QX7gpQ97Xv5-U7",
-          "espalda": "1Z3dHbpV1_JPttwYGIXrNOiA5VCLIIKl4"
+          "frontal": "1l7PKsOUlsDJbYo0CvvgTw0Lsx4TRJ8n7",
+          "espalda": "1mTq58XxJnObyj2bUg2ntf8RmbkaiA7LV"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7705,8 +7705,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Semidios_Hechicera_Perro",
-          "frontal": "18b6iuUhpbZz8sSv1A_onG-yvX0FDFvgD",
-          "espalda": "117fPvmFPySMKARcfMGam5RhFbHnda7hj"
+          "frontal": "1SObk6qP9NV0UIwLIamissSu1E3SEWya_",
+          "espalda": "1u9tlzQmfnxpJzn31-kTjvVUF1aLgjXxm"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7794,8 +7794,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Semidios_Hechicera",
-          "frontal": "1bBX7yiMsIG6kVjgtBHEIR6_EPIYQyhgG",
-          "espalda": "13tusg0cxdXCCelRGGSjiBfh4rgfsGCAq"
+          "frontal": "1J_yLtnNJCf0_M8Yj1DQnLGS21qx3fBy0",
+          "espalda": "1dXdHzuyFRC7hzYpPg8pMLKhwygcbvNvY"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7881,8 +7881,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Semidios_Belleza",
-          "frontal": "1K9EBkja5wFcTotqhiwEzZt06Pu20tddJ",
-          "espalda": "1p92YXMBCuGukkjN4IhsKR0GfFeSCIOGG"
+          "frontal": "1vEREtQxZzoSinG119BvqZD2RJZgKqBfL",
+          "espalda": "1HChgIfIGZbm1jHl407Jk9W_3BE8Wos61"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -7969,8 +7969,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Semidios_Cazadora",
-          "frontal": "1KSmvEgKyb2mufASSs3cfUMjCe8kO5W7k",
-          "espalda": "1qaBEvnRGT1dOzRH6RmnVOPDzTPJWGQg7"
+          "frontal": "1N-F41fh8FrXQNidX1IUqPZLgC6d6-D_c",
+          "espalda": "13pRbxQBRNq8toYSU00KqVlm3HDyM9mwb"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -8057,8 +8057,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Semidios_Guerrera",
-          "frontal": "1ocm156ut175u7E5S5rW2_eQLwkf-ICPQ",
-          "espalda": "1wJN4vkf58E3E93_o9E4OXZ300e9V9a-q"
+          "frontal": "1DIcSwRaaLNa5rZUhFLy-55179pVmUOWw",
+          "espalda": "13LnfNYWIailBHAFVCHvnft3bpzYFo4bO"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -8142,8 +8142,8 @@
         "special": [],
         "sprites": {
           "key": "Humana_Semidios",
-          "frontal": "1emBQgINcWBSE2sHosIVo9sROSyeFGi85",
-          "espalda": "1WHecXKA2kyFjk7AQfWkuETwvHT57hkzp"
+          "frontal": "1DxHU7viMo2OZ4iBkewGpEevXyC8OX0PJ",
+          "espalda": "1LGfHGc-dnJdSs3K_pbqX5byv-oFJ4z8A"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -8229,8 +8229,8 @@
         ],
         "sprites": {
           "key": "Humano_Jinete_Heroico",
-          "espalda": "1TQ-FsOTVWb4CPJc2afhrvD6Ij_wEEl9k",
-          "frontal": "18UrEFaFsrguDRf8GxY6j8l5LPPid2qKf"
+          "espalda": "149Y95MghcB1i4URPuS8O-o4njebBDOjL",
+          "frontal": "1eZ05k5LsV40spzton5oDyXzcRJx-XPUp"
         },
         "origenesConversion": [],
         "personajeBaseId": null,
@@ -8321,8 +8321,8 @@
         ],
         "sprites": {
           "key": "Humano_Guerrero_Poseidon",
-          "espalda": "15A44rx3ezOHnMi0qZO-zEZgzfNbFvQix",
-          "frontal": "13TC_JpJb38vSUW8oHqmSXqBQmcKz80Rj"
+          "espalda": "1gXl8YIiwxdYCsNLH8ra932T-zubpVVCw",
+          "frontal": "1DcfafP4pwnnmMRUdp0KptyI1r-0nu5OZ"
         },
         "origenesConversion": [],
         "personajeBaseId": null,
@@ -8413,8 +8413,8 @@
         ],
         "sprites": {
           "key": "Hechicera_Semidios_Alta",
-          "espalda": "1gFccdnB_Eodlu8A4CUQtDKdHDVRVcjJg",
-          "frontal": "1FvK7Kr7lSV4hooDXVVdScrLIWEzMDn49"
+          "espalda": "1X2kv359HhUngE0c1-jHafy5JXzM0F80K",
+          "frontal": "17o2TrDdxx88zJSqIc2hzxvudv6kxE3VU"
         },
         "origenesConversion": [
           "HUM-086"
@@ -8506,8 +8506,8 @@
         ],
         "sprites": {
           "key": "Hechicera_Alta",
-          "espalda": "1K5U_tlhPQhHLIpXCjE8kQ_CAkd5c8p29",
-          "frontal": "1okpwuNIFr5L8Afkh-PXbbm7ctXclPNfy"
+          "espalda": "106e_Ogx5GNpq_xqdELopj-ZQjlLb2hLW",
+          "frontal": "107MD0PkOYyNPu77skWn_uxudRtOw581C"
         },
         "origenesConversion": [
           "HUM-061"
@@ -8606,8 +8606,8 @@
         "raza": "Amazona",
         "sprites": {
           "key": "Amazona_Espada",
-          "frontal": "14Sx_8DaZlMs6fjmZMTl8hAfzX5Mh3reK",
-          "espalda": "10OrJCSmoyrwF3fUISMGYalNMO1S0aMc2"
+          "frontal": "15O0Nm1xQ2mFafainybpr2VoA5HAyrnao",
+          "espalda": "1Q5ah1TqaNovx9pg6A459eLgmn8F-uWLj"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -8674,8 +8674,8 @@
         "total": 95,
         "sprites": {
           "key": "AMA-002",
-          "frontal": "1P6zCYSs9e-AJC1oWl5ANJ26ueSUD8-bY",
-          "espalda": "1zuOpn6jxeYlrBjNfyyxdb-GvhqGD-1An"
+          "frontal": "19Awn6SpAHK3aU0CK7obEkn359-thEbvU",
+          "espalda": "1BaRsDWW49kVU6D5pKQXgEqhP0bGBfvlu"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -8771,8 +8771,8 @@
         "total": 107,
         "sprites": {
           "key": "AMA-003",
-          "frontal": "183DuZLFKwkt0ReucykLB58sjQljNrtd3",
-          "espalda": "1CZz9ZYziYufNA_Ytu16SKfCKOkXOvKpF"
+          "frontal": "1eDi24OdGzIobJCoNxWrTQsTY4WEvF5NA",
+          "espalda": "19MTInQl_T1rvLhWt4Q-qSZtoemkRuh0i"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -8868,8 +8868,8 @@
         "total": 84,
         "sprites": {
           "key": "AMA-004",
-          "espalda": "1Qt19QKkvoL18WDKJtfzTWUld1-blf6es",
-          "frontal": "1lGJYeXRpKMk4lIGcKJwiZKQYJEQ_1hNk"
+          "espalda": "1w3JCCAfoBwStMpbC8wsSScHzfMJAQRtS",
+          "frontal": "1odgs6U_WOeh8cAn7GOnGthSQgl22Tyy5"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -8962,8 +8962,8 @@
         "total": 85,
         "sprites": {
           "key": "AMA-005",
-          "espalda": "1guEH0qjlAiFicEF5dckDBjUC1BHhCP-G",
-          "frontal": "1dS0QamwMmjZfVPXBw-LM5Hc9TZfFG-IX"
+          "espalda": "1m4NwDtLI-eJAIOhgZ0iHwH5-guRrPlm3",
+          "frontal": "1HncdjMD7vsyBoPok35ABaM87dwwvFdc3"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -9056,8 +9056,8 @@
         "total": 90,
         "sprites": {
           "key": "AMA-006",
-          "espalda": "1lTAWLp0bvXWbr-gdJSDVp7z703Oud741",
-          "frontal": "1OijWWEXh2S3qeRn7IxeABbfqsrOP1Ja5"
+          "espalda": "16naactGiXSz5MgNmJEikQcG7Yx3IkyAp",
+          "frontal": "11wToCGr403955ZVZA_e5Z1UNDf0z0mhe"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -9157,8 +9157,8 @@
         "total": 105,
         "sprites": {
           "key": "AMA-007",
-          "espalda": "1HHjjLwWYazudvHiYDjLeGbgwORI0Evy1",
-          "frontal": "1T-8MxlLsPeEF6qKhaeWcF4uZPOqjvHPK"
+          "espalda": "1k_qc6DLooJxCFFZ9UmMjPfWX1op7qip2",
+          "frontal": "1LmyOji5XcTjA2Ss8qVou4eixvKgw2KkD"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -9262,8 +9262,8 @@
         "total": 106,
         "sprites": {
           "key": "AMA-008",
-          "espalda": "1JjuIHd0xlr7KrAIDjNyqWu68VF1VWuWH",
-          "frontal": "1HQ7IFbfiG2AO3VLzW7hlWWjASH8W_XXY"
+          "espalda": "1AMhFTTBw6JR-ZStdxAIZCuU9WIb8cF85",
+          "frontal": "1zZhuhdDRSk7KlMZK5odNdQevGJfB1Q8a"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -9367,8 +9367,8 @@
         "total": 105,
         "sprites": {
           "key": "AMA-009",
-          "espalda": "1h0xYS85o9U3SxTrvgwjaVCASqGaTZQvd",
-          "frontal": "1F7kY7F_QwXK0yPs44qMXjuHTkJ7OSKV7"
+          "espalda": "1rQX7bsQWR-qNGzIzvq1cJMKoqaACdA4r",
+          "frontal": "1wSrEksbvMQNSmSsocLD5bO_1jyJMXiMc"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -9468,8 +9468,8 @@
         "total": 113,
         "sprites": {
           "key": "AMA-010",
-          "frontal": "14zdlK9sjMfVzE2fAbF8amSq2vxe3CjWf",
-          "espalda": "18oLKwkW6BwuR-9maVtB8Lh0pwriybGUj"
+          "frontal": "1ElMSR-_gkwQIPdhwcGqImfV8V0Qv-VWP",
+          "espalda": "1OKnr0mVFoFA8i9lGZ1nqDG3bytr3WN-G"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -9564,8 +9564,8 @@
         "total": 123,
         "sprites": {
           "key": "AMA-011",
-          "frontal": "1y8ZF-0AH_qtZZ6P_iDfxJ2LEYxeMaRKi",
-          "espalda": "1xYmKogvpaMVyPXbhF_s24YchDmOiDEGm"
+          "frontal": "1V9bR2JKI_mzHvoWH-xXLpa3Z41LIHbeG",
+          "espalda": "1pUnBKN5H4e-hri-D9-P2jzIjV0P1-mCv"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -9667,8 +9667,8 @@
         "total": 136,
         "sprites": {
           "key": "AMA-012",
-          "frontal": "19nKimcCACdgaa9jCz_s3qsGoQPGGQ85G",
-          "espalda": "1wa2Blqt-SbIaZhruoB23Nu8toJUseDr3"
+          "frontal": "1QZwLqZUMouF2iWCV8X-4hHvqPNTS4Eyf",
+          "espalda": "1ojiXWFPgXgSQf7OPWNuFtiUAL_cx0VgE"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -9774,8 +9774,8 @@
         "total": 130,
         "sprites": {
           "key": "AMA-013",
-          "espalda": "1VclIU-eKClv5vYh0H7elfKRR5EcT5kn5",
-          "frontal": "1Mnu-NNCCdWfUi-_HQeMCarYKB7N8zs8j"
+          "espalda": "1u0FD_cxF4iT_Rc0tOasCigKwQtOFBhM-",
+          "frontal": "1wasSCngNSzJULX9tR-aigbocdYJGLphx"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -9910,8 +9910,8 @@
         "raza": "Centauro",
         "sprites": {
           "key": "Centauro_Espada",
-          "frontal": "18SUIPNxyVR0mipsWhd57h-vmrOijhkJV",
-          "espalda": "1Ggc5ey601BYKqLbOd9NGFhJn5o2DenHQ"
+          "frontal": "1tn5DoeHxreVa3XdwP24FqsWSQ0Ttbcwn",
+          "espalda": "1R-2WZOvCQWyMGHCExAFJcz7wZMr_QMdt"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -9978,8 +9978,8 @@
         "total": 104,
         "sprites": {
           "key": "CEN-002",
-          "espalda": "1kkuFGblomWbCn-3iYpITQN549xRSNuBR",
-          "frontal": "1oQxAKDEsSz6Q3_ef5HdYi51SDZFfWQi3"
+          "espalda": "1SRCUx4A-LqiieKiMe2dMUrf1crR4bHlU",
+          "frontal": "1hqVIRmViZO2Az7ahl5i6IvqJWkh7Ov0C"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -10075,8 +10075,8 @@
         "total": 100,
         "sprites": {
           "key": "CEN-003",
-          "espalda": "1XkQ5bCKu0BLxsWnzEdffm8nK33LNRuVf",
-          "frontal": "1QHAYHeyiGtqWnHUXFA_jhXw_R-XdzYyV"
+          "espalda": "1TvtdVvUOjU2-07_ph6C08pziuX8kOmqQ",
+          "frontal": "1ScF8jfSp5W_PopA5qmbMNMS23thj7KJc"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -10171,8 +10171,8 @@
         "total": 123,
         "sprites": {
           "key": "CEN-004",
-          "espalda": "1OpuqHa4J4-tfV5mNLxV9POXiTyl9X5-P",
-          "frontal": "1Qbf5PTBtNWQNTKkTrNTVhYse-FEvAO03"
+          "espalda": "1U-SuYq81ZBfmGUm5RZTrQ9MUFFu_NQwy",
+          "frontal": "1P5HMe_eazVM2d8FR8dB6QwhjeiaexB0r"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -10268,8 +10268,8 @@
         "total": 91,
         "sprites": {
           "key": "CEN-005",
-          "espalda": "1jBXlDlGVMwLwnEv9hd5j3on6bYV0gFD0",
-          "frontal": "11Aq6hKKjzAfPjqjHoeuqJ0pP9M7NGFXP"
+          "espalda": "1DCezNpjMn22633qWaatLbKmbV8UjA_vy",
+          "frontal": "1o0A1XzxmN5jlq38dlhQvDDooa78_RQwt"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -10362,8 +10362,8 @@
         "total": 101,
         "sprites": {
           "key": "CEN-006",
-          "espalda": "1O8H9N2-_pp2jFq5rc-kdZjWbx1M_-VZW",
-          "frontal": "1oKGgGqCcc1eBtfxZc_DfzFVDTW_FhpbD"
+          "espalda": "1n9erFBsbL67A2r-BhuOoT6HFW5u34DjQ",
+          "frontal": "121Iz2du64rCayrD1U2jlpSSoHNWxbj9i"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -10456,8 +10456,8 @@
         "total": 130,
         "sprites": {
           "key": "CEN-007",
-          "espalda": "1_j4jwunXK49aQzbFE9Or90GI2Y_dc3rW",
-          "frontal": "1V_ycjWG3TJbz2Y1PqT-IIbtf-fusAHKA"
+          "espalda": "1j-_oRIISmB9HmfmH1kCvg_KYxmHOWLxn",
+          "frontal": "15NqP5LFVnOxsv4vgMZuZ-F0MPwV2bzKQ"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -10559,8 +10559,8 @@
         "total": 117,
         "sprites": {
           "key": "CEN-008",
-          "espalda": "1Yto_0E0YcfdAEbjEZoMGn1li1Qz-RTHc",
-          "frontal": "1IUc_dcl67dqJBhLFf4HKkXel7xhxev3T"
+          "espalda": "1B-CpGzQ4CJJDdLeEu07OsJUJGo6e3shM",
+          "frontal": "1EI1LxD-6q0YtbIye-1clTw0EzFllSUc6"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -10660,8 +10660,8 @@
         "total": 130,
         "sprites": {
           "key": "CEN-009",
-          "espalda": "1IlMCchxcZtlSu1UHCs922WrQAvhDMkcm",
-          "frontal": "1OGqyEGUmClpBHquf9iZ1ZCKyqeCIHTi8"
+          "espalda": "1qSA9KyeruryGLlHvLE8uifY5IZ1I75m1",
+          "frontal": "1izI_58HAQR_3GD58zhaKx2VNGT2rrNXA"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -10765,8 +10765,8 @@
         "total": 102,
         "sprites": {
           "key": "CEN-010",
-          "espalda": "1L_BCw-1Ccpz8-i86Bkj_Jtc3S8kKs-4J",
-          "frontal": "1tq9R4qKQN1Zs1rkopzrQPN9UEFwPtZo0"
+          "espalda": "1klCR9BBg7Q9p65KLXUiFdRQJIbezZdZQ",
+          "frontal": "1wpCZdYO68LNox0DY4oMczoiNSuhFUInH"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -10862,8 +10862,8 @@
         "total": 115,
         "sprites": {
           "key": "CEN-011",
-          "espalda": "17u9cKTir-0DWndq_DiGep1oTv_77ew6C",
-          "frontal": "1_ouOdxWqKGtlfTOlSnhsbhmz2A9QOQWs"
+          "espalda": "1AJzSzsxb5Os8f5rJnzSqQ69e44XP4j7F",
+          "frontal": "1ZvN2l3_lFdQdDJLYeZckwsIQEWZqHktb"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -10998,8 +10998,8 @@
         "raza": "Sátiro",
         "sprites": {
           "key": "Satiro_Flauta",
-          "frontal": "1_G7k6YMKQzJbtwcrnWZLgUz9bepXagUf",
-          "espalda": "1Ze89zwfG4fqMzYmXjJ55k-okRO-GzWF4"
+          "frontal": "1CoiKrtqcS28xeMv-QYk0UuwEro60uqJk",
+          "espalda": "1z9Qrl_aEFgLwxIKF_vz3wiHLh4dqOJ_j"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -11066,8 +11066,8 @@
         "total": 81,
         "sprites": {
           "key": "SAT-002",
-          "espalda": "1qmR-a3epmAURnmuaJZOEcCcI8aErgPmE",
-          "frontal": "1FSMUBjONAHrTHOR3EIefpWgTVpTe9Hv9"
+          "espalda": "1VHI2eQS9BvKTjf4TomZIDqQwIj3uH319",
+          "frontal": "1uFUwNQW8KV6vs4In2r3BEc69V1KACyqI"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -11164,8 +11164,8 @@
         "total": 97,
         "sprites": {
           "key": "SAT-003",
-          "espalda": "1HB32Doy1dfK982G7TNdvd6bsT2LU47Nn",
-          "frontal": "1eJlQOWRG602tQODCBMjE35w8db69ZQUS"
+          "espalda": "1J19Q7cRGQY3Ae-5pKxO8PsidG_v7eVao",
+          "frontal": "1oTnkt1uc_cBoydCJTnJCbq3b6yc8T1AL"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -11269,8 +11269,8 @@
         "total": 91,
         "sprites": {
           "key": "SAT-004",
-          "espalda": "1ujKg9-pJOiic9klzdIotJ61BfE0skh7n",
-          "frontal": "1s5aWc_A1zJR-pwgwDnpjh_CbtHkh2ksI"
+          "espalda": "1oYSPv3emqYYuWqdTd87W7XQkqSWuIsla",
+          "frontal": "1P1IYOsd7jYKUFduHw4igssO5FBtDOxYN"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -11368,8 +11368,8 @@
         "total": 120,
         "sprites": {
           "key": "SAT-005",
-          "frontal": "1QD2bJ2-xJR8fiJbJsTc7REhbwTjcb8dp",
-          "espalda": "1_hSUhHL2vxlOimfeZywsESImnGWQfbRD"
+          "frontal": "1h47dS9RzYFvtfiHxjD1bHKbhwBMiBFOW",
+          "espalda": "1fuEr_p569xjApnpcC19TaTU08vQ-F0m5"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -11477,8 +11477,8 @@
         "total": 97,
         "sprites": {
           "key": "SAT-006",
-          "espalda": "1_JrwvjQHqRGyLnMmJrzIi-16YuuQKlLT",
-          "frontal": "1ScuDmlwIO62Qizv4cBrC4geWmUS3tBuL"
+          "espalda": "1vNDxxFN_RMRb9OOHBp_miFMbJ4-R_snT",
+          "frontal": "1weFuffnIwXlK4itueS7CxM--86Y7bzq7"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -11582,8 +11582,8 @@
         "total": 108,
         "sprites": {
           "key": "SAT-007",
-          "espalda": "1RE_i8o4KgTGs3wtIUbEthWkIRuR0c3dW",
-          "frontal": "1JcSt244EAtha4yXbDoJEvwW8znvXvwzt"
+          "espalda": "1NIljOK4mLxhZxP7cOL2WJJLpJ1Q1iRnm",
+          "frontal": "1tWgCacYna7g2ioG5YkkUsCFC4d8ldNzd"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -11687,8 +11687,8 @@
         "total": 116,
         "sprites": {
           "key": "SAT-008",
-          "espalda": "1QlCkrl3wpGiZw9W4cuiZLjd-XDuMwzUE",
-          "frontal": "16bQFKerrDA9S4xczTKqjb9HuuGqYTePp"
+          "espalda": "1YLBRBtI8ppWwCkEqE69vGLlJxe5p5gS3",
+          "frontal": "1fipKYpqcNqgTkMETkF2kbZJffA7Phom_"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -11838,8 +11838,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Driade_Bosque",
-          "frontal": "1r9YFRbhCRZPHGe78HwpWNc9AAmKCESha",
-          "espalda": "13wSVwnzRvPS25ET_-FY-To6rDcoQwXkj"
+          "frontal": "1-W3x6_psWIyas-gQ7UOu4nNZNknGc_xv",
+          "espalda": "1Qk_cU0-3cf8AVk2iXT4_ol-PQfrqx-gJ"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -11944,8 +11944,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Driade_Cazadora",
-          "frontal": "1Qvugnzz3-jY0bDkolMkPjqeEd6LT0_9b",
-          "espalda": "1skliDuQHULzJf3b7k5hQSRvd9gma6MJt"
+          "frontal": "1eSb0SDhGzYwVJrBxp-9igFytm45PwJd3",
+          "espalda": "19nvMrdelcBr2UG5lep_UGEMxYOjB4l1j"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -12051,8 +12051,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Driade_Dioniso",
-          "frontal": "1IYFHr2TfcoD9V74wqTbfvCUkXm8hP65A",
-          "espalda": "1jEiKEgn7iTpvk2_NDSWmhkEAu33V_Amg"
+          "frontal": "1TBaLzCxpT3-F19epNllButNLM5B_6LaE",
+          "espalda": "1A9rfNF5wnirpar9Xz0N4Z5vEpbO6zWdU"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -12157,8 +12157,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Driade_Amazona",
-          "frontal": "1ZlrEVNIDQtKFs-2i5GX3qNz9q18c6_rR",
-          "espalda": "1RqIJBr9C8ImsfB2H-4eIwYx5e-gRFid1"
+          "frontal": "1pwpGMFgoH4VrRVVaQ227CyI8aiqR5yyL",
+          "espalda": "10EQwGI2DyTiabOEczm-vgy0fxbjOWM8r"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -12268,8 +12268,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Driade_Sacerdotisa",
-          "frontal": "1LcVkFGvCa3OdYAvzqi42wVGMJQHxkz_T",
-          "espalda": "17clh2KxV6bBgEOcpuR3s5tgp2tDooAos"
+          "frontal": "1OuO1dlvDOi6EEr1ioGECV-DFsrTsDrrN",
+          "espalda": "1eV3RF-jZ57N-o4cqGP5kxFa1zdMitM9P"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -12379,8 +12379,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Driade_Hechicera",
-          "frontal": "1iCSW1NzXoEmOeKGQ3m4vmbRd6o4yMDKm",
-          "espalda": "1b4nz07HXnsuQo_SPB18V2-hxjILT1nT1"
+          "frontal": "11Mg-ZKhqCkFUyG9KtpGyTvEeasqKBqSv",
+          "espalda": "1o-nSiSy7y7TQCdmySmg60_e4W0ruf25d"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -12484,8 +12484,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Driade_Centinela",
-          "frontal": "1Te4quOnE6194wp67coYUXBs2klBFsCIy",
-          "espalda": "1PMwzTuZve3lyNxNa4ecmWjmTzoEs6J6r"
+          "frontal": "1o5J2EZuP9k8x0GXss5PksgDnfleRziE6",
+          "espalda": "14NZBs6LWpyxwS6oPlLLSwuzE5YsAjLba"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -12603,8 +12603,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Driade_Artemisa",
-          "frontal": "1zuuZbmehpIQiDcus3wz9guRdRPj25BWy",
-          "espalda": "10S2hf1vNZbmn743aum-I_WvNrLaNCm5-"
+          "frontal": "1XEBNR0BD_uqQP1q2MUaGOR8PKRUKKUCE",
+          "espalda": "1aL_BnjW5RpjmOwD5qwLOYK8LX7ZcjyAI"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -12707,8 +12707,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Driade_Lince",
-          "frontal": "1xh_IGuFeXHTflHsR266-nfUnUDUYOwIS",
-          "espalda": "1P0RCRV1cNF96EGWDtFBN7PsDXAgni1Fa"
+          "frontal": "1oONkecVzlmeQeRFGQOEzfDchYl4vAB3D",
+          "espalda": "1iAbxaV8K66NhTbUUlusGsG9eujao-6cA"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -12812,8 +12812,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Driade_Ciervo",
-          "frontal": "1aPi8r4hqrmK0_4TNOQQsnDYttcqUd9Av",
-          "espalda": "1oHATlgkd05TthiBVp0wfIljqyFJqovcs"
+          "frontal": "12_uMtGNhFQFOloHQ-Sm7DsZ0mwPotHeC",
+          "espalda": "1nMdOHI6LoXEhBlQbpDYPDBz2JgcgRlqb"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -12924,8 +12924,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Driade_Princesa",
-          "frontal": "1mQkVpduuJK7n4X4IwqaQymrGzVO_Ja0c",
-          "espalda": "1Pwx9cv9C-2ZUxsK4USPH0O6yOUZJ3mny"
+          "frontal": "1N6NWfLFaITyYWhxtyUaQc7iG7MKNx0ab",
+          "espalda": "1-u8PNvE0wfmGc82rX_dr2QOuLOCQNKmw"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -13034,8 +13034,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Nayade_Rio",
-          "frontal": "1ABIwt1Y5gpKkwnHzRxxmm8QKt3pbcJR-",
-          "espalda": "16X_H1yuPb0YBGqrB0ggZf7z4EFlhmk6G"
+          "frontal": "1YQYfa0IG4HDflssd1XuNBeI0rS0Z_Vso",
+          "espalda": "1-XcoggNXAiZGNrIaGYbP09YTzHoSzTVi"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -13148,8 +13148,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Nayade_Marina",
-          "frontal": "1rxfvqrDzUAoc2X7QJKZM8RPfziPxzO4u",
-          "espalda": "1-tZh25dngnq5MBGILmFFfp06ZvqNhuhZ"
+          "frontal": "1GQQszAFUmOtUQ6v5Ro-0pM9pXCqQIUJO",
+          "espalda": "1ZEmuhFp16yqaUugI0AhCEvHjvvWHvBA5"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -13262,8 +13262,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Nayade_Dioniso",
-          "frontal": "1R4TP2J3XiBCxwvtsrKsAHEFYGwmkDN5f",
-          "espalda": "1Lpu7PmT4HlfQC_D1yAPCaIwOWv59_9Dh"
+          "frontal": "1fosxPcqe9ZQUdyQW3O_U1ZOQlAjGbElZ",
+          "espalda": "1DGV5SRwQ8SkUkxK8JkinXOHqG0WesEvB"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -13375,8 +13375,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Nayade_Cazadora",
-          "frontal": "1wwfQZZ_remti_XsoVEzd0mxsePqVZCy1",
-          "espalda": "1_bxTHjj8ND1m-kRTeiVmRqExWX96kl7e"
+          "frontal": "1SQCZpiyDV8H_QApBrxCmeyCd49z4dBl9",
+          "espalda": "1H17Pm0lEe711Os6qw76vHk5tNqjdSzhK"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -13488,8 +13488,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Nayade_Amazona",
-          "frontal": "1bG1wRZwV5yn4rkjzTs-Q3SnU_OKY5Afc",
-          "espalda": "1mNdzQCpOAk-CXaDEK8BoFosnwW3jkqzr"
+          "frontal": "1fMt8sPQCXNACbDA8O0ZZN0LQF45X0noJ",
+          "espalda": "1tbXaC4OXAN-Nazw9dIDNMqZnM38z3fd2"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -13599,8 +13599,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Nayade_Tortuga",
-          "frontal": "1TLcgBH4XPxI8KU2HxyPOTaJPagADY6qG",
-          "espalda": "1YfE0vvFer2Esqv3kA03x7x0qzdUlPHHL"
+          "frontal": "17XdgUP3Fmej_gR7S5Z5A8tMnd5K31y1g",
+          "espalda": "12neMoXDdrmaIRtUY8G9713q4VeJbhPCQ"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -13709,8 +13709,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Nayade_Potamoide",
-          "frontal": "1PaWImAuUD2rdGJSalRKJyf39cD8td4y8",
-          "espalda": "1eDW69ynyIKz0Uq-Mcd3BBxfdQC4e0jzL"
+          "frontal": "1r3VNciLMVzoyUMC5F-SnwMiN4W3jzCQo",
+          "espalda": "1NKcA87R28jBYvHZ_mEERDO_pjGVu2zHl"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -13828,8 +13828,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Nayade_Sirena",
-          "frontal": "1G420n8SNl6lE1JiEdCXBMOTUgaL9SWAF",
-          "espalda": "1stNU6-T3f_9tX7-aYXrQ26XtMX1N_avv"
+          "frontal": "1vMq2lVaRFBYOR61eTFMdh2C3PlXrK-jg",
+          "espalda": "1GA9zsm2S504mlvUrEXoSF4oLieRh4l9W"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -13947,8 +13947,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Nayade_Hechicera",
-          "frontal": "1Lfplif-ZPAz57EAMpL39-gcSfUq8Gklf",
-          "espalda": "1A4J221SPAnZqS29esg4BRwva1Df45t5v"
+          "frontal": "1zQny7VHsfriDSKamM5PbtaS-WPkthoy4",
+          "espalda": "1rUu7SW6gtBHOnSquqM2DQHDtMK-LdfLb"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -14057,8 +14057,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Oreade_Trompeta",
-          "frontal": "1Ua47BkT_t1Dr9mjzeK8txfpx9ujUjXVc",
-          "espalda": "1cVwz6QzuCwe3khle8uBGtgnYYtiUWTU_"
+          "frontal": "1N6bOw3CW00AxVO7dtQC5xVH30chu2pvg",
+          "espalda": "1ya_kIfSoUy2GR0lgwlnp63mLOlFIf9rD"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -14169,8 +14169,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Oreade_Cazadora",
-          "frontal": "1Oy1W8y5BvJ32mhYj-TzaNq6XDmtM86Dw",
-          "espalda": "1MmdpTbD7V6kAiSU2B3qrGDR1zNAloG27"
+          "frontal": "1KJYpGSb9zds4zjdq3SWCxzGCsw0KTHjr",
+          "espalda": "1pwVWVfntiepD47tTkSU6w48y9qoGM5AV"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -14276,8 +14276,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Oreade_Lobo",
-          "frontal": "10Zee6tVuzlumJBf-pfS4be7L8bYeCdqx",
-          "espalda": "1yhnRSfVKXmMDRHdWDAchQO_SYE0O6ajO"
+          "frontal": "153TivF2iHU6WIDLPoLWN6TBDYoocAxEs",
+          "espalda": "19yScPS70HhIB_koRTP5iFnhO8BGqEFDd"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -14383,8 +14383,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Oreade_Jabali",
-          "frontal": "1honyKaHOL5Zf4J7hwtxiG3t_Xn7FTbTq",
-          "espalda": "1SvlbhZul9v1uSwYy_bhitHLWR8qyZwp8"
+          "frontal": "1YjNxfiVLTEESCxQN5DBM5l_Fx-1hblHO",
+          "espalda": "1P6bbEozB2MPqZDH_Fzg9B6ASHgLPE006"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -14488,8 +14488,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Oreade_Monte",
-          "frontal": "1NqUueAaEnYsOa0KFMsopjbkYc1UELvJC",
-          "espalda": "1yjr6wgiKS9Pm9VZZGi56kPWJyv2x0Hl5"
+          "frontal": "17k4dLB2WNNl0hAv5nqOWo0ap4PqsgBbG",
+          "espalda": "1Kl6p1sNHNYn1qFBij_WHZHZlZKVMaPT8"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -14600,8 +14600,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Oreade_Hechicera",
-          "frontal": "11i8ohRwC_HMTK8-Bc69VHLEKCNPr15Ye",
-          "espalda": "1mjbMI7MoUO8U-p_lGL7DMV_OIXJCmvu3"
+          "frontal": "1mIQzsnJucTkJ3XF08ITVMd5jfT4vxbN8",
+          "espalda": "1wURJwe12utBY_VlbbcvjEXDfmDhx3Mds"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -14706,8 +14706,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Oreade_Oso",
-          "frontal": "1Wr-Yzb-pSued2MtW9LFjX8Inw8H6RRcG",
-          "espalda": "1ILhr8-soskXsbGQPyuVkzsTMhvkMTzUJ"
+          "frontal": "1k-Y1nbUOnBxc2Pd_D5VDVgHvJLVNWJ2-",
+          "espalda": "1tY3giciyx3zZZWquiK_mVhmZWcgCgI_3"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -14813,8 +14813,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Oreade_Aguila",
-          "frontal": "1akbXKu_7dhKfn2m7s0f0N74VVfIDq--k",
-          "espalda": "1xs25Bcu6xr8yYIeHrvM95UO38levOD0d"
+          "frontal": "1qlKpzBZ5OASh7uE9aN_W1rBiy59BaDnJ",
+          "espalda": "1t1oYZitE-7Ht3yhDxZnDneYImvTlXwN7"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -14916,8 +14916,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Alseide_Bosque",
-          "frontal": "1Dppbonm_DznAFLOQZICY2gWDx-YYk-BK",
-          "espalda": "1z18N7bqfx2LLu9uGFRp3Dujla7QW9Nlv"
+          "frontal": "1NFyP2i5SpgGBVfnZoWKCR1OgM086qOUU",
+          "espalda": "1_wI-QbvAINGq8bAdjen47QsM3nELMPCr"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -15024,8 +15024,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Alseide_Floral",
-          "frontal": "1LrbEGOziZzXJuO1JAfyalBxlX2cnoSWs",
-          "espalda": "1gounlQpTjqjwnnO2U6E1aYOzF9U2pyve"
+          "frontal": "17rsQKYtJbOUrxsB0RE76afBQrpFFGOFR",
+          "espalda": "1_Uu2wPs6njeV-RLBXmfYfnqqSR8J5ZWp"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -15128,8 +15128,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Alseide_Espinas",
-          "frontal": "1NvKiaBSTX-_jFE_Ok6Tkc_mRwPc8DfqF",
-          "espalda": "1h2ZK53U78IPANcJPyHqMj9K1iqFtjNQI"
+          "frontal": "1N8PUfNy3AbSNCyEzFqApPr3x_0z899rO",
+          "espalda": "1h1qUyrjTkVe6wU4puSqyNRc55WSmy0T0"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -15233,8 +15233,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Epimelide_Pastora",
-          "frontal": "1N2S_09J8BD7-vMHmC51GVIIt7XRKNPBm",
-          "espalda": "1-sy0_7pDz7ufWUhWnky01Clypp344tjI"
+          "frontal": "1klflrWUJDreRB_HyWcTi3qyrSfAQOquJ",
+          "espalda": "1HivkH3wAEcAmMpklycXLSEuiJx7ujVyZ"
         },
         "rareza": "Común",
         "probabilidadPropuesta": {
@@ -15335,8 +15335,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Epimelide_Carnero",
-          "frontal": "1kjCe4DmRKQfRIITgPIwc3Tp2xGSWCgQh",
-          "espalda": "129Y1-0utArF-CeE_ZOjL0bTlj5mQMnS6"
+          "frontal": "1agEBo1wB57EJfCgtxfhAW1_HaRFwFxuG",
+          "espalda": "168iF_IG0I71ckfpRLHP8vlfRSiG2mo7k"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -15438,8 +15438,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Epimelide_Amazona",
-          "frontal": "1WGLb98DT_ZV6UH8LfewTB59YsuAK6PJW",
-          "espalda": "1BEnegE3mvOe-IokveDQ4eGFVTvZeNKLT"
+          "frontal": "1KolgOuCJgzzIE8-djJRWT1txjzeK7fi3",
+          "espalda": "1cYTwldWs1r878NTeiCTA2WA5t-glznDo"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -15543,8 +15543,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Pleyade_Estrella",
-          "frontal": "1-_1r1d_Lrgc-wCQIXOisEAh47w1TX67n",
-          "espalda": "1qXEymv0OFJ-ktehztPg-_I3kusCBBClI"
+          "frontal": "1CoyrDyW_RZsWglAXg1ae1yMvnwgnGh22",
+          "espalda": "1T6bq8mejURD1akl4Uh18D0Yoj3qE-q-M"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -15657,8 +15657,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Pleyade_Artemisa",
-          "frontal": "1-i9lSwi_qG4HWlsvN0XmZGGhL3B-2dhe",
-          "espalda": "1jQULHDkNRKueDiJLq4JiFbhZM3k1MmOZ"
+          "frontal": "1Dp0sel-33uBa_LFL4LE766nH07g5QxWN",
+          "espalda": "1jy2uTQMJWGcP6FwavTpbyv5RFKOuLh5L"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -15762,8 +15762,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Meliade",
-          "frontal": "1pc9JnFdcKVGdq6Mom0UHm7iJBQ1nfo9k",
-          "espalda": "13czYN3YH3KULYOkEsblj7Kqjwmfkm-RO"
+          "frontal": "10KyyTQ4JCE1r-ibB9Wr_NX4runmfX1Gj",
+          "espalda": "1ic0Ac0pGb9_BQhS4Dyw-c8TQ-cRgDmes"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -15865,8 +15865,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Hiade",
-          "frontal": "1WPHozMeK1xdfxlXkcYsn6FhSJZl-4Hmi",
-          "espalda": "1LAVbEodrOxC75YOhzAgebI4O8Gl1YTAq"
+          "frontal": "1e4xfJ87oF_czfXgGv3KnkyK4IRqYArcP",
+          "espalda": "19gZTT8sHURRV85q0qVLnjhbzwnXaGz9K"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -15981,8 +15981,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Lampade",
-          "frontal": "1BUnKl0yYfhTbvYh0Ly6D3FRM7Dy7pHSt",
-          "espalda": "1z-edItZ10FWz4SbUM1jkGEYksGRQ86fn"
+          "frontal": "1-5jyuSNRFnN-r52zt7JDrepwG9mVpe1z",
+          "espalda": "13-fNGACcFPvj5fnHoazYw-LmDZ3xxFUc"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -16098,8 +16098,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Hamadriade",
-          "frontal": "1Ni1b9m07YIHSkHqehUSUvR33OdA-lEMo",
-          "espalda": "1s5bp9_2BSPdiHdLZuwWI1wOio7uPyym3"
+          "frontal": "1mQhxfZmLjQaTLJGllSeElAzkyrzbJ8WY",
+          "espalda": "1k2C7xzi5ZIfcxtntM5ihj1Jk36BIc_fW"
         },
         "rareza": "Épico",
         "probabilidadPropuesta": {
@@ -16203,8 +16203,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Heliade",
-          "frontal": "1uGd-_kXbKKQFU-_AMYDTD8foIuT1RHJj",
-          "espalda": "1haHo4u9Zyk4edfdFj4f1I2lH8uDsoO-u"
+          "frontal": "1C7a_HcZte8z6No0MH6OvbhlN8dNYUdGP",
+          "espalda": "1yWLNvKEfjBm1vdOzBVU3tY-dSAUFIF5U"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -16309,8 +16309,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Nefele",
-          "frontal": "1YMgMiDQNjk5qVBNUu3M6IfvEECelpSUl",
-          "espalda": "1HpCBNCz3nUpYQ9ZPy1PMvGJaVOegfacp"
+          "frontal": "1ndviiTH49P58G8dHZ7zIE7ciRMTas8wr",
+          "espalda": "1-p6KA-h1t5VuHkcq--bQLrBxbS4yTwR5"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -16420,8 +16420,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Hesperide",
-          "frontal": "1qzrSrVEB1byHnbEQff3GEkexxf0DV3s5",
-          "espalda": "16wiulfKO6j1yqI2khG4jgY5bNDnbcJ_J"
+          "frontal": "1T_zloavxzcP0RrsjyzkkbkeBEpGwLgHX",
+          "espalda": "1mQxlbk_ioxT6fKvoYmRypSZgo7p26BYu"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -16521,8 +16521,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Sendero",
-          "frontal": "1Z8Lw1TuSLZrutsSE9suNzULzANMsxrCd",
-          "espalda": "1OXBKNkqazEpCc-K04DWbud3q9AhKAiqb"
+          "frontal": "183RF6iLGOzv1SENBtDJelIMOS-xrqpyw",
+          "espalda": "1ZjEGV3ERyMOrT7K4TNoRWNYaVBvI7kjw"
         },
         "rareza": "Poco común",
         "probabilidadPropuesta": {
@@ -16626,8 +16626,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Pelionide",
-          "frontal": "1vcAbpi2XFI2U-kDwicrCHEII76ynl6Qo",
-          "espalda": "1q8YR6vhY2ie33WuGv8Ql5zVg_iw4ojKD"
+          "frontal": "1hK9INRN5z-n85weCfLCG_g7cEFs_w3-l",
+          "espalda": "1Px0nFedt3EppLMUrpRiVfZgYnmdLX3eo"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -16739,8 +16739,8 @@
         "raza": "Ninfa",
         "sprites": {
           "key": "Ninfa_Aura",
-          "frontal": "1PNaeqUsJlu-_AJXmapy92qzSLi0mWYU1",
-          "espalda": "1C4KhJjkfjD24DfsJsKYIauwzNPU_Tkro"
+          "frontal": "1kIVtm3Cgov6YEvR7GA5RNykGOd_OnJ_j",
+          "espalda": "1IKnlQpIiVip3R6BC_oZvZd7SegdxCAcW"
         },
         "rareza": "Raro",
         "probabilidadPropuesta": {
@@ -16807,8 +16807,8 @@
         "total": 122,
         "sprites": {
           "key": "NIN-047",
-          "espalda": "1g2lzQXMKJ0C4xgIsS2ARQ4s9OMFqRtVa",
-          "frontal": "1_kpi82uqOhjhnglqoyHkQ50mvJb9R4Td"
+          "espalda": "1NDTYy8dp6sB83eYEsUoywk6heC5lTYeU",
+          "frontal": "1ZTdVw5BSnC8vEke2DvUm4YL_zRE7sGsp"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -16916,8 +16916,8 @@
         "total": 117,
         "sprites": {
           "key": "NIN-048",
-          "espalda": "1gZCGpopooTix7DSe7yNVvHWptywCNczF",
-          "frontal": "1UU9eqx6OIbgjkM-vwFw3DNBQBKjTZu7m"
+          "espalda": "1EkO6hMmkHuSX6CtQo315zQ7E9fRA_79J",
+          "frontal": "1FDfRiYDmW8XvoybzPhrZg4Ry7VC_K-tb"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -17032,8 +17032,8 @@
         "total": 121,
         "sprites": {
           "key": "NIN-049",
-          "espalda": "1De2LZr1KiGJhIfpQtoXrQkBbOTx1dOua",
-          "frontal": "1W5c3nv5Mzour_j3EhnNynmNL7h5ma0P8"
+          "espalda": "15YpmC9YuVTt9-2G3O6x84yPwv8GqLkkE",
+          "frontal": "1cXJthYx8fa_7UkXw8DPE2_krfbOVrqel"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -17143,8 +17143,8 @@
         "total": 96,
         "sprites": {
           "key": "NIN-050",
-          "frontal": "1wyJMnM63HGQqm8VGqCoqmL4PfzCld4zO",
-          "espalda": "1RGpMJAeAnfvBq9Hj_GddyUviq8C7yr9O"
+          "frontal": "1iKfe1LgvFBT3b3tbxRdOY-g4xQQwGq0K",
+          "espalda": "1gmBd4_vC14fJT0oqWGPvzsKJYcn30mcC"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -17254,8 +17254,8 @@
         "total": 97,
         "sprites": {
           "key": "NIN-051",
-          "espalda": "10UHehFZjXLedboD-f6S3hRhoeOtVjoF-",
-          "frontal": "1zY_Uq0kvYYdJNmJelRNbYjpb1qsD-WXb"
+          "espalda": "1-K1KpRuuDDF6zGTy-fy0vj_--Dh0Kv64",
+          "frontal": "1Qcb1m0SdfjUorY61waCeVVchvMzwKPlI"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -17371,8 +17371,8 @@
         "total": 118,
         "sprites": {
           "key": "NIN-052",
-          "espalda": "1KzZJ3UeokOsBCNJWmBeVzjkLUxuBO93A",
-          "frontal": "1rJIoqHB6GJUBN-YN-I4jgio6EFlZ_O19"
+          "espalda": "1rtNHFAAc2_-O28gHl53e3ysMQIapTsye",
+          "frontal": "1OlK1BQ_EI4aX5m8NMZS1Sg558PSvSXS1"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -17495,8 +17495,8 @@
         "total": 120,
         "sprites": {
           "key": "NIN-053",
-          "espalda": "1zA2_JXbHliFs9dwuDTIy_pa21rZUuZiO",
-          "frontal": "1JJyl1_7AHj11PmhnWirrv5_8EODRpKMx"
+          "espalda": "1dohRBRfOIC5hUGcJIt31X7YlV73q7miP",
+          "frontal": "1vVO3mf9wiJqdtAkJYSu9LIuDzo3uwp-B"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -17602,8 +17602,8 @@
         "total": 115,
         "sprites": {
           "key": "NIN-054",
-          "frontal": "1Stb9tYMGpXhDOiBHO87Zknym9TNjU0Yh",
-          "espalda": "1U-DUkO2k2wCvTSNhynrauLqL9rox7aA8"
+          "frontal": "1dMHewfkuRd7YQOr-T4tcgYs1BOHH1Wxo",
+          "espalda": "1jUU1Fu11EGHnUQTdW1g6RXGM7nTRiJqZ"
         },
         "estado": "pendiente_integracion",
         "metadatosPendientes": true,
@@ -17743,8 +17743,8 @@
         "special": [],
         "sprites": {
           "key": "Ninfa_Loto",
-          "frontal": "1JNIjSGszBsa430Ojozo99qq4U_hv7KRB",
-          "espalda": "1WmTrZR51DOp9xSn48Z8B5gWiowiCN3iS"
+          "frontal": "1YB7jdI4l2NKIlKeSHcshcBbHLPUhatj6",
+          "espalda": "18zVxZzgboo2fZB1Ekjmk7BtZynM5632S"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -17841,8 +17841,8 @@
         "special": [],
         "sprites": {
           "key": "Ninfa_Nayade_SirenaA",
-          "frontal": "10AAxqn0Ji_OKoM8ak5DCBGO-BsqLkA97",
-          "espalda": "10JfqcALDdhnpK1bKrz5VdFcDstbx8EhW"
+          "frontal": "1jrraNt2ezMdv1wCxj7biH1Y7fVAORoZ9",
+          "espalda": "16VWBHsenSVWUG7ndbYK68gEq5jvHMg8p"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -17927,8 +17927,8 @@
         ],
         "sprites": {
           "key": "Ninfa_Olas",
-          "espalda": "1hBiKOhrPrujfVsdKWlnXkKFr45_L-2s6",
-          "frontal": "1a1vw0wHKLe6f-bIH46QhPitf0dSWum-L"
+          "espalda": "1dIQNEjlhvKAG-mG1khY5gEE9ORmDEbhw",
+          "frontal": "14MlqucifyHIn5GtPBPgyy3a4D8kyaMIZ"
         },
         "origenesConversion": [],
         "personajeBaseId": null,
@@ -17999,8 +17999,8 @@
         "total": 115,
         "sprites": {
           "key": "GIG-003",
-          "espalda": "1t9GpVuRFfbNdg4b0C0q1_-Sa43fJ0hXr",
-          "frontal": "1rmKUhYgKsC3vJVn23Pa8iGMMB-5hrXUW"
+          "espalda": "140qE5EKgbvk_2Zs4Ox2mFC3-QlyJo3hI",
+          "frontal": "162bBMhNX54XqxVtnEPbjKjkAB2eEJe-R"
         },
         "estado": "reservado",
         "metadatosPendientes": true,
@@ -18128,8 +18128,8 @@
         "special": [],
         "sprites": {
           "key": "Semigigante_Salvaje",
-          "frontal": "1SYhGMaFZ4RyV0yHGAfjedvXLg9ccBFnx",
-          "espalda": "1V1lMLvcPyrQMiTkjR3NIl_RNMY-puPrW"
+          "frontal": "19VL2K8YRzf3Y9mxz7WCrofCyHFSjUH3Z",
+          "espalda": "130gcJoqMDq9zysgy4k5Ut_vkjEv-AyYp"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -18213,8 +18213,8 @@
         "special": [],
         "sprites": {
           "key": "Semigiganta_Salvaje",
-          "frontal": "12RlP6uWCNCrj3CKZ1zqklC1hlPyaIZxz",
-          "espalda": "1v8JRbiYbegEuSDwngIaKgtqtxeC7pnD6"
+          "frontal": "1cmKFcchhvgCFX5LWxGfzuw04CkfEn8f3",
+          "espalda": "1ZCIYgl0yJiXLqKiPN0SjzlFcj3D5loIf"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -18301,8 +18301,8 @@
         "special": [],
         "sprites": {
           "key": "Semigigante_Ladron",
-          "frontal": "1ore4avTYwPYqjsqKquds0aQMH0MpMFN_",
-          "espalda": "1m5WUg5SvQI4KKDpd4wCvke6IGEqD-Hwt"
+          "frontal": "1RnpoAve8cDUlGjUvMiJUMesxXcQOKI4b",
+          "espalda": "1RxF41H1WuaP7S8_7LPq6Bb4DfQV4rt-N"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -18394,8 +18394,8 @@
         "special": [],
         "sprites": {
           "key": "Tetraphalmo_Nomada",
-          "frontal": "1-dx3E84o_R272JGMhCR2-6SgA_bdJ8oo",
-          "espalda": "1dgPTaHY1L1d084kzofgR-PfbOqiTOxBP"
+          "frontal": "1E-z9p5xYxMMPOOU1Et0u3aab5LA_Sgdl",
+          "espalda": "1Y7H2FuuDEBxbH-WfeA_77ayNxtZoUBLq"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -18488,8 +18488,8 @@
         "special": [],
         "sprites": {
           "key": "Cinocefalo_Cazador",
-          "frontal": "11QxrAhoWJqTfYKiedSjM6RS63E3OqbkT",
-          "espalda": "1AQqGe1CTx0negLMUt3jTQk9ID5iFsG8c"
+          "frontal": "1jZSlcDuZROT15xcpV__IAJ8SVo3H_bxN",
+          "espalda": "17HROOtUjRfqbkHsPPt3iFCYcBvN2gpyH"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -18582,8 +18582,8 @@
         "special": [],
         "sprites": {
           "key": "Agripiano_Cazador",
-          "frontal": "1kdpVMvhjab1xYDaN7cUKAX5Jho2CHOwS",
-          "espalda": "1N9_jOOZe3B-R2NcxvypSaASSRQgpf7os"
+          "frontal": "19po5w_RUNzikU6t6HbRfo0DWNXrYWCQt",
+          "espalda": "1t1fk3pzfneV2pnwXRJrrB8g0kOegWdJg"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -18676,8 +18676,8 @@
         "special": [],
         "sprites": {
           "key": "Arimaspo_Cazador",
-          "frontal": "1x5iYfXNQw-pz-eOW2Nd3qodG3n7JsALG",
-          "espalda": "14ZM-WQt2-QvMKLgj7FAJM7hE_XHLGAAk"
+          "frontal": "1HAg9Wa4rusSxnVOGHA7UC4l57vcmJmYf",
+          "espalda": "1SYXuvj1ZgOgxS9MHKP7rs3gSbkVx4q-e"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -18771,8 +18771,8 @@
         "special": [],
         "sprites": {
           "key": "Harpia_Salvaje",
-          "frontal": "1xLXli8AT_gJd4MKR0gIYm7nn_emWFY5X",
-          "espalda": "1TrmAF0TU1hauSdFOyKNqIAwoj-EoPrHT"
+          "frontal": "1LXmQS7Bgt65Y3kMLHXA2lm07ojXGzZBE",
+          "espalda": "1kcaQ8nuSKWTgYA5b6BTvENHc7bP8hPNA"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -18862,8 +18862,8 @@
         "special": [],
         "sprites": {
           "key": "Centipede_Salvaje",
-          "frontal": "19KI3OKmQ7Xhgv9m3ZycQz_vkkkgIEYQK",
-          "espalda": "1uxpg5pKGxCmi8_t01rFXRjmzu579147Z"
+          "frontal": "1TBZh5FA6TYccCXkOlUXUHdyveW3ZoiKb",
+          "espalda": "1X8Gs-lIlV9X0Fgr1R0bZS24OSK2W61vx"
         },
         "estadoIntegracion": "candidato_en_pruebas",
         "metadatosPendientes": true,
@@ -18949,8 +18949,8 @@
         ],
         "sprites": {
           "key": "Blemio_Salvaje",
-          "espalda": "18_bufRKAhEFlK1QQKZnozOdeETgPYh38",
-          "frontal": "1mUvIyqfXdhu9c_jBNqCw5hqpaVgVh30o"
+          "espalda": "1CdMvYBi8n9HV53UnUIFIM4U_wHOypN8B",
+          "frontal": "1NHEslRvRIQZmYnqpl4p_avwvIYjVoOTG"
         },
         "origenesConversion": [],
         "personajeBaseId": null,
@@ -19043,8 +19043,8 @@
         ],
         "sprites": {
           "key": "Triton_Carcino",
-          "espalda": "1NC8VKhQ0_SEnbgrRhAkviQnZzf594X_r",
-          "frontal": "1jvXgNpI6ruboqyEOY7tBak78s00jcWdW"
+          "espalda": "1OQ1CK9B21nQgX2ytrFXMkTrThBz9T7ZT",
+          "frontal": "1DMoIbSgQhsK7Kahv-dq6-V0tLZ1NmEIM"
         },
         "origenesConversion": [],
         "personajeBaseId": null,
@@ -19134,8 +19134,8 @@
         ],
         "sprites": {
           "key": "Tritonide_SerpienteMarina",
-          "espalda": "1LIELx8u58iU5iJMlArd7obqFf4jbnAfU",
-          "frontal": "1jImHjP7z81CzGpuAQncqHRb7mil4Lq2A"
+          "espalda": "1yldYFEmgflDbouh1PrcEvqDFg3MV7TEO",
+          "frontal": "1V-LNyxpOaZAs3wuIM4TOhHCqqySfmwtj"
         },
         "origenesConversion": [
           "TRI-010"
@@ -19227,8 +19227,8 @@
         ],
         "sprites": {
           "key": "Tritonide_Sacerdotisa",
-          "espalda": "1wauX-zRgW65upZClH4Yhp2CfRUU2OJ4r",
-          "frontal": "1oKrafW-vRhWbpa_YsTWRx2soL_vP2zMj"
+          "espalda": "1xq9Ri20NdQ3XyW3sG1_EVCCgxoz_1g4C",
+          "frontal": "1Yf84WRAnwTCgPwiulT6sGBF3et2sGynk"
         },
         "origenesConversion": [
           "TRI-010",
@@ -19321,8 +19321,8 @@
         ],
         "sprites": {
           "key": "Triton_Heraldo",
-          "espalda": "1GPRf0NIwWuMBEKeikQ9iVMjPG7JOqkys",
-          "frontal": "1YuTOBcA4RGUEg9CLVU2U1VcE16G8iUu8"
+          "espalda": "1qIHobFoRuQLYaGO59qw6BeGmrvkFtE7A",
+          "frontal": "1WYLr0qKU_9aPpLblGCaNbOB19VK57MLZ"
         },
         "origenesConversion": [
           "TRI-009"
@@ -19415,8 +19415,8 @@
         ],
         "sprites": {
           "key": "Triton_Heroico",
-          "espalda": "1_kgcVacvfXGeIPQ_eVIvJXH-_eAt1LZ_",
-          "frontal": "1HWCkOvT1Yb01vIw6vRMpP3YSzLCfqb2S"
+          "espalda": "11W2Kh-d_vwjrRkjFYS7JAwka38xPCFAw",
+          "frontal": "1UzY2SGfTXY2sJmZe0CcV8O4fa32s-NAs"
         },
         "origenesConversion": [
           "TRI-009",
@@ -19513,8 +19513,8 @@
         ],
         "sprites": {
           "key": "Tritonide_Octopodo_Hechicera",
-          "espalda": "1oWs4_vXqigqTXH8dV9a4P9gJtCSwFcan",
-          "frontal": "1zLhOtF-l5ZF7BluDPYI4OsYdOAfDiu8M"
+          "espalda": "1gp4cE8AtjFIsijFiQENFM1t2xY3Rde16",
+          "frontal": "1Kkane7daKfMDbLG_OdKg184sBnVdDGSV"
         },
         "origenesConversion": [],
         "personajeBaseId": null,
@@ -19603,8 +19603,8 @@
         ],
         "sprites": {
           "key": "Triton_Octopodo",
-          "espalda": "1jWZfacAj7BPOmhZmH4DEnSHcEKGuluxX",
-          "frontal": "1LEBCVWOodWDXx5s2KKES3boNCuThiDQH"
+          "espalda": "1DdCc_l4KYTJ0UKUYCTcnp7Af_vLpLvb-",
+          "frontal": "14ECx3FkLZH7wVk-v7C7tgTaXDRIaRAqt"
         },
         "origenesConversion": [],
         "personajeBaseId": null,
@@ -19694,8 +19694,8 @@
         ],
         "sprites": {
           "key": "Triton_Ictiocentauro",
-          "espalda": "1N3YTHc0nYyoYao7shKAijiZCHYLoor3v",
-          "frontal": "1riRWjY8G9qmz_F4wFfLNkfm-o9Htt6Ss"
+          "espalda": "15sNoEPd-kqP1wWwiMYEgwfLe0FC4_jdm",
+          "frontal": "1E285iEWYEcY5iU1Qmd00XAGhk9ZG2JLY"
         },
         "origenesConversion": [],
         "personajeBaseId": null,
@@ -19782,8 +19782,8 @@
         ],
         "sprites": {
           "key": "Triton_Tridente",
-          "espalda": "1bbT35icaEvLZoZF3ncoNwUBudlbvgyEN",
-          "frontal": "1i59C8TSrhJEdUQl4q7vBSvu4sfSH5GFz"
+          "espalda": "1fdhaQ5onozl86ttWRRti-2FCubsN6MDZ",
+          "frontal": "1HsoK8PrEVnmRYec4rC4JehP9xrfu4K3s"
         },
         "origenesConversion": [],
         "personajeBaseId": null,
@@ -19870,8 +19870,8 @@
         ],
         "sprites": {
           "key": "Tritonide_Salvaje",
-          "espalda": "1q9PtqaKTRwb_NFEEuKbLedfoSqBhul3y",
-          "frontal": "1bsN6ydjMoNPYFZigOkeEUoTboz-Dqn7E"
+          "espalda": "1XjMvvyAmE9wir9AtGL4tXMQ24HhZMFTU",
+          "frontal": "1u7HvDrhylptjmoJMNjB0x7k-KBw91kCm"
         },
         "origenesConversion": [],
         "personajeBaseId": null,

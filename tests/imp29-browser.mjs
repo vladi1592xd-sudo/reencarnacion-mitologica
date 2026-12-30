@@ -36,5 +36,25 @@ try{
  const unified=await page.evaluate(({originales,nuevos})=>{const r=window.V327Registro;return {total:r.total,originales:r.originales,pendientes:r.pendientes,base:originales.every(id=>r.consultar(id)?.id===id&&r.origen(id)==='original'),nuevos:nuevos.every(id=>r.consultar(id)?.activo===false&&r.consultar(id)?.reencarnacionInicial===false&&r.origen(id)==='IMP29'&&Object.isFrozen(r.consultar(id))),frozen:Object.isFrozen(r),unknown:r.consultar('INVALIDO')};},{originales,nuevos});
  assert.deepEqual(unified,{total:232,originales:203,pendientes:29,base:true,nuevos:true,frozen:true,unknown:null});
  console.log('Motor WEB: registro unificado 232/232 verificado');
+ // Verify the real game loader against all 406 catalogue references (no mocks).
+ const baseRefs=base.flatMap(g=>g.items).flatMap(p=>['frontal','espalda'].map(view=>({codigo:p.id,view,id:p.sprites[view]})));
+ assert.equal(baseRefs.length,406);
+ const loadedBase=[];
+ for(let i=0;i<baseRefs.length;i+=12){
+   const result=await page.evaluate(async refs=>Promise.all(refs.map(r=>new Promise(resolve=>{
+     const img=new Image();let done=false;
+     const finish=ok=>{if(done)return;done=true;clearTimeout(timer);resolve({...r,ok,src:img.currentSrc||img.src});};
+     const timer=setTimeout(()=>finish(false),10000);
+     img.onload=()=>finish(img.naturalWidth>0&&img.naturalHeight>0);
+     loadSprite(img,r.id);
+     const check=setInterval(()=>{if(done){clearInterval(check);return;}if(img.complete&&img.naturalWidth===0&&!img.onerror){clearInterval(check);finish(false);}},150);
+   }))),baseRefs.slice(i,i+12));
+   loadedBase.push(...result);
+ }
+ const good=loadedBase.filter(r=>r.ok&&new URL(r.src).searchParams.get('id')===r.id);
+ console.log('Sprites base remotos decodificados: '+good.length+'/406');
+ if(good.length!==406)console.log('Fallos: '+JSON.stringify(loadedBase.filter(r=>!good.includes(r))));
+ assert.equal(good.length,406);
+
 
 }finally{await browser.close();}
