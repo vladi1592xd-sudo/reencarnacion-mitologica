@@ -43,9 +43,9 @@ function v327BranchPrice(origin,destination,prices){
  let coins=V327_RAREZA_COIN[destination.rareza];
  if(tier>from)coins*=Math.pow(1.5,tier-from);
  else if(tier<from)coins*=0.5;
- const god=/(?:Hécate|Zeus|Ares|Poseidón|Poseidon|Dioniso|Artemisa|Hermes|Gea|Pan)(?:\\b|$)/i.test(destination.name);
- const companion=/\\bcon Perro\\b/i.test(destination.name);
- const mount=/\\bJinete del toro\\b/i.test(destination.name);
+ const god=/(?:Hécate|Zeus|Ares|Poseidón|Poseidon|Dioniso|Artemisa|Hermes|Gea|Pan)(?:\b|$)/i.test(destination.name);
+ const companion=/\bcon Perro\b/i.test(destination.name);
+ const mount=/\bJinete del toro\b/i.test(destination.name);
  if(god)coins*=1.5;
  if(companion)coins*=1.25;
  if(mount)coins*=1.5;
@@ -111,7 +111,8 @@ function renderCharacterLog(){
   if(e.routes.length){
    small(info,'Precios provisionales de conversión (solo consulta):','logPriceTitle');
    for(const r of e.routes){const o=byId.get(r.origin);const line=small(info,o.item.id+' — '+o.item.name+': '+(r.cost===null?'Ruta rechazada · No disponible':r.cost.toLocaleString('es-PE')+' monedas'),'logPrice');line.dataset.routeOrigin=r.origin;line.dataset.routeDestination=e.item.id;line.dataset.price=r.cost===null?'':String(r.cost);line.dataset.routeStatus=r.cost===null?'rejected':'provisional';}
-  }else if(e.baseId){small(info,'Precio de conversión no registrado para esta relación de base.','logPrice')}
+  }else if(e.baseId){small(info,'Precio de conversión histórico no registrado para esta relación de base.','logPrice')}
+  if(e.baseId&&!e.routes.some(r=>r.origin===e.baseId)){const p=byId.get(e.baseId);if(p){const v=v327BranchPrice(p.item,e.item,V327_LOG_PRICES);if(v.state==='orientativa')small(info,'Coste orientativo de rama '+p.item.name+': '+v.coins.toLocaleString('es-PE')+' monedas · sin ruta de conversión registrada'+(v.flags.length?' · supuestos: '+v.flags.join(', '):''),'logPrice');}}
   card.append(info,artPair);return card;
  }
  function addBranch(root,e){
