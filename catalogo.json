@@ -9642,7 +9642,8 @@
             "esperar": 2.3,
             "perseguir": 3.4
           }
-        }
+        },
+        "principalRama": true
       },
       {
         "id": "AMA-012",
@@ -9719,7 +9720,7 @@
           "descripcion": "propuesta_pendiente_contraste"
         },
         "genero": "Femenino",
-        "personajeBaseId": null,
+        "personajeBaseId": "AMA-011",
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
@@ -9822,7 +9823,7 @@
           "descripcion": "propuesta_pendiente_contraste"
         },
         "genero": "Femenino",
-        "personajeBaseId": null,
+        "personajeBaseId": "AMA-011",
         "w": 0,
         "t": "Épico",
         "reencarnacionInicial": false,
