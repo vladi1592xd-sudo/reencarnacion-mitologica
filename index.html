@@ -48,7 +48,7 @@ function buildCharacterLog(races,previews,prices){
   // A base ID is authoritative; a uniquely documented incoming route is shown as such, not as a new conversion or invented base.
   e.baseId=base&&byId.has(base)&&base!==e.item.id?base:null;
   e.parentId=e.baseId||(!e.historicalPrincipal&&!e.initial&&e.validRoutes.length===1?e.validRoutes[0].origin:null);
-  e.role=e.historicalPrincipal?'Principal histórico':e.baseId?'Variante con base registrada':e.initial?'Personaje inicial':e.validRoutes.length>1?'Variante con varios orígenes':e.validRoutes.length===1?'Variante con origen registrado':e.routes.length?'Variante con origen rechazado':e.preview?'Variante sin origen disponible':'Sin relación de variante registrada';
+  e.role=e.historicalPrincipal?'Principal histórico':e.item.principalRama===true&&!e.baseId?'Personaje principal':e.baseId?'Variante con base registrada':e.initial?'Personaje inicial':e.validRoutes.length>1?'Variante con varios orígenes':e.validRoutes.length===1?'Variante con origen registrado':e.routes.length?'Variante con origen rechazado':e.preview?'Variante sin origen disponible':'Sin relación de variante registrada';
   e.children=[];
  }
  // Keep subrace organization intact. Inter-subrace relations are explicitly labelled rather than duplicating cards.
