@@ -8602,7 +8602,7 @@
         "subraza": "Amazona",
         "ocupacion": "Guerrera",
         "reencarnacionInicial": false,
-        "personajeBaseId": null,
+        "personajeBaseId": "AMA-004",
         "raza": "Amazona",
         "sprites": {
           "key": "Amazona_Espada",
@@ -8715,7 +8715,7 @@
           "descripcion": "propuesta_pendiente_contraste"
         },
         "genero": "Femenino",
-        "personajeBaseId": null,
+        "personajeBaseId": "AMA-004",
         "w": 0,
         "t": "Poco común",
         "reencarnacionInicial": false,
@@ -8812,7 +8812,7 @@
           "descripcion": "propuesta_pendiente_contraste"
         },
         "genero": "Femenino",
-        "personajeBaseId": null,
+        "personajeBaseId": "AMA-004",
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
@@ -8936,7 +8936,8 @@
             "esperar": 2,
             "perseguir": 4
           }
-        }
+        },
+        "principalRama": true
       },
       {
         "id": "AMA-005",
@@ -9000,7 +9001,7 @@
           "descripcion": "propuesta_pendiente_contraste"
         },
         "genero": "Femenino",
-        "personajeBaseId": null,
+        "personajeBaseId": "AMA-004",
         "w": 0,
         "t": "Poco común",
         "reencarnacionInicial": false,
@@ -9101,7 +9102,7 @@
           "descripcion": "propuesta_pendiente_contraste"
         },
         "genero": "Femenino",
-        "personajeBaseId": null,
+        "personajeBaseId": "AMA-004",
         "w": 0,
         "t": "Poco común",
         "reencarnacionInicial": false,
@@ -9206,7 +9207,7 @@
           "descripcion": "propuesta_pendiente_contraste"
         },
         "genero": "Femenino",
-        "personajeBaseId": null,
+        "personajeBaseId": "AMA-004",
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
@@ -9311,7 +9312,7 @@
           "descripcion": "propuesta_pendiente_contraste"
         },
         "genero": "Femenino",
-        "personajeBaseId": null,
+        "personajeBaseId": "AMA-004",
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
@@ -9412,7 +9413,7 @@
           "descripcion": "propuesta_pendiente_contraste"
         },
         "genero": "Femenino",
-        "personajeBaseId": null,
+        "personajeBaseId": "AMA-004",
         "w": 3.7037037037037037,
         "t": "Épico",
         "reencarnacionInicial": true,
@@ -9508,7 +9509,7 @@
           "descripcion": "propuesta_pendiente_contraste"
         },
         "genero": "Femenino",
-        "personajeBaseId": null,
+        "personajeBaseId": "AMA-004",
         "w": 0,
         "t": "Raro",
         "reencarnacionInicial": false,
