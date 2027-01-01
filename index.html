@@ -203,9 +203,10 @@ function renderTeam(s){
  head.append(lead,hp);list.append(head);
  for(const m of team.members){
   const item=teamCharacters().find(x=>x.id===m.id);if(!item)continue;
-  const row=document.createElement('div');row.className='teamMember',name=document.createElement('span'),hp=document.createElement('span');
-  name.textContent=item.name+' · Compañero';hp.textContent='Vigor '+Math.round(m.vigor*10)/10+'/'+m.vigorMax;
-  row.append(name,hp);list.append(row);
+  const row=document.createElement('div');row.className='teamMember';
+  const memberName=document.createElement('span');const memberHp=document.createElement('span');
+  memberName.textContent=item.name+' · Compañero';memberHp.textContent='Vigor '+Math.round(m.vigor*10)/10+'/'+m.vigorMax;
+  row.append(memberName,memberHp);list.append(row);
  }
 }
 function teamRecruitmentChance(s,e,item){
